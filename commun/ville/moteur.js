@@ -323,7 +323,7 @@ function blocResume(trouve) {
   </div>`;
   return `<div class="resume">
     <div class="resume-entete">
-      <span>${tr('Résumé généré par IA', 'AI-generated summary')}${r.source === 'sommaire' || indirect ? `${tr(" — d'après le sommaire décisionnel", ' — from the decision summary')}${indirect && r.numero ? ` ${echapper(r.numero)}` : ''}` : ANGLO && r.source === 'pv' ? tr(' — d’après le procès-verbal officiel', ' — from the official minutes') : tr(" — d'après le texte de la résolution", ' — from the text of the resolution')}</span>
+      <span>${tr('Résumé généré par IA', 'AI-generated summary')}${r.source === 'sommaire' || indirect ? `${tr(" — d'après le sommaire décisionnel", ' — from the decision summary')}${indirect && r.numero ? ` ${echapper(r.numero)}` : ''}` : ANGLO && r.source === 'transcription' ? tr(' — d’après l’ordre du jour et la transcription vidéo, non officiel', ' — from the agenda and the video transcript, unofficial'): ANGLO && r.source === 'pv' ? tr(' — d’après le procès-verbal officiel', ' — from the official minutes') : tr(" — d'après le texte de la résolution", ' — from the text of the resolution')}</span>
       ${r.francaisSeulement ? '<span class="puce procedural" lang="en">summary not yet translated</span>' : ''}
       ${r.montantPrincipal ? `<span class="puce montant">${echapper(sansCents(r.montantPrincipal))}</span>` : ''}
       ${r.sansContenuSubstantiel ? `<span class="puce procedural">${tr('document de procédure', 'procedural document')}</span>` : ''}
