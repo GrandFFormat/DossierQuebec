@@ -2876,7 +2876,8 @@ if (VILLE.mesure && !window.__dqMesure) {
 // `courrielsEnHaut` (liste de data-page) : la bande monte en haut de la page pour les visiteurs
 // non connectés (26 nov. 2026, Montréal). Connecté = témoin de session Supabase dans le navigateur.
 const connecteSupabase = () => { try { return Object.keys(localStorage).some((k) => /^sb-.*-auth-token$/.test(k)); } catch { return false; } };
-if (VILLE.courriels && document.body.dataset.page !== 'accueil') {
+// L'accueil aussi quand il a le cadre de pub en haut (28 nov. 2026, Martin) : la bande vient dessous.
+if (VILLE.courriels && (document.body.dataset.page !== 'accueil' || document.querySelector('main .pub-ici'))) {
   const enHaut = (VILLE.courrielsEnHaut ?? []).includes(document.body.dataset.page) && !connecteSupabase();
   // Juste sous le cadre « Votre publicité ici » s'il y en a un (28 nov. 2026, Martin), sinon selon enHaut.
   const pub = document.querySelector('main .pub-ici');
