@@ -2832,7 +2832,7 @@ function carteEluAnglo(m) {
       ${contact ? `<p class="compte" style="margin:2px 0 6px">${contact}</p>` : ''}
       ${pr ? `<p class="compte" style="margin:0 0 6px">${tr(`Présent à ${pr.presents} séances du conseil sur ${pr.seances} (${pr.taux} %), du ${dateFr(pr.du)} au ${dateFr(pr.au)}.`, `Present at ${pr.presents} of ${pr.seances} Council meetings (${pr.taux}%), ${dateFr(pr.du)} to ${dateFr(pr.au)}.`)}</p>` : ''}
       <div class="meta">
-        ${puce(v.pour, 'pour', 'in favour')}
+        ${puce(v.pour, 'pour', voc('pour', 'pour', 'in favour'))}
         ${puce(v.contre, 'contre', 'opposed')}
         ${puce(v.abstentions, 'abstention(s)', 'abstained')}
         ${puce(v.absents, 'absence(s)', 'absent')}
@@ -2855,7 +2855,7 @@ function rendreElusAnglo() {
   const conseillers = membres.filter((m) => !/mayor/i.test(m.fonction ?? ''));
   if (VILLE.quartiers) conseillers.sort((a, b) => (a.districtNumero ?? 99) - (b.districtNumero ?? 99));
   $('#compte-elus').textContent = VILLE.compteElus?.({ n: etat.elus.nombre, maires, conseillers, p }, tr, dateFr) ?? '';
-  const groupes = [[tr('Maire ou mairesse', 'Mayor'), maires], [tr('Conseillers et conseillères', 'Councillors'), conseillers]].filter(([, l]) => l.length);
+  const groupes = [[tr('Maire ou mairesse', 'Mayor'), maires], [voc('conseillers', 'Conseillers et conseillères', 'Councillors'), conseillers]].filter(([, l]) => l.length);
   $('#liste-elus').innerHTML = groupes
     .map(([titre, gens]) => `<h2 class="section">${echapper(titre)}</h2><div class="grille-elus">${gens.map(carteElu).join('')}</div>`)
     .join('');
