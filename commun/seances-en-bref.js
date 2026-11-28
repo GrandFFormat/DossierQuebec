@@ -173,6 +173,9 @@ async function init() {
   if (merci) {
     const retard = zone.querySelector('.eb-boite-retard');
     if (retard) zone.insertBefore(merci, retard); else zone.appendChild(merci);
+    // La bande « dans vos courriels » suit le remerciement (28 nov. 2026, Martin), si le moteur l'a déjà posée.
+    const bande = document.querySelector('aside.rappel-courriels');
+    if (bande) merci.insertAdjacentElement('afterend', bande);
   }
   // Cellulaire (Martin, 16 nov. 2026) : « Version officielle » au bout de la note descend aux
   // procès-verbaux officiels, derrière « Pourquoi un mois de retard ? », et ouvre le pli.

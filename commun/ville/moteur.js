@@ -2876,11 +2876,10 @@ if (VILLE.mesure && !window.__dqMesure) {
 // `courrielsEnHaut` (liste de data-page) : la bande monte en haut de la page pour les visiteurs
 // non connectés (26 nov. 2026, Montréal). Connecté = témoin de session Supabase dans le navigateur.
 const connecteSupabase = () => { try { return Object.keys(localStorage).some((k) => /^sb-.*-auth-token$/.test(k)); } catch { return false; } };
-// L'accueil aussi quand il a le cadre de pub en haut (28 nov. 2026, Martin) : la bande vient dessous.
-if (VILLE.courriels && (document.body.dataset.page !== 'accueil' || document.querySelector('main .pub-ici'))) {
+if (VILLE.courriels && document.body.dataset.page !== 'accueil') {
   const enHaut = (VILLE.courrielsEnHaut ?? []).includes(document.body.dataset.page) && !connecteSupabase();
-  // Juste sous le cadre « Votre publicité ici » s'il y en a un (28 nov. 2026, Martin), sinon selon enHaut.
-  const pub = document.querySelector('main .pub-ici');
+  // Juste sous le remerciement du commanditaire en haut de page s'il y en a un (28 nov. 2026, Martin), sinon selon enHaut.
+  const pub = document.querySelector('main .merci-commanditaire');
   const cible = pub ?? (enHaut ? document.querySelector('main') : document.querySelector('footer'));
   cible?.insertAdjacentHTML(pub ? 'afterend' : enHaut ? 'afterbegin' : 'beforebegin', `<aside class="rappel-courriels${enHaut ? ' rappel-haut' : ''}"><p><strong>${tr(`Les décisions de ${echapper(VILLE.nom)} dans vos courriels`, `${echapper(VILLE.nom)} council decisions by email`)}</strong> ${tr('Une fois par mois, gratuit.', 'Once a month, free.')}</p><a data-mesure="rappel-courriels" href="./#infolettre">${tr('M’inscrire', 'Subscribe')}</a></aside>`);
 }
