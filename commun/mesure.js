@@ -22,6 +22,29 @@
   var SITE = SITES[HOTE] || '';
   if (!SITE && HOTE !== 'dossierquebec.ca' && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(HOTE)) return;   // copie de prévisualisation, domaine inconnu
 
+  // Le cadre « Votre publicité ici » (28 nov. 2026) : « Vu par N personnes cette semaine »,
+  // visiteurs distincts du volet sur 7 jours (fonction dq_vues_semaine, scripts/supabase-dq-vues-semaine.sql).
+  // Rien sous 20 : la phrase d'origine reste seule.
+  (function () {
+    var cadre = document.querySelector('.pub-ici .pub-ici-titre');
+    var v = location.pathname.split('/')[1] || '';
+    if (!cadre || SITE || VILLES.indexOf(v) < 0) return;
+    fetch(URL_SUPABASE.replace('/dq_mesures', '/rpc/dq_vues_semaine'), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'apikey': CLE_ANON, 'Authorization': 'Bearer ' + CLE_ANON },
+      body: JSON.stringify({ v: v })
+    }).then(function (r) { return r.ok ? r.json() : null; }).then(function (n) {
+      if (typeof n !== 'number' || n < 20) return;
+      var f = n.toLocaleString('fr-CA'), e = n.toLocaleString('en-CA');
+      var p = document.createElement('p');
+      p.className = 'pub-ici-vues';
+      p.innerHTML = 'Vu par <strong>' + f + ' personnes</strong> cette semaine';
+      p.setAttribute('data-en', 'Seen by <strong>' + e + ' people</strong> this week');
+      if (document.documentElement.classList.contains('dvq-en') || document.documentElement.lang === 'en') p.innerHTML = p.getAttribute('data-en');
+      cadre.insertAdjacentElement('afterend', p);
+    }).catch(function () {});
+  })();
+
   if (/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) && !/[?&]mesure=1/.test(location.search)) return;   // rien en local, sauf ?mesure=1 pour tester
 
   function session() {
