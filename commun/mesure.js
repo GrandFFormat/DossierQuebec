@@ -22,6 +22,12 @@
   var SITE = SITES[HOTE] || '';
   if (!SITE && HOTE !== 'dossierquebec.ca' && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(HOTE)) return;   // copie de prévisualisation, domaine inconnu
 
+  // Les robots ne comptent pas (28 nov. 2026, DossierTexas : 1 600 « visites » en quelques jours).
+  // Les robots qui exécutent le JavaScript (Googlebot, Bingbot, aperçus de liens, navigateurs pilotés)
+  // se disent presque tous dans leur user-agent ou par navigator.webdriver.
+  var UA = navigator.userAgent || '';
+  if (navigator.webdriver || !UA || /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|facebookexternalhit|embedly|bingpreview|chrome-lighthouse|phantomjs|puppeteer|playwright|selenium|python|curl|wget|httpclient|scrapy|ahrefs|semrush|mj12|dataforseo|gptbot|claude|anthropic|perplexity|bytespider|petalbot|yandex|baidu/i.test(UA)) return;
+
   // Le cadre « Votre publicité ici » (28 nov. 2026) : « Vu par N personnes cette semaine »,
   // visiteurs distincts du volet sur 7 jours (fonction dq_vues_semaine, scripts/supabase-dq-vues-semaine.sql).
   // Rien sous 20 : la phrase d'origine reste seule.
@@ -87,7 +93,13 @@
 
   // La page vue, une fois : le titre arrive parfois après dq.js (pages fabriquées en JS), on attend un peu.
   function pageVue() { envoyer({ type: 'page', titre: titre(), provenance: provenance() }); }
-  if (document.readyState === 'complete') setTimeout(pageVue, 400); else window.addEventListener('load', function () { setTimeout(pageVue, 400); });
+  // Depuis le 28 nov. 2026 : la page vue part au premier geste humain (souris, doigt, défilement,
+  // touche), ou après 15 s si l'onglet a le focus. Un robot qui charge la page sans rien toucher ne compte plus.
+  var vue = false;
+  function humain() { if (vue) return; vue = true; GESTES.forEach(function (g) { window.removeEventListener(g, humain, true); }); setTimeout(pageVue, 400); }
+  var GESTES = ['pointermove', 'pointerdown', 'touchstart', 'scroll', 'keydown', 'wheel'];
+  GESTES.forEach(function (g) { window.addEventListener(g, humain, { capture: true, passive: true }); });
+  setTimeout(function () { if (document.hasFocus()) humain(); }, 15000);
 
   // Le libellé d'un clic.
   function libelle(el) {
