@@ -303,7 +303,7 @@ function aResume(d) {
 }
 // Combien de décisions de la liste ont un résumé, par l'une ou l'autre voie.
 function nombreResumees(liste) {
-  return liste.filter((d) => estDecision(d) && resumePour(d)).length;
+  return liste.filter((d) => (estDecision(d) || d.ordreDuJour) && resumePour(d)).length;   // les points à l'ordre du jour résumés comptent aussi (Austin, 28 nov. 2026)
 }
 
 // Le résumé n'est affiché que s'il existe pour ce document précis, toujours identifié
@@ -2789,7 +2789,9 @@ function carteDecisionAnglo(d, ouverte = false) {
   // vers la donnée officielle (d.lienSource).
   const pv = VILLE.fichePV
     ? `${d.information ? `<p class="compte" style="margin:0 0 8px">${tr('Ce n’est pas une décision : le procès-verbal le rapporte pour information', 'This is not a decision: the minutes report it for information')}${(!EN && d.sectionFr ? d.sectionFr : d.section) ? ` (${echapper(!EN && d.sectionFr ? d.sectionFr : d.section)})` : ''}.</p>` : ''}
-    ${d.ordreDuJour ? `<p class="compte" style="margin:0 0 8px">${tr('Ce point était à l’ordre du jour de la séance. La Ville n’a pas encore publié le procès-verbal : on ne sait pas encore ce que le conseil a décidé.', 'This item was on the meeting agenda. The City has not yet published the minutes, so what Council decided is not known yet.')}</p>` : ''}
+    ${d.ordreDuJour ? `<p class="compte" style="margin:0 0 8px">${etat.parId.get(d.id)?.source === 'transcription'
+      ? tr('Ce point était à l’ordre du jour de la séance. La Ville n’a pas encore publié le procès-verbal : le résultat du résumé est non officiel, lu dans la transcription vidéo.', 'This item was on the meeting agenda. The City has not yet published the minutes: the result in the summary is unofficial, read in the video transcript.')
+      : tr('Ce point était à l’ordre du jour de la séance. La Ville n’a pas encore publié le procès-verbal : on ne sait pas encore ce que le conseil a décidé.', 'This item was on the meeting agenda. The City has not yet published the minutes, so what Council decided is not known yet.')}</p>` : ''}
     ${(() => { const t = !EN && d.texteFr ? d.texteFr : d.texte; return t ? `<p style="margin:0 0 10px;white-space:pre-line">${echapper(t)}</p>` : ''; })()}
     ${d.proposePar ? `<p class="compte" style="margin:0 0 8px">${tr('Proposée par', 'Moved by')} ${echapper(d.proposePar)}${d.appuyePar ? ` · ${tr('appuyée par', 'seconded by')} ${echapper(d.appuyePar)}` : ''}. ${d.dissidences?.length ? '' : tr('Le procès-verbal ne note aucun vote contre.', 'The minutes record no vote against.')}</p>` : ''}
     ${d.absents?.length ? `<p class="compte" style="margin:0 0 8px">${tr('Absent à la séance', 'Absent from the meeting')} : ${d.absents.map(echapper).join(', ')}.</p>` : ''}
