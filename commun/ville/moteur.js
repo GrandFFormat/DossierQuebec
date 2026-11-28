@@ -2825,7 +2825,7 @@ function carteEluAnglo(m) {
   const total = VILLE.absencesSurSeances
     ? `${v.absents ?? 0} ${tr(`absence${(v.absents ?? 0) > 1 ? 's' : ''} sur ${v.total ?? 0} séances`, `absence${(v.absents ?? 0) === 1 ? '' : 's'} out of ${v.total ?? 0} meetings`)}.   `
     : `${v.total ?? 0} ${voc('bulletins', 'bulletins consignés sur la période', 'votes on record in this period')}.`;
-  return `<article class="carte elu"${Q && m.districtNumero ? ` id="elu-${m.districtNumero}"` : ''}>
+  return `<article class="carte elu"${m.districtNumero ? ` id="elu-${m.districtNumero}"` : ''}>
     <div>
       <h3>${echapper(m.nomComplet)}</h3>
       <p class="district">${fonction}${quartier ? ` — ${quartier}` : ''}</p>
