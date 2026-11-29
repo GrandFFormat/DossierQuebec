@@ -1,10 +1,107 @@
 {
- "generatedAt": "2026-11-27T18:21:16.185Z",
+ "generatedAt": "2026-11-29T17:04:03.103Z",
  "modele": "claude-haiku-4-5",
  "genereParIA": true,
  "avertissement": "Phrase de résumé générée par IA à partir des décisions de la séance ; les points marquants sont choisis sans IA. Le procès-verbal officiel fait foi.",
  "page": "decisions-de-la-ville-de-quebec",
  "seances": [
+  {
+   "id": "2026-11-25__Comité exécutif",
+   "instance": "Comité exécutif",
+   "instanceEn": "Executive committee",
+   "date": "2026-11-25",
+   "nDecisions": 34,
+   "pv": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PV_CE_PL_2026-11-25_00h00.pdf",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "subventions",
+     "n": 9
+    },
+    {
+     "theme": "contrats",
+     "n": 7
+    },
+    {
+     "theme": "transport",
+     "n": 6
+    },
+    {
+     "theme": "immobilier",
+     "n": 4
+    },
+    {
+     "theme": "travaux",
+     "n": 2
+    },
+    {
+     "theme": "urbanisme",
+     "n": 1
+    }
+   ],
+   "points": [
+    {
+     "id": "CE-2026-1408.pdf",
+     "numero": "CE-2026-1408",
+     "titre": "Autorisation de soumettre au conseil d'agglomération - Adoption du Règlement de l'agglomération sur des travaux de réfection et de construction d'infrastructures municipales de nature mixte et sur l'emprunt nécessaire au paiement des coûts qui y sont rattachés, R.A.V.Q. 1892",
+     "titreEn": null,
+     "montant": "57 000 000 $",
+     "montantEn": "$57,000,000",
+     "divise": false,
+     "theme": "travaux"
+    },
+    {
+     "id": "CE-2026-1406.pdf",
+     "numero": "CE-2026-1406",
+     "titre": "Appropriation de sommes à même le Fonds réservé à la réfection et à l'entretien de certaines voies publiques en financement de dépenses admissibles sur des règlements d'emprunt pour l'exercice financier 2026 ¿ Autorisation de soumettre au conseil d'agglomération ¿ Appropriation de sommes à même le F",
+     "titreEn": null,
+     "montant": "2 763 089 $",
+     "montantEn": "$2,763,089",
+     "divise": false,
+     "theme": "travaux"
+    },
+    {
+     "id": "CE-2026-1426.pdf",
+     "numero": "CE-2026-1426",
+     "titre": "Dépôt, par la trésorière, du rapport déterminant les conclusions d'un emprunt par obligations d'un montant de 92 000 000 $ daté du 1er décembre 2026 dont l'adjudication a été effectuée le 19 novembre 2026",
+     "titreEn": null,
+     "montant": "92 000 000 $",
+     "montantEn": "$92,000,000",
+     "divise": false,
+     "theme": "contrats"
+    },
+    {
+     "id": "CE-2026-1425.pdf",
+     "numero": "CE-2026-1425",
+     "titre": "Attribution d'un contrat pour le Stade Canac - Rénovation de l'enveloppe, agrandissement et améliorations locatives (Appel d'offres public 95589)",
+     "titreEn": null,
+     "montant": "24 896 635,73 $",
+     "montantEn": "$24,896,635.73",
+     "divise": false,
+     "theme": "contrats"
+    }
+   ],
+   "signature": "34:30",
+   "phrase": "Le comité exécutif a approuvé des travaux d'infrastructures municipales pour 57 000 000 $ et emprunté 92 000 000 $, autorisé une rénovation du Stade Canac pour 24 896 635,73 $, et soutenu des logements abordables pour 3 137 902 $.",
+   "phraseEn": "The executive committee approved municipal infrastructure works for 57 000 000 $, borrowed 92 000 000 $, authorized a renovation of Stade Canac for 24 896 635,73 $, and supported affordable housing for 3 137 902 $.",
+   "motsCles": [
+    "travaux d'infrastructures municipales",
+    "rénovation du Stade Canac",
+    "logements abordables"
+   ],
+   "motsClesEn": [
+    "municipal infrastructure works",
+    "renovation of Stade Canac",
+    "affordable housing"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-11-29T17:04:03.081Z",
+   "motsThemes": [
+    "travaux",
+    "contrats",
+    "subventions"
+   ]
+  },
   {
    "id": "2026-11-24__Conseil de l'Arrondissement de Charlesbourg",
    "instance": "Conseil de l'Arrondissement de Charlesbourg",
