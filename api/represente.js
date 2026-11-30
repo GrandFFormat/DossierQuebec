@@ -27,6 +27,19 @@ const propre = (s, max) => String(s ?? '').trim().slice(0, max);
 // La clé de regroupement : sans accents, en minuscules, espaces simples (« Lévis » = « levis »).
 const cleVille = (v) => v.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[’']/g, ' ').replace(/\s+/g, ' ').trim();
 
+// Plafond contre les robots (29 nov. 2026, revue de Denis) : plus de `max` lignes dans la dernière
+// heure, on refuse (429). Même garde-fou que l'infolettre. Sans Supabase, on laisse passer.
+async function tropParHeure(table, max) {
+  const { SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY: cle } = process.env;
+  if (!SUPABASE_URL || !cle) return false;
+  try {
+    const heure = encodeURIComponent(new Date(Date.now() - 3600e3).toISOString());
+    const r = await fetch(`${SUPABASE_URL}/rest/v1/${table}?created_at=gte.${heure}&select=id&limit=${max + 1}`, { headers: { apikey: cle, Authorization: `Bearer ${cle}` } });
+    if (!r.ok) return false;
+    return (await r.json()).length > max;
+  } catch { return false; }
+}
+
 async function garder(m) {
   const { SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY: cle } = process.env;
   if (!SUPABASE_URL || !cle) return false;
@@ -105,6 +118,7 @@ export default async function handler(req, res) {
   // L'enchère a son propre piège (av_laisser_vide) : le navigateur remplissait « site_web » tout seul (11 nov. 2026).
   if (b.action === 'offre') {
     if (b.av_laisser_vide) return res.status(200).json({ ok: true });
+    if (await tropParHeure('rtv_encheres', 20)) return res.status(429).json({ ok: false, erreur: 'trop de demandes' });
     try {
       const r = await offrir(b);
       return res.status(r.statut).json(r.corps);
@@ -125,6 +139,7 @@ export default async function handler(req, res) {
   };
   if (!m.ville || !m.nom || !COURRIEL.test(m.courriel)) return res.status(400).json({ ok: false });
 
+  if (await tropParHeure('rtv_demandes', 20)) return res.status(429).json({ ok: false, erreur: 'trop de demandes' });
   if (await garder(m)) return res.status(200).json({ ok: true });
 
   const { RESEND_API_KEY, DIGEST_FROM, MESSAGES_A } = process.env;
