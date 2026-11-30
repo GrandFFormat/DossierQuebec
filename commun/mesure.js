@@ -28,7 +28,7 @@
   var UA = navigator.userAgent || '';
   if (navigator.webdriver || !UA || /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|facebookexternalhit|embedly|bingpreview|chrome-lighthouse|phantomjs|puppeteer|playwright|selenium|python|curl|wget|httpclient|scrapy|ahrefs|semrush|mj12|dataforseo|gptbot|claude|anthropic|perplexity|bytespider|petalbot|yandex|baidu/i.test(UA)) return;
 
-  // Le cadre « Votre publicité ici » (28 nov. 2026) : « Vu par N personnes cette semaine »,
+  // Le cadre « Votre publicité ici » (28 nov. 2026) : « Jusqu’à N personnes par semaine » (record, 30 nov.),
   // visiteurs distincts du volet sur 7 jours (fonction dq_vues_semaine, scripts/supabase-dq-vues-semaine.sql).
   // Rien sous 20 : la phrase d'origine reste seule.
   (function () {
@@ -44,8 +44,8 @@
       var f = n.toLocaleString('fr-CA'), e = n.toLocaleString('en-CA');
       var p = document.createElement('p');
       p.className = 'pub-ici-vues';
-      p.innerHTML = 'Vu par <strong>' + f + ' personnes</strong> cette semaine';
-      p.setAttribute('data-en', 'Seen by <strong>' + e + ' people</strong> this week');
+      p.innerHTML = 'Jusqu’à <strong>' + f + ' personnes</strong> par semaine';
+      p.setAttribute('data-en', 'Up to <strong>' + e + ' people</strong> a week');
       if (document.documentElement.classList.contains('dvq-en') || document.documentElement.lang === 'en') p.innerHTML = p.getAttribute('data-en');
       cadre.insertAdjacentElement('afterend', p);
     }).catch(function () {});
