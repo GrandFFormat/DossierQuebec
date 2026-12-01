@@ -471,6 +471,7 @@
     [/claude\.ai|^claude/i, 'Claude'],
     [/you\.com|phind|mistral|chat\.deepseek|deepseek|grok|x\.ai|meta\.ai|poe\.com/i, 'Autre IA']
   ];
+  function siteDe(page) { for (var i = 2; i < SITES_FILTRE.length; i++) if ((page || '').indexOf(SITES_FILTRE[i][0]) === 0) return SITES_FILTRE[i][1]; return 'DossierQuébec'; }
   function nomIA(p) { for (var i = 0; i < IA_SOURCES.length; i++) if (IA_SOURCES[i][0].test(p || '')) return IA_SOURCES[i][1]; return null; }
   async function chargerIA() {
     montrerOnglets(); sortir.hidden = DEMO;
@@ -485,19 +486,21 @@
       lignes = r.data || [];
     }
     if (onglet !== 'ia') return;
-    var ia = lignes.map(function (l) { return { nom: nomIA(l.provenance), page: l.page || '/', session: l.session, quand: l.created_at }; }).filter(function (l) { return l.nom; });
+    var ia = lignes.map(function (l) { return { nom: nomIA(l.provenance), page: l.page || '/', site: siteDe(l.page), session: l.session, quand: l.created_at }; }).filter(function (l) { return l.nom; });
     var sessions = new Set(ia.map(function (l) { return l.session; })).size;
-    var parIA = {}, parPage = {};
+    var parIA = {}, parPage = {}, parSite = {};
     ia.forEach(function (l) {
       parIA[l.nom] = (parIA[l.nom] || 0) + 1;
+      var ps = parSite[l.site] || (parSite[l.site] = { n: 0, ias: {} }); ps.n++; ps.ias[l.nom] = (ps.ias[l.nom] || 0) + 1;
       var p = parPage[l.page] || (parPage[l.page] = { n: 0, ias: {} }); p.n++; p.ias[l.nom] = 1;
     });
+    var lSites = Object.keys(parSite).sort(function (a, b) { return parSite[b].n - parSite[a].n; });
     var lIA = Object.keys(parIA).sort(function (a, b) { return parIA[b] - parIA[a]; });
     var lPages = Object.keys(parPage).sort(function (a, b) { return parPage[b].n - parPage[a].n; }).slice(0, 50);
     var nomPeriode = (PERIODES.filter(function (p) { return p[0] === jours; })[0] || [0, ''])[1].toLowerCase();
     var recents = ia.slice().sort(function (a, b) { return a.quand < b.quand ? 1 : -1; }).slice(0, 20);
     zone.innerHTML =
-      '<div class="tb-tete"><div><h1>Venus des IA</h1><p>Les gens qui arrivent sur DossierQuébec en cliquant un lien dans une réponse de ChatGPT, Perplexity, Gemini, Copilot ou Claude. Une IA qui cite DQ sans qu’on clique n’apparaît pas ici.</p></div>' +
+      '<div class="tb-tete"><div><h1>Venus des IA</h1><p>Tous les sites Dossier. Les gens qui arrivent en cliquant un lien dans une réponse de ChatGPT, Perplexity, Gemini, Copilot ou Claude. Une IA qui cite un site sans qu’on clique n’apparaît pas ici.</p></div>' +
       '<div class="tb-filtres"><div class="tb-periodes" role="group" aria-label="Période">' + PERIODES.map(function (p) { return '<button type="button" data-jours="' + p[0] + '" aria-pressed="' + (p[0] === jours) + '">' + p[1] + '</button>'; }).join('') + '</div></div></div>' +
       '<div class="tb-chiffres">' +
         '<div class="tb-chiffre"><b>' + n(sessions) + '</b><span>Visites venues d’une IA</span></div>' +
@@ -508,13 +511,17 @@
       (lIA.length ? '<div class="tb-bloc tb-defile"><table class="tb-tab"><thead><tr><th>IA</th><th>Visites</th></tr></thead><tbody>' +
         lIA.map(function (k) { return '<tr><td><b>' + h(k) + '</b></td><td>' + n(parIA[k]) + '</td></tr>'; }).join('') + '</tbody></table></div>'
         : '<p class="tb-vide">Aucune visite venue d’une IA pendant cette période.</p>') +
-      titre('02', 'Pages où les gens arrivent', 'La page que l’IA a citée.') +
-      (lPages.length ? '<div class="tb-bloc tb-defile"><table class="tb-tab"><thead><tr><th>Page</th><th>Visites</th><th>IA</th></tr></thead><tbody>' +
-        lPages.map(function (p) { return '<tr><td><a href="' + h(p) + '" target="_blank" rel="noopener">' + h(p) + '</a></td><td>' + n(parPage[p].n) + '</td><td>' + h(Object.keys(parPage[p].ias).join(', ')) + '</td></tr>'; }).join('') + '</tbody></table></div>'
+      titre('02', 'Par site', 'Le site Dossier où arrivent les gens.') +
+      (lSites.length ? '<div class="tb-bloc tb-defile"><table class="tb-tab"><thead><tr><th>Site</th><th>Visites</th><th>Détail</th></tr></thead><tbody>' +
+        lSites.map(function (k) { var d = parSite[k].ias; return '<tr><td><b>' + h(k) + '</b></td><td>' + n(parSite[k].n) + '</td><td>' + h(Object.keys(d).map(function (x) { return x + ' ' + d[x]; }).join(', ')) + '</td></tr>'; }).join('') + '</tbody></table></div>'
         : '<p class="tb-vide">Rien pour l’instant.</p>') +
-      titre('03', 'Dernières arrivées', '') +
-      (recents.length ? '<div class="tb-bloc tb-defile"><table class="tb-tab"><thead><tr><th>Quand</th><th>IA</th><th>Page</th></tr></thead><tbody>' +
-        recents.map(function (l) { return '<tr><td>' + h(quand(l.quand)) + '</td><td>' + h(l.nom) + '</td><td>' + h(l.page) + '</td></tr>'; }).join('') + '</tbody></table></div>'
+      titre('03', 'Pages où les gens arrivent', 'La page que l’IA a citée.') +
+      (lPages.length ? '<div class="tb-bloc tb-defile"><table class="tb-tab"><thead><tr><th>Page</th><th>Visites</th><th>IA</th></tr></thead><tbody>' +
+        lPages.map(function (p) { return '<tr><td><a href="' + h(p.charAt(0) === '/' ? p : 'https://' + p) + '" target="_blank" rel="noopener">' + h(p) + '</a></td><td>' + n(parPage[p].n) + '</td><td>' + h(Object.keys(parPage[p].ias).join(', ')) + '</td></tr>'; }).join('') + '</tbody></table></div>'
+        : '<p class="tb-vide">Rien pour l’instant.</p>') +
+      titre('04', 'Dernières arrivées', '') +
+      (recents.length ? '<div class="tb-bloc tb-defile"><table class="tb-tab"><thead><tr><th>Quand</th><th>IA</th><th>Site</th><th>Page</th></tr></thead><tbody>' +
+        recents.map(function (l) { return '<tr><td>' + h(quand(l.quand)) + '</td><td>' + h(l.nom) + '</td><td>' + h(l.site) + '</td><td>' + h(l.page) + '</td></tr>'; }).join('') + '</tbody></table></div>'
         : '<p class="tb-vide">Rien pour l’instant.</p>') +
       '<p class="tb-pied">Les robots des IA (GPTBot, ClaudeBot, PerplexityBot) qui lisent le site ne sont pas comptés : seulement les personnes.</p>';
     zone.querySelectorAll('[data-jours]').forEach(function (b) { b.addEventListener('click', function () { jours = parseInt(b.dataset.jours, 10); try { localStorage.setItem('dq:admin-jours', String(jours)); } catch (e) {} charger(); }); });
