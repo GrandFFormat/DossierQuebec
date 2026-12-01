@@ -17,7 +17,7 @@
   var ouverts = {};
   var onglets = document.getElementById('tbOnglets');
   var onglet = 'trafic';
-  try { var o0 = localStorage.getItem('dq:admin-onglet'); if (o0 === 'rtv' || o0 === 'villes') onglet = o0; } catch (e) {}
+  try { var o0 = localStorage.getItem('dq:admin-onglet'); if (o0 === 'rtv' || o0 === 'villes' || o0 === 'quiz') onglet = o0; } catch (e) {}
   function montrerOnglets() {
     onglets.hidden = false;
     onglets.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.onglet === onglet)); });
@@ -396,10 +396,74 @@
     rendreVilles(fichiers, dem.data || [], abonnes);
   }
 
+  // ---------- Onglet « Quiz » (Martin, 1er déc. 2026 : voir si les quiz sont utilisés) ----------
+  // Lit directement dq_mesures (les admins y ont droit) : vues de /quiz et clics marqués par
+  // commun/quiz.js (quiz-debut, quiz-reponse, quiz-fin, quiz-pouce-haut / -bas). Titres et questions
+  // relus dans /data/quiz/<slug>.json. La période suit celle de l'onglet Fréquentation.
+  async function chargerQuiz() {
+    montrerOnglets(); sortir.hidden = DEMO;
+    var lignes = [];
+    if (!DEMO) {
+      var depuis = new Date(Date.now() - jours * 864e5).toISOString();
+      var r = await sb.from('dq_mesures').select('type, cible, session, created_at').eq('page', '/quiz').gte('created_at', depuis).limit(20000);
+      if (r.error) {
+        if (/permission|42501|row-level/i.test(r.error.message || '')) { await sb.auth.signOut(); return connexion('Ce compte n’est pas dans la liste des admins.'); }
+        zone.innerHTML = '<p class="tb-erreur">Pas pu lire : ' + h(r.error.message) + '</p>'; return;
+      }
+      lignes = r.data || [];
+    }
+    var visites = new Set(lignes.filter(function (l) { return l.type === 'page' && l.session; }).map(function (l) { return l.session; })).size;
+    var parQuiz = {}, pouces = {};
+    var Q = function (slug) { return parQuiz[slug] || (parQuiz[slug] = { debut: 0, joueurs: new Set(), fin: 0, bonnes: 0, mauvaises: 0, haut: 0, bas: 0 }); };
+    lignes.forEach(function (l) {
+      if (l.type !== 'clic') return;
+      var m = String(l.cible || '').split(':');
+      if (!m[1]) return;
+      if (m[0] === 'quiz-debut') { Q(m[1]).debut++; if (l.session) Q(m[1]).joueurs.add(l.session); }
+      else if (m[0] === 'quiz-fin') Q(m[1]).fin++;
+      else if (m[0] === 'quiz-reponse') Q(m[1])[m[3] === 'bonne' ? 'bonnes' : 'mauvaises']++;
+      else if (m[0] === 'quiz-pouce-haut' || m[0] === 'quiz-pouce-bas') {
+        var k = m[1] + ':' + m[2], p = pouces[k] || (pouces[k] = { slug: m[1], num: Number(m[2]), haut: 0, bas: 0 });
+        if (m[0] === 'quiz-pouce-haut') { p.haut++; Q(m[1]).haut++; } else { p.bas++; Q(m[1]).bas++; }
+      }
+    });
+    var slugs = Object.keys(parQuiz);
+    var donnees = {};
+    await Promise.all(slugs.map(function (sl) { return fetch('/data/quiz/' + encodeURIComponent(sl) + '.json').then(function (x) { return x.ok ? x.json() : null; }).then(function (d) { donnees[sl] = d; }).catch(function () {}); }));
+    if (onglet !== 'quiz') return;
+    var nomQuiz = function (sl) { return (donnees[sl] && donnees[sl].titre && donnees[sl].titre.fr) || sl; };
+    var nomPeriode = (PERIODES.filter(function (p) { return p[0] === jours; })[0] || [0, ''])[1].toLowerCase();
+    var tot = { debut: 0, fin: 0, rep: 0 };
+    slugs.forEach(function (sl) { var q = parQuiz[sl]; tot.debut += q.debut; tot.fin += q.fin; tot.rep += q.bonnes + q.mauvaises; });
+    slugs.sort(function (a, b) { return parQuiz[b].debut - parQuiz[a].debut; });
+    var pct = function (a, b) { return b ? Math.round(100 * a / b) + ' %' : '—'; };
+    var lp = Object.keys(pouces).map(function (k) { return pouces[k]; }).sort(function (a, b) { return (b.bas - b.haut) - (a.bas - a.haut) || (b.haut + b.bas) - (a.haut + a.bas); });
+    zone.innerHTML =
+      '<div class="tb-tete"><div><h1>Quiz</h1><p>Est-ce que les gens jouent? Parties commencées, terminées, réponses et pouces sur dossierquebec.ca/quiz.</p></div>' +
+      '<div class="tb-filtres"><div class="tb-periodes" role="group" aria-label="Période">' + PERIODES.map(function (p) { return '<button type="button" data-jours="' + p[0] + '" aria-pressed="' + (p[0] === jours) + '">' + p[1] + '</button>'; }).join('') + '</div></div></div>' +
+      '<div class="tb-chiffres">' +
+        '<div class="tb-chiffre"><b>' + n(visites) + '</b><span>Visites de la page</span></div>' +
+        '<div class="tb-chiffre"><b>' + n(tot.debut) + '</b><span>Parties commencées</span></div>' +
+        '<div class="tb-chiffre"><b>' + n(tot.fin) + '</b><span>Parties terminées</span></div>' +
+        '<div class="tb-chiffre"><b>' + n(tot.rep) + '</b><span>Réponses données</span></div>' +
+      '</div>' +
+      titre('01', 'Par thème', 'Période : ' + nomPeriode + '.') +
+      (slugs.length ? '<div class="tb-bloc tb-defile"><table class="tb-tab"><thead><tr><th>Thème</th><th>Commencés</th><th>Personnes</th><th>Terminés</th><th>Bonnes réponses</th><th>👍</th><th>👎</th></tr></thead><tbody>' +
+        slugs.map(function (sl) { var q = parQuiz[sl]; return '<tr><td><b>' + h(nomQuiz(sl)) + '</b></td><td>' + n(q.debut) + '</td><td>' + n(q.joueurs.size) + '</td><td>' + n(q.fin) + ' <small>(' + pct(q.fin, q.debut) + ')</small></td><td>' + pct(q.bonnes, q.bonnes + q.mauvaises) + ' <small>sur ' + n(q.bonnes + q.mauvaises) + '</small></td><td>' + n(q.haut) + '</td><td>' + n(q.bas) + '</td></tr>'; }).join('') +
+        '</tbody></table></div>' : '<p class="tb-vide">Personne n’a encore commencé de quiz pendant cette période.</p>') +
+      titre('02', 'Les pouces, question par question', 'En jaune : plus de 👎 que de 👍, question à revoir.') +
+      (lp.length ? '<div class="tb-bloc tb-defile"><table class="tb-tab"><thead><tr><th>Question</th><th>👍</th><th>👎</th></tr></thead><tbody>' +
+        lp.map(function (p) { var d = donnees[p.slug], qq = d && d.questions && d.questions[p.num - 1]; return '<tr' + (p.bas > p.haut ? ' class="gagne"' : '') + '><td><b>' + h(qq ? qq.q.fr : 'Question ' + p.num) + '</b><br><small>' + h(nomQuiz(p.slug)) + ' · question ' + p.num + '</small></td><td>' + n(p.haut) + '</td><td>' + n(p.bas) + '</td></tr>'; }).join('') +
+        '</tbody></table></div>' : '<p class="tb-vide">Aucun pouce pour l’instant.</p>') +
+      '<p class="tb-pied">Compté depuis le 1er décembre 2026 : les clics d’avant n’étaient pas marqués. Les robots et les visites en local ne sont pas comptés.</p>';
+    zone.querySelectorAll('[data-jours]').forEach(function (b) { b.addEventListener('click', function () { jours = parseInt(b.dataset.jours, 10); try { localStorage.setItem('dq:admin-jours', String(jours)); } catch (e) {} charger(); }); });
+  }
+
   async function charger() {
     zone.innerHTML = '<p class="tb-charge">Chargement…</p>';
     if (onglet === 'rtv') return chargerRtv();
     if (onglet === 'villes') return chargerVilles();
+    if (onglet === 'quiz') return chargerQuiz();
     montrerOnglets();
     if (DEMO) return rendre(demo());
     var r = await sb.rpc('dq_mesures_resume', { jours: jours, site: site });

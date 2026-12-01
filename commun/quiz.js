@@ -1,6 +1,8 @@
 // Le quiz de DossierQuébec (Martin, 1er déc. 2026 ; remplace « À la une »).
 // Les thèmes sont ici ; les questions d'un thème ouvert sont dans data/quiz/<slug>.json.
 // Chaque réponse : une ligne courte, puis le « + » qui ouvre les détails et la source.
+// Mesure (1er déc. 2026) : les data-mesure (début, réponse, fin, pouces) vont dans dq_mesures par
+// commun/mesure.js ; l'onglet Quiz de /admin les compte.
 // Les textes sont écrits dans les deux langues (span.fr-txt / span.en-txt, voir dq.css).
 (function () {
   const THEMES = [
@@ -54,7 +56,7 @@
     zoneThemes.innerHTML = THEMES.map((g) => `
       <h3 class="quiz-cat">${deux(g.cat[0], g.cat[1])}</h3>
       <ul class="quiz-grille">${g.items.map(([slug, fr, en]) => `
-        <li><button type="button" class="quiz-carte" ${slug ? `data-quiz="${slug}"` : 'disabled'}>
+        <li><button type="button" class="quiz-carte" ${slug ? `data-quiz="${slug}" data-mesure="quiz-debut:${slug}"` : 'disabled'}>
           <span class="quiz-carte-titre">${deux(fr, en)}</span>
           <span class="quiz-carte-info">${slug ? deux('Commencer →', 'Start →') : deux('À venir', 'Coming soon')}</span>
         </button></li>`).join('')}</ul>`).join('');
@@ -90,7 +92,7 @@
     zoneJeu.innerHTML = `${entete()}
       <p class="quiz-compte">${deux(`Question ${n + 1} sur ${quiz.questions.length}`, `Question ${n + 1} of ${quiz.questions.length}`)}</p>
       <p class="quiz-question">${bi(q.q)}</p>
-      <div class="quiz-choix">${melange(q.choix.map((c, i) => `<button type="button" data-choix="${i}">${bi(c)}</button>`)).join('')}</div>
+      <div class="quiz-choix">${melange(q.choix.map((c, i) => `<button type="button" data-choix="${i}" data-mesure="quiz-reponse:${quiz.slug}:${n + 1}:${i === q.bonne ? 'bonne' : 'mauvaise'}">${bi(c)}</button>`)).join('')}</div>
       <div data-suite></div>`;
   }
 
@@ -119,7 +121,7 @@
         <button type="button" data-avis="haut" data-mesure="quiz-pouce-haut:${quiz.slug}:${n + 1}" aria-label="Oui">👍</button>
         <button type="button" data-avis="bas" data-mesure="quiz-pouce-bas:${quiz.slug}:${n + 1}" aria-label="Non">👎</button>
       </p>
-      <button type="button" class="quiz-suivante" data-suivante>${dernier ? deux('Voir mon résultat', 'See my score') : deux('Question suivante →', 'Next question →')}</button>`;
+      <button type="button" class="quiz-suivante" data-suivante${dernier ? ` data-mesure="quiz-fin:${quiz.slug}"` : ''}>${dernier ? deux('Voir mon résultat', 'See my score') : deux('Question suivante →', 'Next question →')}</button>`;
   }
 
   function resultat() {
