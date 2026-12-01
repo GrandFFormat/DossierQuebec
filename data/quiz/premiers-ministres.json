@@ -1,25 +1,379 @@
 {
   "slug": "premiers-ministres",
-  "titre": { "fr": "Les premiers ministres du Québec", "en": "Quebec's premiers" },
+  "titre": {
+    "fr": "Les premiers ministres du Québec",
+    "en": "Quebec's premiers"
+  },
   "questions": [
     {
-      "q": { "fr": "Qui a été le premier premier ministre du Québec?", "en": "Who was Quebec's first premier?" },
+      "q": {
+        "fr": "Qui a été le premier premier ministre du Québec?",
+        "en": "Who was Quebec's first premier?"
+      },
       "choix": [
-        { "fr": "Pierre-Joseph-Olivier Chauveau", "en": "Pierre-Joseph-Olivier Chauveau" },
-        { "fr": "Honoré Mercier", "en": "Honoré Mercier" },
-        { "fr": "Wilfrid Laurier", "en": "Wilfrid Laurier" },
-        { "fr": "George-Étienne Cartier", "en": "George-Étienne Cartier" }
+        {
+          "fr": "Pierre-Joseph-Olivier Chauveau",
+          "en": "Pierre-Joseph-Olivier Chauveau"
+        },
+        {
+          "fr": "Honoré Mercier",
+          "en": "Honoré Mercier"
+        },
+        {
+          "fr": "Wilfrid Laurier",
+          "en": "Wilfrid Laurier"
+        },
+        {
+          "fr": "George-Étienne Cartier",
+          "en": "George-Étienne Cartier"
+        }
       ],
       "bonne": 0,
       "court": {
         "fr": "Pierre-Joseph-Olivier Chauveau prête serment en juillet 1867, au début de la Confédération.",
-        "en": "Pierre-Joseph-Olivier Chauveau was sworn in in July 1867, at the start of Confederation."
+        "en": "Pierre-Joseph-Olivier Chauveau took office in July 1867, at the start of Confederation."
       },
       "details": {
         "fr": "Avant 1867, Chauveau était surintendant de l'Instruction publique (1855-1867). Premier ministre, il devient aussi ministre de l'Instruction publique à partir de 1868. En février 1873, il quitte Québec pour la présidence du Sénat à Ottawa, poste qu'il occupe jusqu'au 8 janvier 1874.",
         "en": "Before 1867, Chauveau was Superintendent of Public Instruction (1855-1867). As premier, he also became Minister of Public Instruction from 1868. In February 1873, he left Quebec City to become Speaker of the Senate in Ottawa, a post he held until January 8, 1874."
       },
-      "source": { "nom": "Dictionnaire biographique du Canada", "url": "https://www.biographi.ca/fr/bio/chauveau_pierre_joseph_olivier_11F.html" }
+      "source": {
+        "nom": "Dictionnaire biographique du Canada",
+        "url": "https://www.biographi.ca/fr/bio/chauveau_pierre_joseph_olivier_11F.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Quel libéral devient premier ministre le 5 juillet 1960?",
+        "en": "Which Liberal became premier on July 5, 1960?"
+      },
+      "choix": [
+        {
+          "fr": "Jean Lesage",
+          "en": "Jean Lesage"
+        },
+        {
+          "fr": "Maurice Duplessis",
+          "en": "Maurice Duplessis"
+        },
+        {
+          "fr": "Daniel Johnson",
+          "en": "Daniel Johnson"
+        },
+        {
+          "fr": "Jean-Jacques Bertrand",
+          "en": "Jean-Jacques Bertrand"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Jean Lesage, premier ministre de 1960 à 1966.",
+        "en": "Jean Lesage, premier from 1960 to 1966."
+      },
+      "details": {
+        "fr": "Assermenté le 5 juillet 1960, il succède à Antonio Barrette, de l'Union nationale. Daniel Johnson le remplace le 16 juin 1966.",
+        "en": "Sworn in on July 5, 1960, he succeeded Antonio Barrette of the Union nationale. Daniel Johnson replaced him on June 16, 1966."
+      },
+      "source": {
+        "nom": "Assemblée nationale du Québec",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/pm.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Quel premier ministre a été au pouvoir le plus longtemps au total?",
+        "en": "Which premier held power the longest in total?"
+      },
+      "choix": [
+        {
+          "fr": "Maurice Duplessis",
+          "en": "Maurice Duplessis"
+        },
+        {
+          "fr": "Louis-Alexandre Taschereau",
+          "en": "Louis-Alexandre Taschereau"
+        },
+        {
+          "fr": "Lomer Gouin",
+          "en": "Lomer Gouin"
+        },
+        {
+          "fr": "Robert Bourassa",
+          "en": "Robert Bourassa"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Maurice Duplessis, plus de 18 ans au pouvoir en deux mandats.",
+        "en": "Maurice Duplessis, more than 18 years in power over two terms."
+      },
+      "details": {
+        "fr": "Chef de l'Union nationale, il gouverne de 1936 à 1939 puis de 1944 jusqu'à sa mort en 1959. Entre les deux, le libéral Adélard Godbout dirige le Québec. Taschereau a gouverné environ 16 ans et Gouin environ 15 ans.",
+        "en": "Leader of the Union nationale, he governed from 1936 to 1939 and then from 1944 until his death in 1959. In between, Liberal Adélard Godbout led Quebec. Taschereau governed about 16 years and Gouin about 15."
+      },
+      "source": {
+        "nom": "Assemblée nationale du Québec",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/pm.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Quel premier ministre meurt en fonction en janvier 1960, moins de quatre mois après son arrivée?",
+        "en": "Which premier died in office in January 1960, less than four months after taking over?"
+      },
+      "choix": [
+        {
+          "fr": "Paul Sauvé",
+          "en": "Paul Sauvé"
+        },
+        {
+          "fr": "Antonio Barrette",
+          "en": "Antonio Barrette"
+        },
+        {
+          "fr": "Jean-Jacques Bertrand",
+          "en": "Jean-Jacques Bertrand"
+        },
+        {
+          "fr": "Daniel Johnson",
+          "en": "Daniel Johnson"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Paul Sauvé, premier ministre de septembre 1959 à janvier 1960.",
+        "en": "Paul Sauvé, premier from September 1959 to January 1960."
+      },
+      "details": {
+        "fr": "Il succède à Maurice Duplessis le 11 septembre 1959 et meurt subitement au début de janvier 1960. Antonio Barrette prend la relève le 8 janvier 1960.",
+        "en": "He succeeded Maurice Duplessis on September 11, 1959 and died suddenly in early January 1960. Antonio Barrette took over on January 8, 1960."
+      },
+      "source": {
+        "nom": "Assemblée nationale du Québec",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/pm.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Quel parti René Lévesque dirige-t-il dès 1968, avant de prendre le pouvoir en 1976?",
+        "en": "Which party did René Lévesque lead from 1968, before taking power in 1976?"
+      },
+      "choix": [
+        {
+          "fr": "Le Parti québécois",
+          "en": "The Parti Québécois"
+        },
+        {
+          "fr": "Le Bloc québécois",
+          "en": "The Bloc Québécois"
+        },
+        {
+          "fr": "Le Rassemblement pour l'indépendance nationale",
+          "en": "The Rassemblement pour l'indépendance nationale"
+        },
+        {
+          "fr": "L'Union nationale",
+          "en": "The Union nationale"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Le Parti québécois, qu'il préside dès le 14 octobre 1968.",
+        "en": "The Parti Québécois, which he led from October 14, 1968."
+      },
+      "details": {
+        "fr": "Lévesque quitte le Parti libéral en 1967 et fonde le Mouvement souveraineté-association le 19 novembre 1967. Il devient premier ministre le 25 novembre 1976.",
+        "en": "Lévesque left the Liberal Party in 1967 and founded the Mouvement souveraineté-association on November 19, 1967. He became premier on November 25, 1976."
+      },
+      "source": {
+        "nom": "Assemblée nationale du Québec",
+        "url": "https://www.assnat.qc.ca/fr/deputes/levesque-rene-4219/biographie.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Qui est premier ministre lors du référendum d'octobre 1995?",
+        "en": "Who was premier during the October 1995 referendum?"
+      },
+      "choix": [
+        {
+          "fr": "Jacques Parizeau",
+          "en": "Jacques Parizeau"
+        },
+        {
+          "fr": "Lucien Bouchard",
+          "en": "Lucien Bouchard"
+        },
+        {
+          "fr": "Daniel Johnson (fils)",
+          "en": "Daniel Johnson Jr."
+        },
+        {
+          "fr": "Bernard Landry",
+          "en": "Bernard Landry"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Jacques Parizeau, premier ministre de septembre 1994 à janvier 1996.",
+        "en": "Jacques Parizeau, premier from September 1994 to January 1996."
+      },
+      "details": {
+        "fr": "Premier ministre dès le 26 septembre 1994, il annonce le 31 octobre 1995 son intention de démissionner. Il quitte le 29 janvier 1996 et Lucien Bouchard lui succède.",
+        "en": "Premier from September 26, 1994, he announced on October 31, 1995 that he would resign. He left on January 29, 1996 and Lucien Bouchard succeeded him."
+      },
+      "source": {
+        "nom": "Assemblée nationale du Québec",
+        "url": "https://www.assnat.qc.ca/fr/deputes/parizeau-jacques-4781/biographie.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Quel parti Lucien Bouchard dirige-t-il à Ottawa avant de devenir premier ministre du Québec?",
+        "en": "Which party did Lucien Bouchard lead in Ottawa before becoming Quebec premier?"
+      },
+      "choix": [
+        {
+          "fr": "Le Bloc québécois",
+          "en": "The Bloc Québécois"
+        },
+        {
+          "fr": "Le Parti progressiste-conservateur",
+          "en": "The Progressive Conservative Party"
+        },
+        {
+          "fr": "Le Parti libéral du Canada",
+          "en": "The Liberal Party of Canada"
+        },
+        {
+          "fr": "Le Nouveau Parti démocratique",
+          "en": "The New Democratic Party"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Le Bloc québécois, qu'il dirige dès juillet 1990.",
+        "en": "The Bloc Québécois, which he led from July 1990."
+      },
+      "details": {
+        "fr": "Élu député progressiste-conservateur en 1988, il est ministre fédéral de l'Environnement avant de quitter le caucus en 1990. Premier ministre du Québec le 29 janvier 1996, il démissionne le 8 mars 2001.",
+        "en": "Elected as a Progressive Conservative MP in 1988, he was federal Minister of the Environment before leaving the caucus in 1990. Premier of Quebec from January 29, 1996, he resigned on March 8, 2001."
+      },
+      "source": {
+        "nom": "Assemblée nationale du Québec",
+        "url": "https://www.assnat.qc.ca/en/deputes/bouchard-lucien-2191/biographie.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Qui est le plus jeune premier ministre de l'histoire du Québec?",
+        "en": "Who is the youngest premier in Quebec's history?"
+      },
+      "choix": [
+        {
+          "fr": "Robert Bourassa",
+          "en": "Robert Bourassa"
+        },
+        {
+          "fr": "René Lévesque",
+          "en": "René Lévesque"
+        },
+        {
+          "fr": "Jean Charest",
+          "en": "Jean Charest"
+        },
+        {
+          "fr": "Daniel Johnson (fils)",
+          "en": "Daniel Johnson Jr."
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Robert Bourassa, premier ministre à 36 ans le 12 mai 1970.",
+        "en": "Robert Bourassa, premier at 36 on May 12, 1970."
+      },
+      "details": {
+        "fr": "Né à Montréal le 14 juillet 1933, il gouverne de 1970 à 1976 puis de 1985 à 1994. Il meurt le 2 octobre 1996.",
+        "en": "Born in Montreal on July 14, 1933, he governed from 1970 to 1976 and then from 1985 to 1994. He died on October 2, 1996."
+      },
+      "source": {
+        "nom": "Assemblée nationale du Québec",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/Chronologie/chrono75.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Quel premier ministre du Québec a d'abord dirigé un parti fédéral, le Parti progressiste-conservateur?",
+        "en": "Which Quebec premier first led a federal party, the Progressive Conservatives?"
+      },
+      "choix": [
+        {
+          "fr": "Jean Charest",
+          "en": "Jean Charest"
+        },
+        {
+          "fr": "Philippe Couillard",
+          "en": "Philippe Couillard"
+        },
+        {
+          "fr": "Lucien Bouchard",
+          "en": "Lucien Bouchard"
+        },
+        {
+          "fr": "Bernard Landry",
+          "en": "Bernard Landry"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Jean Charest, chef progressiste-conservateur puis premier ministre de 2003 à 2012.",
+        "en": "Jean Charest, Progressive Conservative leader and then premier from 2003 to 2012."
+      },
+      "details": {
+        "fr": "Ministre fédéral sous Brian Mulroney, il devient chef du Parti progressiste-conservateur en 1993. Chef du Parti libéral du Québec dès le 30 avril 1998, il est premier ministre du 29 avril 2003 au 19 septembre 2012.",
+        "en": "A federal minister under Brian Mulroney, he became Progressive Conservative leader in 1993. Quebec Liberal leader from April 30, 1998, he was premier from April 29, 2003 to September 19, 2012."
+      },
+      "source": {
+        "nom": "Assemblée nationale du Québec",
+        "url": "https://www.assnat.qc.ca/fr/deputes/charest-jean-525/biographie.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Qui est la première femme première ministre du Québec?",
+        "en": "Who was Quebec's first woman premier?"
+      },
+      "choix": [
+        {
+          "fr": "Pauline Marois",
+          "en": "Pauline Marois"
+        },
+        {
+          "fr": "Lise Payette",
+          "en": "Lise Payette"
+        },
+        {
+          "fr": "Monique Gagnon-Tremblay",
+          "en": "Monique Gagnon-Tremblay"
+        },
+        {
+          "fr": "Nathalie Normandeau",
+          "en": "Nathalie Normandeau"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Pauline Marois, du Parti québécois, première ministre de 2012 à 2014.",
+        "en": "Pauline Marois of the Parti Québécois, premier from 2012 to 2014."
+      },
+      "details": {
+        "fr": "Elle entre en fonction le 19 septembre 2012. Philippe Couillard lui succède le 23 avril 2014. Christine Fréchette devient la deuxième femme première ministre le 15 avril 2026.",
+        "en": "She took office on September 19, 2012. Philippe Couillard succeeded her on April 23, 2014. Christine Fréchette became the second woman premier on April 15, 2026."
+      },
+      "source": {
+        "nom": "Assemblée nationale du Québec",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/pm.html"
+      }
     }
   ]
 }

@@ -2814,7 +2814,7 @@ body.abonne .bill-abo, body.abonne .bill-abo-devenir{display:none;}
 .quiz-plus summary{list-style:none; cursor:pointer; display:inline-flex; align-items:center; gap:8px; font-size:15px; font-weight:700;}
 .quiz-plus summary::-webkit-details-marker{display:none;}
 .quiz-plus summary::before{content:'+'; display:inline-flex; align-items:center; justify-content:center; width:28px; height:28px; border:2px solid var(--ink); border-radius:50%; font-size:20px; line-height:1;}
-.quiz-plus[open] summary::before{content:'2';}
+.quiz-plus[open] summary::before{content:'–';}
 .quiz-details{font-size:16px; line-height:1.6; margin:10px 0 0;}
 .quiz-source{font-size:14px; margin:8px 0 0; opacity:.85;}
 .quiz-source a{text-decoration:underline; text-underline-offset:3px;}

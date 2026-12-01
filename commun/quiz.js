@@ -61,6 +61,8 @@
   }
 
   let quiz = null, n = 0, points = 0;
+  // La bonne réponse est la première dans le JSON : on mélange les choix à l'affichage.
+  const melange = (t) => { for (let i = t.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [t[i], t[j]] = [t[j], t[i]]; } return t; };
 
   async function ouvrir(slug) {
     try {
@@ -88,7 +90,7 @@
     zoneJeu.innerHTML = `${entete()}
       <p class="quiz-compte">${deux(`Question ${n + 1} sur ${quiz.questions.length}`, `Question ${n + 1} of ${quiz.questions.length}`)}</p>
       <p class="quiz-question">${bi(q.q)}</p>
-      <div class="quiz-choix">${q.choix.map((c, i) => `<button type="button" data-choix="${i}">${bi(c)}</button>`).join('')}</div>
+      <div class="quiz-choix">${melange(q.choix.map((c, i) => `<button type="button" data-choix="${i}">${bi(c)}</button>`)).join('')}</div>
       <div data-suite></div>`;
   }
 
