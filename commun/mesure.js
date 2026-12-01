@@ -32,6 +32,9 @@
   // visiteurs distincts du volet sur 7 jours (fonction dq_vues_semaine, scripts/supabase-dq-vues-semaine.sql).
   // Rien sous 20 : la phrase d'origine reste seule.
   (function () {
+    // EN PAUSE (1er déc. 2026) : le record était gonflé par des robots. Le chiffre revient quand
+    // dq_vues_record aura été remis à zéro et que le filtre durci aura donné des chiffres propres.
+    return;
     var cadre = document.querySelector('.pub-ici .pub-ici-titre');
     var v = location.pathname.split('/')[1] || '';
     if (!cadre || SITE || VILLES.indexOf(v) < 0) return;
@@ -97,9 +100,11 @@
   // touche), ou après 15 s si l'onglet a le focus. Un robot qui charge la page sans rien toucher ne compte plus.
   var vue = false;
   function humain() { if (vue) return; vue = true; GESTES.forEach(function (g) { window.removeEventListener(g, humain, true); }); setTimeout(pageVue, 400); }
-  var GESTES = ['pointermove', 'pointerdown', 'touchstart', 'scroll', 'keydown', 'wheel'];
+  // 1er déc. 2026 : environ 1 500 « visites » par jour sur les volets de ville, toutes en direct et à
+  // une seule page. Des robots qui défilent ou attendent 15 s. Le défilement seul et le délai de 15 s
+  // ne comptent plus : il faut bouger la souris, toucher l'écran, cliquer, tourner la molette ou taper.
+  var GESTES = ['pointermove', 'pointerdown', 'touchstart', 'keydown', 'wheel'];
   GESTES.forEach(function (g) { window.addEventListener(g, humain, { capture: true, passive: true }); });
-  setTimeout(function () { if (document.hasFocus()) humain(); }, 15000);
 
   // Le libellé d'un clic.
   function libelle(el) {
