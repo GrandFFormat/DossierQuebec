@@ -115,11 +115,22 @@ function sanityCheck() {
     else if (legVeille && leg > legVeille) plancherBills = 1;
     else plancherBills = Math.max(1, Math.min(50, veille.length));
   } catch { /* pas de veille lisible : on garde 50 */ }
+  // Votes : même logique. Le jour où scrapers/votes.js passe à une nouvelle législature (44e, 1er déc.
+  // 2026), data/votes.json repart de 0 vote : un plancher fixe de 100 bloquerait tout le site.
+  const fVotes = (() => { try { return JSON.parse(readFileSync('data/votes.json', 'utf-8')); } catch { return {}; } })();
+  let plancherVotes = 100;
+  try {
+    const veille = JSON.parse(execFileSync('git', ['show', 'HEAD:data/votes.json'], { encoding: 'utf-8', maxBuffer: 64 * 1024 * 1024 }));
+    const leg = fVotes.legislature, legVeille = veille.legislature;
+    if (!leg || (legVeille && leg < legVeille)) plancherVotes = Infinity;
+    else if (legVeille && leg > legVeille) plancherVotes = 0;
+    else plancherVotes = Math.min(100, (veille.votes || []).length);
+  } catch { /* pas de veille lisible : on garde 100 */ }
   const checks = [
     ['projets de loi', bills.length, plancherBills],
     ['députés', deputes.length, 100],
     ['députés avec région', deputes.filter((d) => d.region).length, 100],
-    ['votes', arr('data/votes.json', 'votes').length, 100],
+    ['votes', arr('data/votes.json', 'votes').length, plancherVotes],
     ['ministres', arr('data/ministers.json', 'ministers').length, 15],
   ];
   const failures = checks.filter(([, n, min]) => n < min);

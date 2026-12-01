@@ -125,7 +125,11 @@ async function chargerArchive(){
   } catch (e) { console.error('archive non chargée :', e.message); }
 }
 // Une législature terminée : les projets non sanctionnés y sont morts, dissolution en cours ou non.
-const legislatureFinie = () => ASSEMBLY.dissolved || archiveLeg !== null;
+// Au retour de l'Assemblée (1er déc. 2026), data/bills.json garde les projets de la 43e (tous morts le
+// 27 août) jusqu'au premier projet de la 44e : tant qu'aucun projet n'est « vivant », la liste affichée
+// reste celle d'une législature finie, sinon les projets morts se liraient « À l'étude ».
+const legislatureFinie = () => ASSEMBLY.dissolved || archiveLeg !== null
+  || (Array.isArray(bills) && bills.length > 0 && !bills.some(loiVivante));
 // « 43e législature » / « 43rd legislature ».
 function nomLegislature(l, isEn){
   return isEn ? `${l}${l % 10 === 1 && l % 100 !== 11 ? 'st' : l % 10 === 2 && l % 100 !== 12 ? 'nd' : l % 10 === 3 && l % 100 !== 13 ? 'rd' : 'th'} legislature` : `${l}<sup>e</sup> législature`;
@@ -229,7 +233,7 @@ const translations = {
     'min.sub2b':" ministers — Council in office (quebec.ca or National Assembly profiles)",
     'min.legende43':"Attendance and bills sponsored: 43rd legislature (2022-2026) only. “n/a” and 0 for anyone who did not sit then, even with several earlier terms.",
     'min.restTitle':"The rest of the Assembly",
-    'min.restNote':"Every party — 125 seats total",
+    'min.restNote':"Every party — 127 seats total",
     'h.comparateur':"Comparator",
     'h.finances':"Public finances",
     'fin.sub':"Pick a person: what they earn, what is allocated to them, what they reported spending — never a ranking",
@@ -313,9 +317,9 @@ const translations = {
     'votes.info.text':"— the National Assembly publishes each MNA's name for every recorded vote in its official vote registry. The by-MNA breakdown above (“View names by MNA” button) comes from that official registry, not an estimate. The party shown next to each name is the one on record at the time of the vote — it may differ from an MNA's current party if they have since changed allegiance.",
     // Find your MNA
     'trouve.sub':"125 ridings — full list, real National Assembly data",
-    'trouve.info':"These 125 entries come directly from the official list of sitting MNAs at the National Assembly. Some seats may change between updates (resignation, by-election) — this list is a snapshot taken at the last update, not an automatically updated feed.",
+    'trouve.info':"These 127 entries come directly from the official list of sitting MNAs at the National Assembly. Some seats may change between updates (resignation, by-election) — this list is a snapshot taken at the last update, not an automatically updated feed.",
     // What's new / calendar
-    'cal.status':"\u25CF Assembly dissolved on August 27, 2026 \u00B7 election held October 5 · new legislature December 1",
+    'cal.status':"● 44th legislature · the new Assembly has been sitting since December 1, 2026",
     'cal.title':"Sitting calendar",
     // Dissolution de la 43e législature (2026-08-27) — à retirer le 17 nov. 2026.
     'diss.h':"📅 New bills arrive on December 1",
@@ -391,7 +395,7 @@ const translations = {
     'lobby.link2':"Recently published mandates ↗",
     'lobby.link3':"Lobbying Commissioner ↗",
     // Petitions
-    'pet.sub':"Real e-petitions currently open for signature — recorded June 23, 2026",
+    'pet.sub':"Real e-petitions currently open for signature — checked weekly on the Assembly's website",
     'pet.info':"Each petition above is reproduced as-is from the National Assembly's official list, with a link to the official page where you can find and sign it. The signature count shown is the one recorded at the last update — for the exact, current count, or to sign, use the \u201cFind and sign on assnat.qc.ca\u201d link on each card.",
     // Where this data comes from
     'apropos.sources.h':"Public sources used here",
@@ -877,14 +881,14 @@ const partyColors = { CAQ:'#00A5CF', PLQ:'#E23A3A', QS:'#FF7B33', PQ:'#12429B', 
 const partyTextColors = { CAQ:'#131313', QS:'#131313', PLQ:'#fff', PQ:'#fff', PCQ:'#fff', IND:'#fff' };
 function partyText(p){ return partyTextColors[p] || '#fff'; }
 
-// Répartition réelle approximative des groupes à la 43e législature (Ass. nat. du Québec)
+// Les sièges de la 44e législature (1er déc. 2026) : la liste des député·e·s de l'Assemblée (data/deputes.json,
+// 127 personnes : PQ 60, PLQ 39, PCQ 19, QS 9), les mêmes chiffres qu'Élections Québec après le dépouillement
+// judiciaire. Sans rôle entre parenthèses : seuls les sièges sont dits ici.
 const seats = [
-  {party:'CAQ', label:'Coalition avenir Québec (gouvernement)', labelEn:'Coalition avenir Québec (government)', n:79},
-  {party:'PLQ', label:'Parti libéral du Québec (opposition officielle)', labelEn:'Québec Liberal Party (official opposition)', n:18},
-  {party:'QS', label:'Québec solidaire', labelEn:'Québec solidaire', n:11},
-  {party:'IND', label:'Indépendants', labelEn:'Independents', n:9},
-  {party:'PQ', label:'Parti québécois', labelEn:'Parti Québécois', n:7},
-  {party:'PCQ', label:'Parti conservateur du Québec', labelEn:'Conservative Party of Québec', n:1},
+  {party:'PQ', label:'Parti québécois', labelEn:'Parti Québécois', n:60},
+  {party:'PLQ', label:'Parti libéral du Québec', labelEn:'Québec Liberal Party', n:39},
+  {party:'PCQ', label:'Parti conservateur du Québec', labelEn:'Conservative Party of Québec', n:19},
+  {party:'QS', label:'Québec solidaire', labelEn:'Québec solidaire', n:9},
 ];
 
 
@@ -3925,10 +3929,10 @@ function renderComparateurTable(){
      - tout projet de loi NON sanctionné meurt au feuilleton ;
      - les député·e·s cessent de l'être (ce sont des sortant·e·s / candidat·e·s) ;
      - on ne peut plus « challenger » un projet mort ni interpeller son parrain.
-   ➜ Quand la nouvelle législature commencera (17 nov. 2026), remettre
-     `dissolved: false` et mettre à jour la ligne « cal.status ». */
+   ➜ FAIT le 1er déc. 2026 : la 44e législature a siégé pour la première fois ce jour-là
+     (Journal des débats, vol. 50 n° 1). `dissolved` est repassé à false. */
 const ASSEMBLY = {
-  dissolved: true,
+  dissolved: false,
   dissolvedOn: '2026-08-27',
   electionOn: '2026-10-05',
   newLegislatureOn: '2026-12-01',

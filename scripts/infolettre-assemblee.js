@@ -33,7 +33,7 @@ const BLEU = '#0E4FC1';
 const BLEU_PALE = '#D6E4FF';
 const OR = '#F5B301';
 // Le premier jour de séance d'une législature : un numéro qui commence au milieu du mois le dit.
-const DEBUTS = { 44: '2026-11-17' };
+const DEBUTS = { 44: '2026-12-01' }; // première séance de la 44e : mardi 1er déc. 2026 (Journal des débats, vol. 50 n° 1)
 
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 const nomMois = (m) => { const [a, n] = m.split('-').map(Number); return `${MOIS[n - 1]} ${a}`; };

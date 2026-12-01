@@ -25,8 +25,10 @@
 
 import { writeFileSync, readFileSync, existsSync } from 'node:fs';
 
-const LEGISLATURE = 43;
-const SESSIONS = [1, 2, 3];
+// 44e législature depuis le 1er déc. 2026. La 43e est archivée telle quelle dans data/archives/43/
+// (build-votes-data.js) : au chargement, on ne reprend que les votes de LEGISLATURE.
+const LEGISLATURE = 44;
+const SESSIONS = [1];
 const MAX_VOTES_PER_SESSION = 2000; // garde-fou, bien au-delà de ce qu'on attend
 const REQUEST_DELAY_MS = 350;
 const USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
@@ -147,7 +149,9 @@ async function fetchVote(legislature, session, num) {
 function loadExistingVotes() {
   if (!existsSync(OUT_PATH)) return [];
   try {
-    return JSON.parse(readFileSync(OUT_PATH, 'utf-8')).votes || [];
+    // Seulement la législature en cours : le jour où LEGISLATURE change, les votes de la précédente
+    // (déjà copiés dans data/archives/<n>/) ne doivent pas se retrouver sous le nouveau numéro.
+    return (JSON.parse(readFileSync(OUT_PATH, 'utf-8')).votes || []).filter((v) => v.legislature === LEGISLATURE);
   } catch {
     return [];
   }

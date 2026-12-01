@@ -7,6 +7,7 @@
 
 import assert from 'node:assert/strict';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -20,7 +21,10 @@ process.env.PUBLIC_SITE_URL = 'https://site.simule';
 
 const racine = fileURLToPath(new URL('..', import.meta.url));
 const lire = (chemin) => JSON.parse(readFileSync(join(racine, chemin), 'utf8'));
-const donnees = { bills: lire('data/bills.json'), votes: lire('data/votes.json'), consultations: lire('api/consultations-data.json') };
+// Les votes de février 2026 sont ceux de la 43e : depuis le 1er déc. 2026, data/votes.json ne garde que la 44e
+// (scrapers/votes.js). On lit donc la dernière copie complète de la 43e dans git (commit c684138a).
+const votes43 = JSON.parse(execFileSync('git', ['show', 'c684138a:data/votes.json'], { cwd: racine, encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 }));
+const donnees = { bills: lire('data/bills.json'), votes: votes43, consultations: lire('api/consultations-data.json') };
 
 const { fabriquerNumero, publier, moisPrecedent } = await import('./infolettre-assemblee.js');
 
@@ -43,8 +47,8 @@ assert.ok(!/résumé|IA\b/.test(fev.html), 'aucun texte d’IA');
 // 2. Un mois vide : pas de numéro. Novembre 2026 avec une séance le 17 : l'intro le dit.
 assert.equal(fabriquerNumero('2026-09', donnees), null);
 assert.equal(moisPrecedent(new Date('2026-12-01T08:00:00Z')), '2026-11');
-const nov = fabriquerNumero('2026-11', { ...donnees, votes: { votes: [{ legislature: 44, session: 1, num: 1, date: '2026-11-18', stage: 'Motion sans préavis', billNum: null, subject: 'Motion simulée', url: 'https://www.assnat.qc.ca/simule', pour: [{ assnatId: 1, party: 'CAQ' }], contre: [], abstentions: [], totals: { pour: 1, contre: 0, abstentions: 0 } }] } });
-assert.ok(nov.html.includes('commencé à siéger le 17 novembre 2026'));
+const dec = fabriquerNumero('2026-12', { ...donnees, votes: { votes: [{ legislature: 44, session: 1, num: 1, date: '2026-12-02', stage: 'Motion sans préavis', billNum: null, subject: 'Motion simulée', url: 'https://www.assnat.qc.ca/simule', pour: [{ assnatId: 1, party: 'CAQ' }], contre: [], abstentions: [], totals: { pour: 1, contre: 0, abstentions: 0 } }] } });
+assert.ok(dec.html.includes('commencé à siéger le 1er décembre 2026'));
 
 // 3. La publication, deux fois de suite avec --si-nouveau : une seule ligne.
 let lignes = [];
