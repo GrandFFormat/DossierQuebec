@@ -13,32 +13,32 @@
       ['', 'Les grandes lois', 'Landmark laws'],
       ['', 'Les partis disparus', 'Vanished parties'] ] },
     { cat: ['Faits insolites', 'Odd facts'], items: [
-      ['', "Les records de l'Assemblée", 'Assembly records'],
+      ['records-assemblee', "Les records de l'Assemblée", 'Assembly records'],
       ['', 'Les traditions du Salon bleu', 'Blue Room traditions'],
       ['', 'Les lois bizarres', 'Strange laws'],
       ['', 'Les anecdotes de campagne', 'Campaign anecdotes'] ] },
     { cat: ['Faits marquants', 'Defining moments'], items: [
-      ['', 'Les femmes en politique', 'Women in politics'],
+      ['femmes-en-politique', 'Les femmes en politique', 'Women in politics'],
       ['', "Les commissions d'enquête", 'Commissions of inquiry'],
       ['', 'Les grandes crises', 'Major crises'],
       ['', 'Les grèves et les fronts communs', 'Strikes and common fronts'] ] },
     { cat: ['Grands projets', 'Major projects'], items: [
-      ['', 'La Baie-James et Hydro-Québec', 'James Bay and Hydro-Québec'],
+      ['baie-james-hydro-quebec', 'La Baie-James et Hydro-Québec', 'James Bay and Hydro-Québec'],
       ['', 'Expo 67 et les Jeux de 1976', 'Expo 67 and the 1976 Games'],
       ['', 'Métro, REM, tramway et troisième lien', 'Metro, REM, tramway and third link'],
       ['', 'Les projets abandonnés', 'Abandoned projects'] ] },
     { cat: ['Personnalités notables', 'Notable figures'], items: [
-      ['', 'Les grands premiers ministres', 'Leading premiers'],
+      ['grands-premiers-ministres', 'Les grands premiers ministres', 'Leading premiers'],
       ['', "Les chefs de l'opposition", 'Opposition leaders'],
       ['', 'Les maires célèbres', 'Famous mayors'],
       ['', 'Les figures hors des partis', 'Figures outside the parties'] ] },
     { cat: ['Les institutions', 'Institutions'], items: [
-      ['', 'Comment une loi est adoptée', 'How a bill becomes law'],
+      ['adoption-loi', 'Comment une loi est adoptée', 'How a bill becomes law'],
       ['', "Qui fait quoi à l'Assemblée", 'Who does what at the Assembly'],
       ['', 'Les circonscriptions', 'Electoral ridings'],
       ['', 'Les symboles du Québec', "Quebec's symbols"] ] },
     { cat: ['Le municipal', 'Municipal'], items: [
-      ['', 'Les fusions et défusions', 'Mergers and demergers'],
+      ['fusions-defusions', 'Les fusions et défusions', 'Mergers and demergers'],
       ['', 'Comment fonctionne un conseil municipal', 'How a city council works'] ] },
   ];
 
