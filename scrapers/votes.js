@@ -25,9 +25,19 @@
 
 import { writeFileSync, readFileSync, existsSync } from 'node:fs';
 
-// 44e législature depuis le 1er déc. 2026. La 43e est archivée telle quelle dans data/archives/43/
-// (build-votes-data.js) : au chargement, on ne reprend que les votes de LEGISLATURE.
-const LEGISLATURE = 44;
+// LA LÉGISLATURE SUIT CELLE DES PROJETS DE LOI (1er déc. 2026, fin du 43 écrit en dur). scrapers/bills.js
+// passe avant ce robot dans scripts/refresh.js : le matin où data/bills.json reçoit le premier projet de la
+// 44e, les votes basculent aussi, et build-bill-pages.js range la 43e dans data/archives/ le même jour.
+// Basculer les votes avant les projets cacherait ceux de la 43e (l'index des archives suit les projets).
+// Au chargement, on ne reprend que les votes de LEGISLATURE : ceux de la précédente sont déjà archivés.
+const LEGISLATURE = (() => {
+  try {
+    const bills = JSON.parse(readFileSync('data/bills.json', 'utf-8')).bills || [];
+    const leg = Math.max(0, ...bills.map((b) => Number(b.legislature) || 0));
+    if (leg) return leg;
+  } catch { /* pas de projets lisibles : la législature en cours */ }
+  return 44;
+})();
 const SESSIONS = [1];
 const MAX_VOTES_PER_SESSION = 2000; // garde-fou, bien au-delà de ce qu'on attend
 const REQUEST_DELAY_MS = 350;

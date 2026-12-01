@@ -136,7 +136,18 @@ function nomLegislature(l, isEn){
 }
 // La bande « vous êtes dans les archives », au-dessus de la liste des projets ou des votes. Hors
 // archives, rien : l'onglet Archives mène aux législatures terminées (30 oct. 2026).
+// Le sous-titre de /votes nomme la législature des votes affichés (1er déc. 2026) : la 43e jusqu'au premier
+// projet de loi de la 44e (scrapers/votes.js suit data/bills.json), l'archive quand on en consulte une.
+function majSousTitreVotes(){
+  const el = document.querySelector('[data-i18n="votes.sub"]');
+  const leg = archiveLeg || legEnDirect || historiqueLeg.courante;   // legEnDirect : data/archives/index.json
+  if(!el || !leg) return;
+  el.innerHTML = currentLang === 'en'
+    ? `${nomLegislature(leg, true)} — official counts and by-MNA breakdown`
+    : `${nomLegislature(leg, false)} — décomptes et détail nominatif officiels`;
+}
 function renderArchivesNote(){
+  majSousTitreVotes();
   const isEn = currentLang === 'en';
   const lang = isEn ? '?lang=en' : '';
   const lienVotes = document.querySelector('#lienTousVotes a');
@@ -189,7 +200,7 @@ const translations = {
     'nav.votes':"Votes",'nav.archives':"Archives",'nav.quiz':"Quiz",'nav.quoideneuf':"Quoi de neuf",'nav.compte':"Compte & à propos",'nav.trouve':"Trouvez votre député",
     'nav.lexique':"Lexique",'nav.personnes':"Qui gravite autour",'nav.petitions':"Pétitions",'nav.apropos':"D'où viennent ces données",
     'stat.ministres':"Ministres",'stat.projets':"Projets de loi",'stat.votes':"Votes enregistrés",
-    'h.composition':"Composition — 125 sièges",
+    'h.composition':"Composition — 127 sièges",
     'h.billsrecent':"Projets de loi récemment actifs",
     'h.ministres':"Ministres et député·e·s",
     'h.projets':"Projets de loi",
@@ -225,11 +236,11 @@ const translations = {
     'nav.votes':"Votes",'nav.archives':"Archives",'nav.quiz':"Quiz",'nav.quoideneuf':"What's new",'nav.compte':"Account & about",'nav.trouve':"Find your MNA",
     'nav.lexique':"Glossary",'nav.personnes':"Who's involved",'nav.petitions':"Petitions",'nav.apropos':"Where this data comes from",
     'stat.ministres':"Ministers",'stat.projets':"Bills",'stat.votes':"Votes recorded",
-    'h.composition':"Composition — 125 seats",
+    'h.composition':"Composition — 127 seats",
     'h.billsrecent':"Recently active bills",
     'h.ministres':"Ministers and MNAs",
     'h.ministres2':"The ministers",
-    'min.merged.sub':"The Cabinet, then all 125 MNAs from every party — one search box for both",
+    'min.merged.sub':"The Cabinet, then all 127 MNAs from every party — one search box for both",
     'min.sub2b':" ministers — Council in office (quebec.ca or National Assembly profiles)",
     'min.legende43':"Attendance and bills sponsored: 43rd legislature (2022-2026) only. “n/a” and 0 for anyone who did not sit then, even with several earlier terms.",
     'min.restTitle':"The rest of the Assembly",
@@ -266,7 +277,7 @@ const translations = {
     'votehero.sub':"The recorded-division registry, as is. We don't interpret — we show. An absence can be an official mission, an illness, a scheduling conflict.",
     'minhero.l1':"The Cabinet",
     'minhero.l2':"& the whole Assembly.",
-    'minhero.sub':"The ministers, then all 125 MNAs from every party (<b>the MNAs are further down</b>) — <b>one search for both.</b>",
+    'minhero.sub':"The ministers, then all 127 MNAs from every party (<b>the MNAs are further down</b>) — <b>one search for both.</b>",
     'lexhero.l1':"The jargon,",
     'lexhero.l2':"decoded.",
     'lexhero.sub':"“Royal assent”, “clause-by-clause study”, “closure”… Parliament has its own vocabulary. Here, every term is explained like you'd explain it to a friend.",
@@ -312,7 +323,7 @@ const translations = {
     // Bills
     'proj.sub':"43rd Legislature — real status as of June 12, 2026 (adjournment)",
     // Votes
-    'votes.sub':"43rd Legislature (sessions 1 to 3) — official counts and by-MNA breakdown",
+    'votes.sub':"Official counts and by-MNA breakdown from the National Assembly",
     'votes.info.b':"On the \u201cwho voted what\u201d detail",
     'votes.info.text':"— the National Assembly publishes each MNA's name for every recorded vote in its official vote registry. The by-MNA breakdown above (“View names by MNA” button) comes from that official registry, not an estimate. The party shown next to each name is the one on record at the time of the vote — it may differ from an MNA's current party if they have since changed allegiance.",
     // Find your MNA
@@ -404,7 +415,7 @@ const translations = {
     'apropos.missing.p':"1. <b style=\"color:var(--ink)\">A backend that queries these sources automatically</b> (e.g. a scheduled task that re-reads the vote registry and the bill feed every day) and writes them to a real database.<br>2. <b style=\"color:var(--ink)\">Hosting</b> for this backend and database (e.g. Vercel + Supabase/Postgres, or a classic Node server).<br>3. <b style=\"color:var(--ink)\">The by-MNA vote detail</b>, to be extracted from the official registry — the single biggest missing piece for fully answering \u201cwho voted for what.\u201d<br>4. <b style=\"color:var(--ink)\">An attendance proxy</b>: the Assembly doesn't publish attendance as such; the best public indicator is an MNA's participation rate in recorded votes (the method used by media outlets such as Radio-Canada and The Canadian Press).",
     'apropos.claude.p':"I can write this backend and help you deploy it when you're ready — this is exactly the kind of project where <b style=\"color:var(--ink)\">Claude Code</b> is especially useful, because it can work directly inside a repository, run sync scripts, and iterate on deployment with you.",
     // Overview page
-    'apercu.composition.sub':"43rd Legislature · breakdown by parliamentary group",
+    'apercu.composition.sub':"44th Legislature · breakdown by parliamentary group",
     'apercu.recent.sub':"↓ Click anywhere in the white square to see the summary ↓",
     'apercu.recent.sub2':"The latest to change stage",
     'maj.h':"Mission and site updates",
@@ -438,7 +449,7 @@ const translations = {
     'lp.formule':"<b>88%</b>: out of 100 recorded votes held since their first vote of the legislature, the person voted in 88 — yea, nay or abstention, whichever way.",
     'lp.debut':"The count starts at each person's first vote: someone elected mid-term is not counted absent from votes held before they arrived.",
     'lp.pres':"<b>—</b>: the Assembly's President* and its three Vice-Presidents. To stay neutral, they vote little or not at all: a low rate would not mean they were absent.",
-    'lp.aster2':"** Updated every morning: the site rereads the Assembly's register of votes and recalculates each person's rate, then the median, the colours and the numbers above. A vote held one day shows up the next; during the dissolution, nothing changes.",
+    'lp.aster2':"** Updated every morning: the site rereads the Assembly's register of votes and recalculates each person's rate, then the median, the colours and the numbers above. A vote held one day shows up the next.",
     'lp.aster':"* The Assembly's President is not the same as the Premier: the President runs the debates and stays neutral, while the Premier heads the government and votes like the other members. <a href=\"/lexique#role-presidence\">See the Assembly's presidency in the Glossary →</a>",
     'lp.nd':"<b>n/a</b>: no recorded vote for this person.",
     'lp.officiel':"This is not an official measure: the Assembly does not publish attendance, and a missed vote does not tell why.",
@@ -803,6 +814,7 @@ function applyLanguage(){
    d'origine sans autre intervention. Appelé à la fin d'applyLanguage (donc
    APRÈS le remplacement des data-i18n, sinon il serait écrasé). */
 function applyAssemblyState(){
+  majSousTitreVotes();
   if(typeof ASSEMBLY === 'undefined' || !ASSEMBLY.dissolved) return;
   const isEn = currentLang === 'en';
   // ENTRE LE SCRUTIN ET LA NOUVELLE LÉGISLATURE : le site ne doit pas annoncer au
