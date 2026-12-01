@@ -44,9 +44,9 @@
   }catch(e){}
 })();
 </script>
-<title>À la une : l'actualité avec ses sources — DossierQuébec</title>
-<meta name="description" content="Pages de référence et outils sur l'actualité politique du Québec, chaque fait relié à sa source officielle. Ce mois-ci : à qui nos élus jurent-ils fidélité?">
-<link rel="canonical" href="https://dossierquebec.ca/a-la-une">
+<title>Quiz sur la politique au Québec — DossierQuébec</title>
+<meta name="description" content="Testez vos connaissances sur la politique du Québec : premiers ministres, élections, grandes lois, faits insolites. Chaque réponse est reliée à sa source officielle.">
+<link rel="canonical" href="https://dossierquebec.ca/quiz">
 <!-- Plus de <link rel="alternate"> vers /feed.xml : le flux RSS est réservé aux abonné·e·s depuis le
      21 oct. 2026 (api/feed.js), chacun avec son adresse personnelle dans Mon dossier. -->
 <meta name="robots" content="index, follow">
@@ -56,9 +56,9 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DossierQuébec">
 <meta property="og:locale" content="fr_CA">
-<meta property="og:title" content="À la une : l'actualité avec ses sources — DossierQuébec">
-<meta property="og:description" content="Pages de référence et outils sur l'actualité politique du Québec, chaque fait relié à sa source officielle. Ce mois-ci : à qui nos élus jurent-ils fidélité?">
-<meta property="og:url" content="https://dossierquebec.ca/a-la-une">
+<meta property="og:title" content="Quiz sur la politique au Québec — DossierQuébec">
+<meta property="og:description" content="Testez vos connaissances sur la politique du Québec : premiers ministres, élections, grandes lois, faits insolites. Chaque réponse est reliée à sa source officielle.">
+<meta property="og:url" content="https://dossierquebec.ca/quiz">
 <meta property="og:image" content="https://dossierquebec.ca/dossierquebec-partage.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -66,8 +66,8 @@
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="À la une : l'actualité avec ses sources — DossierQuébec">
-<meta name="twitter:description" content="Pages de référence et outils sur l'actualité politique du Québec, chaque fait relié à sa source officielle. Ce mois-ci : à qui nos élus jurent-ils fidélité?">
+<meta name="twitter:title" content="Quiz sur la politique au Québec — DossierQuébec">
+<meta name="twitter:description" content="Testez vos connaissances sur la politique du Québec : premiers ministres, élections, grandes lois, faits insolites. Chaque réponse est reliée à sa source officielle.">
 <meta name="twitter:image" content="https://dossierquebec.ca/dossierquebec-partage.png">
 
 <link rel="icon" type="image/svg+xml" href="/commun/dq.svg">
@@ -91,8 +91,8 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "À la une",
-      "item": "https://dossierquebec.ca/a-la-une"
+      "name": "Quiz",
+      "item": "https://dossierquebec.ca/quiz"
     }
   ]
 }
@@ -117,7 +117,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=Archivo+Narrow:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/commun/dq.css">
 </head>
-<body data-page="alaune" data-donnees="stats">
+<body data-page="quiz" data-donnees="stats">
 
 <!-- Ticker brutaliste : bande noire défilante — contenu rempli avec les VRAIES
      données par renderTicker() (appelé une fois les datasets chargés). -->
@@ -185,7 +185,7 @@
     <!-- Votes a quitté la barre le 30 oct. 2026 : les votes vivent dans les cartes des projets de
          loi, et /votes reste lié du pied de page et de la page des projets. -->
     <!-- « À la une » remplace Archives dans la barre le 25 nov. 2026 (Archives reste au pied de page). -->
-    <a class="active" aria-current="page" href="/a-la-une" data-view="alaune"><span class="n">04</span><span data-i18n="nav.alaune">À la une</span></a>
+    <a class="active" aria-current="page" href="/quiz" data-view="quiz"><span class="n">04</span><span data-i18n="nav.quiz">Quiz</span></a>
     <a href="/lexique" data-view="lexique"><span class="n">05</span><span data-i18n="nav.lexique">Lexique</span></a>
     <a href="/mon-dossier" data-view="mondossier" class="nav-mondossier"><span class="n">★</span><span data-i18n="nav.mondossier">Mon dossier</span></a>
   </nav>
@@ -254,93 +254,19 @@ function goToFederal(evt){
 <div class="app">
 
   <!-- APERÇU -->
-  <section class="view active" id="view-alaune">
-    <nav class="fil-ariane" aria-label="Fil d'Ariane"><a href="/" data-i18n="fil.accueil">Accueil</a><span class="sep" aria-hidden="true">›</span><span aria-current="page" data-i18n="fil.alaune">À la une</span></nav>
+  <section class="view active" id="view-quiz">
+    <nav class="fil-ariane" aria-label="Fil d'Ariane"><a href="/" data-i18n="fil.accueil">Accueil</a><span class="sep" aria-hidden="true">›</span><span aria-current="page" data-i18n="fil.quiz">Quiz</span></nav>
     <div class="view-hero">
       <h1 class="hero-h1 hero-h1-md">
-        <span class="hero-sujet" data-i18n="sujet.alaune">À la une</span>
-        <span data-i18n="unehero.l1">L'actualité,</span>
-        <span class="hero-outline" data-i18n="unehero.l2">avec ses sources.</span>
+        <span class="hero-sujet" data-i18n="sujet.quiz">Quiz</span>
+        <span data-i18n="quizhero.l1">Le Québec politique,</span>
+        <span class="hero-outline" data-i18n="quizhero.l2">en questions.</span>
       </h1>
-      <p class="view-hero-sub"><span class="fr-txt">Des pages de référence sur les sujets du moment, chaque fait relié à sa source officielle. Ce mois-ci : <b>à qui nos élus jurent-ils fidélité?</b></span><span class="en-txt">Reference pages on current topics, every fact linked to its official source. This month: <b>who do our elected officials swear allegiance to?</b></span></p>
+      <p class="view-hero-sub" data-i18n="quizhero.sub">Chaque réponse tient en une ligne. Le <b>+</b> ouvre les détails, avec la source officielle.</p>
     </div>
-    <ol class="une-boites">
-      <li class="une-boite">
-        <a class="une-boite-lien" href="/a-la-une/serment-des-elus-municipaux">
-          <div class="une-boite-visuel" style="--fond:#1c1c1c; --rond:#0E4FC1">
-            <img src="/a-la-une/images/serment-des-elus-municipaux.webp" alt="" loading="lazy" width="1200" height="630">
-            <span class="une-boite-nouveau"><span class="fr-txt">Nouveau</span><span class="en-txt">New</span></span>
-            <span class="une-boite-etiquette"><span class="fr-txt">Municipal</span><span class="en-txt">Municipal</span></span>
-          </div>
-          <div class="une-boite-corps">
-            <span class="une-boite-tag">#serment</span>
-            <h2 class="une-boite-titre"><span class="fr-txt">Le serment des élus municipaux, ville par ville</span><span class="en-txt">The oath of municipal councillors, city by city</span></h2>
-            <p class="une-boite-resume"><span class="fr-txt">Le texte exact du serment des élus municipaux du Québec, ce qu'il ne dit pas (le roi) et la date où chaque conseil a prêté serment en 2025, avec ses sources.</span><span class="en-txt"></span></p>
-            <p class="une-boite-date"><span class="fr-txt">27 novembre 2026</span><span class="en-txt">November 27, 2026</span></p>
-          </div>
-        </a>
-      </li>
-      <li class="une-boite">
-        <a class="une-boite-lien" href="/a-la-une/conseil-sans-serment">
-          <div class="une-boite-visuel" style="--fond:#6f6c66; --rond:#e0915a">
-            <img src="/a-la-une/images/conseil-sans-serment.webp" alt="" loading="lazy" width="1200" height="630">
-            <span class="une-boite-nouveau"><span class="fr-txt">Nouveau</span><span class="en-txt">New</span></span>
-            <span class="une-boite-etiquette"><span class="fr-txt">Loi électorale</span><span class="en-txt">Election law</span></span>
-          </div>
-          <div class="une-boite-corps">
-            <span class="une-boite-tag">#serment</span>
-            <h2 class="une-boite-titre"><span class="fr-txt">Pas de serment, pas de séance au conseil municipal</span><span class="en-txt">No oath, no municipal council sitting</span></h2>
-            <p class="une-boite-resume"><span class="fr-txt">Autour de chaque élection générale, le conseil ne siège qu'en cas de force majeure tant que ses élus n'ont pas prêté serment. La loi et les dates de 2025.</span><span class="en-txt"></span></p>
-            <p class="une-boite-date"><span class="fr-txt">27 novembre 2026</span><span class="en-txt">November 27, 2026</span></p>
-          </div>
-        </a>
-      </li>
-      <li class="une-boite">
-        <a class="une-boite-lien" href="/a-la-une/serment-au-roi-chronologie">
-          <div class="une-boite-visuel" style="--fond:#1c1c1c; --rond:#c8102e">
-            <img src="/a-la-une/images/serment-au-roi-chronologie.webp" alt="" loading="lazy" width="1200" height="630">
-            <span class="une-boite-nouveau"><span class="fr-txt">Nouveau</span><span class="en-txt">New</span></span>
-            <span class="une-boite-etiquette"><span class="fr-txt">Chronologie</span><span class="en-txt">Timeline</span></span>
-          </div>
-          <div class="une-boite-corps">
-            <span class="une-boite-tag">#roi</span>
-            <h2 class="une-boite-titre"><span class="fr-txt">Le serment au roi au Québec, de 1867 à aujourd’hui</span><span class="en-txt">The oath to the King in Quebec, 1867 to today</span></h2>
-            <p class="une-boite-resume"><span class="fr-txt">La chronologie du serment des députés du Québec : allégeance au roi en 1867, loyauté au peuple en 1982, crise de 2022 et serment au roi qui n’est plus exigé.</span><span class="en-txt"></span></p>
-            <p class="une-boite-date"><span class="fr-txt">27 novembre 2026</span><span class="en-txt">November 27, 2026</span></p>
-          </div>
-        </a>
-      </li>
-      <li class="une-boite">
-        <a class="une-boite-lien" href="/a-la-une/qui-jure-quoi">
-          <div class="une-boite-visuel" style="--fond:#0E4FC1; --rond:#f4c542">
-            <img src="/a-la-une/images/qui-jure-quoi.webp" alt="" loading="lazy" width="1200" height="630">
-            <span class="une-boite-nouveau"><span class="fr-txt">Nouveau</span><span class="en-txt">New</span></span>
-            <span class="une-boite-etiquette"><span class="fr-txt">Comparatif</span><span class="en-txt">Comparison</span></span>
-          </div>
-          <div class="une-boite-corps">
-            <span class="une-boite-tag">#roi</span>
-            <h2 class="une-boite-titre"><span class="fr-txt">Qui jure fidélité au roi au Canada?</span><span class="en-txt">Who swears allegiance to the King in Canada?</span></h2>
-            <p class="une-boite-resume"><span class="fr-txt">Députés fédéraux, sénateurs, députés des provinces, élus municipaux du Québec : à qui chacun jure fidélité et si le serment au roi est obligatoire, avec la loi.</span><span class="en-txt"></span></p>
-            <p class="une-boite-date"><span class="fr-txt">27 novembre 2026</span><span class="en-txt">November 27, 2026</span></p>
-          </div>
-        </a>
-      </li>
-      <li class="une-boite">
-        <a class="une-boite-lien" href="/benevoles">
-          <div class="une-boite-visuel" style="--fond:#1c1c1c; --rond:#c64a00">
-            <img src="/a-la-une/images/jugement-cour-superieure.webp" alt="" loading="lazy" width="1200" height="630">
-            <span class="une-boite-etiquette"><span class="fr-txt">Bénévoles</span><span class="en-txt">Volunteers</span></span>
-          </div>
-          <div class="une-boite-corps">
-            <span class="une-boite-tag">#benevoles</span>
-            <h2 class="une-boite-titre"><span class="fr-txt">Le jugement de la Cour supérieure : à vous de jouer</span><span class="en-txt">The Superior Court ruling: your turn</span></h2>
-            <p class="une-boite-resume"><span class="fr-txt">Le jugement n’est pas publié sur CanLII ni sur SOQUIJ. Vous le voyez passer? Signalez-le sur r/DossierCanada avec le lien officiel. Nous l’expliquons et votre nom figure dans l’article.</span><span class="en-txt">The ruling is not published on CanLII or SOQUIJ. Seen it? Flag it on r/DossierCanada with the official link. We explain it and your name appears in the article.</span></p>
-            <p class="une-boite-date"><span class="fr-txt">27 novembre 2026</span><span class="en-txt">November 27, 2026</span></p>
-          </div>
-        </a>
-      </li>
-    </ol>
-
+    <div class="quiz-jeu" id="quiz-jeu" hidden></div>
+    <div id="quiz-themes"></div>
+    <script src="/commun/quiz.js" defer></script>
   </section>
 
   <!-- MINISTRES & DÉPUTÉS -->
@@ -352,8 +278,8 @@ function goToFederal(evt){
   <!-- VOTES -->
   
 
-  <!-- À LA UNE (25 nov. 2026) : pages de référence et outils liés à l'actualité. Page d'attente
-       en noindex (prive) tant que la première page (le serment des élus) n'est pas relue. -->
+  <!-- QUIZ (Martin, 1er déc. 2026) : remplace « À la une ». Les thèmes en cartes, seul le premier
+       est ouvert, les autres « À venir ». Dessiné par commun/quiz.js depuis data/quiz/. -->
   
 
   <!-- ARCHIVES (Martin, 30 oct. 2026) : les législatures terminées, une carte chacune (projets de

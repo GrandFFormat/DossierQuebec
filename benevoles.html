@@ -185,7 +185,7 @@
     <!-- Votes a quitté la barre le 30 oct. 2026 : les votes vivent dans les cartes des projets de
          loi, et /votes reste lié du pied de page et de la page des projets. -->
     <!-- « À la une » remplace Archives dans la barre le 25 nov. 2026 (Archives reste au pied de page). -->
-    <a href="/a-la-une" data-view="alaune"><span class="n">04</span><span data-i18n="nav.alaune">À la une</span></a>
+    <a href="/quiz" data-view="quiz"><span class="n">04</span><span data-i18n="nav.quiz">Quiz</span></a>
     <a href="/lexique" data-view="lexique"><span class="n">05</span><span data-i18n="nav.lexique">Lexique</span></a>
     <a href="/mon-dossier" data-view="mondossier" class="nav-mondossier"><span class="n">★</span><span data-i18n="nav.mondossier">Mon dossier</span></a>
   </nav>
@@ -277,10 +277,6 @@ function goToFederal(evt){
         <h2 class="regle-titre"><span class="regle-no">3</span><span data-i18n="benevoles.3.h">On vérifie, puis on publie</span></h2>
         <p data-i18n="benevoles.3.p">Votre texte est comparé au projet de loi officiel puis relu par une personne. Il remplace ensuite le résumé IA sur le site, avec votre nom d'utilisateur.</p>
       </li>
-      <li class="regle">
-        <h2 class="regle-titre"><span class="regle-no">★</span><span data-i18n="benevoles.4.h">À la une : signalez un document officiel</span></h2>
-        <p data-i18n="benevoles.4.p">Pour la rubrique <a href="/a-la-une">À la une</a>, nous attendons certains documents, comme le jugement de la Cour supérieure sur le serment au roi. Vous le voyez publié sur CanLII ou SOQUIJ? Signalez-le sur r/DossierCanada avec le lien officiel. Nous le lisons, nous l'expliquons, et votre nom d'utilisateur figure dans l'article.</p>
-      </li>
     </ol>
     <p class="benevoles-action"><a href="https://www.reddit.com/r/DossierCanada/" target="_blank" rel="noopener" data-i18n="benevoles.cta">r/DossierCanada</a></p>
     <h2 class="benevoles-titre" data-i18n="benevoles.liste.h">Les bénévoles</h2>
@@ -296,8 +292,8 @@ function goToFederal(evt){
   <!-- VOTES -->
   
 
-  <!-- À LA UNE (25 nov. 2026) : pages de référence et outils liés à l'actualité. Page d'attente
-       en noindex (prive) tant que la première page (le serment des élus) n'est pas relue. -->
+  <!-- QUIZ (Martin, 1er déc. 2026) : remplace « À la une ». Les thèmes en cartes, seul le premier
+       est ouvert, les autres « À venir ». Dessiné par commun/quiz.js depuis data/quiz/. -->
   
 
   <!-- ARCHIVES (Martin, 30 oct. 2026) : les législatures terminées, une carte chacune (projets de

@@ -203,13 +203,13 @@ const PAGES = [
     fil: 'Votes', cle: 'fil.votes', frequence: 'daily', priorite: '0.9',
   },
   {
-    // « À la une » (25 nov. 2026) : prend la place d'Archives dans la barre. Publiée le 25 nov.
-    // 2026 après la relecture de Hugo (les pages filles : scripts/build-a-la-une.js).
-    fichier: 'a-la-une.html', vue: 'alaune', onglet: 'alaune', url: '/a-la-une',
+    // Le quiz (Martin, 1er déc. 2026) : remplace « À la une » dans la barre. Thèmes et questions
+    // dans data/quiz/, dessinés par commun/quiz.js. Les anciennes adresses redirigent ici (vercel.json).
+    fichier: 'quiz.html', vue: 'quiz', onglet: 'quiz', url: '/quiz',
     donnees: [],
-    title: "À la une : l'actualité avec ses sources — DossierQuébec",
-    desc: "Pages de référence et outils sur l'actualité politique du Québec, chaque fait relié à sa source officielle. Ce mois-ci : à qui nos élus jurent-ils fidélité?",
-    fil: 'À la une', cle: 'fil.alaune', frequence: 'weekly', priorite: '0.7',
+    title: "Quiz sur la politique au Québec — DossierQuébec",
+    desc: "Testez vos connaissances sur la politique du Québec : premiers ministres, élections, grandes lois, faits insolites. Chaque réponse est reliée à sa source officielle.",
+    fil: 'Quiz', cle: 'fil.quiz', frequence: 'weekly', priorite: '0.7',
   },
   {
     // Les législatures terminées (30 oct. 2026) : leurs projets de loi, leurs votes, et les
@@ -825,6 +825,3 @@ construirePagesChefs();
 const { journalDesVilles } = await import('./journal-villes.js');
 journalDesVilles();
 
-// La rubrique À la une (/a-la-une et /a-la-une/<slug>), à partir de a-la-une.html : scripts/build-a-la-une.js.
-const { construireALaUne } = await import('./build-a-la-une.js');
-construireALaUne();

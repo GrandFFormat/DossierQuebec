@@ -182,7 +182,7 @@ function renderArchives(){
 const translations = {
   fr: {
     'nav.close':"Fermer",'nav.villes':"Villes",'nav.rtv':"+ Représentez votre ville",'nav.apercu':"Aperçu",'nav.ministres':"Ministres",'nav.projets':"Projets de loi",
-    'nav.votes':"Votes",'nav.archives':"Archives",'nav.alaune':"À la une",'nav.quoideneuf':"Quoi de neuf",'nav.compte':"Compte & à propos",'nav.trouve':"Trouvez votre député",
+    'nav.votes':"Votes",'nav.archives':"Archives",'nav.quiz':"Quiz",'nav.quoideneuf':"Quoi de neuf",'nav.compte':"Compte & à propos",'nav.trouve':"Trouvez votre député",
     'nav.lexique':"Lexique",'nav.personnes':"Qui gravite autour",'nav.petitions':"Pétitions",'nav.apropos':"D'où viennent ces données",
     'stat.ministres':"Ministres",'stat.projets':"Projets de loi",'stat.votes':"Votes enregistrés",
     'h.composition':"Composition — 125 sièges",
@@ -218,7 +218,7 @@ const translations = {
   },
   en: {
     'nav.close':"Close",'nav.villes':"Cities",'nav.rtv':"+ Represent your city",'nav.apercu':"Overview",'nav.ministres':"Ministers",'nav.projets':"Bills",
-    'nav.votes':"Votes",'nav.archives':"Archives",'nav.alaune':"Featured",'nav.quoideneuf':"What's new",'nav.compte':"Account & about",'nav.trouve':"Find your MNA",
+    'nav.votes':"Votes",'nav.archives':"Archives",'nav.quiz':"Quiz",'nav.quoideneuf':"What's new",'nav.compte':"Account & about",'nav.trouve':"Find your MNA",
     'nav.lexique':"Glossary",'nav.personnes':"Who's involved",'nav.petitions':"Petitions",'nav.apropos':"Where this data comes from",
     'stat.ministres':"Ministers",'stat.projets':"Bills",'stat.votes':"Votes recorded",
     'h.composition':"Composition — 125 seats",
@@ -486,13 +486,11 @@ const translations = {
     'benevoles.2.p':"Post your summary or correction on <a href=\"https://www.reddit.com/r/DossierCanada/\" target=\"_blank\" rel=\"noopener\">r/DossierCanada</a> with a link to the bill. A few short bullet points are enough. Say what the bill changes and who it affects, without saying whether it is a good idea.",
     'benevoles.3.h':"We check it, then publish it",
     'benevoles.3.p':"Your text is compared with the official bill and reviewed by a person. It then replaces the AI summary on the site, with your username.",
-    'benevoles.4.h':"Featured: flag an official document",
-    'benevoles.4.p':"For the <a href=\"/a-la-une\">Featured</a> section, we are waiting for some documents, such as the Superior Court ruling on the oath to the King. Seen it published on CanLII or SOQUIJ? Flag it on r/DossierCanada with the official link. We read it, explain it, and your username appears in the article.",
     'benevoles.cta':"r/DossierCanada",
     'benevoles.liste.h':"The volunteers",
     'benevoles.liste.p':"No names yet. The first accepted contribution will start this list. Volunteers write in their own name and do not speak for the site. You can have your name removed at any time.",
-    'fil.alaune':"Featured",'sujet.alaune':"Featured",'unehero.l1':"The news,",'unehero.l2':"with its sources.",
-    'unehero.sub':"Reference pages and tools on current topics, every fact linked to its official source. <b>Coming soon: the elected officials' oath, city by city.</b>",
+    'fil.quiz':"Quiz",'sujet.quiz':"Quiz",'quizhero.l1':"Quebec politics,",'quizhero.l2':"in questions.",
+    'quizhero.sub':"Every answer fits on one line. The <b>+</b> opens the details, with the official source.",
     'sujet.archives':"National Assembly archives",
     'archhero.l1':"The archives,",
     'archhero.l2':"legislature by legislature.",
@@ -4886,7 +4884,7 @@ function shareBill(billId, platform, evt){
   }
 }
 
-// Partage d'une page entière (rubrique À la une, scripts/build-a-la-une.js, 25 nov. 2026) :
+// Partage d'une page entière (25 nov. 2026) :
 // l'adresse canonique de la page et son titre, sans « — DossierQuébec ».
 function partagerPage(platform, evt){
   if(evt) evt.stopPropagation();
@@ -5479,8 +5477,8 @@ function toggleVoteCard(id, evt){
    sur une de ces adresses. */
 // /mon-dossier y est aussi : sans lui, la page se prenait pour l'accueil et portait son titre
 // anglais (arrivé avec l'anglais qui suit enfin la navigation, 24 sept. 2026).
-const VIEW_SLUGS = { apercu:'/', ministres:'/ministres', ministre:'/ministres', projets:'/projets-de-loi', votes:'/votes', archives:'/archives', ancien:'/archives', lexique:'/lexique', promesses:'/promesses', bd:'/sources', mondossier:'/mon-dossier', regles:'/regles', benevoles:'/benevoles', abonnement:'/abonnement', alaune:'/a-la-une' };
-const SLUG_VIEWS = { '':'apercu', 'ministres':'ministres', 'ministres/':'ministre', 'projets-de-loi':'projets', 'votes':'votes', 'archives':'archives', 'archives/':'ancien', 'deputes/':'ministre', 'lexique':'lexique', 'promesses':'promesses', 'sources':'bd', 'mon-dossier':'mondossier', 'regles':'regles', 'benevoles':'benevoles', 'abonnement':'abonnement', 'a-la-une':'alaune' };
+const VIEW_SLUGS = { apercu:'/', ministres:'/ministres', ministre:'/ministres', projets:'/projets-de-loi', votes:'/votes', archives:'/archives', ancien:'/archives', lexique:'/lexique', promesses:'/promesses', bd:'/sources', mondossier:'/mon-dossier', regles:'/regles', benevoles:'/benevoles', abonnement:'/abonnement', quiz:'/quiz' };
+const SLUG_VIEWS = { '':'apercu', 'ministres':'ministres', 'ministres/':'ministre', 'projets-de-loi':'projets', 'votes':'votes', 'archives':'archives', 'archives/':'ancien', 'deputes/':'ministre', 'lexique':'lexique', 'promesses':'promesses', 'sources':'bd', 'mon-dossier':'mondossier', 'regles':'regles', 'benevoles':'benevoles', 'abonnement':'abonnement', 'quiz':'quiz' };
 // Titres ANGLAIS seulement : le français vient du <title> de la page (voir syncTitle).
 const PAGE_META = {
   bd:        { en:"Mission and site updates — DossierQuébec" },
@@ -5494,7 +5492,7 @@ const PAGE_META = {
   votes:     { en:"Recorded divisions at the National Assembly — DossierQuébec" },
   lexique:   { en:"National Assembly glossary in plain language — DossierQuébec" },
   archives:  { en:"National Assembly archives — DossierQuébec" },
-  alaune:    { get en(){ return document.getElementById('view-alaune')?.dataset.titreEn || 'Featured — DossierQuébec'; } },
+  quiz:      { en:"Quebec politics quiz — DossierQuébec" },
   promesses: { en:"2026 Quebec election promises — DossierQuébec" },
   mondossier:{ en:"My file — DossierQuébec" },
   introuvable:{ en:"Page not found (404) — DossierQuébec" },
@@ -5513,8 +5511,6 @@ function viewFromPath(){
   if(seg.startsWith('archives/')) return SLUG_VIEWS['archives/'];
   // Fiche d'un chef de l'opposition (/deputes/charles-milliard) : même vue que celle d'un ministre.
   if(seg.startsWith('deputes/')) return SLUG_VIEWS['deputes/'];
-  // Les pages de la rubrique À la une (/a-la-une/serment-des-elus, scripts/build-a-la-une.js).
-  if(seg.startsWith('a-la-une/')) return 'alaune';
   return SLUG_VIEWS[seg] || 'apercu';
 }
 const _titreFr = document.title;
