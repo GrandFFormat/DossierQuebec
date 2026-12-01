@@ -2819,6 +2819,10 @@ body.abonne .bill-abo, body.abonne .bill-abo-devenir{display:none;}
 .quiz-source{font-size:14px; margin:8px 0 0; opacity:.85;}
 .quiz-source a{text-decoration:underline; text-underline-offset:3px;}
 .quiz-suivante{font:inherit; font-weight:800; padding:10px 18px; background:var(--ink); color:var(--paper, #fff); border:0; cursor:pointer;}
+.quiz-avis{display:flex; align-items:center; gap:8px; flex-wrap:wrap; font-size:15px; margin:0 0 16px;}
+.quiz-avis button{font-size:20px; line-height:1; padding:6px 10px; background:var(--card, #fff); border:2px solid var(--ink); cursor:pointer;}
+.quiz-avis button[disabled]{cursor:default; opacity:.35;}
+.quiz-avis button.choisi{opacity:1; background:var(--gold-soft, #fff3c4);}
 .quiz-score{font-size:20px; font-weight:800;}
 
 /* Les bénévoles et l'icône Reddit (25 nov. 2026, copie de DossierNBrunswick). */

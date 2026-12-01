@@ -115,6 +115,10 @@
           <p class="quiz-source">${deux('Source :', 'Source:')} <a href="${esc(q.source.url)}" target="_blank" rel="noopener">${esc(q.source.nom)}</a></p>
         </details>
       </div>
+      <p class="quiz-avis">${deux('Cette question vous a plu?', 'Did you like this question?')}
+        <button type="button" data-avis="haut" data-mesure="quiz-pouce-haut:${quiz.slug}:${n + 1}" aria-label="Oui">👍</button>
+        <button type="button" data-avis="bas" data-mesure="quiz-pouce-bas:${quiz.slug}:${n + 1}" aria-label="Non">👎</button>
+      </p>
       <button type="button" class="quiz-suivante" data-suivante>${dernier ? deux('Voir mon résultat', 'See my score') : deux('Question suivante →', 'Next question →')}</button>`;
   }
 
@@ -130,6 +134,9 @@
   });
   zoneJeu.addEventListener('click', (e) => {
     if (e.target.closest('[data-retour]')) return fermer();
+    // Pouce en haut ou en bas : le clic est compté par commun/mesure.js (data-mesure, dans /admin).
+    const avis = e.target.closest('[data-avis]');
+    if (avis) { avis.parentElement.querySelectorAll('[data-avis]').forEach((x) => { x.disabled = true; x.classList.toggle('choisi', x === avis); }); return; }
     const c = e.target.closest('[data-choix]'); if (c && !c.disabled) return repondre(Number(c.dataset.choix));
     if (e.target.closest('[data-suivante]')) { n++; return n < quiz.questions.length ? dessinerQuestion() : resultat(); }
     if (e.target.closest('[data-recommencer]')) { n = 0; points = 0; dessinerQuestion(); }
