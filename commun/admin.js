@@ -17,7 +17,7 @@
   var ouverts = {};
   var onglets = document.getElementById('tbOnglets');
   var onglet = 'trafic';
-  try { var o0 = localStorage.getItem('dq:admin-onglet'); if (o0 === 'rtv' || o0 === 'villes' || o0 === 'quiz') onglet = o0; } catch (e) {}
+  try { var o0 = localStorage.getItem('dq:admin-onglet'); if (o0 === 'rtv' || o0 === 'villes' || o0 === 'quiz' || o0 === 'ia') onglet = o0; } catch (e) {}
   function montrerOnglets() {
     onglets.hidden = false;
     onglets.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.onglet === onglet)); });
@@ -459,11 +459,73 @@
     zone.querySelectorAll('[data-jours]').forEach(function (b) { b.addEventListener('click', function () { jours = parseInt(b.dataset.jours, 10); try { localStorage.setItem('dq:admin-jours', String(jours)); } catch (e) {} charger(); }); });
   }
 
+  // ---------- Onglet « Venus des IA » (Martin, 2 déc. 2026) ----------
+  // Visites arrivées d'un assistant IA (ChatGPT, Perplexity, Gemini, Copilot, Claude…) : la provenance
+  // enregistrée par commun/mesure.js (site d'où vient la personne, ou utm_source). Gratuit : aucune
+  // requête aux IA, seulement les gens qui ont cliqué un lien vers DQ dans une réponse d'IA.
+  var IA_SOURCES = [
+    [/(^|\.)chatgpt\.com$|(^|\.)openai\.com$|^chatgpt/i, 'ChatGPT'],
+    [/perplexity/i, 'Perplexity'],
+    [/gemini\.google|^gemini|bard\.google/i, 'Gemini'],
+    [/copilot|bing\.com\/chat|edgeservices/i, 'Copilot'],
+    [/claude\.ai|^claude/i, 'Claude'],
+    [/you\.com|phind|mistral|chat\.deepseek|deepseek|grok|x\.ai|meta\.ai|poe\.com/i, 'Autre IA']
+  ];
+  function nomIA(p) { for (var i = 0; i < IA_SOURCES.length; i++) if (IA_SOURCES[i][0].test(p || '')) return IA_SOURCES[i][1]; return null; }
+  async function chargerIA() {
+    montrerOnglets(); sortir.hidden = DEMO;
+    var lignes = [];
+    if (!DEMO) {
+      var depuis = new Date(Date.now() - jours * 864e5).toISOString();
+      var r = await sb.from('dq_mesures').select('page, provenance, session, created_at').eq('type', 'page').gte('created_at', depuis).not('provenance', 'is', null).neq('provenance', '').neq('provenance', 'direct').limit(50000);
+      if (r.error) {
+        if (/permission|42501|row-level/i.test(r.error.message || '')) { await sb.auth.signOut(); return connexion('Ce compte n’est pas dans la liste des admins.'); }
+        zone.innerHTML = '<p class="tb-erreur">Pas pu lire : ' + h(r.error.message) + '</p>'; return;
+      }
+      lignes = r.data || [];
+    }
+    if (onglet !== 'ia') return;
+    var ia = lignes.map(function (l) { return { nom: nomIA(l.provenance), page: l.page || '/', session: l.session, quand: l.created_at }; }).filter(function (l) { return l.nom; });
+    var sessions = new Set(ia.map(function (l) { return l.session; })).size;
+    var parIA = {}, parPage = {};
+    ia.forEach(function (l) {
+      parIA[l.nom] = (parIA[l.nom] || 0) + 1;
+      var p = parPage[l.page] || (parPage[l.page] = { n: 0, ias: {} }); p.n++; p.ias[l.nom] = 1;
+    });
+    var lIA = Object.keys(parIA).sort(function (a, b) { return parIA[b] - parIA[a]; });
+    var lPages = Object.keys(parPage).sort(function (a, b) { return parPage[b].n - parPage[a].n; }).slice(0, 50);
+    var nomPeriode = (PERIODES.filter(function (p) { return p[0] === jours; })[0] || [0, ''])[1].toLowerCase();
+    var recents = ia.slice().sort(function (a, b) { return a.quand < b.quand ? 1 : -1; }).slice(0, 20);
+    zone.innerHTML =
+      '<div class="tb-tete"><div><h1>Venus des IA</h1><p>Les gens qui arrivent sur DossierQuébec en cliquant un lien dans une réponse de ChatGPT, Perplexity, Gemini, Copilot ou Claude. Une IA qui cite DQ sans qu’on clique n’apparaît pas ici.</p></div>' +
+      '<div class="tb-filtres"><div class="tb-periodes" role="group" aria-label="Période">' + PERIODES.map(function (p) { return '<button type="button" data-jours="' + p[0] + '" aria-pressed="' + (p[0] === jours) + '">' + p[1] + '</button>'; }).join('') + '</div></div></div>' +
+      '<div class="tb-chiffres">' +
+        '<div class="tb-chiffre"><b>' + n(sessions) + '</b><span>Visites venues d’une IA</span></div>' +
+        '<div class="tb-chiffre"><b>' + n(lPages.length) + '</b><span>Pages d’arrivée différentes</span></div>' +
+        '<div class="tb-chiffre"><b>' + h(lIA[0] || '—') + '</b><span>IA qui envoie le plus</span></div>' +
+      '</div>' +
+      titre('01', 'Par IA', 'Période : ' + nomPeriode + '.') +
+      (lIA.length ? '<div class="tb-bloc tb-defile"><table class="tb-tab"><thead><tr><th>IA</th><th>Visites</th></tr></thead><tbody>' +
+        lIA.map(function (k) { return '<tr><td><b>' + h(k) + '</b></td><td>' + n(parIA[k]) + '</td></tr>'; }).join('') + '</tbody></table></div>'
+        : '<p class="tb-vide">Aucune visite venue d’une IA pendant cette période.</p>') +
+      titre('02', 'Pages où les gens arrivent', 'La page que l’IA a citée.') +
+      (lPages.length ? '<div class="tb-bloc tb-defile"><table class="tb-tab"><thead><tr><th>Page</th><th>Visites</th><th>IA</th></tr></thead><tbody>' +
+        lPages.map(function (p) { return '<tr><td><a href="' + h(p) + '" target="_blank" rel="noopener">' + h(p) + '</a></td><td>' + n(parPage[p].n) + '</td><td>' + h(Object.keys(parPage[p].ias).join(', ')) + '</td></tr>'; }).join('') + '</tbody></table></div>'
+        : '<p class="tb-vide">Rien pour l’instant.</p>') +
+      titre('03', 'Dernières arrivées', '') +
+      (recents.length ? '<div class="tb-bloc tb-defile"><table class="tb-tab"><thead><tr><th>Quand</th><th>IA</th><th>Page</th></tr></thead><tbody>' +
+        recents.map(function (l) { return '<tr><td>' + h(quand(l.quand)) + '</td><td>' + h(l.nom) + '</td><td>' + h(l.page) + '</td></tr>'; }).join('') + '</tbody></table></div>'
+        : '<p class="tb-vide">Rien pour l’instant.</p>') +
+      '<p class="tb-pied">Les robots des IA (GPTBot, ClaudeBot, PerplexityBot) qui lisent le site ne sont pas comptés : seulement les personnes.</p>';
+    zone.querySelectorAll('[data-jours]').forEach(function (b) { b.addEventListener('click', function () { jours = parseInt(b.dataset.jours, 10); try { localStorage.setItem('dq:admin-jours', String(jours)); } catch (e) {} charger(); }); });
+  }
+
   async function charger() {
     zone.innerHTML = '<p class="tb-charge">Chargement…</p>';
     if (onglet === 'rtv') return chargerRtv();
     if (onglet === 'villes') return chargerVilles();
     if (onglet === 'quiz') return chargerQuiz();
+    if (onglet === 'ia') return chargerIA();
     montrerOnglets();
     if (DEMO) return rendre(demo());
     var r = await sb.rpc('dq_mesures_resume', { jours: jours, site: site });
