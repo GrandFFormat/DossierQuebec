@@ -72,11 +72,17 @@
       if (!r.ok) throw new Error(r.status);
       quiz = await r.json();
     } catch { return; }
+    // Banque de questions (jusqu'à 100 par thème) : chaque partie en pige 10 au hasard.
+    // _num garde le rang dans le fichier, pour que /admin relie les pouces à la bonne question.
+    quiz.banque = quiz.questions.map((q, i) => ({ ...q, _num: i + 1 }));
+    tirer();
     n = 0; points = 0;
     zoneThemes.hidden = true; zoneJeu.hidden = false;
     dessinerQuestion();
     zoneJeu.scrollIntoView({ block: 'start' });
   }
+
+  function tirer() { quiz.questions = melange(quiz.banque.slice()).slice(0, 10); }
 
   function fermer() {
     zoneJeu.hidden = true; zoneJeu.innerHTML = ''; zoneThemes.hidden = false;
@@ -92,7 +98,7 @@
     zoneJeu.innerHTML = `${entete()}
       <p class="quiz-compte">${deux(`Question ${n + 1} sur ${quiz.questions.length}`, `Question ${n + 1} of ${quiz.questions.length}`)}</p>
       <p class="quiz-question">${bi(q.q)}</p>
-      <div class="quiz-choix">${melange(q.choix.map((c, i) => `<button type="button" data-choix="${i}" data-mesure="quiz-reponse:${quiz.slug}:${n + 1}:${i === q.bonne ? 'bonne' : 'mauvaise'}">${bi(c)}</button>`)).join('')}</div>
+      <div class="quiz-choix">${melange(q.choix.map((c, i) => `<button type="button" data-choix="${i}" data-mesure="quiz-reponse:${quiz.slug}:${q._num}:${i === q.bonne ? 'bonne' : 'mauvaise'}">${bi(c)}</button>`)).join('')}</div>
       <div data-suite></div>`;
   }
 
@@ -118,8 +124,8 @@
         </details>
       </div>
       <p class="quiz-avis">${deux('Cette question vous a plu?', 'Did you like this question?')}
-        <button type="button" data-avis="haut" data-mesure="quiz-pouce-haut:${quiz.slug}:${n + 1}" aria-label="Oui">👍</button>
-        <button type="button" data-avis="bas" data-mesure="quiz-pouce-bas:${quiz.slug}:${n + 1}" aria-label="Non">👎</button>
+        <button type="button" data-avis="haut" data-mesure="quiz-pouce-haut:${quiz.slug}:${q._num}" aria-label="Oui">👍</button>
+        <button type="button" data-avis="bas" data-mesure="quiz-pouce-bas:${quiz.slug}:${q._num}" aria-label="Non">👎</button>
       </p>
       <button type="button" class="quiz-suivante" data-suivante${dernier ? ` data-mesure="quiz-fin:${quiz.slug}"` : ''}>${dernier ? deux('Voir mon résultat', 'See my score') : deux('Question suivante →', 'Next question →')}</button>`;
   }
@@ -141,7 +147,7 @@
     if (avis) { avis.parentElement.querySelectorAll('[data-avis]').forEach((x) => { x.disabled = true; x.classList.toggle('choisi', x === avis); }); return; }
     const c = e.target.closest('[data-choix]'); if (c && !c.disabled) return repondre(Number(c.dataset.choix));
     if (e.target.closest('[data-suivante]')) { n++; return n < quiz.questions.length ? dessinerQuestion() : resultat(); }
-    if (e.target.closest('[data-recommencer]')) { n = 0; points = 0; dessinerQuestion(); }
+    if (e.target.closest('[data-recommencer]')) { tirer(); n = 0; points = 0; dessinerQuestion(); }
   });
 
   dessinerThemes();

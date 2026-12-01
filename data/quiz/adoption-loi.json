@@ -367,12 +367,974 @@
         "en": "12 hours of debate."
       },
       "details": {
-        "fr": "La motion de procédure d'exception est présentée par le leader du gouvernement et fait l'objet d'un débat restreint de deux heures. Elle fixe ensuite cinq heures pour l'adoption du principe, cinq heures pour l'étude détaillée, une heure pour la prise en considération du rapport et une heure pour l'adoption. Cette procédure est entrée dans le Règlement en 2009.",
-        "en": "The exceptional procedure motion is moved by the Government House Leader and gets a limited two-hour debate. It then sets five hours for passage in principle, five hours for detailed study, one hour for consideration of the report and one hour for final passage. The procedure was added to the Standing Orders in 2009."
+        "fr": "La motion de procédure d'exception est présentée par le leader du gouvernement et fait l'objet d'un débat restreint de deux heures. Elle fixe ensuite cinq heures pour l'adoption du principe, cinq heures pour l'étude détaillée, une heure pour la prise en considération du rapport et une heure pour l'adoption. Cette procédure est entrée dans le Règlement en 2009. S'y ajoutent au plus 30 minutes pour les amendements du ministre.",
+        "en": "The exceptional procedure motion is moved by the Government House Leader and gets a limited two-hour debate. It then sets five hours for passage in principle, five hours for detailed study, one hour for consideration of the report and one hour for final passage. The procedure was added to the Standing Orders in 2009. Up to 30 more minutes may be added for the minister's amendments."
       },
       "source": {
         "nom": "Encyclopédie du parlementarisme québécois",
         "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/procedure-legislative-d-exception.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Avant le Règlement de 1984, comment appelait-on l'étape de l'adoption du principe?",
+        "en": "Before the 1984 Standing Orders, what was the passage-in-principle stage called?"
+      },
+      "choix": [
+        {
+          "fr": "La deuxième lecture",
+          "en": "Second reading"
+        },
+        {
+          "fr": "La lecture préliminaire",
+          "en": "Preliminary reading"
+        },
+        {
+          "fr": "Le débat d'ouverture",
+          "en": "Opening debate"
+        },
+        {
+          "fr": "La lecture du trône",
+          "en": "Throne reading"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "La deuxième lecture.",
+        "en": "Second reading."
+      },
+      "details": {
+        "fr": "L'adoption du principe vient après la présentation et avant l'étude détaillée. Elle correspond à l'ancienne deuxième lecture des règlements antérieurs à 1984.",
+        "en": "Passage in principle comes after introduction and before detailed study. It corresponds to the former second reading under the rules in force before 1984."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/adoption-du-principe.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "En règle générale, combien de temps après la présentation d'un projet de loi le débat sur son principe peut-il commencer, au plus tôt?",
+        "en": "As a general rule, how soon after a bill is introduced can the debate on its principle begin?"
+      },
+      "choix": [
+        {
+          "fr": "Une semaine",
+          "en": "One week"
+        },
+        {
+          "fr": "Le jour même",
+          "en": "The same day"
+        },
+        {
+          "fr": "Un mois",
+          "en": "One month"
+        },
+        {
+          "fr": "Trois mois",
+          "en": "Three months"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Pas moins d'une semaine après la présentation.",
+        "en": "No less than one week after introduction."
+      },
+      "details": {
+        "fr": "Le débat sur le principe ne peut commencer moins d'une semaine après la présentation du projet de loi. Ce délai ne s'applique pas dans la semaine de la reprise des travaux en février ou en septembre ni lors des séances extraordinaires.",
+        "en": "The debate on the principle cannot begin less than one week after the bill is introduced. This delay does not apply in the week work resumes in February or September or during extraordinary sittings."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/adoption-du-principe.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Un projet de loi présenté après le 15 mai peut-il être adopté avant la fin de cette même période de travaux?",
+        "en": "Can a bill introduced after May 15 be passed before the end of that same work period?"
+      },
+      "choix": [
+        {
+          "fr": "Non, sauf consentement unanime ou procédure d'exception",
+          "en": "No, except with unanimous consent or the exceptional procedure"
+        },
+        {
+          "fr": "Oui, sans aucune condition",
+          "en": "Yes, with no conditions"
+        },
+        {
+          "fr": "Seulement si le lieutenant-gouverneur l'autorise",
+          "en": "Only if the Lieutenant Governor allows it"
+        },
+        {
+          "fr": "Seulement s'il compte moins de 10 articles",
+          "en": "Only if it has fewer than 10 sections"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Non, sauf consentement unanime ou procédure d'exception.",
+        "en": "No, except with unanimous consent or the exceptional procedure."
+      },
+      "details": {
+        "fr": "Un projet de loi présenté après le 15 mai ou après le 15 novembre ne peut être adopté pendant la période de travaux où il a été présenté. Il y a deux exceptions : le consentement unanime ou l'adoption d'une motion de procédure d'exception.",
+        "en": "A bill introduced after May 15 or after November 15 cannot be passed during the work period in which it was introduced. There are two exceptions: unanimous consent or the adoption of an exceptional procedure motion."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/adoption.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Quels projets de loi doivent être présentés et adoptés au cours de la même séance?",
+        "en": "Which bills must be introduced and passed during the same sitting?"
+      },
+      "choix": [
+        {
+          "fr": "Les projets de loi sur les crédits",
+          "en": "Supply bills"
+        },
+        {
+          "fr": "Les projets de loi d'intérêt privé",
+          "en": "Private bills"
+        },
+        {
+          "fr": "Les projets de loi de député",
+          "en": "Members' bills"
+        },
+        {
+          "fr": "Les projets de loi omnibus",
+          "en": "Omnibus bills"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Les projets de loi sur les crédits.",
+        "en": "Supply bills."
+      },
+      "details": {
+        "fr": "Les projets de loi sur les crédits échappent à la règle des dates limites de présentation. Ils doivent être présentés et adoptés au cours de la même séance.",
+        "en": "Supply bills are exempt from the introduction deadlines. They must be introduced and passed during the same sitting."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/adoption.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Avant le Règlement de 1984, comment appelait-on l'étape finale de l'adoption d'un projet de loi?",
+        "en": "Before the 1984 Standing Orders, what was the final passage stage called?"
+      },
+      "choix": [
+        {
+          "fr": "La troisième lecture",
+          "en": "Third reading"
+        },
+        {
+          "fr": "La lecture royale",
+          "en": "Royal reading"
+        },
+        {
+          "fr": "Le vote de confiance",
+          "en": "Confidence vote"
+        },
+        {
+          "fr": "La proclamation",
+          "en": "Proclamation"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "La troisième lecture.",
+        "en": "Third reading."
+      },
+      "details": {
+        "fr": "L'adoption est la dernière étape du processus législatif à l'Assemblée avant la sanction par le lieutenant-gouverneur. Sous les règlements antérieurs à 1984, on parlait de troisième lecture.",
+        "en": "Final passage is the last stage of the legislative process in the Assembly before assent by the Lieutenant Governor. Under the rules in force before 1984, it was called third reading."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/adoption.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "À quelle étape un député peut-il proposer de scinder un projet de loi qui contient plus d'un principe?",
+        "en": "At which stage may a member move to divide a bill that contains more than one principle?"
+      },
+      "choix": [
+        {
+          "fr": "Pendant le débat sur l'adoption du principe",
+          "en": "During the debate on passage in principle"
+        },
+        {
+          "fr": "Pendant l'étude détaillée",
+          "en": "During detailed study"
+        },
+        {
+          "fr": "Après la sanction",
+          "en": "After assent"
+        },
+        {
+          "fr": "À la présentation",
+          "en": "At introduction"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Pendant le débat sur l'adoption du principe.",
+        "en": "During the debate on passage in principle."
+      },
+      "details": {
+        "fr": "La motion de scission se présente pendant le débat sur l'adoption du principe. Si elle est jugée recevable, elle fait l'objet d'un débat restreint de deux heures avant d'être mise aux voix.",
+        "en": "The motion to divide is moved during the debate on passage in principle. If it is ruled admissible, it gets a limited two-hour debate before it is put to a vote."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/motion-de-scission.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Si une motion de scission est adoptée, à quelle étape reviennent les projets de loi qui en résultent?",
+        "en": "If a motion to divide a bill is adopted, at what stage do the resulting bills start again?"
+      },
+      "choix": [
+        {
+          "fr": "À la présentation",
+          "en": "Introduction"
+        },
+        {
+          "fr": "À l'étude détaillée",
+          "en": "Detailed study"
+        },
+        {
+          "fr": "À l'adoption finale",
+          "en": "Final passage"
+        },
+        {
+          "fr": "À la sanction",
+          "en": "Assent"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "À l'étape de la présentation.",
+        "en": "At the introduction stage."
+      },
+      "details": {
+        "fr": "Quand une motion de scission visant un projet de loi est adoptée, les projets de loi qui en résultent doivent être réinscrits à l'étape de la présentation. Ensemble, ils doivent contenir tous les éléments du projet initial.",
+        "en": "When a motion to divide a bill is adopted, the resulting bills must be put back at the introduction stage. Together, they must contain every element of the original bill."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/motion-de-scission.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Si une motion de scission est rejetée, qui peut en présenter une autre sur le même projet de loi?",
+        "en": "If a motion to divide a bill is defeated, who may move another one on the same bill?"
+      },
+      "choix": [
+        {
+          "fr": "Seulement un ministre",
+          "en": "Only a minister"
+        },
+        {
+          "fr": "Tout député de l'opposition",
+          "en": "Any opposition member"
+        },
+        {
+          "fr": "La présidence de l'Assemblée",
+          "en": "The Chair of the Assembly"
+        },
+        {
+          "fr": "Personne, sans exception",
+          "en": "No one, without exception"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Seulement un ministre.",
+        "en": "Only a minister."
+      },
+      "details": {
+        "fr": "Une motion de scission ne peut être présentée qu'une seule fois, sauf par un ministre. Ce sont surtout des députés de l'opposition qui y ont recours quand ils sont en désaccord avec certaines mesures d'un projet de loi.",
+        "en": "A motion to divide may be moved only once, except by a minister. It is mostly used by opposition members who disagree with some measures in a bill."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/motion-de-scission.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "La motion d'adoption du principe ne peut être amendée que par un seul type de motion. Lequel?",
+        "en": "The motion for passage in principle can be amended by only one kind of motion. Which one?"
+      },
+      "choix": [
+        {
+          "fr": "La motion de report",
+          "en": "A motion to postpone"
+        },
+        {
+          "fr": "La motion de clôture",
+          "en": "A closure motion"
+        },
+        {
+          "fr": "La motion de censure",
+          "en": "A motion of censure"
+        },
+        {
+          "fr": "La motion de blâme",
+          "en": "A motion of blame"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "La motion de report.",
+        "en": "A motion to postpone."
+      },
+      "details": {
+        "fr": "La motion d'adoption du principe ne peut être amendée, sauf par une motion de report. Le délai de ce report est limité.",
+        "en": "The motion for passage in principle cannot be amended, except by a motion to postpone. The length of that postponement is limited."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/adoption-du-principe.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Au plus, de combien de temps une motion de report peut-elle repousser l'étude du principe d'un projet de loi?",
+        "en": "At most, how long can a motion to postpone delay the study of a bill's principle?"
+      },
+      "choix": [
+        {
+          "fr": "Un an",
+          "en": "One year"
+        },
+        {
+          "fr": "Un mois",
+          "en": "One month"
+        },
+        {
+          "fr": "Cinq ans",
+          "en": "Five years"
+        },
+        {
+          "fr": "Dix jours",
+          "en": "Ten days"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Un an, ou moins s'il reste moins d'un an à la législature.",
+        "en": "One year, or less if the legislature has less than a year left."
+      },
+      "details": {
+        "fr": "Le délai d'une motion de report doit respecter l'article 5 de la Loi constitutionnelle de 1982, qui exige que l'Assemblée siège au moins une fois tous les douze mois. Le report ne peut dépasser un an ni la fin de la législature.",
+        "en": "The delay set by a motion to postpone must respect section 5 of the Constitution Act, 1982, which requires the Assembly to sit at least once every twelve months. It cannot exceed one year or go past the end of the legislature."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/adoption-du-principe.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "À l'étude détaillée, de combien de temps de parole dispose un député sur chaque article?",
+        "en": "During detailed study, how much speaking time does a member have on each section?"
+      },
+      "choix": [
+        {
+          "fr": "20 minutes",
+          "en": "20 minutes"
+        },
+        {
+          "fr": "2 minutes",
+          "en": "2 minutes"
+        },
+        {
+          "fr": "1 heure",
+          "en": "1 hour"
+        },
+        {
+          "fr": "Aucune limite",
+          "en": "No limit"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "20 minutes par article.",
+        "en": "20 minutes per section."
+      },
+      "details": {
+        "fr": "À l'étude détaillée, un député dispose de 20 minutes sur chaque article, paragraphe, amendement ou sous-amendement. Les membres de la commission étudient les articles un à un, à partir de l'article 1.",
+        "en": "During detailed study, a member has 20 minutes on each section, paragraph, amendment or subamendment. Committee members study the sections one by one, starting with section 1."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/etude-detaillee.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Par quel vote se termine l'étude détaillée d'un projet de loi en commission?",
+        "en": "Which vote ends the detailed study of a bill in committee?"
+      },
+      "choix": [
+        {
+          "fr": "L'adoption du titre du projet de loi",
+          "en": "Adoption of the bill's title"
+        },
+        {
+          "fr": "L'adoption de l'article 1",
+          "en": "Adoption of section 1"
+        },
+        {
+          "fr": "L'adoption des notes explicatives",
+          "en": "Adoption of the explanatory notes"
+        },
+        {
+          "fr": "Le vote sur la sanction",
+          "en": "The vote on assent"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "L'adoption du titre.",
+        "en": "Adoption of the title."
+      },
+      "details": {
+        "fr": "L'étude détaillée se termine par l'adoption du titre du projet de loi. Selon l'ordre recommandé, le préambule et le titre sont étudiés après les articles et les annexes.",
+        "en": "Detailed study ends with the adoption of the bill's title. Under the recommended order, the preamble and the title are studied after the sections and the schedules."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/etude-detaillee.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "À l'étude détaillée, que faut-il pour étudier les articles dans un autre ordre que l'ordre numérique?",
+        "en": "During detailed study, what is needed to study the sections in an order other than numerical?"
+      },
+      "choix": [
+        {
+          "fr": "Le consentement unanime",
+          "en": "Unanimous consent"
+        },
+        {
+          "fr": "L'accord du lieutenant-gouverneur",
+          "en": "The Lieutenant Governor's approval"
+        },
+        {
+          "fr": "Un vote aux deux tiers de l'Assemblée",
+          "en": "A two-thirds vote of the Assembly"
+        },
+        {
+          "fr": "Rien, le ministre choisit l'ordre",
+          "en": "Nothing, the minister picks the order"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Le consentement unanime.",
+        "en": "Unanimous consent."
+      },
+      "details": {
+        "fr": "Les articles sont étudiés selon leur ordre, à partir de l'article 1. Pour changer cet ordre, il faut le consentement unanime des membres. Sans ce consentement, un député peut présenter une motion pour suspendre l'étude d'un article.",
+        "en": "Sections are studied in order, starting with section 1. Changing that order requires the unanimous consent of the members. Without it, a member may move a motion to defer the study of a section."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/etude-detaillee.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "À l'étude détaillée, comment retire-t-on un article d'un projet de loi?",
+        "en": "During detailed study, how is a section removed from a bill?"
+      },
+      "choix": [
+        {
+          "fr": "En votant contre l'article",
+          "en": "By voting against the section"
+        },
+        {
+          "fr": "Par un amendement qui le supprime",
+          "en": "By an amendment that deletes it"
+        },
+        {
+          "fr": "Par une motion de clôture",
+          "en": "By a closure motion"
+        },
+        {
+          "fr": "Par une demande au lieutenant-gouverneur",
+          "en": "By a request to the Lieutenant Governor"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "En votant contre l'article.",
+        "en": "By voting against the section."
+      },
+      "details": {
+        "fr": "Un amendement peut seulement retrancher, ajouter ou remplacer des mots. La suppression d'un article se fait plutôt en votant contre cet article.",
+        "en": "An amendment can only remove, add or replace words. Deleting a section is done instead by voting against it."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/etude-detaillee.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Qu'est-ce qu'un amendement ne peut jamais faire au texte d'une motion?",
+        "en": "What can an amendment never do to the text of a motion?"
+      },
+      "choix": [
+        {
+          "fr": "Introduire un nouveau principe",
+          "en": "Introduce a new principle"
+        },
+        {
+          "fr": "Préciser la motion",
+          "en": "Make the motion more precise"
+        },
+        {
+          "fr": "Élargir la portée de la motion",
+          "en": "Broaden the motion's scope"
+        },
+        {
+          "fr": "Adoucir la motion",
+          "en": "Soften the motion"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Introduire un nouveau principe.",
+        "en": "Introduce a new principle."
+      },
+      "details": {
+        "fr": "Un amendement doit porter sur le même sujet et ne peut aller à l'encontre du principe de la motion. Il peut adoucir la motion, la préciser ou en élargir la portée, mais il ne peut ni nier son principe ni en introduire un nouveau.",
+        "en": "An amendment must deal with the same subject and cannot go against the motion's principle. It may soften the motion, make it more precise or broaden its scope, but it can neither deny its principle nor introduce a new one."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/amendement.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Selon l'Encyclopédie du parlementarisme québécois, on amende un projet de loi. Que fait-on d'une loi existante?",
+        "en": "According to the Encyclopedia of Quebec Parliamentarism, a bill is amended. What is done to an existing law?"
+      },
+      "choix": [
+        {
+          "fr": "On la modifie",
+          "en": "It is modified"
+        },
+        {
+          "fr": "On l'amende aussi",
+          "en": "It is also amended"
+        },
+        {
+          "fr": "On la scinde",
+          "en": "It is divided"
+        },
+        {
+          "fr": "On la sanctionne de nouveau",
+          "en": "It is assented to again"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "On la modifie.",
+        "en": "It is modified."
+      },
+      "details": {
+        "fr": "L'amendement est une proposition d'un député pour changer une motion ou un projet de loi en cours d'examen. L'Encyclopédie précise qu'on amende un projet de loi mais qu'on modifie une loi existante.",
+        "en": "An amendment is a member's proposal to change a motion or a bill under study. The Encyclopedia specifies that a bill is amended but an existing law is modified."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/amendement.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Qui préside la commission plénière?",
+        "en": "Who chairs the Committee of the Whole?"
+      },
+      "choix": [
+        {
+          "fr": "Un vice-président de l'Assemblée",
+          "en": "A Deputy Speaker of the Assembly"
+        },
+        {
+          "fr": "Le premier ministre",
+          "en": "The Premier"
+        },
+        {
+          "fr": "Le lieutenant-gouverneur",
+          "en": "The Lieutenant Governor"
+        },
+        {
+          "fr": "Le chef de l'opposition officielle",
+          "en": "The Leader of the Official Opposition"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Un vice-président de l'Assemblée.",
+        "en": "A Deputy Speaker of the Assembly."
+      },
+      "details": {
+        "fr": "La commission plénière est formée en théorie de l'ensemble des parlementaires et siège selon des règles plus souples que l'Assemblée. Elle est présidée par un vice-président de l'Assemblée, assisté d'un secrétaire adjoint.",
+        "en": "The Committee of the Whole is in theory made up of all parliamentarians and sits under more flexible rules than the Assembly. It is chaired by a Deputy Speaker of the Assembly, assisted by an assistant secretary."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/commission-pleniere.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Depuis quelle année la motion de clôture, qui met fin à l'étude détaillée en commission, existe-t-elle dans le Règlement de l'Assemblée?",
+        "en": "Since what year has the closure motion, which ends detailed study in committee, been in the Assembly's Standing Orders?"
+      },
+      "choix": [
+        {
+          "fr": "1972",
+          "en": "1972"
+        },
+        {
+          "fr": "1867",
+          "en": "1867"
+        },
+        {
+          "fr": "1936",
+          "en": "1936"
+        },
+        {
+          "fr": "2009",
+          "en": "2009"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Depuis 1972.",
+        "en": "Since 1972."
+      },
+      "details": {
+        "fr": "Le leader du gouvernement présente la motion de clôture pour mettre fin à l'étude détaillée d'un projet de loi et obliger la commission à déposer son rapport. Cette procédure existe dans le Règlement depuis 1972.",
+        "en": "The Government House Leader moves the closure motion to end the detailed study of a bill and force the committee to table its report. The procedure has been in the Standing Orders since 1972."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/motion-de-cloture.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Une fois qu'une motion de clôture a été adoptée sur un projet de loi, quelle procédure ne peut plus s'appliquer à ce projet de loi?",
+        "en": "Once a closure motion has been adopted on a bill, which procedure can no longer be applied to that bill?"
+      },
+      "choix": [
+        {
+          "fr": "La procédure législative d'exception",
+          "en": "The exceptional legislative procedure"
+        },
+        {
+          "fr": "La sanction",
+          "en": "Assent"
+        },
+        {
+          "fr": "La prise en considération du rapport",
+          "en": "Consideration of the report"
+        },
+        {
+          "fr": "L'adoption finale",
+          "en": "Final passage"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "La procédure législative d'exception.",
+        "en": "The exceptional legislative procedure."
+      },
+      "details": {
+        "fr": "Si une motion de clôture est adoptée, le projet de loi ne peut plus faire l'objet d'une motion de procédure d'exception. La motion de clôture n'a pas d'effet sur les étapes suivantes de l'étude du projet de loi.",
+        "en": "If a closure motion is adopted, the bill can no longer be subject to an exceptional procedure motion. The closure motion has no effect on the later stages of the bill's study."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/motion-de-cloture.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Qu'est-ce qu'un avant-projet de loi?",
+        "en": "What is a draft bill?"
+      },
+      "choix": [
+        {
+          "fr": "Un texte soumis au Parlement pour consultation générale",
+          "en": "A text submitted to Parliament for general consultation"
+        },
+        {
+          "fr": "Un projet de loi rejeté à l'adoption du principe",
+          "en": "A bill defeated at passage in principle"
+        },
+        {
+          "fr": "Une loi en attente de sanction",
+          "en": "A law awaiting assent"
+        },
+        {
+          "fr": "Un règlement adopté par le Conseil des ministres",
+          "en": "A regulation made by Cabinet"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Un texte soumis pour consultation générale.",
+        "en": "A text submitted for general consultation."
+      },
+      "details": {
+        "fr": "Un avant-projet de loi est un projet de texte législatif soumis au Parlement pour fin de consultation générale. Il est généralement envoyé en commission parlementaire.",
+        "en": "A draft bill is a proposed legislative text submitted to Parliament for general consultation. It is generally sent to a parliamentary committee."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/avant-projet-de-loi.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Lors d'une consultation générale, qui une commission parlementaire invite-t-elle à donner son avis?",
+        "en": "In general consultations, whom does a parliamentary committee invite to give their views?"
+      },
+      "choix": [
+        {
+          "fr": "Les personnes ou organismes intéressés",
+          "en": "Interested individuals or organizations"
+        },
+        {
+          "fr": "Seulement les ministres",
+          "en": "Only ministers"
+        },
+        {
+          "fr": "Seulement les juges de la Cour d'appel",
+          "en": "Only Court of Appeal judges"
+        },
+        {
+          "fr": "Seulement les maires",
+          "en": "Only mayors"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Toute personne ou tout organisme intéressé.",
+        "en": "Any interested individual or organization."
+      },
+      "details": {
+        "fr": "La consultation générale est une procédure par laquelle une commission invite les personnes ou les organismes intéressés à lui faire part de leur opinion sur le sujet qu'elle étudie.",
+        "en": "General consultation is a procedure by which a committee invites interested individuals or organizations to share their views on the subject it is studying."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/consultation-generale.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Habituellement, quand la sanction suit-elle l'adoption finale d'un projet de loi?",
+        "en": "Usually, when does assent follow the final passage of a bill?"
+      },
+      "choix": [
+        {
+          "fr": "Dans les jours qui suivent",
+          "en": "Within the following days"
+        },
+        {
+          "fr": "Un an plus tard",
+          "en": "A year later"
+        },
+        {
+          "fr": "À la fin de la législature",
+          "en": "At the end of the legislature"
+        },
+        {
+          "fr": "Après une consultation publique",
+          "en": "After a public consultation"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Dans les jours qui suivent l'adoption.",
+        "en": "Within days of final passage."
+      },
+      "details": {
+        "fr": "Une fois adopté par les députés, le projet de loi est sanctionné par le lieutenant-gouverneur et devient une loi. La sanction a habituellement lieu dans les jours qui suivent l'adoption finale.",
+        "en": "Once passed by the members, the bill receives assent from the Lieutenant Governor and becomes law. Assent usually takes place within days of final passage."
+      },
+      "source": {
+        "nom": "Assemblée nationale du Québec, L'ABC de l'Assemblée",
+        "url": "https://www.assnat.qc.ca/fr/abc-assemblee/projets-loi.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Quels numéros sont réservés aux projets de loi d'intérêt privé à l'Assemblée nationale?",
+        "en": "Which numbers are reserved for private bills in the National Assembly?"
+      },
+      "choix": [
+        {
+          "fr": "De 200 à 389",
+          "en": "200 to 389"
+        },
+        {
+          "fr": "De 1 à 189",
+          "en": "1 to 189"
+        },
+        {
+          "fr": "De 190 à 199",
+          "en": "190 to 199"
+        },
+        {
+          "fr": "De 400 à 489",
+          "en": "400 to 489"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Les numéros 200 à 389.",
+        "en": "Numbers 200 to 389."
+      },
+      "details": {
+        "fr": "Les projets de loi publics du gouvernement portent les numéros 1 à 189, 400 à 489, 500 à 589 et ainsi de suite. Les projets de loi publics de député portent les numéros 190 à 199, 390 à 399, 490 à 499 et ainsi de suite. Les projets de loi d'intérêt privé portent les numéros 200 à 389.",
+        "en": "Government public bills are numbered 1 to 189, 400 to 489, 500 to 589 and so on. Members' public bills are numbered 190 to 199, 390 to 399, 490 to 499 and so on. Private bills are numbered 200 to 389."
+      },
+      "source": {
+        "nom": "Assemblée nationale du Québec, L'ABC de l'Assemblée",
+        "url": "https://www.assnat.qc.ca/fr/abc-assemblee/projets-loi.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Au plus tard quand le préavis d'un projet de loi public doit-il paraître au feuilleton?",
+        "en": "At the latest, when must notice of a public bill appear on the Order Paper?"
+      },
+      "choix": [
+        {
+          "fr": "La veille de sa présentation",
+          "en": "The day before it is introduced"
+        },
+        {
+          "fr": "Un mois avant sa présentation",
+          "en": "One month before it is introduced"
+        },
+        {
+          "fr": "Le jour de sa sanction",
+          "en": "The day of assent"
+        },
+        {
+          "fr": "Aucun préavis n'est requis",
+          "en": "No notice is required"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Au plus tard la veille de la présentation.",
+        "en": "No later than the day before introduction."
+      },
+      "details": {
+        "fr": "Le préavis d'un projet de loi public doit paraître au feuilleton au plus tard la veille de sa présentation. La présentation se fait ensuite pendant les affaires courantes.",
+        "en": "Notice of a public bill must appear on the Order Paper no later than the day before it is introduced. Introduction then takes place during routine business."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/presentation.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Lors de la présentation d'un projet de loi public, que lit ou résume son auteur devant l'Assemblée?",
+        "en": "When a public bill is introduced, what does its author read or summarize before the Assembly?"
+      },
+      "choix": [
+        {
+          "fr": "Les notes explicatives",
+          "en": "The explanatory notes"
+        },
+        {
+          "fr": "Le texte complet de chaque article",
+          "en": "The full text of every section"
+        },
+        {
+          "fr": "Le rapport de la commission",
+          "en": "The committee report"
+        },
+        {
+          "fr": "Le discours du trône",
+          "en": "The throne speech"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Les notes explicatives.",
+        "en": "The explanatory notes."
+      },
+      "details": {
+        "fr": "À la présentation, le député lit les notes explicatives du projet de loi ou en fait un résumé. La présidence demande ensuite si l'Assemblée accepte de se saisir du projet de loi. Cette motion ne fait l'objet d'aucun débat.",
+        "en": "At introduction, the member reads the bill's explanatory notes or summarizes them. The Chair then asks whether the Assembly agrees to take up the bill. That motion is not debated."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/presentation.html"
+      }
+    },
+    {
+      "q": {
+        "fr": "Après l'étude détaillée dans une commission parlementaire, qui dépose le rapport de la commission à l'Assemblée?",
+        "en": "After detailed study in a parliamentary committee, who tables the committee's report in the Assembly?"
+      },
+      "choix": [
+        {
+          "fr": "Le président de la commission ou un membre désigné",
+          "en": "The committee chair or a designated member"
+        },
+        {
+          "fr": "Le lieutenant-gouverneur",
+          "en": "The Lieutenant Governor"
+        },
+        {
+          "fr": "Le premier ministre",
+          "en": "The Premier"
+        },
+        {
+          "fr": "Le directeur général des élections",
+          "en": "The Chief Electoral Officer"
+        }
+      ],
+      "bonne": 0,
+      "court": {
+        "fr": "Le président de la commission ou un membre désigné.",
+        "en": "The committee chair or a designated member."
+      },
+      "details": {
+        "fr": "Le rapport est déposé à l'étape des affaires courantes par le président de la commission ou un membre qu'il désigne. Il comprend le procès-verbal et le texte du projet de loi tel qu'adopté par la commission.",
+        "en": "The report is tabled during routine business by the committee chair or a member the chair designates. It includes the minutes and the text of the bill as adopted by the committee."
+      },
+      "source": {
+        "nom": "Encyclopédie du parlementarisme québécois",
+        "url": "https://www.assnat.qc.ca/fr/patrimoine/lexique/etude-detaillee.html"
       }
     }
   ]
