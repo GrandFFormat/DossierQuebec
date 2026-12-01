@@ -6,7 +6,7 @@
   const THEMES = [
     { cat: ['Histoire politique', 'Political history'], items: [
       ['premiers-ministres', 'Les premiers ministres du Québec', "Quebec's premiers"],
-      ['', 'Les élections marquantes', 'Landmark elections'],
+      ['elections-marquantes', 'Les élections marquantes', 'Landmark elections'],
       ['', 'Les référendums de 1980 et de 1995', 'The 1980 and 1995 referendums'],
       ['', 'La Révolution tranquille', 'The Quiet Revolution'],
       ['', "La crise d'Octobre 1970", 'The October Crisis of 1970'],
