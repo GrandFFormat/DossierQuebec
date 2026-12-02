@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-26T18:32:29.733Z",
+ "generatedAt": "2026-12-02T06:00:01.692Z",
  "modele": "claude-opus-5",
  "genereParIA": true,
  "avertissement": "Résumés produits automatiquement à partir du texte du sommaire décisionnel, sans jugement de valeur et sans ajout extérieur au document. En cas d'écart, le PDF officiel fait foi.",
@@ -7,19 +7,146 @@
   "annee": "2026",
   "max": 40,
   "batch": false,
-  "depuis": "2026-09-27",
+  "depuis": "2026-10-03",
   "plafond": 120
  },
- "nombre": 1950,
- "genereCetteFois": 30,
+ "nombre": 1955,
+ "genereCetteFois": 5,
  "echecs": [],
  "cout": {
   "devise": "USD",
-  "montant": 1.258,
-  "jetonsEntree": 181033,
-  "jetonsSortie": 14115
+  "montant": 0.2344,
+  "jetonsEntree": 33249,
+  "jetonsSortie": 2727
  },
  "resumes": [
+  {
+   "id": "LS2026-305.pdf",
+   "numero": "LS2026-305",
+   "date": "2026-11-27",
+   "unite": "Loisirs, sports et vie communautaire",
+   "objet": "Conclusion d'une entente entre la Ville de Québec et le Défilé de la Saint-Patrick de Québec relativement au versement d'une subvention de 120 000 $, à la fourniture à titre gratuit de services municipaux pour une somme maximale de 60 000 $, à titre d'assistance, totalisant un soutien de 180 000 $ d",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/LS2026-305.pdf",
+   "puces": [
+    "La Ville de Québec accorde 180 000 $ de soutien au Défilé de la Saint-Patrick de Québec pour l'édition 2027 : 120 000 $ en argent et jusqu'à 60 000 $ en services municipaux gratuits.",
+    "L'événement « La Saint-Patrick à Québec » se tiendra du 14 au 20 mars 2027, avec une programmation gratuite : conférences, soirées musicales et autres activités.",
+    "Nouveauté : le défilé se déroulera dans le quartier Saint-Sauveur, principalement sur la rue Saint-Vallier Ouest, le samedi 20 mars en après-midi.",
+    "Les services gratuits viennent de la gestion des immeubles, des travaux publics, de la police et de la protection contre l'incendie (temps de travail et prêt d'équipements).",
+    "La subvention de 120 000 $ couvre 41,5 % du budget prévu de l'événement, estimé à 288 811 $.",
+    "L'aide est conditionnelle à un financement suffisant des autres partenaires et à l'adoption du budget 2027 de la Ville.",
+    "La Ville avait versé 120 600 $ en subvention pour l'édition 2026 et 125 000 $ pour celle de 2025."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "180 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T05:59:52.894Z",
+   "jetons": {
+    "entree": 7674,
+    "sortie": 523
+   }
+  },
+  {
+   "id": "PA2026-147.pdf",
+   "numero": "PA2026-147",
+   "date": "2026-11-27",
+   "unite": "Planification de l'aménagement et de l'environnement",
+   "objet": "Adoption du Règlement modifiant le Règlement établissant un programme temporaire de revitalisation visant la rénovation des bâtiments patrimoniaux situés à l'intérieur du site patrimonial du Vieux-Québec et prévoyant l'octroi d'une aide financière sous la forme d'un crédit de taxes foncières, afin d",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PA2026-147.pdf",
+   "puces": [
+    "La Ville élargit son programme d'aide du Vieux-Québec : jusqu'ici réservé à la rénovation de bâtiments patrimoniaux, il pourra aussi financer des constructions neuves.",
+    "Pour être admissible, le projet doit être bâti sur un terrain vacant depuis au moins 5 ans et ajouter des logements.",
+    "L'aide prend la forme d'un crédit de taxes couvrant 85 % des taxes foncières prélevées chaque année sur l'unité d'évaluation.",
+    "Le permis de construction doit être délivré entre le 1er janvier 2021 et le 30 septembre 2027; les travaux doivent commencer dans les 12 mois suivant toutes les autorisations et être pratiquement terminés dans les 5 ans.",
+    "La demande d'aide doit être déposée avant la fin du coulage de la dalle de béton du bâtiment.",
+    "Le crédit appartient uniquement au propriétaire : s'il vend ou cède le bâtiment, le crédit cesse de s'appliquer à la date du transfert.",
+    "Le montant maximal du crédit ne change pas, et les règles actuelles pour la rénovation de bâtiments existants restent les mêmes."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T05:59:52.943Z",
+   "jetons": {
+    "entree": 7783,
+    "sortie": 504
+   }
+  },
+  {
+   "id": "FN2026-057.pdf",
+   "numero": "FN2026-057",
+   "date": "2026-11-27",
+   "unite": "Finances",
+   "objet": "Autorisation d'un virement de l'excédent de fonctionnement affecté de proximité pour le programme Rénovation Québec vers l'excédent de fonctionnement non affecté de proximité",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/FN2026-057.pdf",
+   "puces": [
+    "La Ville libère 5 378 000 $ qui étaient réservés au programme Rénovation Québec et les reverse dans ses surplus généraux de proximité.",
+    "Québec a suspendu temporairement le programme Rénovation Québec le 1er avril 2025; aucun nouveau projet n'a été autorisé par la Ville depuis.",
+    "Ce programme, mené avec la Société d'habitation du Québec, aidait à financer la rénovation de logements dans des secteurs résidentiels qui en ont besoin, à parts égales entre la Ville et la SHQ.",
+    "La Ville avait mis de côté 17 000 000 $ au total (11 000 000 $ en 2017 et 6 000 000 $ en 2020) et en a utilisé 11 622 000 $ entre 2017 et 2024.",
+    "La décision doit être prise par le conseil de la ville, avec une date cible du 1er décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "5 378 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T05:59:52.396Z",
+   "jetons": {
+    "entree": 3493,
+    "sortie": 408
+   }
+  },
+  {
+   "id": "PA2026-107.pdf",
+   "numero": "PA2026-107",
+   "date": "2026-11-27",
+   "unite": "Planification de l'aménagement et de l'environnement",
+   "objet": "Adoption du Règlement modifiant le Règlement établissant un programme temporaire d'aide financière visant à stimuler la construction de nouveaux logements locatifs sur des terrains contaminés situés dans certains secteurs de la ville au moyen d'un crédit de taxes foncières, afin d'accélérer le verse",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PA2026-107.pdf",
+   "puces": [
+    "La Ville élargit son programme d'aide aux promoteurs qui construisent des logements locatifs sur des terrains contaminés : le crédit de taxes s'appliquera aussi à la portion commerciale des immeubles, et plus seulement à la partie résidentielle.",
+    "Le crédit annuel peut atteindre 85 % des taxes foncières résidentielles et 50 % des taxes foncières non résidentielles.",
+    "Pour y avoir droit, au moins 50 % de la superficie du bâtiment doit être occupée par des logements locatifs, pendant toute la durée de l'aide. Si cette condition cesse d'être respectée, l'aide est perdue à partir de cet exercice financier.",
+    "Le changement n'augmente pas le montant maximal du crédit auquel un projet a droit; il en élargit seulement l'application.",
+    "Les travaux admissibles (réhabilitation des sols contaminés ou intervention archéologique) doivent être amorcés avant le 31 décembre 2028.",
+    "Les nouvelles règles s'appliquent aussi aux demandes déposées avant l'entrée en vigueur du règlement; la Ville fera les ajustements sans que les demandeurs aient à les réclamer."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T05:59:52.967Z",
+   "jetons": {
+    "entree": 6676,
+    "sortie": 504
+   }
+  },
+  {
+   "id": "TM2026-026.pdf",
+   "numero": "TM2026-026",
+   "date": "2026-11-27",
+   "unite": "Transport et mobilité intelligente",
+   "objet": "Adoption du Règlement modifiant le Règlement sur le stationnement dans un garage, un parc de stationnement ou sur un terrain géré par la Ville relativement à plusieurs dispositions, R.V.Q. 3548",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/TM2026-026.pdf",
+   "puces": [
+    "Les détenteurs d'une vignette de stationnement pour personnes handicapées de la SAAQ pourront se stationner gratuitement 3 heures dans les parcs de stationnement municipaux extérieurs tarifés : Abraham-Martin, Gare-du-Palais et Sheppard.",
+    "Dans La Cité-Limoilou : limite de 90 minutes au parc Victoria (au lieu de 60) et interdiction de stationner de minuit à 6 h du 1er novembre au 31 mars, plus 4 cases de débarcadère près du nouveau terminus d'autobus.",
+    "Nouvelles cases réservées : 2 cases pour l'entreposage de la neige (4e Rue, du 15 novembre au 31 mars), 2 cases pour motocyclettes (de la Canardière, du 1er mai au 31 octobre) et des cases pour la recharge électrique (10e Rue, Saint-Germain).",
+    "Ajout de deux stationnements au règlement : la patinoire Bleu-Blanc-Bouge (100, rue du Cardinal-Maurice-Roy), limité à 10 minutes, et Saint-Louis-de-Gonzague (715, rue des Glacis), 5 cases réservées au Service des loisirs.",
+    "Quatre stationnements sortent du règlement : Saint-Albert-le-Grand (fin de l'entente avec la Fabrique), Saint-Olivier (vendu pour un centre de la petite enfance), Joseph-Morin et Taxi Coop Valcartier (vendus pour des projets résidentiels).",
+    "À Loretteville : stationnement de l'église limité à 3 heures du lundi au vendredi et interdit de minuit à 8 h, sauf pour les véhicules avec permis.",
+    "Autres ajustements : interdictions de stationner au parc Roland-Beaudin pour sécuriser l'accès au bâtiment, section du stationnement Dufferin réservée au remisage de véhicules remorqués, superficie revue à Monseigneur-Gauthier."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T06:00:01.691Z",
+   "jetons": {
+    "entree": 7623,
+    "sortie": 788
+   }
+  },
   {
    "id": "FN2026-049.pdf",
    "numero": "FN2026-049",

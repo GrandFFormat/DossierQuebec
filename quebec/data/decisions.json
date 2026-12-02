@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T17:03:52.883Z",
+ "generatedAt": "2026-12-02T05:59:41.040Z",
  "source": "https://decisions.ville.quebec.qc.ca/",
  "licence": "Documents publics de la Ville de Québec — reproduction avec mention de la source, usage non commercial.",
  "parametres": {
@@ -12,9 +12,9 @@
    "Tableaux des décisions"
   ]
  },
- "totalDisponible": 6360,
- "nombre": 6360,
- "nouveauxDepuisDerniereExecution": 35,
+ "totalDisponible": 6367,
+ "nombre": 6367,
+ "nouveauxDepuisDerniereExecution": 7,
  "themes": {
   "procedure": {
    "libelle": "Procédure",
@@ -125,7 +125,7 @@
  },
  "statuts": {
   "termines": 1853,
-  "enCours": 113,
+  "enCours": 119,
   "inconnus": 0
  },
  "facettes": {
@@ -136,7 +136,7 @@
    },
    {
     "valeur": "Sommaires et mémoires",
-    "n": 1966
+    "n": 1972
    },
    {
     "valeur": "Procès-verbaux",
@@ -144,13 +144,13 @@
    },
    {
     "valeur": "Tableaux des décisions",
-    "n": 104
+    "n": 105
    }
   ],
   "instance": [
    {
     "valeur": "Comité exécutif",
-    "n": 1568
+    "n": 1569
    },
    {
     "valeur": "Conseil de la ville",
@@ -200,7 +200,7 @@
    },
    {
     "valeur": "Transport et mobilité intelligente",
-    "n": 237
+    "n": 238
    },
    {
     "valeur": "Développement économique et grands projets",
@@ -208,11 +208,11 @@
    },
    {
     "valeur": "Loisirs, sports et vie communautaire",
-    "n": 213
+    "n": 214
    },
    {
     "valeur": "Planification de l'aménagement et de l'environnement",
-    "n": 180
+    "n": 183
    },
    {
     "valeur": "Culture et patrimoine",
@@ -224,7 +224,7 @@
    },
    {
     "valeur": "Finances",
-    "n": 49
+    "n": 50
    },
    {
     "valeur": "Direction générale",
@@ -342,15 +342,15 @@
    },
    {
     "valeur": "procedure",
-    "n": 912
+    "n": 914
    },
    {
     "valeur": "subventions",
-    "n": 724
+    "n": 727
    },
    {
     "valeur": "transport",
-    "n": 718
+    "n": 719
    },
    {
     "valeur": "contrats",
@@ -366,7 +366,7 @@
    },
    {
     "valeur": "finances",
-    "n": 227
+    "n": 228
    },
    {
     "valeur": "administration",
@@ -408,6 +408,138 @@
  },
  "decisions": [
   {
+   "id": "TD_CE_PL_2026-11-27_00h00.pdf",
+   "numero": null,
+   "objet": "Tableau des décisions de la séance spéciale du comité exécutif tenue le vendredi 27 novembre 2026 à 08h30",
+   "date": "2026-11-27",
+   "annee": "2026",
+   "type": "Tableaux des décisions",
+   "instance": "Comité exécutif",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/TD_CE_PL_2026-11-27_00h00.pdf",
+   "nouveau": true,
+   "sommaireId": null,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "FN2026-057.pdf",
+   "numero": "FN2026-057",
+   "objet": "Autorisation d'un virement de l'excédent de fonctionnement affecté de proximité pour le programme Rénovation Québec vers l'excédent de fonctionnement non affecté de proximité",
+   "date": "2026-11-27",
+   "annee": "2026",
+   "type": "Sommaires et mémoires",
+   "instance": null,
+   "unite": "Finances",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/FN2026-057.pdf",
+   "nouveau": true,
+   "sommaireId": null,
+   "instanceDecisionnelle": "Conseil de la ville",
+   "dateCible": "2026-12-01",
+   "statutDossier": "en_cours",
+   "etapeFinale": "Conseil de la ville",
+   "echeance": "2026-12-01",
+   "theme": "finances",
+   "themeSource": "unite"
+  },
+  {
+   "id": "LS2026-305.pdf",
+   "numero": "LS2026-305",
+   "objet": "Conclusion d'une entente entre la Ville de Québec et le Défilé de la Saint-Patrick de Québec relativement au versement d'une subvention de 120 000 $, à la fourniture à titre gratuit de services municipaux pour une somme maximale de 60 000 $, à titre d'assistance, totalisant un soutien de 180 000 $ d",
+   "date": "2026-11-27",
+   "annee": "2026",
+   "type": "Sommaires et mémoires",
+   "instance": null,
+   "unite": "Loisirs, sports et vie communautaire",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/LS2026-305.pdf",
+   "nouveau": true,
+   "sommaireId": null,
+   "instanceDecisionnelle": "Conseil d'agglomération de Québec",
+   "dateCible": null,
+   "statutDossier": "en_cours",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "theme": "subventions",
+   "themeSource": "objet"
+  },
+  {
+   "id": "PA2026-106.pdf",
+   "numero": "PA2026-106",
+   "objet": "Adoption du Règlement modifiant le Règlement établissant un programme temporaire de revitalisation et d'aide à la construction de logements locatifs dans certains secteurs de la ville afin d'accélérer le versement des aides financières qui y sont prévues, R.V.Q. 3580",
+   "date": "2026-11-27",
+   "annee": "2026",
+   "type": "Sommaires et mémoires",
+   "instance": null,
+   "unite": "Planification de l'aménagement et de l'environnement",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PA2026-106.pdf",
+   "nouveau": true,
+   "sommaireId": null,
+   "instanceDecisionnelle": "Conseil de la ville",
+   "dateCible": "2026-12-01",
+   "statutDossier": "en_cours",
+   "etapeFinale": "Conseil de la ville",
+   "echeance": "2026-12-01",
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "PA2026-107.pdf",
+   "numero": "PA2026-107",
+   "objet": "Adoption du Règlement modifiant le Règlement établissant un programme temporaire d'aide financière visant à stimuler la construction de nouveaux logements locatifs sur des terrains contaminés situés dans certains secteurs de la ville au moyen d'un crédit de taxes foncières, afin d'accélérer le verse",
+   "date": "2026-11-27",
+   "annee": "2026",
+   "type": "Sommaires et mémoires",
+   "instance": null,
+   "unite": "Planification de l'aménagement et de l'environnement",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PA2026-107.pdf",
+   "nouveau": true,
+   "sommaireId": null,
+   "instanceDecisionnelle": "Conseil de la ville",
+   "dateCible": null,
+   "statutDossier": "en_cours",
+   "etapeFinale": "Conseil de la ville",
+   "theme": "subventions",
+   "themeSource": "objet"
+  },
+  {
+   "id": "PA2026-147.pdf",
+   "numero": "PA2026-147",
+   "objet": "Adoption du Règlement modifiant le Règlement établissant un programme temporaire de revitalisation visant la rénovation des bâtiments patrimoniaux situés à l'intérieur du site patrimonial du Vieux-Québec et prévoyant l'octroi d'une aide financière sous la forme d'un crédit de taxes foncières, afin d",
+   "date": "2026-11-27",
+   "annee": "2026",
+   "type": "Sommaires et mémoires",
+   "instance": null,
+   "unite": "Planification de l'aménagement et de l'environnement",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PA2026-147.pdf",
+   "nouveau": true,
+   "sommaireId": null,
+   "instanceDecisionnelle": "Conseil de la ville",
+   "dateCible": "2026-12-01",
+   "statutDossier": "en_cours",
+   "etapeFinale": "Conseil de la ville",
+   "echeance": "2026-12-01",
+   "theme": "subventions",
+   "themeSource": "objet"
+  },
+  {
+   "id": "TM2026-026.pdf",
+   "numero": "TM2026-026",
+   "objet": "Adoption du Règlement modifiant le Règlement sur le stationnement dans un garage, un parc de stationnement ou sur un terrain géré par la Ville relativement à plusieurs dispositions, R.V.Q. 3548",
+   "date": "2026-11-27",
+   "annee": "2026",
+   "type": "Sommaires et mémoires",
+   "instance": null,
+   "unite": "Transport et mobilité intelligente",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/TM2026-026.pdf",
+   "nouveau": true,
+   "sommaireId": null,
+   "instanceDecisionnelle": "Conseil de la ville",
+   "dateCible": null,
+   "statutDossier": "en_cours",
+   "etapeFinale": "Conseil de la ville",
+   "theme": "transport",
+   "themeSource": "objet"
+  },
+  {
    "id": "PV_CE_PL_2026-11-25_00h00.pdf",
    "numero": null,
    "objet": "Procès-verbal de la séance planifiée du comité exécutif tenue le mercredi 25 novembre 2026 à 10h00",
@@ -417,7 +549,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PV_CE_PL_2026-11-25_00h00.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": null,
    "theme": "procedure",
    "themeSource": "objet"
@@ -613,7 +745,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1399.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "AJ2026-034.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil d'agglomération de Québec",
@@ -630,7 +762,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1400.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "AP2026-391.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil d'agglomération de Québec",
@@ -648,7 +780,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1401.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "AP2026-392.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil d'agglomération de Québec",
@@ -665,7 +797,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1402.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "AP2026-414.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil d'agglomération de Québec",
@@ -682,7 +814,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1403.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "DE2026-429.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil d'agglomération de Québec",
@@ -699,7 +831,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1404.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "DE2026-440.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil d'agglomération de Québec",
@@ -716,7 +848,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1405.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "DG2026-042.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil d'agglomération",
@@ -733,7 +865,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1406.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "FN2026-050.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil d'agglomération",
@@ -750,7 +882,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1407.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "FN2026-070.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil d'agglomération de Québec",
@@ -767,7 +899,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1408.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "IN2026-016.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil d'agglomération de Québec",
@@ -784,7 +916,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1409.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "LS2026-275.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil d'agglomération de Québec",
@@ -802,7 +934,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1410.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "OM2026-002.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil d'agglomération de Québec",
@@ -822,7 +954,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1411.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "PA2026-152.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil d'agglomération de Québec",
@@ -840,7 +972,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1412.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "PA2026-153.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil d'agglomération de Québec",
@@ -861,7 +993,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1413.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "PA2026-154.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil d'agglomération de Québec",
@@ -879,7 +1011,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1414.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "PA2026-155.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil d'agglomération de Québec",
@@ -897,7 +1029,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1415.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "TM2026-275.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil d'agglomération de Québec",
@@ -914,7 +1046,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1416.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "LS2026-306.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil d'agglomération de Québec",
@@ -931,7 +1063,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1417.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "LS2026-308.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil d'agglomération de Québec",
@@ -948,7 +1080,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1418.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "DE2026-241.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil de la ville",
@@ -965,7 +1097,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1419.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "DE2026-420.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil de la ville",
@@ -982,7 +1114,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1420.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "GA2026-016.pdf",
    "statutDossier": "en_cours",
    "etapeFinale": "Conseil de la ville",
@@ -999,7 +1131,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1421.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "AJ2026-037.pdf",
    "statutDossier": "termine",
    "etapeFinale": "Comité exécutif",
@@ -1016,7 +1148,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1422.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "AJ2026-038.pdf",
    "statutDossier": "termine",
    "etapeFinale": "Comité exécutif",
@@ -1033,7 +1165,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1423.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "AP2026-395.pdf",
    "statutDossier": "termine",
    "etapeFinale": "Comité exécutif",
@@ -1050,7 +1182,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1424.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "AP2026-397.pdf",
    "statutDossier": "termine",
    "etapeFinale": "Comité exécutif",
@@ -1067,7 +1199,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1425.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "AP2026-405.pdf",
    "statutDossier": "termine",
    "etapeFinale": "Comité exécutif",
@@ -1085,7 +1217,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1426.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "FN2026-049.pdf",
    "statutDossier": "termine",
    "etapeFinale": "Comité exécutif",
@@ -1102,7 +1234,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1427.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "LS2026-297.pdf",
    "statutDossier": "termine",
    "etapeFinale": "Comité exécutif",
@@ -1119,7 +1251,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1428.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "TM2026-073.pdf",
    "statutDossier": "termine",
    "etapeFinale": "Comité exécutif",
@@ -1136,7 +1268,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1429.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "TM2026-094.pdf",
    "statutDossier": "termine",
    "etapeFinale": "Comité exécutif",
@@ -1153,7 +1285,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1430.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "TM2026-108.pdf",
    "statutDossier": "termine",
    "etapeFinale": "Comité exécutif",
@@ -1170,7 +1302,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1431.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "TM2026-193.pdf",
    "statutDossier": "termine",
    "etapeFinale": "Comité exécutif",
@@ -1187,7 +1319,7 @@
    "instance": "Comité exécutif",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1432.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": "TM2026-273.pdf",
    "statutDossier": "termine",
    "etapeFinale": "Comité exécutif",
