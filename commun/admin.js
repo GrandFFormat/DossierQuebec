@@ -485,18 +485,24 @@
     var sites = Object.keys(dernier).sort();
     var moteurs = Object.keys(MOTEURS_IA).filter(function (m) { return garde.some(function (l) { return l.moteur === m; }); });
     var cell = function (site, m) { var x = garde.filter(function (l) { return l.site === site && l.moteur === m; }); var k = x.filter(function (l) { return l.cite; }).length; return x.length ? k + ' / ' + x.length : '—'; };
-    var resume = '<div class="tb-bloc tb-defile"><table class="tb-tab"><thead><tr><th>Site</th><th>Passage</th>' + moteurs.map(function (m) { return '<th>' + h(MOTEURS_IA[m]) + '</th>'; }).join('') + '<th>Total</th></tr></thead><tbody>' +
-      sites.map(function (s) { var x = garde.filter(function (l) { return l.site === s; }); var k = x.filter(function (l) { return l.cite; }).length;
-        return '<tr' + (k ? ' class="gagne"' : '') + '><td><b>' + h(s) + '</b></td><td>' + h(dernier[s]) + '</td>' + moteurs.map(function (m) { return '<td>' + cell(s, m) + '</td>'; }).join('') + '<td><b>' + k + ' / ' + x.length + '</b></td></tr>'; }).join('') + '</tbody></table></div>';
+    var COURT = { 'dossierquebec.ca': 'Québec', 'dossiercanada.ca': 'Canada', 'dossierontario.ca': 'Ontario', 'dossiersaskatchewan.ca': 'Sask.', 'dossiernbrunswick.ca': 'N.-B.', 'dossierbc.ca': 'C.-B.', 'dossiertexas.com': 'Texas' };
+    var court = function (x) { return COURT[x] || x; };
+    var resume = '<table class="tb-tab tb-ia"><thead><tr><th>Site</th><th>Cité</th><th>Par quelle IA</th></tr></thead><tbody>' +
+      sites.sort(function (a, b) { return garde.filter(function (l) { return l.site === b && l.cite; }).length - garde.filter(function (l) { return l.site === a && l.cite; }).length; }).map(function (s) {
+        var x = garde.filter(function (l) { return l.site === s; }); var k = x.filter(function (l) { return l.cite; });
+        var par = {}; k.forEach(function (l) { var m = MOTEURS_IA[l.moteur] || l.moteur; par[m] = (par[m] || 0) + 1; });
+        return '<tr' + (k.length ? ' class="gagne"' : '') + '><td><b>' + h(court(s)) + '</b></td><td>' + k.length + '/' + x.length + '</td><td>' + h(Object.keys(par).map(function (m) { return m + ' ' + par[m]; }).join(', ') || '—') + '</td></tr>'; }).join('') + '</tbody></table>';
     var cites = garde.filter(function (l) { return l.cite; });
-    var detail = cites.length ? '<div class="tb-bloc tb-defile"><table class="tb-tab"><thead><tr><th>Question où le site est cité</th><th>Site</th><th>IA</th></tr></thead><tbody>' +
-      cites.map(function (l) { return '<tr><td>' + h(l.question) + '</td><td>' + h(l.site) + '</td><td>' + h(MOTEURS_IA[l.moteur] || l.moteur) + '</td></tr>'; }).join('') + '</tbody></table></div>'
+    var detail = cites.length ? '<ul class="tb-ia-liste">' + cites.map(function (l) { return '<li>' + h(l.question) + '<small>' + h(court(l.site)) + ' · ' + h(MOTEURS_IA[l.moteur] || l.moteur) + '</small></li>'; }).join('') + '</ul>'
       : '<p class="tb-vide">Aucun site Dossier n’est cité au dernier passage.</p>';
-    return t + resume + detail;
+    var jours_ = Object.keys(sites.reduce(function (o, x) { o[dernier[x]] = 1; return o; }, {})).sort();
+    return t + resume + '<p class="tb-note">Passage du ' + h(jours_.join(', ')) + '. Questions où un site est cité :</p>' + detail;
   }
   async function chargerIA() {
     montrerOnglets(); sortir.hidden = DEMO;
     var lignes = [], citations = [];
+    if (DEMO) { citations = [['dossierquebec.ca','Où voir les décisions du conseil municipal de Québec ?','gemini',true],['dossierquebec.ca','Où suivre les projets de loi de l’Assemblée nationale du Québec ?','chatgpt',false],['dossiersaskatchewan.ca','Where can I track Saskatchewan legislature bills?','gemini',true],['dossiersaskatchewan.ca','Plain-language summaries of Saskatchewan bills','google_ai_overview',true],['dossierbc.ca','BC new laws explained','chatgpt',false]].map(function (x) { return { jour: '2026-12-02', site: x[0], question: x[1], moteur: x[2], cite: x[3] }; });
+      lignes = [{ page: 'dossierontario.ca/bills/bill-12-un-tres-long-titre-de-projet-de-loi', provenance: 'chatgpt.com', session: 'a', created_at: new Date().toISOString() }, { page: '/projets-de-loi/1-44-1', provenance: 'perplexity.ai', session: 'b', created_at: new Date().toISOString() }]; }
     if (!DEMO) {
       var depuis = new Date(Date.now() - jours * 864e5).toISOString();
       var r = await sb.from('dq_mesures').select('page, provenance, session, created_at').eq('type', 'page').gte('created_at', depuis).not('provenance', 'is', null).neq('provenance', '').neq('provenance', 'direct').limit(50000);
@@ -539,12 +545,12 @@
         lSites.map(function (k) { var d = parSite[k].ias; return '<tr><td><b>' + h(k) + '</b></td><td>' + n(parSite[k].n) + '</td><td>' + h(Object.keys(d).map(function (x) { return x + ' ' + d[x]; }).join(', ')) + '</td></tr>'; }).join('') + '</tbody></table></div>'
         : '<p class="tb-vide">Rien pour l’instant.</p>') +
       titre('03', 'Pages où les gens arrivent', 'La page que l’IA a citée.') +
-      (lPages.length ? '<div class="tb-bloc tb-defile"><table class="tb-tab"><thead><tr><th>Page</th><th>Visites</th><th>IA</th></tr></thead><tbody>' +
+      (lPages.length ? '<div class="tb-bloc"><table class="tb-tab tb-ia"><thead><tr><th>Page</th><th>Visites</th><th>IA</th></tr></thead><tbody>' +
         lPages.map(function (p) { return '<tr><td><a href="' + h(p.charAt(0) === '/' ? p : 'https://' + p) + '" target="_blank" rel="noopener">' + h(p) + '</a></td><td>' + n(parPage[p].n) + '</td><td>' + h(Object.keys(parPage[p].ias).join(', ')) + '</td></tr>'; }).join('') + '</tbody></table></div>'
         : '<p class="tb-vide">Rien pour l’instant.</p>') +
       titre('04', 'Dernières arrivées', '') +
-      (recents.length ? '<div class="tb-bloc tb-defile"><table class="tb-tab"><thead><tr><th>Quand</th><th>IA</th><th>Site</th><th>Page</th></tr></thead><tbody>' +
-        recents.map(function (l) { return '<tr><td>' + h(quand(l.quand)) + '</td><td>' + h(l.nom) + '</td><td>' + h(l.site) + '</td><td>' + h(l.page) + '</td></tr>'; }).join('') + '</tbody></table></div>'
+      (recents.length ? '<div class="tb-bloc"><table class="tb-tab tb-ia"><thead><tr><th>Quand</th><th>IA</th><th>Page</th></tr></thead><tbody>' +
+        recents.map(function (l) { return '<tr><td>' + h(quand(l.quand)) + '</td><td>' + h(l.nom) + '</td><td>' + h(l.page) + '</td></tr>'; }).join('') + '</tbody></table></div>'
         : '<p class="tb-vide">Rien pour l’instant.</p>') +
       blocCitations(citations) +
       '<p class="tb-pied">Les robots des IA (GPTBot, ClaudeBot, PerplexityBot) qui lisent le site ne sont pas comptés : seulement les personnes.</p>';
