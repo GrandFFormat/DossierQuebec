@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T17:54:26.005Z",
+ "generatedAt": "2026-12-02T07:01:35.429Z",
  "modele": "claude-opus-5",
  "genereParIA": true,
  "avertissement": "Résumés produits automatiquement à partir du texte du sommaire décisionnel quand il est publié (source « sommaire »), sinon du texte de la résolution elle-même (source « resolution »), sans jugement de valeur et sans ajout extérieur au document. En cas d'écart, le PDF officiel fait foi.",
@@ -7,17 +7,17 @@
   "annee": "2026",
   "max": 40,
   "batch": true,
-  "depuis": "2026-09-30",
+  "depuis": "2026-10-03",
   "plafond": 120
  },
- "nombre": 9358,
- "genereCetteFois": 120,
+ "nombre": 9392,
+ "genereCetteFois": 34,
  "echecs": [],
  "cout": {
   "devise": "USD",
-  "montant": 2.9222,
-  "jetonsEntree": 861322,
-  "jetonsSortie": 61514
+  "montant": 0.4754,
+  "jetonsEntree": 126824,
+  "jetonsSortie": 12664
  },
  "resumes": [
   {
@@ -2151,6 +2151,141 @@
    }
   },
   {
+   "id": "CE26 1640",
+   "numero": "1260499005",
+   "resolution": "CE26 1640",
+   "date": "2026-11-04",
+   "unite": null,
+   "objet": "En vertu du paragraphe 8 de l'article 8 du Règlement intérieur du comité exécutif relatif à la conduite de ses affaires (RCE 04-008), ce dossier sera traité à huis clos",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-11-04_09h00_FR.pdf#page=25",
+   "source": "resolution",
+   "puces": [
+    "Le comité exécutif recommande au conseil municipal de prolonger de six mois, jusqu'au 30 juin 2027, la prise en charge par la Ville-centre des pouvoirs liés au Service du matériel roulant et des ateliers.",
+    "Ces pouvoirs relèvent normalement des arrondissements : c'est donc le conseil municipal qui continue de les exercer à leur place.",
+    "Deux exceptions restent aux arrondissements : les contrats de location de moins d'un an et les contrats de location avec opérateur ou opératrice.",
+    "Le dossier est traité à huis clos, en vertu du règlement intérieur du comité exécutif."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.424Z",
+   "jetons": {
+    "entree": 1889,
+    "sortie": 314
+   }
+  },
+  {
+   "id": "CE26 1626",
+   "numero": "1269652002",
+   "resolution": "CE26 1626",
+   "date": "2026-11-04",
+   "unite": null,
+   "objet": "Ce dossier concerne une acquisition, une cession ou une vente d'immeuble par la Ville ou un organisme lié. En vertu du paragraphe 7 de l'article 8 du Règlement intérieur du comité exécutif relatif à la conduite de ses affaires (RCE 04-008), il sera traité à huis clos",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-11-04_09h00_FR.pdf#page=19",
+   "source": "resolution",
+   "puces": [
+    "Le comité exécutif recommande au conseil municipal d'approuver un deuxième addenda à une entente avec Édifices Industriels Notre-Dame ltée.",
+    "Cet addenda modifie la promesse d'achat et de vente par laquelle la Ville s'engage à acquérir un terrain (lot 6 723 940).",
+    "Le terrain se trouve à l'intersection de l'avenue Saint-Pierre et de la rue Notre-Dame, dans l'arrondissement de Lachine.",
+    "La Ville veut ce terrain pour réaménager des infrastructures routières.",
+    "Le dossier est traité à huis clos parce qu'il porte sur l'acquisition d'un immeuble.",
+    "Le texte ne précise ni le montant de l'acquisition ni les modifications apportées par l'addenda."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.424Z",
+   "jetons": {
+    "entree": 2005,
+    "sortie": 367
+   }
+  },
+  {
+   "id": "CE26 1625",
+   "numero": "1254333005",
+   "resolution": "CE26 1625",
+   "date": "2026-11-04",
+   "unite": null,
+   "objet": "Ce dossier concerne une acquisition, une cession ou une vente d'immeuble par la Ville ou un organisme lié. En vertu du paragraphe 7 de l'article 8 du Règlement intérieur du comité exécutif relatif à la conduite de ses affaires (RCE 04-008), il sera traité à huis clos",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-11-04_09h00_FR.pdf#page=19",
+   "source": "resolution",
+   "puces": [
+    "La Ville de Montréal achète d'Hydro-Québec un terrain vacant à Pointe-Claire pour 2 300 000 $, plus les taxes applicables.",
+    "Le terrain est situé entre l'autoroute Félix-Leclerc et le boulevard Brunswick, à l'ouest de l'avenue Fairview.",
+    "L'acquisition se fait à des fins d'infrastructure routière.",
+    "L'entente prévoit des servitudes d'utilités publiques en faveur d'Hydro-Québec et de Bell Canada.",
+    "Le terrain sera inscrit au registre du domaine public, aux fins de l'agglomération.",
+    "Le greffier de la Ville est autorisé à signer l'acte, s'il est jugé conforme au projet par le Service des affaires juridiques.",
+    "Le dossier est traité à huis clos par le comité exécutif et recommandé au conseil d'agglomération."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "2 300 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.424Z",
+   "jetons": {
+    "entree": 2254,
+    "sortie": 407
+   }
+  },
+  {
+   "id": "CE26 1624",
+   "numero": "1259915002",
+   "resolution": "CE26 1624",
+   "date": "2026-11-04",
+   "unite": null,
+   "objet": "Ce dossier concerne une acquisition, une cession ou une vente d'immeuble par la Ville ou un organisme lié. En vertu du paragraphe 7 de l'article 8 du Règlement intérieur du comité exécutif relatif à la conduite de ses affaires (RCE 04-008), il sera traité à huis clos",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-11-04_09h00_FR.pdf#page=18",
+   "source": "resolution",
+   "puces": [
+    "La Ville de Montréal achète un terrain boisé de 57 246,8 mètres carrés situé à Senneville pour 778 800 $, plus taxes.",
+    "Le terrain est acquis de Ramzy El-Kassouf et Jason Adam Serfaty, pour agrandir le Grand parc de l'Ouest.",
+    "La Ville renonce à son droit de préemption sur une partie du terrain (lot 6 687 141) et en demande la radiation.",
+    "Le greffier ne pourra signer l'acte qu'après la levée des hypothèques des créanciers actuels et la radiation de l'avis de bail en faveur des Jardins Carya.",
+    "Un budget additionnel de 817 642,65 $, net de ristournes, est autorisé au Service de l'Espace pour la vie, des grands parcs et du (texte interrompu).",
+    "Le dossier est traité à huis clos par le comité exécutif, puis recommandé au conseil d'agglomération."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "778 800 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.425Z",
+   "jetons": {
+    "entree": 2583,
+    "sortie": 522
+   }
+  },
+  {
+   "id": "CE26 1645",
+   "numero": "1260683001",
+   "resolution": "CE26 1645",
+   "date": "2026-11-04",
+   "unite": null,
+   "objet": "En vertu du paragraphe 8 de l'article 8 du Règlement intérieur du comité exécutif relatif à la conduite de ses affaires (RCE 04-008), ce dossier sera traité à huis clos",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-11-04_09h00_FR.pdf#page=27",
+   "source": "resolution",
+   "puces": [
+    "Le comité exécutif recommande au conseil d'agglomération de demander du financement à la Communauté métropolitaine de Montréal pour acheter un milieu naturel appelé les Jardins Carya.",
+    "Le terrain serait conservé et intégré au Grand parc de l'Ouest.",
+    "La demande passe par le Programme d'aide financière pour la Trame verte et bleue sur le territoire métropolitain, phase 2.",
+    "La Ville s'engage à payer sa part du projet et à faire les activités de communication prévues au programme.",
+    "Si le terrain est ouvert au public, la Ville promet l'accès gratuit ou un tarif unique pour les citoyens du territoire de la Communauté métropolitaine.",
+    "La Ville deviendrait propriétaire du terrain, seule ou en copropriété avec un organisme admissible, et assurerait sa conservation à perpétuité, notamment par une inscription au Répertoire métropolitain des initiatives municipales de conservation.",
+    "Le greffier de la Ville serait autorisé à signer la convention de financement avec la Communauté métropolitaine de Montréal."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.426Z",
+   "jetons": {
+    "entree": 2457,
+    "sortie": 470
+   }
+  },
+  {
    "id": "1268298005",
    "numero": "1268298005",
    "resolution": "CE26 1568",
@@ -2620,6 +2755,30 @@
    "jetons": {
     "entree": 5727,
     "sortie": 475
+   }
+  },
+  {
+   "id": "CE26 1579",
+   "numero": "1260643001",
+   "resolution": "CE26 1579",
+   "date": "2026-10-28",
+   "unite": null,
+   "objet": "En vertu du paragraphe 8 de l'article 8 du Règlement intérieur du comité exécutif relatif à la conduite de ses affaires (RCE 04-008), ce dossier sera traité à huis clos",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-10-28_09h00_FR.pdf#page=9",
+   "source": "resolution",
+   "puces": [
+    "Le comité exécutif adopte un règlement qui modifie la délégation de pouvoirs accordée à la Commission des services électriques de Montréal.",
+    "Le document ne précise pas en quoi consistent les changements à cette délégation de pouvoirs.",
+    "Le dossier a été traité à huis clos, en vertu du règlement intérieur du comité exécutif."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.425Z",
+   "jetons": {
+    "entree": 1756,
+    "sortie": 214
    }
   },
   {
@@ -6087,6 +6246,256 @@
    }
   },
   {
+   "id": "CE26 1530",
+   "numero": "1265382003",
+   "resolution": "CE26 1530",
+   "date": "2026-10-14",
+   "unite": null,
+   "objet": "En vertu du paragraphe 8 de l'article 8 du Règlement intérieur du comité exécutif relatif à la conduite de ses affaires (RCE 04-008), ce dossier sera traité à huis clos",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-10-14_09h00_FR.pdf#page=4",
+   "source": "resolution",
+   "puces": [
+    "La Ville accorde à Ferme Camille Billette et Fils s.e.n.c. les contrats de location de camions avec opérateurs pour transporter la neige dans l'arrondissement de Pierrefonds-Roxboro.",
+    "L'entreprise obtient deux lots, à 127 373,90 $ chacun (taxes incluses), comme plus bas soumissionnaire conforme de l'appel d'offres public 26-21531.",
+    "Le contrat couvre deux saisons hivernales, avec une option de prolongation d'une saison.",
+    "La Ville ajoute 12 737,39 $ pour les contingences et 38 212,17 $ pour les variations de quantités, taxes incluses.",
+    "Le dossier est traité à huis clos par le comité exécutif, en vertu de son règlement intérieur."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "127 373,90 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.423Z",
+   "jetons": {
+    "entree": 2139,
+    "sortie": 370
+   }
+  },
+  {
+   "id": "CE26 1548",
+   "numero": "1263074026",
+   "resolution": "CE26 1548",
+   "date": "2026-10-14",
+   "unite": null,
+   "objet": "En vertu du paragraphe 8 de l'article 8 du Règlement intérieur du comité exécutif relatif à la conduite de ses affaires (RCE 04-008), ce dossier sera traité à huis clos",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-10-14_09h00_FR.pdf#page=12",
+   "source": "resolution",
+   "puces": [
+    "Le comité exécutif recommande au conseil d'agglomération d'adopter les règles encadrant le versement d'avances aux élues et élus, prévues par la Loi sur le traitement des élus municipaux.",
+    "Il recommande aussi d'autoriser le versement de ces avances aux élues et élus admissibles, pour un total de 51 016,65 $ pour l'année financière 2026.",
+    "Le dossier est traité à huis clos, en vertu du règlement intérieur du comité exécutif."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "51 016,65 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.424Z",
+   "jetons": {
+    "entree": 1818,
+    "sortie": 265
+   }
+  },
+  {
+   "id": "CE26 1524",
+   "numero": null,
+   "resolution": "CE26 1524",
+   "date": "2026-10-14",
+   "unite": null,
+   "objet": null,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-10-14_09h00_FR.pdf#page=2",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'agglomération adopte l'ordre du jour de son assemblée ordinaire du 22 octobre 2026."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.424Z",
+   "jetons": {
+    "entree": 1600,
+    "sortie": 147
+   }
+  },
+  {
+   "id": "CE26 1549",
+   "numero": "1263074029",
+   "resolution": "CE26 1549",
+   "date": "2026-10-14",
+   "unite": null,
+   "objet": "En vertu du paragraphe 8 de l'article 8 du Règlement intérieur du comité exécutif relatif à la conduite de ses affaires (RCE 04-008), ce dossier sera traité à huis clos",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-10-14_09h00_FR.pdf#page=12",
+   "source": "resolution",
+   "puces": [
+    "Le comité exécutif recommande au conseil municipal d'adopter les règles encadrant le versement d'avances aux élues et élus, prévues par la Loi sur le traitement des élus municipaux.",
+    "Il recommande aussi d'autoriser le versement de ces avances aux élues et élus admissibles.",
+    "Le montant total visé est de 290 397,58 $ pour l'exercice financier 2026.",
+    "Le dossier a été traité à huis clos par le comité exécutif, en vertu de son règlement intérieur."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "290 397,58 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.424Z",
+   "jetons": {
+    "entree": 1852,
+    "sortie": 273
+   }
+  },
+  {
+   "id": "CE26 1531",
+   "numero": "1265382002",
+   "resolution": "CE26 1531",
+   "date": "2026-10-14",
+   "unite": null,
+   "objet": "En vertu du paragraphe 8 de l'article 8 du Règlement intérieur du comité exécutif relatif à la conduite de ses affaires (RCE 04-008), ce dossier sera traité à huis clos",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-10-14_09h00_FR.pdf#page=5",
+   "source": "resolution",
+   "puces": [
+    "La Ville accorde des contrats de transport de la neige à trois entreprises, pour une ou deux saisons hivernales, dans plusieurs arrondissements (appel d'offres public 26-21510).",
+    "9168-5941 Québec inc. (Axo Construction) obtient quatre lots : 2 575 440 $ (lot 4), 1 766 016 $ (lot 12), 703 463,04 $ (lot 13) et 932 125,32 $ (lot 14), taxes incluses.",
+    "Déneigement Fontaine Gadbois inc. obtient le lot 8 pour 4 674 423,60 $ et Martin Lefebvre Transport inc. le lot 15 pour 729 401,40 $, taxes incluses.",
+    "S'ajoutent 569 043,47 $ en contingences et 1 707 130,40 $ pour la variation des quantités, taxes incluses.",
+    "La Ville s'engage à évaluer le rendement des trois entreprises retenues.",
+    "Le conseil municipal doit d'abord prendre connaissance du rapport de la Commission sur l'examen des contrats; le dossier est traité à huis clos au comité exécutif."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "4 674 423,60 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.424Z",
+   "jetons": {
+    "entree": 2339,
+    "sortie": 492
+   }
+  },
+  {
+   "id": "CE26 1553",
+   "numero": "1266976001",
+   "resolution": "CE26 1553",
+   "date": "2026-10-14",
+   "unite": null,
+   "objet": "Ce dossier concerne un recours judiciaire. En vertu du paragraphe 5 de l'article 8 du Règlement intérieur du comité exécutif relatif à la conduite de ses affaires (RCE 04-008), il sera traité à huis clos",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-10-14_09h00_FR.pdf#page=14",
+   "source": "resolution",
+   "puces": [
+    "La Ville confirme la décision de son Service des affaires juridiques de poursuivre le ministère de l'Environnement, de la Lutte aux changements climatiques, de la Faune et des Parcs.",
+    "Elle réclame le remboursement des frais qu'elle a engagés lors de deux déversements de produits pétroliers dans le fleuve Saint-Laurent en juillet 2024.",
+    "Aucun montant réclamé n'est indiqué dans le document.",
+    "Le dossier est traité à huis clos par le comité exécutif parce qu'il porte sur un recours judiciaire."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.425Z",
+   "jetons": {
+    "entree": 1859,
+    "sortie": 289
+   }
+  },
+  {
+   "id": "CE26 1523",
+   "numero": null,
+   "resolution": "CE26 1523",
+   "date": "2026-10-14",
+   "unite": null,
+   "objet": null,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-10-14_09h00_FR.pdf#page=2",
+   "source": "resolution",
+   "puces": [
+    "Le conseil municipal adopte l'ordre du jour de son assemblée ordinaire du 19 octobre 2026."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.425Z",
+   "jetons": {
+    "entree": 1597,
+    "sortie": 133
+   }
+  },
+  {
+   "id": "CE26 1542",
+   "numero": "1267608001",
+   "resolution": "CE26 1542",
+   "date": "2026-10-14",
+   "unite": null,
+   "objet": "En vertu du paragraphe 8 de l'article 8 du Règlement intérieur du comité exécutif relatif à la conduite de ses affaires (RCE 04-008), ce dossier sera traité à huis clos",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-10-14_09h00_FR.pdf#page=10",
+   "source": "resolution",
+   "puces": [
+    "Le comité exécutif recommande au conseil municipal de prolonger de trois ans sa déclaration de compétence sur l'application de la Charte de la langue française à la Ville.",
+    "Cette compétence centralisée vise l'établissement d'objectifs d'exemplarité en matière de langue et les indicateurs pour en mesurer l'atteinte.",
+    "Elle couvre aussi l'adoption de la directive encadrant l'utilisation d'une autre langue que le français par l'Administration.",
+    "Elle inclut la procédure de traitement des plaintes sur les manquements de la Ville à ses obligations linguistiques, et le rapport annuel sur son application pour l'ensemble de la Ville.",
+    "Le dossier est traité à huis clos au comité exécutif."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.425Z",
+   "jetons": {
+    "entree": 2033,
+    "sortie": 350
+   }
+  },
+  {
+   "id": "CE26 1547",
+   "numero": "1265583004",
+   "resolution": "CE26 1547",
+   "date": "2026-10-14",
+   "unite": null,
+   "objet": "Ce dossier concerne le règlement d'un litige. En vertu du paragraphe 5 de l'article 8 du Règlement intérieur du comité exécutif relatif à la conduite de ses affaires (RCE 04-008), il sera traité à huis clos",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-10-14_09h00_FR.pdf#page=12",
+   "source": "resolution",
+   "puces": [
+    "La Ville paie 400 000 $ pour régler hors cour une poursuite intentée contre elle par Les Entreprises Michaudville inc. et Foraction inc.",
+    "Ce montant couvre le capital, les taxes, les intérêts et les frais.",
+    "Les deux entreprises réclamaient des coûts additionnels pour des travaux de construction d'une conduite d'eau de 2100 mm en tunnel.",
+    "Cette conduite relie l'intersection des rues Notre-Dame et Alphonse-D.-Roy au réservoir Rosemont.",
+    "La cheffe de division du litige contractuel du Service des affaires juridiques pourra signer les documents nécessaires.",
+    "Le dossier a été traité à huis clos par le comité exécutif parce qu'il porte sur un litige."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "400 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.426Z",
+   "jetons": {
+    "entree": 2000,
+    "sortie": 365
+   }
+  },
+  {
+   "id": "CE26 1546",
+   "numero": "1266250003",
+   "resolution": "CE26 1546",
+   "date": "2026-10-14",
+   "unite": null,
+   "objet": "Ce dossier concerne le règlement d'un litige. En vertu du paragraphe 5 de l'article 8 du Règlement intérieur du comité exécutif relatif à la conduite de ses affaires (RCE 04-008), il sera traité à huis clos",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-10-14_09h00_FR.pdf#page=11",
+   "source": "resolution",
+   "puces": [
+    "La Ville règle hors cour une poursuite intentée contre elle par Produits alimentaires Viau inc. pour des dommages matériels.",
+    "Elle verse 1 109 270 $, une somme qui couvre le capital, les intérêts et les frais.",
+    "Un chèque de 1 109 270 $ sera émis à l'ordre de Produits alimentaires Viau inc.",
+    "La dépense est imputée selon les informations financières du dossier décisionnel.",
+    "Le dossier a été traité à huis clos par le comité exécutif, puisqu'il porte sur le règlement d'un litige."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "1 109 270 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.426Z",
+   "jetons": {
+    "entree": 1889,
+    "sortie": 297
+   }
+  },
+  {
    "id": "1263172001",
    "numero": "1263172001",
    "resolution": "CA26 240429",
@@ -7380,6 +7789,33 @@
    "jetons": {
     "entree": 8167,
     "sortie": 421
+   }
+  },
+  {
+   "id": "CE26 1512",
+   "numero": "1267409008",
+   "resolution": "CE26 1512",
+   "date": "2026-10-07",
+   "unite": null,
+   "objet": "En vertu du paragraphe 8 de l'article 8 du Règlement intérieur du comité exécutif relatif à la conduite de ses affaires (RCE 04-008), ce dossier sera traité à huis clos",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-10-07_09h00_FR.pdf#page=22",
+   "source": "resolution",
+   "puces": [
+    "Montréal veut déposer quatre demandes d'aide financière au ministère des Transports et de la Mobilité durable, dans le cadre de l'appel à projets 2027-2028 du programme pour les transports actifs en milieu urbain (TAPU).",
+    "Les quatre projets visés : le Pôle Gadbois, le réaménagement de la rue Notre-Dame Ouest, le lien cyclable Sunnybrooke entre la rue Cérès et la rue Lucerne, et le projet Wellington.",
+    "La Ville s'engage à réaliser les projets selon les règles du programme; si elle ne les respecte pas, l'aide financière sera résiliée.",
+    "Le directeur de la Direction des grands projets de transports en partenariat est autorisé à signer les documents et ententes avec le ministère.",
+    "Selon les motifs invoqués, le programme TAPU vise à augmenter la part des déplacements actifs en ville et à réduire les gaz à effet de serre liés aux déplacements.",
+    "Le dossier est traité à huis clos par le comité exécutif, qui recommande la décision au conseil municipal."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.425Z",
+   "jetons": {
+    "entree": 2351,
+    "sortie": 469
    }
   },
   {
@@ -14816,6 +15252,451 @@
    "jetons": {
     "entree": 7285,
     "sortie": 489
+   }
+  },
+  {
+   "id": "1260564007",
+   "numero": "1260564007",
+   "resolution": "CA26 16 0221",
+   "date": "2026-10-06",
+   "unite": null,
+   "objet": "Déposer la liste des virements de crédits pour le mois d'août 2026 DÉPOSER la liste des virements de crédits pour le mois d'août 2026.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-10-06_19h00_FR.pdf#page=32",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont dépose devant son conseil la liste des virements de crédits (modifications au budget initial) effectués en août 2026, sans montant ni mesure nouvelle."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.423Z",
+   "jetons": {
+    "entree": 3273,
+    "sortie": 158
+   }
+  },
+  {
+   "id": "1265753022",
+   "numero": "1265753022",
+   "resolution": "CA26 16 0235",
+   "date": "2026-10-06",
+   "unite": null,
+   "objet": "Adopter, en vertu du Règlement concernant les plans d'implantation et d'intégration architecturale (AO-530), une résolution visant l'installation de deux (2) cabanons persiennes et de trois (3) thermopompes entourées d'un écran acoustique et visuel pour l'immeuble situé au 655, avenue Outremont",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-10-06_19h00_FR.pdf#page=105",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont se prononce sur des travaux de ventilation à l'école située au 655, avenue Outremont, un bâtiment de 1963 reconnu comme « témoin architectural significatif ».",
+    "Le projet du propriétaire prévoit 2 cabanons à persiennes dans la marge latérale, entre le 625 et le 655 avenue Outremont, et 3 thermopompes au sol dans la cour d'école, entourées d'un mur écran de 3 m.",
+    "Comme le règlement de zonage interdit ces installations dans la marge latérale, une dérogation mineure est nécessaire.",
+    "La recommandation approuve les cabanons à persiennes, mais demande de retirer les 3 thermopompes prévues dans la cour d'école.",
+    "Condition ajoutée : planter des arbustes ou de petits végétaux devant les cabanons pour les cacher de l'avenue Outremont.",
+    "Le comité consultatif d'urbanisme a jugé les équipements de la cour trop massifs, bloquant des fenêtres du sous-sol et réduisant la cour d'école.",
+    "Le propriétaire a envoyé le 14 septembre 2026 une lettre s'opposant aux recommandations du comité."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.423Z",
+   "jetons": {
+    "entree": 7819,
+    "sortie": 511
+   }
+  },
+  {
+   "id": "1266965006",
+   "numero": "1266965006",
+   "resolution": "CA26 16 0222",
+   "date": "2026-10-06",
+   "unite": null,
+   "objet": "Offrir au conseil municipal, en vertu du deuxième alinéa de l'article 85 de la Charte de la Ville de Montréal, métropole du Québec (RLRQ, c. C-11.4), de prendre en charge la réalisation des travaux pour la mise à sens unique et l'ajout d'aménagement cyclable sur l'avenue Bloomfield et Saint- Viateur, dans le cadre des actions du plan de mobilité durable (PMD) de l'arrondissement d'Outremont",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-10-06_19h00_FR.pdf#page=36",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont veut réaliser lui-même les travaux sur l'avenue Bloomfield et la rue Saint-Viateur, deux rues qui relèvent du réseau artériel de la Ville.",
+    "Les travaux rendront ces rues à sens unique et y ajouteront un aménagement cyclable.",
+    "Les travaux sont prévus pour la semaine du 28 septembre sur Bloomfield et la semaine du 19 octobre sur Saint-Viateur.",
+    "L'arrondissement finance le projet lui-même; la dépense passe par le Programme décennal d'immobilisations.",
+    "Le projet découle du plan de mobilité durable d'Outremont, qui vise à réduire le transit, sécuriser les piétons et développer un réseau cyclable protégé.",
+    "L'arrondissement prévoit un plan de communication pour accompagner les interventions."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.424Z",
+   "jetons": {
+    "entree": 4069,
+    "sortie": 392
+   }
+  },
+  {
+   "id": "1266723003",
+   "numero": "1266723003",
+   "resolution": "CA26 16 0238",
+   "date": "2026-10-06",
+   "unite": null,
+   "objet": "Adopter, en vertu des articles 145.45 à 145.49 de la Loi sur l'aménagement et l'urbanisme (RLRQ, chapitre/A-19.1), une résolution visant à autoriser, sous réserve du comité de démolition, un projet de redéveloppement comprenant un bâtiment résidentiel de 12 étages et des espaces commerciaux au rez-de-chaussée visant des ateliers d'artistes et d'artisans pour l'immeuble situé au 435, avenue Beaubien / 6454, avenue Durocher (lot 1 350 848)",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-10-06_19h00_FR.pdf#page=124",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont autorise un projet de redéveloppement au 435, avenue Beaubien / 6454, avenue Durocher, à l'angle des avenues Beaubien et Durocher.",
+    "Le projet prévoit un immeuble locatif d'environ 215 logements, avec des tours de 10 et 12 étages, et des ateliers d'artistes et d'artisans au rez-de-chaussée.",
+    "Il implique la démolition de l'édifice Dalglish, un immeuble industriel de 4 étages construit en 1919, décrit comme ayant une valeur patrimoniale intéressante.",
+    "L'autorisation ne vaut que si le comité de démolition (CÉDAD) donne son feu vert; sinon la résolution devient nulle.",
+    "Le promoteur doit prévoir au moins 1 321 m² de commerces au rez-de-chaussée, au moins 30 % de logements de 2 et 3 chambres (dont 10 % de 3 chambres), et payer l'aménagement de la ruelle voisine (éclairage, pavage, plantation d'arbres).",
+    "Le projet déroge au zonage : hauteur jusqu'à 40 mètres au lieu de 33, occupation du sol de 73 % au lieu de 65 %, et aucun espace de chargement.",
+    "Les travaux doivent commencer dans un délai maximal de 48 mois; une assemblée publique de consultation sera convoquée, le processus ayant été repris après la révision du projet."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.424Z",
+   "jetons": {
+    "entree": 7649,
+    "sortie": 597
+   }
+  },
+  {
+   "id": "1260564005",
+   "numero": "1260564005",
+   "resolution": "CA26 16 0219",
+   "date": "2026-10-06",
+   "unite": null,
+   "objet": "Déposer la liste des bons de commande et des paiements sans bon de commande pour le mois d'août 2026 DÉPOSER la liste des bons de commande et des paiements sans bon de commande pour le mois d'août 2026.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-10-06_19h00_FR.pdf#page=24",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont dépose devant son conseil la liste des bons de commande et des paiements faits sans bon de commande pour le mois d'août 2026, comme l'exige son règlement de délégation de pouvoirs aux fonctionnaires.",
+    "Aucune dépense n'est autorisée par ce dépôt : il s'agit du rapport mensuel des décisions déjà prises par les fonctionnaires. La liste sera publiée sur Montreal.ca avec les ordres du jour et procès-verbaux de l'arrondissement."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.425Z",
+   "jetons": {
+    "entree": 3428,
+    "sortie": 279
+   }
+  },
+  {
+   "id": "1263711017",
+   "numero": "1263711017",
+   "resolution": "CA26 16 0224",
+   "date": "2026-10-06",
+   "unite": null,
+   "objet": "Adoption avec changement - Règlement sur les tarifs (exercice financier 2026) (AO-702) de l'arrondissement d'Outremont - L'objet de ce règlement vise à modifier les tarifs applicables aux frais d'inspection liés aux avis de non-conformité",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-10-06_19h00_FR.pdf#page=45",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont hausse les frais facturés aux personnes qui ne corrigent pas les non-conformités dans les délais d'un premier avis.",
+    "L'inspection liée aux correctifs d'un premier avis de non-conformité passe de 206 $ à 300 $.",
+    "Tout avis de non-conformité supplémentaire pour les mêmes correctifs passe de 206 $ à 1 000 $, tout comme chaque inspection supplémentaire.",
+    "L'arrondissement dit vouloir mieux encadrer les inspections et inciter les citoyens à faire les correctifs plus vite, dans tous les domaines.",
+    "Le sommaire addenda mentionne pour sa part des montants proposés de 250 $ et 350 $, établis selon les coûts de main-d'œuvre, de salaires, de matériel et de frais administratifs.",
+    "Calendrier prévu : avis de motion le 7 juillet 2026, adoption et avis public d'entrée en vigueur en juillet 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "1000,00 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.425Z",
+   "jetons": {
+    "entree": 5393,
+    "sortie": 441
+   }
+  },
+  {
+   "id": "1265069033",
+   "numero": "1265069033",
+   "resolution": "CA26 16 0230",
+   "date": "2026-10-06",
+   "unite": null,
+   "objet": "Avis de motion et dépôt d'un projet de règlement - Règlement modifiant le Règlement relatif à la circulation et au stationnement (1171) - L'objet du règlement vise à réviser le dossier décisionnel 1265069023 afin de maintenir le stationnement sur le côté ouest de l'avenue Bloomfield uniquement entre les avenues Laurier et Fairmount Le projet de règlement a été déposé aux élues avec le sommaire décisionnel et est disponible à l’entrée de la salle du conseil à l’attention du public ; Conformément à l’article 356 de la Loi sur les cités et villes, (R.L.R.Q., chap. C-19), la mairesse Caroline Braun donne un avis de motion à l’effet qu’un projet de règlement intitulé « Règlement modifiant le",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-10-06_19h00_FR.pdf#page=77",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont corrige une erreur dans une décision adoptée le 7 juillet 2026 sur le stationnement de l'avenue Bloomfield.",
+    "Le retrait du stationnement sur le côté ouest de Bloomfield devait viser seulement le tronçon entre les avenues Fairmount et Saint-Viateur, et non jusqu'à l'avenue Laurier.",
+    "Entre les avenues Laurier et Fairmount, le stationnement est donc maintenu : maximum 2 heures de 8 h à 22 h, sauf pour les détenteurs de permis du secteur n° 1.",
+    "Sur ce même tronçon, le stationnement reste interdit les mercredis de 7 h à 9 h, du 1er avril au 30 novembre.",
+    "Étapes prévues : avis de motion et dépôt du projet de règlement le 6 octobre 2026, adoption le 3 novembre 2026.",
+    "L'arrondissement dit qu'il informera les citoyens du changement via ses plateformes de communication."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.425Z",
+   "jetons": {
+    "entree": 4655,
+    "sortie": 528
+   }
+  },
+  {
+   "id": "1256723009",
+   "numero": "1256723009",
+   "resolution": "CA26 16 0239",
+   "date": "2026-10-06",
+   "unite": null,
+   "objet": "Addenda - Révoquer l'approbation de la demande de PPCMOI pour le bâtiment situé au 6250, rue Hutchison et refuser le dépôt d'un second projet de résolution autorisant une dérogation à la grille des usages et des normes C-6 du Règlement de zonage (1177) afin d'occuper une partie du 5e étage par le groupe commerce de la catégorie VI « activités récréatives » mettant ainsi fin au processus d'approbation amorcé le 9 décembre 2025 / Déposer le procès-verbal de l'assemblée de consultation publique tenue le mardi, 20 janvier 2026, à 18h",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-10-06_19h00_FR.pdf#page=141",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont annule son approbation de décembre 2025 qui aurait permis des « activités récréatives » (événements, lancements, expositions, mariages) au 5e étage du 6250, rue Hutchison.",
+    "Le conseil refuse de déposer le second projet de résolution, ce qui met fin au processus entamé le 9 décembre 2025 : l'usage demandé reste non autorisé dans la zone.",
+    "Le conseil invoque l'opposition des citoyens riverains exprimée à l'assemblée publique de consultation du 20 janvier 2026, tenue au 530, avenue Davaar.",
+    "Le conseil juge que le projet ne répond pas aux critères, notamment la compatibilité avec le milieu environnant et les mesures de réduction des impacts.",
+    "Le procès-verbal de l'assemblée de consultation du 20 janvier 2026 est déposé au conseil.",
+    "La demande visait la maison de production L'Éloi, qui tient déjà ce type d'événements sur place, et prévoyait entre autres des agents de sécurité, l'insonorisation et une terrasse utilisable de 8 h à 23 h."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.425Z",
+   "jetons": {
+    "entree": 7615,
+    "sortie": 485
+   }
+  },
+  {
+   "id": "1260564004",
+   "numero": "1260564004",
+   "resolution": "CA26 16 0218",
+   "date": "2026-10-06",
+   "unite": null,
+   "objet": "Déposer le rapport des décisions déléguées pour le mois d'août 2026 DÉPOSER le rapport des décisions déléguées pour le mois d'août 2026.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-10-06_19h00_FR.pdf#page=20",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'arrondissement d'Outremont prend acte du rapport des décisions prises par des fonctionnaires en août 2026, une reddition de comptes mensuelle obligatoire; le rapport sera publié sur Montreal.ca."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.425Z",
+   "jetons": {
+    "entree": 3320,
+    "sortie": 176
+   }
+  },
+  {
+   "id": "1265753023",
+   "numero": "1265753023",
+   "resolution": "CA26 16 0237",
+   "date": "2026-10-06",
+   "unite": null,
+   "objet": "Accorder, en vertu du Règlement sur les dérogations mineures (1180), une dérogation mineure visant à permettre la transformation d'une habitation unifamiliale en habitation bifamiliale (duplex) ayant deux logements non superposés pour l'immeuble situé au 718, chemin de la Côte-Sainte- Catherine",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-10-06_19h00_FR.pdf#page=119",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont autorise la transformation d'une maison unifamiliale en duplex au 718, chemin de la Côte-Sainte-Catherine.",
+    "Les deux logements seront côte à côte plutôt que superposés, ce que le règlement de zonage n'autorise pas normalement.",
+    "Aucun travaux ni modification à l'extérieur du bâtiment ne sont prévus.",
+    "Le comité consultatif d'urbanisme a recommandé la demande à l'unanimité le 9 septembre 2026, jugeant notamment que l'usage bifamilial est déjà permis dans la zone et que la valeur patrimoniale du bâtiment n'est pas compromise.",
+    "Un avis public a été publié le 14 septembre 2026; il reste au conseil d'arrondissement à adopter la résolution."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.425Z",
+   "jetons": {
+    "entree": 4725,
+    "sortie": 373
+   }
+  },
+  {
+   "id": "1265509004",
+   "numero": "1265509004",
+   "resolution": "CA26 16 0216",
+   "date": "2026-10-06",
+   "unite": null,
+   "objet": "Autoriser une dépense additionnelle de 100 000 $, taxes incluses, à titre de contingences pour couvrir les travaux engendrés par les conditions de chantier dans le cadre du contrat accordé à l'entreprise URBEX CONSTRUCTION INC. (CA26 16 0053) à la suite des travaux de la rénovation du chalet au parc Pratt et le réaménagement de ses abords dans l'arrondissement d'Outremont majorant ainsi le montant total de la dépense 800 416,17 $, taxes incluses à 900 416,17 $, taxes incluses - Dépense provenant du programme décennal d'immobilisations (PDI) de l'arrondissement",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-10-06_19h00_FR.pdf#page=5",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont ajoute 100 000 $ (taxes incluses) au contrat de rénovation du chalet du parc Pratt et du réaménagement de ses abords, confié à URBEX CONSTRUCTION INC. en avril 2026.",
+    "La dépense totale du projet passe ainsi de 800 416,17 $ à 900 416,17 $, taxes incluses.",
+    "Le chantier se situe dans le quadrilatère formé par les avenues Pratt, Dunlop, Lajoie et Van Horne.",
+    "L'argent sert surtout à gérer des sols contaminés découverts en plus grande quantité que prévu : caractérisation, transport, disposition et remplacement par des matériaux conformes.",
+    "Des modifications aux plans de génie civil ont aussi été nécessaires : révision du drainage, adaptation des infrastructures souterraines et de certains ouvrages de surface.",
+    "Selon le document, refuser cette hausse pourrait entraîner un arrêt des travaux, un litige avec l'entrepreneur ou des retards de livraison.",
+    "La dépense est entièrement financée par le programme décennal d'immobilisations de l'arrondissement."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "100 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.425Z",
+   "jetons": {
+    "entree": 7727,
+    "sortie": 500
+   }
+  },
+  {
+   "id": "1269943001",
+   "numero": "1269943001",
+   "resolution": "CA26 16 0217",
+   "date": "2026-10-06",
+   "unite": null,
+   "objet": "Accorder une contribution financière de 26 250 $, toutes taxes applicables incluses, à la Société de développement commercial Laurier Ouest Outremont dans le cadre des activités d'embellissement et d'animation de l'avenue Laurier pour l'année 2027 - Approuver la convention à cet effet - Dépense provenant du budget de fonctionnement de l'arrondissement",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-10-06_19h00_FR.pdf#page=13",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont verse 26 250 $, taxes incluses, à la Société de développement commercial (SDC) Laurier Ouest - Outremont pour l'année 2027.",
+    "L'argent sert aux activités d'embellissement et d'animation de l'avenue Laurier : aménagements estivaux, éclairages hivernaux et événements gratuits ouverts à tous.",
+    "Le montant est le même qu'en 2026; il était de 25 000 $ en 2024 et 2025, et de 15 000 $ en 2023.",
+    "La dépense provient du budget de fonctionnement de l'arrondissement, qui l'assume en entier.",
+    "Une convention entre l'arrondissement et la SDC fixe les conditions de versement; la secrétaire d'arrondissement est autorisée à la signer.",
+    "La SDC pourra déposer d'autres demandes plus tard pour des projets additionnels, si les fonds le permettent.",
+    "Adoption de la convention prévue en octobre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "26 250 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.425Z",
+   "jetons": {
+    "entree": 6610,
+    "sortie": 435
+   }
+  },
+  {
+   "id": "1265069034",
+   "numero": "1265069034",
+   "resolution": "CA26 16 0231",
+   "date": "2026-10-06",
+   "unite": null,
+   "objet": "Avis de motion et dépôt d'un projet de règlement - Règlement modifiant le règlement relatif à la circulation et au stationnement (1171) - L'objet du règlement vise à implanter une zone de stationnement d'une durée maximale de 15 minutes sur le côté ouest de l'avenue Querbes entre les avenues Bernard et Saint-Viateur Le projet de règlement a été déposé aux élues avec le sommaire décisionnel et est disponible à l’entrée de la salle du conseil à l’attention du public ; Conformément à l’article 356 de la Loi sur les cités et villes, (R.L.R.Q., chap. C-19), la mairesse Caroline Braun donne un avis de motion à l’effet qu’un projet de règlement intitulé « Règlement modifiant le règlement relatif à",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-10-06_19h00_FR.pdf#page=82",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont veut créer une zone de stationnement de 15 minutes maximum devant le CPE Frisson des collines, sur le côté ouest de l'avenue Querbes, entre Bernard et Saint-Viateur.",
+    "La limite de 15 minutes s'appliquerait de 7 h à 10 h et de 15 h à 18 h, du lundi au vendredi, sur un tronçon de 25 mètres.",
+    "Le stationnement y serait aussi interdit de 13 h à 15 h le lundi, du 1er avril au 30 novembre.",
+    "La demande vient de la direction du CPE (20 juillet 2026) et a été appuyée par le Comité de circulation, stationnement et sécurisation le 20 août 2026.",
+    "Les frais de changement de signalisation seront payés à même le budget de fonctionnement de l'arrondissement.",
+    "Il s'agit pour l'instant d'un avis de motion et d'un dépôt de projet de règlement; l'adoption est prévue le 3 novembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.425Z",
+   "jetons": {
+    "entree": 4471,
+    "sortie": 441
+   }
+  },
+  {
+   "id": "1263711022",
+   "numero": "1263711022",
+   "resolution": "CA26 16 0223",
+   "date": "2026-10-06",
+   "unite": null,
+   "objet": "Adopter le calendrier des séances ordinaires du conseil d'arrondissement d'Outremont pour l'année 2027 tel qu'indiqué au sommaire décisionnel, séances qui ont lieu dans la salle du conseil située au 530, avenue Davaar à Outremont",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-10-06_19h00_FR.pdf#page=40",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont fixe les dates de ses 10 séances ordinaires du conseil pour 2027.",
+    "Les séances se tiendront les mardis : 2 février, 9 mars, 6 avril, 4 mai, 8 juin, 13 juillet, 1er septembre, 5 octobre, 2 novembre et 7 décembre 2027.",
+    "Aucune séance n'est prévue en janvier ni en août 2027.",
+    "Les séances ont lieu dans la salle du conseil, au 530, avenue Davaar, à Outremont.",
+    "Un avis public annonçant l'entrée en vigueur du calendrier est prévu pour octobre 2027.",
+    "Aucune dépense n'est rattachée à cette décision."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.426Z",
+   "jetons": {
+    "entree": 4480,
+    "sortie": 343
+   }
+  },
+  {
+   "id": "1260564006",
+   "numero": "1260564006",
+   "resolution": "CA26 16 0220",
+   "date": "2026-10-06",
+   "unite": null,
+   "objet": "Déposer la liste des achats effectués par l'entremise de cartes de crédit pour le mois d'août 2026 DÉPOSER la liste des achats effectués par l'entremise de cartes de crédit pour le mois d'août 2026.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-10-06_19h00_FR.pdf#page=28",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont dépose au conseil la liste des achats faits avec les cartes de crédit de ses services pour le mois d'août 2026.",
+    "Le document ne contient aucun montant ni détail sur les achats : c'est un dépôt de rapport périodique, fait chaque mois depuis janvier 2026.",
+    "La liste sera publiée sur Montreal.ca avec les ordres du jour et procès-verbaux de l'arrondissement."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.426Z",
+   "jetons": {
+    "entree": 3672,
+    "sortie": 248
+   }
+  },
+  {
+   "id": "1266737020",
+   "numero": "1266737020",
+   "resolution": "CA26 16 0232",
+   "date": "2026-10-06",
+   "unite": null,
+   "objet": "Édicter les ordonnances pour la programmation d'événements publics à venir sur le territoire de l'arrondissement d'Outremont au mois d'octobre 2026",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-10-06_19h00_FR.pdf#page=86",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont autorise deux événements publics en octobre 2026 et lève temporairement certains règlements (parcs, occupation de la voie publique, bruit, circulation et stationnement).",
+    "Le cross-country de l'école Nouvelle-Querbes aura lieu le 15 octobre 2026 au parc Outremont (reporté au 22 octobre en cas de pluie), avec environ 250 personnes attendues.",
+    "L'Halloween Hartland, organisé par des citoyens, ferme l'avenue Hartland entre Lajoie et Ducharme le 31 octobre 2026, de 13 h à 22 h, pour environ 300 personnes.",
+    "L'arrondissement prête des barricades pour la fermeture de rue de l'Halloween Hartland.",
+    "Les organisateurs doivent poser des avis de fermeture de rue 10 jours à l'avance et prévenir les résidents et commerçants.",
+    "Les deux événements sont gratuits; les coûts de soutien de la Ville sont absorbés par les budgets de fonctionnement existants."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.426Z",
+   "jetons": {
+    "entree": 5960,
+    "sortie": 458
+   }
+  },
+  {
+   "id": "1266723002",
+   "numero": "1266723002",
+   "resolution": "CA26 16 0240",
+   "date": "2026-10-06",
+   "unite": null,
+   "objet": "Abroger la résolution CA26 160148 entérinée le 2 juin 2026 visant à autoriser, sous réserve du comité de démolition, un projet de redéveloppement comprenant un bâtiment résidentiel de 11 étages et des locaux commerciaux visant notamment des espaces dédiés aux activités artistiques et productives pour l'immeuble situé au 435, avenue Beaubien (lot cadastral 1 350 848) / Déposer le procès-verbal de l'assemble publique de consultation tenue le jeudi, 18 juin 2026, à 18 h dans le cadre de ce projet",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-10-06_19h00_FR.pdf#page=151",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont annule sa résolution du 2 juin 2026 qui autorisait un projet de redéveloppement au 435, avenue Beaubien, à l'angle de l'avenue Durocher, dans le secteur Atlantic.",
+    "Le projet prévoyait la démolition de l'édifice Dalglish (4 étages, construit en 1919) et la construction de deux pavillons de 8 et 11 étages, avec environ 176 logements locatifs privés et des locaux commerciaux, dont des ateliers d'artistes au rez-de-chaussée.",
+    "Après la consultation publique du 18 juin 2026, le promoteur a ajouté des étages au projet pour augmenter le nombre de locaux destinés aux artistes : ce changement est jugé substantiel.",
+    "Parce que la modification est arrivée après l'adoption de la résolution, le processus doit recommencer à zéro, avec un nouveau projet de résolution et une nouvelle assemblée publique de consultation.",
+    "Le conseil dépose aussi le procès-verbal de l'assemblée publique tenue le 18 juin 2026 à 18 h au 530, avenue Davaar.",
+    "D'autres ajustements aux conditions étaient prévus, dont un pourcentage minimal de logements et un total de 930 m² incluant le local commercial du rez-de-chaussée."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-02T07:01:35.426Z",
+   "jetons": {
+    "entree": 7537,
+    "sortie": 555
    }
   },
   {

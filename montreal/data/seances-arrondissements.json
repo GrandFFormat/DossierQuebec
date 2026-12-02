@@ -1,72 +1,72 @@
 {
- "generatedAt": "2026-11-29T17:43:39.926Z",
+ "generatedAt": "2026-12-02T06:51:55.044Z",
  "source": "https://ville.montreal.qc.ca/documents/Adi_Public/",
  "licence": "Documents publics de la Ville de Montréal — reproduction avec mention de la source, lecture gratuite (voir README).",
  "methode": "Sondage des noms de fichiers publiés : l'existence du document prouve la séance. Les séances extraordinaires, dont l'heure est imprévisible, ne sont pas couvertes. Le Plateau-Mont-Royal, qui publie par sa page et non sous Adi_Public, est lu depuis cette page : la date vient du document lui-même (voir lib/plateau.js).",
  "annee": 2026,
  "partiel": false,
- "nombre": 164,
- "requetes": 1943,
+ "nombre": 172,
+ "requetes": 2140,
  "parArrondissement": [
   {
    "arrondissement": "Ahuntsic-Cartierville",
    "seances": 8,
    "nouvelles": 0,
-   "requetes": 123
+   "requetes": 138
   },
   {
    "arrondissement": "Anjou",
-   "seances": 10,
-   "nouvelles": 0,
-   "requetes": 43
+   "seances": 11,
+   "nouvelles": 1,
+   "requetes": 51
   },
   {
    "arrondissement": "Côte-des-Neiges–Notre-Dame-de-Grâce",
-   "seances": 8,
-   "nouvelles": 0,
-   "requetes": 248
+   "seances": 9,
+   "nouvelles": 1,
+   "requetes": 261
   },
   {
    "arrondissement": "Lachine",
    "seances": 9,
    "nouvelles": 0,
-   "requetes": 82
+   "requetes": 96
   },
   {
    "arrondissement": "LaSalle",
    "seances": 10,
    "nouvelles": 0,
-   "requetes": 41
+   "requetes": 55
   },
   {
    "arrondissement": "L'Île-Bizard–Sainte-Geneviève",
-   "seances": 9,
-   "nouvelles": 0,
-   "requetes": 82
+   "seances": 10,
+   "nouvelles": 1,
+   "requetes": 88
   },
   {
    "arrondissement": "Mercier–Hochelaga-Maisonneuve",
    "seances": 6,
    "nouvelles": 0,
-   "requetes": 207
+   "requetes": 221
   },
   {
    "arrondissement": "Montréal-Nord",
    "seances": 7,
    "nouvelles": 0,
-   "requetes": 166
+   "requetes": 180
   },
   {
    "arrondissement": "Outremont",
-   "seances": 9,
-   "nouvelles": 0,
-   "requetes": 82
+   "seances": 10,
+   "nouvelles": 1,
+   "requetes": 88
   },
   {
    "arrondissement": "Pierrefonds-Roxboro",
    "seances": 10,
    "nouvelles": 0,
-   "requetes": 43
+   "requetes": 57
   },
   {
    "arrondissement": "Le Plateau-Mont-Royal",
@@ -76,51 +76,51 @@
   },
   {
    "arrondissement": "Rivière-des-Prairies–Pointe-aux-Trembles",
-   "seances": 9,
-   "nouvelles": 0,
-   "requetes": 82
+   "seances": 10,
+   "nouvelles": 1,
+   "requetes": 87
   },
   {
    "arrondissement": "Rosemont–La Petite-Patrie",
    "seances": 9,
    "nouvelles": 0,
-   "requetes": 82
+   "requetes": 96
   },
   {
    "arrondissement": "Saint-Laurent",
-   "seances": 9,
-   "nouvelles": 0,
-   "requetes": 84
+   "seances": 10,
+   "nouvelles": 1,
+   "requetes": 91
   },
   {
    "arrondissement": "Saint-Léonard",
    "seances": 8,
    "nouvelles": 0,
-   "requetes": 124
+   "requetes": 138
   },
   {
    "arrondissement": "Le Sud-Ouest",
    "seances": 7,
    "nouvelles": 0,
-   "requetes": 165
+   "requetes": 179
   },
   {
    "arrondissement": "Verdun",
-   "seances": 8,
-   "nouvelles": 0,
-   "requetes": 124
+   "seances": 9,
+   "nouvelles": 1,
+   "requetes": 130
   },
   {
    "arrondissement": "Ville-Marie",
    "seances": 9,
    "nouvelles": 0,
-   "requetes": 82
+   "requetes": 96
   },
   {
    "arrondissement": "Villeray–Saint-Michel–Parc-Extension",
-   "seances": 9,
-   "nouvelles": 0,
-   "requetes": 82
+   "seances": 10,
+   "nouvelles": 1,
+   "requetes": 87
   }
  ],
  "seances": [
@@ -2078,6 +2078,98 @@
    "variante": "ORDI",
    "source": "sondage des documents publiés",
    "preuve": "CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf"
+  },
+  {
+   "id": "CA_Anj_2026-12-01_19h00",
+   "instance": "CA_Anj",
+   "arrondissement": "Anjou",
+   "nomInstance": "Conseil d'arrondissement de Anjou",
+   "date": "2026-12-01",
+   "heure": "19h00",
+   "variante": "ORDI",
+   "source": "sondage des documents publiés",
+   "preuve": "CA_Anj_ODJ_ORDI_2026-12-01_19h00_FR.pdf",
+   "documents": {
+    "ODJ": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17759"
+   },
+   "sourceOdj": "page de l’arrondissement (sommaires décisionnels annexés)"
+  },
+  {
+   "id": "CA_Cdn_2026-12-01_18h30",
+   "instance": "CA_Cdn",
+   "arrondissement": "Côte-des-Neiges–Notre-Dame-de-Grâce",
+   "nomInstance": "Conseil d'arrondissement de Côte-des-Neiges–Notre-Dame-de-Grâce",
+   "date": "2026-12-01",
+   "heure": "18h30",
+   "variante": "ORDI",
+   "source": "sondage des documents publiés",
+   "preuve": "CA_Cdn_ODJ_LPP_ORDI_2026-12-01_18h30_FR.pdf"
+  },
+  {
+   "id": "CA_Ibs_2026-12-01_19h30",
+   "instance": "CA_Ibs",
+   "arrondissement": "L'Île-Bizard–Sainte-Geneviève",
+   "nomInstance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "date": "2026-12-01",
+   "heure": "19h30",
+   "variante": "ORDI",
+   "source": "sondage des documents publiés",
+   "preuve": "CA_Ibs_ODJP_ORDI_2026-12-01_19h30_FR.pdf"
+  },
+  {
+   "id": "CA_Out_2026-12-01_19h00",
+   "instance": "CA_Out",
+   "arrondissement": "Outremont",
+   "nomInstance": "Conseil d'arrondissement de Outremont",
+   "date": "2026-12-01",
+   "heure": "19h00",
+   "variante": "ORDI",
+   "source": "sondage des documents publiés",
+   "preuve": "CA_Out_ODJP_ORDI_2026-12-01_19h00_FR.pdf"
+  },
+  {
+   "id": "CA_Rdp_2026-12-01_19h00",
+   "instance": "CA_Rdp",
+   "arrondissement": "Rivière-des-Prairies–Pointe-aux-Trembles",
+   "nomInstance": "Conseil d'arrondissement de Rivière-des-Prairies–Pointe-aux-Trembles",
+   "date": "2026-12-01",
+   "heure": "19h00",
+   "variante": "ORDI",
+   "source": "sondage des documents publiés",
+   "preuve": "CA_Rdp_ODJ_LPP_ORDI_2026-12-01_19h00_FR.pdf"
+  },
+  {
+   "id": "CA_Slt_2026-12-01_19h30",
+   "instance": "CA_Slt",
+   "arrondissement": "Saint-Laurent",
+   "nomInstance": "Conseil d'arrondissement de Saint-Laurent",
+   "date": "2026-12-01",
+   "heure": "19h30",
+   "variante": "ORDI",
+   "source": "sondage des documents publiés",
+   "preuve": "CA_Slt_ODJ_LP_ORDI_2026-12-01_19h30_FR.pdf"
+  },
+  {
+   "id": "CA_Ver_2026-12-01_19h00",
+   "instance": "CA_Ver",
+   "arrondissement": "Verdun",
+   "nomInstance": "Conseil d'arrondissement de Verdun",
+   "date": "2026-12-01",
+   "heure": "19h00",
+   "variante": "ORDI",
+   "source": "sondage des documents publiés",
+   "preuve": "CA_Ver_ODJP_ORDI_2026-12-01_19h00_FR.pdf"
+  },
+  {
+   "id": "CA_Vsm_2026-12-01_18h30",
+   "instance": "CA_Vsm",
+   "arrondissement": "Villeray–Saint-Michel–Parc-Extension",
+   "nomInstance": "Conseil d'arrondissement de Villeray–Saint-Michel–Parc-Extension",
+   "date": "2026-12-01",
+   "heure": "18h30",
+   "variante": "ORDI",
+   "source": "sondage des documents publiés",
+   "preuve": "CA_Vsm_ODJ_LPP_ORDI_2026-12-01_18h30_FR.pdf"
   }
  ]
 }
