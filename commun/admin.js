@@ -5,6 +5,15 @@
 (function () {
   var sb = supabase.createClient('https://wfgcqftgtmptfutrbujz.supabase.co', 'sb_publishable_CutVYEz29QYUV3tCDsAhSQ_RvZUQ3G6');
   var zone = document.getElementById('tbZone');
+  // Cellulaire (2 déc. 2026) : chaque case des tableaux .tb-tab reçoit le titre de sa colonne
+  // (data-label) ; sous 640 px, admin.html empile les lignes en fiches au lieu de déborder.
+  function etiqueter() {
+    zone.querySelectorAll('table.tb-tab').forEach(function (t) {
+      var tetes = [].map.call(t.querySelectorAll('thead th'), function (th) { return th.textContent.trim(); });
+      t.querySelectorAll('tbody tr').forEach(function (tr) { [].forEach.call(tr.children, function (td, i) { if (tetes[i] && !td.hasAttribute('data-label')) td.setAttribute('data-label', tetes[i]); }); });
+    });
+  }
+  new MutationObserver(etiqueter).observe(zone, { childList: true, subtree: true });
   var sortir = document.getElementById('tbSortir');
   var SITES_FILTRE = [['', 'Tous les sites'], ['dq', 'DossierQuébec'], ['dossiercanada.ca', 'DossierCanada'], ['dossierontario.ca', 'DossierOntario'], ['dossiersaskatchewan.ca', 'DossierSaskatchewan'], ['dossiernbrunswick.ca', 'DossierNBrunswick'], ['dossierbc.ca', 'DossierBC'], ['dossiertexas.com', 'DossierTexas']];
   var site = '';
