@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T18:06:25.730Z",
+ "generatedAt": "2026-12-02T07:10:02.250Z",
  "cheminsLus": [
   "/graphql/",
   "/fr/ville/",
@@ -15,7 +15,7 @@
    "erreur": null,
    "toutInterdit": false,
    "reglesConcernantNosChemins": [],
-   "texte": "# robots.txt for https://levis.ca/\n\nsitemap: https://levis.ca/fr/sitemaps-1-sitemap.xml\n\n# live - don't allow web crawlers to index cpresources/ or vendor/\n\nUser-agent: *\nDisallow: /cpresources/\nDisallow: /vendor/\nDisallow: /.env\nDisallow: /cache/\n\n"
+   "texte": "# robots.txt for https://levis.ca/\n\nsitemap: https://levis.ca/fr/sitemaps-1-sitemap.xml\n\n# live - don't allow web crawlers to index cpresources/ or vendor/\n\nUser-agent: *\nDisallow: /cpresources/\nDisallow: /vendor/\nDisallow: /.env\nDisallow: /cache/\nDisallow: /*tx_solr\n\n"
   },
   {
    "url": "https://www.donneesquebec.ca/robots.txt",
