@@ -101,6 +101,25 @@
   .tb-bloc{margin:0 0 36px;}
   .tb-ia{width:100%; table-layout:fixed;} .tb-ia td,.tb-ia th{word-break:break-word; overflow-wrap:anywhere;}
   .tb-ia-liste{list-style:none; padding:0; margin:0 0 36px;} .tb-ia-liste li{padding:8px 0; border-bottom:1px solid var(--line,#ddd);} .tb-ia-liste small{display:block; opacity:.7;}
+  .tb-ia-cadre{overflow-x:auto; border:2px solid var(--ink); background:#fff; margin:0 0 14px;}
+  .tb-grille-ia{width:100%; border-collapse:collapse; font-size:14px; min-width:560px;}
+  .tb-grille-ia th,.tb-grille-ia td{padding:8px 10px; border-top:1px solid #ddd; text-align:center;}
+  .tb-grille-ia th:first-child,.tb-grille-ia td:first-child{text-align:left;}
+  .tb-grille-ia thead th{font:700 12px 'Archivo Narrow',sans-serif; text-transform:uppercase; letter-spacing:.04em; color:var(--muted,#666); border-top:0;}
+  .tb-grille-ia .site th{background:var(--gold-soft,#fff3b0); color:var(--ink); font-weight:700; text-align:left;}
+  .tb-grille-ia td.c{font-weight:700; font-variant-numeric:tabular-nums;}
+  .tb-grille-ia td.c1{background:color-mix(in srgb, var(--gold-soft,#ffe680) 45%, transparent);}
+  .tb-grille-ia td.c2{background:color-mix(in srgb, var(--gold-soft,#ffe680) 75%, transparent);}
+  .tb-grille-ia td.c3{background:var(--yellow,#ffd60a);}
+  @media (max-width:640px){
+    .tb-grille-ia{min-width:0;}
+    .tb-grille-ia thead{display:none;}
+    .tb-grille-ia tbody,.tb-grille-ia .site,.tb-grille-ia .site th{display:block;}
+    .tb-grille-ia tr:not(.site){display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid #ddd;}
+    .tb-grille-ia td{border-top:0; padding:6px 4px;}
+    .tb-grille-ia td:first-child{grid-column:1 / -1; padding:8px 10px 2px;}
+    .tb-grille-ia td[data-m]::before{content:attr(data-m); display:block; font:400 10px 'Archivo Narrow',sans-serif; color:var(--muted,#666); text-transform:uppercase; margin-bottom:2px;}
+  }
   .tb-deux{display:grid; grid-template-columns:1fr 1fr; gap:30px; margin:0 0 36px;}
   .tb-deux .tb-bloc{margin:0;}
 

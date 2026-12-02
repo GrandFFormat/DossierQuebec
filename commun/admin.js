@@ -475,28 +475,40 @@
   function nomIA(p) { for (var i = 0; i < IA_SOURCES.length; i++) if (IA_SOURCES[i][0].test(p || '')) return IA_SOURCES[i][1]; return null; }
   // Section « Cité par les IA » : dernier passage OpenSEO de chaque site (dq_ia_citations).
   var MOTEURS_IA = { chatgpt: 'ChatGPT', gemini: 'Gemini', google_ai_overview: 'Google (résumé IA)', google_ai_mode: 'Google (mode IA)', claude: 'Claude', perplexity: 'Perplexity' };
+  // Même présentation que agentquebec.ca/admin/ (Martin, 2 déc. 2026) : chiffres, puis une grille
+  // question × IA avec « passages où l'IA cite le site / passages vérifiés ».
+  var MOTEURS_GRILLE = [['chatgpt', 'ChatGPT'], ['gemini', 'Gemini'], ['google_ai_overview', 'Aperçu IA Google'], ['google_ai_mode', 'Mode IA Google']];
+  var NOMS_SITES_IA = { 'dossierquebec.ca': 'DossierQuébec', 'dossiercanada.ca': 'DossierCanada', 'dossierontario.ca': 'DossierOntario', 'dossiersaskatchewan.ca': 'DossierSaskatchewan', 'dossiernbrunswick.ca': 'DossierNBrunswick', 'dossierbc.ca': 'DossierBC', 'dossiertexas.com': 'DossierTexas' };
   function blocCitations(c) {
-    var t = titre('05', 'Cité par les IA', 'Chaque mois, OpenSEO pose 6 questions par site aux IA et note si elles citent le site, même sans clic. Dernier passage de chaque site.');
+    var aide = 'Combien de fois chaque IA cite le site dans sa réponse. Une vérification par mois, copiée d’OpenSEO.';
+    var t = titre('05', 'Cité par les IA', aide);
     if (c === null) return t + '<p class="tb-vide">La table dq_ia_citations n’existe pas encore (scripts/supabase-dq-ia-citations.sql).</p>';
-    if (!c.length) return t + '<p class="tb-vide">Aucun passage enregistré pour l’instant.</p>';
-    var dernier = {};
-    c.forEach(function (l) { if (!dernier[l.site] || l.jour > dernier[l.site]) dernier[l.site] = l.jour; });
-    var garde = c.filter(function (l) { return l.jour === dernier[l.site]; });
-    var sites = Object.keys(dernier).sort();
-    var moteurs = Object.keys(MOTEURS_IA).filter(function (m) { return garde.some(function (l) { return l.moteur === m; }); });
-    var cell = function (site, m) { var x = garde.filter(function (l) { return l.site === site && l.moteur === m; }); var k = x.filter(function (l) { return l.cite; }).length; return x.length ? k + ' / ' + x.length : '—'; };
-    var COURT = { 'dossierquebec.ca': 'Québec', 'dossiercanada.ca': 'Canada', 'dossierontario.ca': 'Ontario', 'dossiersaskatchewan.ca': 'Sask.', 'dossiernbrunswick.ca': 'N.-B.', 'dossierbc.ca': 'C.-B.', 'dossiertexas.com': 'Texas' };
-    var court = function (x) { return COURT[x] || x; };
-    var resume = '<table class="tb-tab tb-ia"><thead><tr><th>Site</th><th>Cité</th><th>Par quelle IA</th></tr></thead><tbody>' +
-      sites.sort(function (a, b) { return garde.filter(function (l) { return l.site === b && l.cite; }).length - garde.filter(function (l) { return l.site === a && l.cite; }).length; }).map(function (s) {
-        var x = garde.filter(function (l) { return l.site === s; }); var k = x.filter(function (l) { return l.cite; });
-        var par = {}; k.forEach(function (l) { var m = MOTEURS_IA[l.moteur] || l.moteur; par[m] = (par[m] || 0) + 1; });
-        return '<tr' + (k.length ? ' class="gagne"' : '') + '><td><b>' + h(court(s)) + '</b></td><td>' + k.length + '/' + x.length + '</td><td>' + h(Object.keys(par).map(function (m) { return m + ' ' + par[m]; }).join(', ') || '—') + '</td></tr>'; }).join('') + '</tbody></table>';
-    var cites = garde.filter(function (l) { return l.cite; });
-    var detail = cites.length ? '<ul class="tb-ia-liste">' + cites.map(function (l) { return '<li>' + h(l.question) + '<small>' + h(court(l.site)) + ' · ' + h(MOTEURS_IA[l.moteur] || l.moteur) + '</small></li>'; }).join('') + '</ul>'
-      : '<p class="tb-vide">Aucun site Dossier n’est cité au dernier passage.</p>';
-    var jours_ = Object.keys(sites.reduce(function (o, x) { o[dernier[x]] = 1; return o; }, {})).sort();
-    return t + resume + '<p class="tb-note">Passage du ' + h(jours_.join(', ')) + '. Questions où un site est cité :</p>' + detail;
+    if (!c.length) return t + '<p class="tb-vide">Rien encore.</p>';
+    var qs = {}, ordre = [], cites = 0, total = 0, premier = c[0].jour, dernier = c[0].jour;
+    c.slice().sort(function (a, b) { return a.site < b.site ? -1 : a.site > b.site ? 1 : a.question < b.question ? -1 : 1; }).forEach(function (l) {
+      var k = l.site + '|' + l.question;
+      if (!qs[k]) { qs[k] = { site: l.site, question: l.question, m: {} }; ordre.push(k); }
+      var m = qs[k].m[l.moteur] || (qs[k].m[l.moteur] = { jours: 0, cites: 0 });
+      m.jours++; total++; if (l.cite) { m.cites++; cites++; }
+      if (l.jour < premier) premier = l.jour; if (l.jour > dernier) dernier = l.jour;
+    });
+    var corps = '', siteCourant = null;
+    ordre.forEach(function (k) {
+      var q = qs[k];
+      if (q.site !== siteCourant) { siteCourant = q.site; corps += '<tr class="site"><th colspan="5">' + h(NOMS_SITES_IA[q.site] || q.site) + '</th></tr>'; }
+      corps += '<tr><td>' + h(q.question) + '</td>' + MOTEURS_GRILLE.map(function (m) {
+        var l = q.m[m[0]]; if (!l) return '<td data-m="' + m[1] + '">·</td>';
+        var p = l.jours ? l.cites / l.jours : 0, cl = !l.cites ? '' : p >= 0.67 ? ' c3' : p >= 0.34 ? ' c2' : ' c1';
+        return '<td class="c' + cl + '" data-m="' + m[1] + '">' + l.cites + '/' + l.jours + '</td>';
+      }).join('') + '</tr>';
+    });
+    var periode = premier === dernier ? 'le ' + jourCourt(premier) : 'du ' + jourCourt(premier) + ' au ' + jourCourt(dernier);
+    return t +
+      '<div class="tb-chiffres"><div class="tb-chiffre"><b>' + n(cites) + '</b><span>Réponses qui citent le site</span></div><div class="tb-chiffre"><b>' + n(total) + '</b><span>Réponses lues</span></div>' +
+      '<div class="tb-chiffre"><b>' + (total ? Math.round(100 * cites / total) : 0) + ' %</b><span>Taux de citation</span></div><div class="tb-chiffre"><b>' + n(ordre.length) + '</b><span>Questions</span></div></div>' +
+      '<div class="tb-ia-cadre"><table class="tb-grille-ia"><thead><tr><th>Question</th>' + MOTEURS_GRILLE.map(function (m) { return '<th>' + m[1] + '</th>'; }).join('') + '</tr></thead><tbody>' + corps + '</tbody></table></div>' +
+      '<p class="tb-note"><b>Légende :</b> vérifications où l’IA cite le site / vérifications faites. <b>1/1</b> = cité la seule fois vérifiée, pas « tout le temps ». <b>2/3</b> = cité 2 mois sur 3. <b>0/1</b> = pas cité la seule fois vérifiée. <b>·</b> = pas de réponse lue. Plus le deuxième chiffre monte, plus le résultat est fiable.</p>' +
+      '<p class="tb-note">Vérifications ' + periode + ', sans lien avec la période choisie en haut.</p>';
   }
   async function chargerIA() {
     montrerOnglets(); sortir.hidden = DEMO;
