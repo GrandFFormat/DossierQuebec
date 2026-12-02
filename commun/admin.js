@@ -473,9 +473,30 @@
   ];
   function siteDe(page) { for (var i = 2; i < SITES_FILTRE.length; i++) if ((page || '').indexOf(SITES_FILTRE[i][0]) === 0) return SITES_FILTRE[i][1]; return 'DossierQuébec'; }
   function nomIA(p) { for (var i = 0; i < IA_SOURCES.length; i++) if (IA_SOURCES[i][0].test(p || '')) return IA_SOURCES[i][1]; return null; }
+  // Section « Cité par les IA » : dernier passage OpenSEO de chaque site (dq_ia_citations).
+  var MOTEURS_IA = { chatgpt: 'ChatGPT', gemini: 'Gemini', google_ai_overview: 'Google (résumé IA)', google_ai_mode: 'Google (mode IA)', claude: 'Claude', perplexity: 'Perplexity' };
+  function blocCitations(c) {
+    var t = titre('05', 'Cité par les IA', 'Chaque mois, OpenSEO pose 6 questions par site aux IA et note si elles citent le site, même sans clic. Dernier passage de chaque site.');
+    if (c === null) return t + '<p class="tb-vide">La table dq_ia_citations n’existe pas encore (scripts/supabase-dq-ia-citations.sql).</p>';
+    if (!c.length) return t + '<p class="tb-vide">Aucun passage enregistré pour l’instant.</p>';
+    var dernier = {};
+    c.forEach(function (l) { if (!dernier[l.site] || l.jour > dernier[l.site]) dernier[l.site] = l.jour; });
+    var garde = c.filter(function (l) { return l.jour === dernier[l.site]; });
+    var sites = Object.keys(dernier).sort();
+    var moteurs = Object.keys(MOTEURS_IA).filter(function (m) { return garde.some(function (l) { return l.moteur === m; }); });
+    var cell = function (site, m) { var x = garde.filter(function (l) { return l.site === site && l.moteur === m; }); var k = x.filter(function (l) { return l.cite; }).length; return x.length ? k + ' / ' + x.length : '—'; };
+    var resume = '<div class="tb-bloc tb-defile"><table class="tb-tab"><thead><tr><th>Site</th><th>Passage</th>' + moteurs.map(function (m) { return '<th>' + h(MOTEURS_IA[m]) + '</th>'; }).join('') + '<th>Total</th></tr></thead><tbody>' +
+      sites.map(function (s) { var x = garde.filter(function (l) { return l.site === s; }); var k = x.filter(function (l) { return l.cite; }).length;
+        return '<tr' + (k ? ' class="gagne"' : '') + '><td><b>' + h(s) + '</b></td><td>' + h(dernier[s]) + '</td>' + moteurs.map(function (m) { return '<td>' + cell(s, m) + '</td>'; }).join('') + '<td><b>' + k + ' / ' + x.length + '</b></td></tr>'; }).join('') + '</tbody></table></div>';
+    var cites = garde.filter(function (l) { return l.cite; });
+    var detail = cites.length ? '<div class="tb-bloc tb-defile"><table class="tb-tab"><thead><tr><th>Question où le site est cité</th><th>Site</th><th>IA</th></tr></thead><tbody>' +
+      cites.map(function (l) { return '<tr><td>' + h(l.question) + '</td><td>' + h(l.site) + '</td><td>' + h(MOTEURS_IA[l.moteur] || l.moteur) + '</td></tr>'; }).join('') + '</tbody></table></div>'
+      : '<p class="tb-vide">Aucun site Dossier n’est cité au dernier passage.</p>';
+    return t + resume + detail;
+  }
   async function chargerIA() {
     montrerOnglets(); sortir.hidden = DEMO;
-    var lignes = [];
+    var lignes = [], citations = [];
     if (!DEMO) {
       var depuis = new Date(Date.now() - jours * 864e5).toISOString();
       var r = await sb.from('dq_mesures').select('page, provenance, session, created_at').eq('type', 'page').gte('created_at', depuis).not('provenance', 'is', null).neq('provenance', '').neq('provenance', 'direct').limit(50000);
@@ -484,6 +505,8 @@
         zone.innerHTML = '<p class="tb-erreur">Pas pu lire : ' + h(r.error.message) + '</p>'; return;
       }
       lignes = r.data || [];
+      var rc = await sb.from('dq_ia_citations').select('jour, site, question, moteur, cite').order('jour', { ascending: false }).limit(5000);
+      citations = rc.error ? null : (rc.data || []);
     }
     if (onglet !== 'ia') return;
     var ia = lignes.map(function (l) { return { nom: nomIA(l.provenance), page: l.page || '/', site: siteDe(l.page), session: l.session, quand: l.created_at }; }).filter(function (l) { return l.nom; });
@@ -523,6 +546,7 @@
       (recents.length ? '<div class="tb-bloc tb-defile"><table class="tb-tab"><thead><tr><th>Quand</th><th>IA</th><th>Site</th><th>Page</th></tr></thead><tbody>' +
         recents.map(function (l) { return '<tr><td>' + h(quand(l.quand)) + '</td><td>' + h(l.nom) + '</td><td>' + h(l.site) + '</td><td>' + h(l.page) + '</td></tr>'; }).join('') + '</tbody></table></div>'
         : '<p class="tb-vide">Rien pour l’instant.</p>') +
+      blocCitations(citations) +
       '<p class="tb-pied">Les robots des IA (GPTBot, ClaudeBot, PerplexityBot) qui lisent le site ne sont pas comptés : seulement les personnes.</p>';
     zone.querySelectorAll('[data-jours]').forEach(function (b) { b.addEventListener('click', function () { jours = parseInt(b.dataset.jours, 10); try { localStorage.setItem('dq:admin-jours', String(jours)); } catch (e) {} charger(); }); });
   }
