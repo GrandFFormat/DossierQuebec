@@ -375,7 +375,7 @@ async function suggestions(s, suivisIds) {
               ${p.description ? `<li class="vp-desc">${echapper(p.description)}</li>` : ''}
             </ul>
             ${phrase ? `<p class="vp-phrase">${echapper(phrase.length > 220 ? phrase.slice(0, 219) + '…' : phrase)}</p>` : ''}
-            ${actionsCarte({ suivre: { ville, cle, titre: p.titre } })}
+            ${actionsCarte({ suivre: { ville, cle, titre: p.titre }, partage: { ville, cle, titre: p.titre } })}
           </summary>
           <div class="ab-dossier-corps"></div>
         </details>`;
@@ -434,9 +434,13 @@ const nbDecisions = (n, annee) => tr(`${n} ${pl(n, 'décision', 'décisions')} e
 const dateCourte = (d) => dateFr(d).replace(/,? \d{4}$/, '');
 // Le bas d'une carte suivie : le bouton qui déplie l'historique, et « Ne plus suivre », discret.
 const boutonSuivre = ({ ville, cle, titre }) => `<button type="button" class="ab-bouton vp-suivre" data-action="suivre-projet" data-ville="${echapper(ville)}" data-cle="${echapper(cle)}" data-titre="${echapper(titre)}">+ ${tr('Suivre', 'Follow')}</button>`;
-const actionsCarte = ({ suivre = null } = {}) => `<div class="vp-actions">
+// Partager un projet (Martin, 3 déc. 2026) : un lien qui rouvre ce projet dans Mon dossier.
+const lienProjet = (ville, cle) => `${location.origin}/mon-dossier?ville=${encodeURIComponent(ville)}&projet=${encodeURIComponent(cle)}`;
+const boutonPartager = ({ ville, cle, titre }) => `<button type="button" class="ab-lien-bouton vp-partager" data-action="partager-projet" data-ville="${echapper(ville)}" data-cle="${echapper(cle)}" data-titre="${echapper(titre)}">↗ ${tr('Partager', 'Share')}</button>`;
+const actionsCarte = ({ suivre = null, partage = null } = {}) => `<div class="vp-actions">
           <span class="vp-voir" aria-hidden="true"><span class="vp-voir-ferme">${tr('Voir les décisions', 'See the decisions')} ▾</span><span class="vp-voir-ouvert">${tr('Masquer les décisions', 'Hide the decisions')} ▴</span></span>
           ${suivre ? boutonSuivre(suivre) : `<button type="button" class="ab-lien-bouton vp-retirer" data-action="retirer">${tr('Ne plus suivre', 'Unfollow')}</button>`}
+          ${partage ? boutonPartager(partage) : ''}
         </div>`;
 // L'en-tête d'un dossier ou d'un projet : ce qu'on voit replié. Le reste se charge à l'ouverture.
 async function entete(suivi) {
@@ -452,7 +456,7 @@ async function entete(suivi) {
           ${p?.derniere ? `<li>${tr('Dernière :', 'Latest:')} <strong>${dateCourte(p.derniere)}</strong></li>` : ''}
           <li>${tr('Suivi depuis le', 'Followed since')} <strong>${dateCourte(suivi.created_at)}</strong></li>
         </ul>
-        ${actionsCarte()}
+        ${actionsCarte({ partage: { ville: suivi.ville, cle, titre: p?.titre ?? suivi.objet ?? cle } })}
       </summary>
       <div class="ab-dossier-corps"></div>
     </details>`;
@@ -708,6 +712,19 @@ async function afficher() {
   premierRendu = false;
 }
 
+// Arrivée par un lien partagé (?ville=…&projet=…) : on ouvre ce projet et on le montre, une seule fois.
+let projetDemande = new URLSearchParams(location.search).get('projet');
+function montrerProjetDemande() {
+  if (!projetDemande || !villeDArrivee) return;
+  const carte = document.querySelector(`details.ab-dossier[data-ville="${CSS.escape(villeDArrivee)}"][data-dossier="projet:${CSS.escape(projetDemande)}"]`);
+  if (!carte) return;
+  projetDemande = null;
+  carte.closest('details.ab-suggestions')?.setAttribute('open', '');
+  carte.open = true;
+  setTimeout(() => carte.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
+}
+new MutationObserver(montrerProjetDemande).observe(document.body, { childList: true, subtree: true });
+
 document.addEventListener('toggle', (e) => {
   if (e.target.matches?.('details.ab-dossier') && e.target.open) ouvrir(e.target);
 }, true);
@@ -745,6 +762,23 @@ document.addEventListener('click', async (e) => {
     const hauteur = window.scrollY;
     await afficher();
     window.scrollTo({ top: hauteur });
+    return;
+  }
+
+  const partage = e.target.closest('[data-action="partager-projet"]');
+  if (partage) {
+    if (partage.closest('summary')) e.preventDefault();
+    const { ville, cle, titre } = partage.dataset;
+    const url = lienProjet(ville, cle);
+    mesurer('projet_partager', { ville, projet: cle });
+    if (navigator.share) {
+      try { await navigator.share({ title: titre, text: tr(`« ${titre} » : toutes les décisions de la Ville sur DossierQuébec`, `“${titre}”: every city decision on DossierQuébec`), url }); } catch (err) {}
+      return;
+    }
+    const avant = partage.textContent;
+    try { await navigator.clipboard.writeText(url); partage.textContent = tr('✓ Lien copié', '✓ Link copied'); }
+    catch (err) { window.prompt(tr('Copiez ce lien :', 'Copy this link:'), url); }
+    setTimeout(() => { partage.textContent = avant; }, 2000);
     return;
   }
 
