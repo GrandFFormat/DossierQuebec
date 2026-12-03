@@ -22,10 +22,14 @@ const UA = { 'User-Agent': 'Mozilla/5.0 (compatible; DossierQuebec/1.0; +https:/
 const lire = async (url) => { const r = await fetch(url, { headers: UA }); if (!r.ok) throw new Error(`${url} : HTTP ${r.status}`); return r.text(); };
 const PERMIS = 'https://donnees.montreal.ca/dataset/d90eaf1b-2de8-43f0-923a-27a620ecdf41/resource/5232a72d-235a-48eb-ae20-bb9d501300ad/download/permis-construction.csv';
 const TRAVAUX = 'https://donnees.montreal.ca/dataset/667342f7-f667-4c3c-9837-65e81312cd8d/resource/cc41b532-f12d-40fb-9f55-eb58c9a2b12b/download/entraves-travaux-en-cours.csv';
+// Impacts des entraves (même jeu de données) : une ligne par rue touchée, avec son type d'impact.
+// « Impact sur la circulation » (3 déc. 2026) : vrai quand au moins une rue du chantier a « Rue barrée »
+// ou une « voie de circulation obstruée » ; faux pour le stationnement seul ou « Aucun impact ».
+const IMPACTS = 'https://donnees.montreal.ca/dataset/667342f7-f667-4c3c-9837-65e81312cd8d/resource/a2bc8014-488c-495d-941b-e7ae1999d1bd/download/impacts-entraves-travaux-en-cours.csv';
 const QUARTIERS = 'https://donnees.montreal.ca/dataset/f38c91a1-e33f-4475-a112-3b84b1c60c1e/resource/a80e611f-5336-4306-ba2a-fd657f0f00fa/download/quartierreferencehabitation.geojson';
 
 const nomsQuartiers = JSON.parse(readFileSync('data/adresses/index.json', 'utf8')).quartiers;
-const [bP, bT, geoQ] = await Promise.all([lire(PERMIS), lire(TRAVAUX), lire(QUARTIERS)]);
+const [bP, bT, geoQ, bI] = await Promise.all([lire(PERMIS), lire(TRAVAUX), lire(QUARTIERS), lire(IMPACTS).catch(() => '')]);
 const quartiers = polygones(geoQ, (p) => ({ nom: p.nom_qr }));
 const quartierDe = (x, y) => { const q = Number.isFinite(x) && Number.isFinite(y) ? trouver(quartiers, x, y) : null; return q ? nomsQuartiers.indexOf(q.nom) : -1; };
 const titre = (s) => String(s ?? '').trim().toLowerCase().replace(/(^|[\s'-])\p{L}/gu, (m) => m.toUpperCase());
@@ -72,6 +76,17 @@ const T = csv(bT);
 const ht = T[0];
 const t = (n) => ht.indexOf(n);
 const maintenant = new Date().toISOString();
+// Chantiers qui touchent la circulation (null si le fichier des impacts n'a pas pu être lu : pas de marquage).
+let bloque = null;
+if (bI) {
+  const I = csv(bI), hi = I[0], ci = (n) => hi.indexOf(n);
+  bloque = new Map();
+  for (const l of I.slice(1)) {
+    const id = l[ci('id_request')];
+    if (!id) continue;
+    bloque.set(id, bloque.get(id) || /rue barr[ée]e|voie de circulation/i.test(l[ci('streetimpacttype')] || ''));
+  }
+}
 const travaux = {};
 let nT = 0, relies = 0;
 for (const l of T.slice(1)) {
@@ -88,6 +103,7 @@ for (const l of T.slice(1)) {
     (l[t('duration_start_date')] || '').slice(0, 10), (l[t('duration_end_date')] || '').slice(0, 10),
     deVille ? 'public' : 'prive', +y.toFixed(5), +x.toFixed(5),
     c ? [c.fournisseur, c.montant, (c.url || '').split('ItemId=')[1] || ''] : null,
+    bloque ? bloque.get(l[t('id')]) === true : null,
   ]);
   nT++;
 }

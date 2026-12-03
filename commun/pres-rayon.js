@@ -95,7 +95,7 @@ export function afficherRayon(el, { cleStockage, tr, adresse, sections }) {
   const texteKm = (k) => (k < 1 ? `${Math.round(k * 1000)} m` : `${k.toLocaleString(tr('fr-CA', 'en-CA'), { maximumFractionDigits: 1 })} km`);
   // « Impact sur la circulation » (Martin, 15 nov. 2026) : un élément porte circulation: true quand la
   // source dit qu'il ferme une rue ou des voies. Le bouton n'apparaît que si la ville distingue
-  // (Québec oui ; Montréal non : toutes ses « entraves » en sont, sans dire lesquelles ferment des voies).
+  // (Québec et Montréal oui : à Montréal, le fichier « Impacts » dit quelles rues sont barrées ou ont une voie obstruée).
   // Deux boutons seulement dans le cadre (Martin, 15 nov. 2026) : « Filtres », qui déplie les autres (Routes, Permis, les types), et « Impact sur la circulation ».
   let filtresOuverts = false;
   let seulementCirculation = false;
