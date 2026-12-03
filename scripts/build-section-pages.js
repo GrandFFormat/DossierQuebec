@@ -202,15 +202,8 @@ const PAGES = [
     desc: "Le registre des votes nominatifs de l'Assemblée nationale du Québec : qui a voté pour, contre ou s'est abstenu, député·e par député·e, sans interprétation.",
     fil: 'Votes', cle: 'fil.votes', frequence: 'daily', priorite: '0.9',
   },
-  {
-    // Le quiz (Martin, 1er déc. 2026) : remplace « À la une » dans la barre. Thèmes et questions
-    // dans data/quiz/, dessinés par commun/quiz.js. Les anciennes adresses redirigent ici (vercel.json).
-    fichier: 'quiz.html', vue: 'quiz', onglet: 'quiz', url: '/quiz',
-    donnees: [],
-    title: "Quiz sur la politique au Québec — DossierQuébec",
-    desc: "Testez vos connaissances sur la politique du Québec : premiers ministres, élections, grandes lois, faits insolites. Chaque réponse est reliée à sa source officielle.",
-    fil: 'Quiz', cle: 'fil.quiz', frequence: 'weekly', priorite: '0.7',
-  },
+  // Le quiz a été retiré du site le 3 déc. 2026 (Martin : « on fera ça plus tard ou ailleurs »).
+  // Les questions restent dans data/quiz/ et commun/quiz.js ; /quiz redirige vers l'accueil (vercel.json).
   {
     // Les législatures terminées (30 oct. 2026) : leurs projets de loi, leurs votes, et les
     // promesses de l'élection de 2026. La liste se dessine depuis data/archives/index.json.

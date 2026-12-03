@@ -60,8 +60,9 @@
     }
   ],
   "redirects": [
-    { "source": "/a-la-une", "destination": "/quiz", "permanent": true },
-    { "source": "/a-la-une/:slug*", "destination": "/quiz", "permanent": true },
+    { "source": "/quiz", "destination": "/", "permanent": false },
+    { "source": "/a-la-une", "destination": "/", "permanent": false },
+    { "source": "/a-la-une/:slug*", "destination": "/", "permanent": false },
     {
       "source": "/quebec",
       "destination": "/quebec/",
