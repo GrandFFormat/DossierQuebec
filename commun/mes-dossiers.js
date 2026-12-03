@@ -436,7 +436,7 @@ const dateCourte = (d) => dateFr(d).replace(/,? \d{4}$/, '');
 const boutonSuivre = ({ ville, cle, titre }) => `<button type="button" class="ab-bouton vp-suivre" data-action="suivre-projet" data-ville="${echapper(ville)}" data-cle="${echapper(cle)}" data-titre="${echapper(titre)}">+ ${tr('Suivre', 'Follow')}</button>`;
 // Partager un projet (Martin, 3 déc. 2026) : un lien qui rouvre ce projet dans Mon dossier.
 const lienProjet = (ville, cle) => `${location.origin}/mon-dossier?ville=${encodeURIComponent(ville)}&projet=${encodeURIComponent(cle)}`;
-const boutonPartager = ({ ville, cle, titre }) => `<button type="button" class="ab-lien-bouton vp-partager" data-action="partager-projet" data-ville="${echapper(ville)}" data-cle="${echapper(cle)}" data-titre="${echapper(titre)}">↗ ${tr('Partager', 'Share')}</button>`;
+const boutonPartager = ({ ville, cle, titre }) => `<button type="button" class="vp-partager" data-action="partager-projet" data-ville="${echapper(ville)}" data-cle="${echapper(cle)}" data-titre="${echapper(titre)}">↗ ${tr('Partager', 'Share')}</button>`;
 const actionsCarte = ({ suivre = null, partage = null } = {}) => `<div class="vp-actions">
           <span class="vp-voir" aria-hidden="true"><span class="vp-voir-ferme">${tr('Voir les décisions', 'See the decisions')} ▾</span><span class="vp-voir-ouvert">${tr('Masquer les décisions', 'Hide the decisions')} ▴</span></span>
           ${suivre ? boutonSuivre(suivre) : `<button type="button" class="ab-lien-bouton vp-retirer" data-action="retirer">${tr('Ne plus suivre', 'Unfollow')}</button>`}
