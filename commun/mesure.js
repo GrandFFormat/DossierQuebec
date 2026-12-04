@@ -123,6 +123,10 @@
   document.addEventListener('click', function (e) {
     var el = e.target && e.target.closest ? e.target.closest('a, button, [role="button"], summary, [data-mesure]') : null;
     if (!el) return;
+    // 4 déc. 2026 : un robot cliquait les 20 liens PDF de la page Décisions de Montréal, session après
+    // session (3 877 « clics » en une soirée). Un clic ne compte que s'il vient d'un vrai geste
+    // (isTrusted) et qu'un geste humain a déjà été vu sur la page.
+    if (!e.isTrusted || !vue) return;
     if (el.closest('#dq-consentement, .dq-consentement')) return;   // la bannière de témoins, pas un geste du site
     var l = libelle(el);
     if (!l) return;
