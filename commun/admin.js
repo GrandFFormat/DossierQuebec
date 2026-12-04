@@ -15,13 +15,13 @@
   }
   new MutationObserver(etiqueter).observe(zone, { childList: true, subtree: true });
   var sortir = document.getElementById('tbSortir');
-  var SITES_FILTRE = [['', 'Tous les sites'], ['dq', 'DossierQuébec'], ['dossiercanada.ca', 'DossierCanada'], ['dossierontario.ca', 'DossierOntario'], ['dossiersaskatchewan.ca', 'DossierSaskatchewan'], ['dossiernbrunswick.ca', 'DossierNBrunswick'], ['dossierbc.ca', 'DossierBC'], ['dossiertexas.com', 'DossierTexas']];
+  var SITES_FILTRE = [['', 'Tous les sites'], ['dq', 'DossierQuébec'], ['dossiercanada.ca', 'DossierCanada'], ['dossierontario.ca', 'DossierOntario'], ['dossiersaskatchewan.ca', 'DossierSaskatchewan'], ['dossiernbrunswick.ca', 'DossierNBrunswick'], ['dossierbc.ca', 'DossierBC'], ['dossieralberta.ca', 'DossierAlberta'], ['dossiertexas.com', 'DossierTexas']];
   var site = '';
   try { site = localStorage.getItem('dq:admin-site') || ''; } catch (e) {}
   var PERIODES = [[1, 'Aujourd’hui'], [7, '7 jours'], [30, '30 jours'], [90, '90 jours']];
   var jours = 7;
   try { jours = parseInt(localStorage.getItem('dq:admin-jours'), 10) || 7; } catch (e) {}
-  var NOMS_VILLE = { '': 'Assemblée nationale', quebec: 'Ville de Québec', montreal: 'Ville de Montréal', levis: 'Ville de Lévis', longueuil: 'Ville de Longueuil', laval: 'Ville de Laval', canada: 'DossierCanada', ontario: 'DossierOntario', 'ontario-ottawa': 'Ontario · Ottawa', saskatchewan: 'DossierSaskatchewan', nbrunswick: 'DossierNBrunswick', 'nbrunswick-fredericton': 'N.-B. · Fredericton', bc: 'DossierBC', 'bc-vancouver': 'BC · Vancouver', texas: 'DossierTexas' };
+  var NOMS_VILLE = { '': 'Assemblée nationale', quebec: 'Ville de Québec', montreal: 'Ville de Montréal', levis: 'Ville de Lévis', longueuil: 'Ville de Longueuil', laval: 'Ville de Laval', canada: 'DossierCanada', ontario: 'DossierOntario', 'ontario-ottawa': 'Ontario · Ottawa', saskatchewan: 'DossierSaskatchewan', nbrunswick: 'DossierNBrunswick', 'nbrunswick-fredericton': 'N.-B. · Fredericton', bc: 'DossierBC', 'bc-vancouver': 'BC · Vancouver', alberta: 'DossierAlberta', texas: 'DossierTexas' };
   var DEMO = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) && /[?&]demo=1/.test(location.search);
   var ouverts = {};
   var onglets = document.getElementById('tbOnglets');
@@ -487,7 +487,7 @@
   // Même présentation que agentquebec.ca/admin/ (Martin, 2 déc. 2026) : chiffres, puis une grille
   // question × IA avec « passages où l'IA cite le site / passages vérifiés ».
   var MOTEURS_GRILLE = [['chatgpt', 'ChatGPT'], ['gemini', 'Gemini'], ['google_ai_overview', 'Aperçu IA Google'], ['google_ai_mode', 'Mode IA Google']];
-  var NOMS_SITES_IA = { 'dossierquebec.ca': 'DossierQuébec', 'dossiercanada.ca': 'DossierCanada', 'dossierontario.ca': 'DossierOntario', 'dossiersaskatchewan.ca': 'DossierSaskatchewan', 'dossiernbrunswick.ca': 'DossierNBrunswick', 'dossierbc.ca': 'DossierBC', 'dossiertexas.com': 'DossierTexas' };
+  var NOMS_SITES_IA = { 'dossierquebec.ca': 'DossierQuébec', 'dossiercanada.ca': 'DossierCanada', 'dossierontario.ca': 'DossierOntario', 'dossiersaskatchewan.ca': 'DossierSaskatchewan', 'dossiernbrunswick.ca': 'DossierNBrunswick', 'dossierbc.ca': 'DossierBC', 'dossieralberta.ca': 'DossierAlberta', 'dossiertexas.com': 'DossierTexas' };
   function blocCitations(c) {
     var aide = 'Combien de fois chaque IA cite le site dans sa réponse. Une vérification par mois, copiée d’OpenSEO.';
     var t = titre('05', 'Cité par les IA', aide);
