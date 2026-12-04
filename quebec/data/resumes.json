@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T06:00:01.692Z",
+ "generatedAt": "2026-12-04T06:54:19.893Z",
  "modele": "claude-opus-5",
  "genereParIA": true,
  "avertissement": "Résumés produits automatiquement à partir du texte du sommaire décisionnel, sans jugement de valeur et sans ajout extérieur au document. En cas d'écart, le PDF officiel fait foi.",
@@ -7,19 +7,678 @@
   "annee": "2026",
   "max": 40,
   "batch": false,
-  "depuis": "2026-10-03",
+  "depuis": "2026-10-05",
   "plafond": 120
  },
- "nombre": 1955,
- "genereCetteFois": 5,
+ "nombre": 1981,
+ "genereCetteFois": 26,
  "echecs": [],
  "cout": {
   "devise": "USD",
-  "montant": 0.2344,
-  "jetonsEntree": 33249,
-  "jetonsSortie": 2727
+  "montant": 1.0103,
+  "jetonsEntree": 142583,
+  "jetonsSortie": 11896
  },
  "resumes": [
+  {
+   "id": "LS2026-303.pdf",
+   "numero": "LS2026-303",
+   "date": "2026-12-02",
+   "unite": "Loisirs, sports et vie communautaire",
+   "objet": "Versement d'une subvention de 70 000 $ à l'organisme Loisirs du Faubourg inc. pour la poursuite d'un projet de cohabitation sociale",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/LS2026-303.pdf",
+   "puces": [
+    "La Ville verse 70 000 $ à Loisirs du Faubourg inc. pour poursuivre son projet de cohabitation sociale au centre communautaire Lucien-Borne.",
+    "L'argent sert à maintenir un poste de travailleur de milieu qui intervient auprès des usagers pour réduire les tensions entre les différentes clientèles.",
+    "C'est une deuxième année de financement : la Ville avait déjà versé 70 000 $ en 2025 pour le même projet.",
+    "Selon le bilan, le travailleur de milieu a rejoint près de 350 personnes dans la dernière année; un projet de travail payé à la journée (TAPAJ) a réuni une quinzaine de participants pour 142 heures de travail.",
+    "Le centre offre aussi des services de base : une douzaine d'utilisations de douches par jour et une vingtaine de prêts de cadenas pour les casiers.",
+    "L'organisme devra mentionner la contribution de la Ville dans ses publications et remettre une reddition de comptes avec bilan financier et évaluation des activités.",
+    "La somme provient du budget de fonctionnement du Service des loisirs, des sports et de la vie communautaire."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "70 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:53:38.305Z",
+   "jetons": {
+    "entree": 4024,
+    "sortie": 496
+   }
+  },
+  {
+   "id": "AP2026-399.pdf",
+   "numero": "AP2026-399",
+   "date": "2026-12-02",
+   "unite": "Approvisionnements",
+   "objet": "Autorisation de paiement aux différents fournisseurs sélectionnés au regroupement d'achats du Centre d'acquisitions gouvernementales (CAG) 2026-8229-50 pour l'acquisition de serveurs et de solutions de stockage pour la Ville de Québec (Dossier 96990)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-399.pdf",
+   "puces": [
+    "La Ville de Québec autorise des paiements jusqu'à 17 028 000 $ (plus TPS et TVQ) pour acheter des serveurs et des solutions de stockage informatique.",
+    "Ces achats passent par un regroupement d'achats du Centre d'acquisitions gouvernementales, auquel la Ville a adhéré en juillet 2026.",
+    "Le contrat court du 1er juillet 2026 au 30 juin 2031 et implique plusieurs fournisseurs, dont les prix sont révisés chaque trimestre.",
+    "Le matériel servira au Service des technologies de l'information de la Ville.",
+    "La dépense nette est estimée à 17 877 271,50 $, en tenant compte de la récupération de la TVQ.",
+    "Les sommes restent conditionnelles à l'adoption des budgets de 2027 à 2031.",
+    "Le directeur du Service des approvisionnements est autorisé à signer les documents du contrat."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "17 028 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:53:38.182Z",
+   "jetons": {
+    "entree": 3290,
+    "sortie": 418
+   }
+  },
+  {
+   "id": "DE2026-442.pdf",
+   "numero": "DE2026-442",
+   "date": "2026-12-02",
+   "unite": "Développement économique et grands projets",
+   "objet": "Affectation au domaine privé de la Ville d'un immeuble situé en bordure de la rue Antonin-Marquis, connu et désigné comme étant le lot 2 692 541 du cadastre du Québec, circonscription foncière de Québec, et vente de ce lot Arrondissement des Rivières",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/DE2026-442.pdf",
+   "puces": [
+    "La Ville vend un terrain vacant de 8 172,90 m² en bordure de la rue Antonin-Marquis, dans l'arrondissement des Rivières.",
+    "L'acheteur est l'organisme sans but lucratif Les Résidences Populaires de Québec inc., dont le siège est au 95, rue de la Pointe-aux-Lièvres.",
+    "Prix de vente : 1 800 000 $ plus taxes, soit 220,24 $ le mètre carré. Le terrain est inscrit au rôle d'évaluation 2025-2026-2027 à 790 000 $.",
+    "L'acheteur veut y construire un immeuble d'environ 60 logements pour des familles et des personnes seules à revenu faible ou modeste.",
+    "La vente dépend de l'acceptation finale du projet par la Société d'habitation du Québec dans le cadre du Programme d'habitation abordable Québec.",
+    "L'acheteur doit commencer la construction dans les 12 mois suivant la signature de l'acte de vente, sinon il paie 3 000 $ par mois à la Ville.",
+    "Le produit de la vente ira au fonds général de la Ville."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "1 800 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:53:38.028Z",
+   "jetons": {
+    "entree": 8138,
+    "sortie": 488
+   }
+  },
+  {
+   "id": "FN2026-061.pdf",
+   "numero": "FN2026-061",
+   "date": "2026-12-02",
+   "unite": "Finances",
+   "objet": "Règlement sur le coût des permis et des licences, la tarification de biens et de services et les autres frais, R.V.Q. 3585",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/FN2026-061.pdf",
+   "puces": [
+    "La Ville adopte un nouveau règlement qui fixe le coût des permis, des licences et des tarifs de biens et services; il entre en vigueur le 1er janvier 2027.",
+    "Les tarifs sont indexés selon l'indice des prix à la consommation de la région de Québec, établi à 3,2 % pour la période du 1er septembre 2025 au 31 août 2026.",
+    "Certains tarifs s'écartent du 3,2 % pour être arrondis au dollar près, ajustés au coût réel ou tenir compte de la concurrence.",
+    "La tarification pour les demandes de modification aux règlements d'urbanisme a été revue.",
+    "Sont touchées les activités culturelles et de loisirs, les permis et licences, le stationnement et d'autres biens et services municipaux.",
+    "Les huit règlements de tarification à adopter rapporteraient 2,1 M$ de revenus supplémentaires en 2027.",
+    "Ce règlement remplace le règlement de tarification précédent (R.V.Q. 3490)."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "2,1 M$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:53:41.622Z",
+   "jetons": {
+    "entree": 7457,
+    "sortie": 444
+   }
+  },
+  {
+   "id": "DE2026-386.pdf",
+   "numero": "DE2026-386",
+   "date": "2026-12-02",
+   "unite": "Développement économique et grands projets",
+   "objet": "Prise d'acte du rapport des transactions du Fonds de la région de la Capitale-Nationale (Vision entrepreneuriale Québec 2030) effectuées par le Service du développement économique et des grands projets du 1er avril au 30 septembre 2026",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/DE2026-386.pdf",
+   "puces": [
+    "Le comité exécutif prend acte du rapport des transactions du Fonds de la région de la Capitale-Nationale (Vision entrepreneuriale Québec 2030) pour la période du 1er avril au 30 septembre 2026.",
+    "Le fonds affichait un solde de 944 628,82 $ au 31 mars 2026, et la Ville y a versé une avance de 15 682 991,00 $ le 16 juillet 2026.",
+    "Le rapport liste des aides versées à des commerces de proximité et restaurants, notamment 75 000 $ à l'Épicerie Nina, 75 000 $ à un café-restaurant de la rue Saint-Joseph Est et 52 000 $ à l'Épicerie Saint-Joseph.",
+    "Plusieurs entreprises ont reçu 50 000 $ chacune dans le volet Défi Québec ville entrepreneuriale, dans les secteurs du numérique, de l'agroalimentaire et des technologies de la santé.",
+    "D'autres sommes couvrent le fonctionnement et la gestion : 1 383 473,83 $ pour le budget de fonctionnement, 30 000 $ pour du personnel occasionnel et 15 748,12 $ à la Chambre de commerce et d'industrie de Québec pour une étude.",
+    "Le dépôt de ce rapport est exigé par un règlement de la Ville; aucune nouvelle dépense n'est décidée par ce sommaire."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "944 628,82 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:53:48.769Z",
+   "jetons": {
+    "entree": 8360,
+    "sortie": 589
+   }
+  },
+  {
+   "id": "FN2026-060.pdf",
+   "numero": "FN2026-060",
+   "date": "2026-12-02",
+   "unite": "Finances",
+   "objet": "Règlement sur l'imposition des taxes et des compensations pour l'exercice financier de 2027, R.V.Q. 3584",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/FN2026-060.pdf",
+   "puces": [
+    "La Ville adopte le règlement qui fixe les taxes et les compensations pour l'année 2027.",
+    "Les taxes de tous les immeubles sont indexées de 3,2 %, soit la variation de l'indice des prix à la consommation de la région de Québec entre septembre 2025 et août 2026.",
+    "Les tarifs pour la gestion de l'eau et des matières résiduelles augmentent pour les immeubles non résidentiels, afin de se rapprocher du coût réel des services : un effet de 0,8 % sur le compte de taxes moyen de cette catégorie.",
+    "Au total, le compte de taxes augmente en moyenne de 3,2 % pour les immeubles résidentiels et de 4,0 % pour les immeubles non résidentiels.",
+    "Ces changements rapportent 47,9 M$ de revenus supplémentaires à la Ville en 2027.",
+    "Le règlement entre en vigueur le 1er janvier 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "47,9 M$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:53:46.624Z",
+   "jetons": {
+    "entree": 7594,
+    "sortie": 418
+   }
+  },
+  {
+   "id": "LS2026-259.pdf",
+   "numero": "LS2026-259",
+   "date": "2026-12-02",
+   "unite": "Loisirs, sports et vie communautaire",
+   "objet": "Entente entre la Ville de Québec et les organismes Centre d'action bénévole Aide 23, Centre d'action bénévole du Contrefort et Centre d'action bénévole de Québec, collectivement appelés Alliance Action Bénévole relative au versement d'une contribution annuelle de 40 000 $ pour les années 2027, 2028",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/LS2026-259.pdf",
+   "puces": [
+    "La Ville de Québec versera 40 000 $ par année à l'Alliance Action Bénévole en 2027, 2028 et 2029, pour un total de 120 000 $.",
+    "L'Alliance regroupe trois centres d'action bénévole : Aide 23, du Contrefort et de Québec.",
+    "En échange, ces centres offrent gratuitement du soutien et de l'accompagnement aux organismes reconnus par la Ville, notamment aux administrateurs et aux directions.",
+    "Les services touchent le recrutement, la fidélisation, la relève et la formation des bénévoles.",
+    "L'entente couvre du 1er janvier 2027 au 31 décembre 2029 et prend la suite de l'entente 2024-2026.",
+    "Chaque versement, prévu vers le 15 février, dépend du dépôt et de l'acceptation du rapport de l'année précédente.",
+    "Les sommes restent conditionnelles à l'adoption des budgets municipaux pour chacune des trois années."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "40 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:53:47.139Z",
+   "jetons": {
+    "entree": 7553,
+    "sortie": 430
+   }
+  },
+  {
+   "id": "RH2026-794.pdf",
+   "numero": "RH2026-794",
+   "date": "2026-12-02",
+   "unite": "Ressources humaines",
+   "objet": "Modification de la structure administrative du Service de la gestion des équipements motorisés",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/RH2026-794.pdf",
+   "puces": [
+    "La Ville réorganise le Service de la gestion des équipements motorisés, qui s'occupe des véhicules utilisés pour les services municipaux.",
+    "La Division de la gestion du parc véhiculaire change de nom pour Division de la gestion intégrée des actifs, avec un nouveau titre de directeur.",
+    "La Section des acquisitions et de l'expertise technique est abolie et remplacée par une nouvelle Direction en soutien à l'expertise technique, qui relèvera directement du service.",
+    "Cette nouvelle direction rédigera les devis techniques des équipements motorisés et coordonnera leur mise en service.",
+    "Aucun nouveau poste n'est créé au net; le personnel visé est transféré vers la nouvelle direction.",
+    "Le service paie les coûts du changement à même son budget de fonctionnement; les finances feront les virements budgétaires nécessaires."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:53:46.616Z",
+   "jetons": {
+    "entree": 10202,
+    "sortie": 390
+   }
+  },
+  {
+   "id": "AP2026-410.pdf",
+   "numero": "AP2026-410",
+   "date": "2026-12-02",
+   "unite": "Approvisionnements",
+   "objet": "Adjudication d'un contrat à commandes pour des services professionnels spécialisés en exploitation, en entretien et en administration d'Oracle Fusion Middleware (FMW) (Appel d'offres public 95717)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-410.pdf",
+   "puces": [
+    "La Ville confie à Conseillers en gestion et informatique CGI inc. (Québec) un contrat pour entretenir, exploiter et administrer ses applications Oracle Fusion Middleware.",
+    "Le contrat couvre trois ans à partir de l'adjudication, avec une option de renouvellement de 12 mois indexée à l'inflation (IPC).",
+    "La Ville autorise des paiements jusqu'à 2 076 543,13 $ (avant taxes) pour les trois premières années, et jusqu'à 2 629 983,31 $ si l'option de renouvellement est exercée.",
+    "La dépense nette est estimée à 2 180 110,72 $ pour la période initiale, et à 581 043,01 $ de plus en cas de renouvellement.",
+    "Le fournisseur prendra en charge les incidents, les demandes de service, les changements applicatifs et les mises à jour d'envergure.",
+    "Deux soumissions ont été reçues : celle de Technologie Renaps Canada inc. a été jugée non conforme, faute d'avoir obtenu 70 % au critère d'expérience et de compétence.",
+    "La Ville invoque la rareté des spécialistes et prépare la transition vers de nouvelles solutions d'ici 2032, date de fin du soutien d'Oracle."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "2 076 543,13 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:53:55.575Z",
+   "jetons": {
+    "entree": 5319,
+    "sortie": 537
+   }
+  },
+  {
+   "id": "AJ2026-036.pdf",
+   "numero": "AJ2026-036",
+   "date": "2026-12-02",
+   "unite": "Affaires juridiques",
+   "objet": "Règlement hors tribunal du dossier relatif à l'expropriation du lot 1 530 744 du cadastre du Québec, circonscription foncière de Québec, situé sur le boulevard de la Chaudière à Québec (Ville de Québec c. Blaise-Pascal Street and de la Chaudière Boulevard Holdings ULC, SAI-Q-257099-2108)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AJ2026-036.pdf",
+   "puces": [
+    "La Ville règle à l'amiable le dossier d'expropriation d'un terrain du boulevard de la Chaudière, acquis pour le projet de tramway TramCITÉ.",
+    "L'indemnité finale versée au propriétaire exproprié est fixée à 5 817 579,44 $, taxes applicables en sus.",
+    "La Ville avait déjà déposé 4 000 800,00 $ en décembre 2021; il reste donc 1 816 779,44 $ à payer.",
+    "Ce montant couvre le capital, les intérêts, l'indemnité additionnelle et les frais d'expertises, et met fin définitivement au litige devant le Tribunal administratif du Québec.",
+    "L'argent provient du règlement d'emprunt lié à la réalisation du réseau structurant de transport en commun.",
+    "Les procureurs de la Ville, Giasson et associés, sont autorisés à signer les documents nécessaires.",
+    "La décision revient au conseil d'agglomération de Québec."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "5 817 579,44 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:53:54.349Z",
+   "jetons": {
+    "entree": 4661,
+    "sortie": 432
+   }
+  },
+  {
+   "id": "AJ2026-033.pdf",
+   "numero": "AJ2026-033",
+   "date": "2026-12-02",
+   "unite": "Affaires juridiques",
+   "objet": "Règlement hors tribunal du dossier relatif à l'expropriation du lot 6 692 673, situé au coin des rues Saint-Vallier Est et Dorchester (Ville de Québec c. Trudel Innovation inc., SAI-Q-263635-2209)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AJ2026-033.pdf",
+   "puces": [
+    "La Ville règle à l'amiable l'expropriation d'un terrain situé au coin des rues Saint-Vallier Est et Dorchester, acquis pour le projet de tramway (réseau structurant de transport en commun).",
+    "L'indemnité définitive versée au propriétaire, Trudel Innovation inc., est fixée à 162 437,50 $, incluant capital, intérêts, indemnité additionnelle et frais d'expertise, plus les taxes applicables.",
+    "La Ville avait déjà versé 107 500,00 $ en juin 2025 à titre d'indemnité provisionnelle; il reste donc 54 937,50 $ à payer.",
+    "Ce paiement met fin au dossier devant le Tribunal administratif du Québec, sans procès.",
+    "Les procureurs de la Ville, Giasson et associés, sont autorisés à signer les documents du règlement.",
+    "L'argent provient du règlement d'emprunt lié à la réalisation du réseau structurant de transport en commun."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "162 437,50 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:53:54.262Z",
+   "jetons": {
+    "entree": 4189,
+    "sortie": 435
+   }
+  },
+  {
+   "id": "AP2026-406.pdf",
+   "numero": "AP2026-406",
+   "date": "2026-12-02",
+   "unite": "Approvisionnements",
+   "objet": "Adjudication d'un contrat à commandes pour des services professionnels - Chargé de projet (Appel d'offres sur invitation 96545)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-406.pdf",
+   "puces": [
+    "La Ville confie à la firme Les services conseils ABna inc., de Québec, les services d'un chargé de projet pour le Service des technologies de l'information.",
+    "Le contrat couvre 12 mois à partir de l'adjudication, avec une option de renouvellement de 12 mois de plus.",
+    "Le paiement est autorisé jusqu'à 153 501,60 $ (avant taxes) pour la première année, et jusqu'à 307 003,20 $ pour l'ensemble du contrat avec le renouvellement.",
+    "La dépense nette est estimée à 161 157,49 $ pour la période initiale, et au même montant si le renouvellement est exercé.",
+    "Trois soumissions ont été reçues; ABna a déposé le prix le plus bas, 1,9 % sous l'estimation du service (156 408 $).",
+    "Le renouvellement et les sommes dépendent de l'adoption des budgets 2027 et 2028."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "153 501,60 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:53:53.977Z",
+   "jetons": {
+    "entree": 4075,
+    "sortie": 411
+   }
+  },
+  {
+   "id": "RH2026-866.pdf",
+   "numero": "RH2026-866",
+   "date": "2026-12-02",
+   "unite": "Ressources humaines",
+   "objet": "Modification de la nomenclature des emplois professionnels",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/RH2026-866.pdf",
+   "puces": [
+    "La Ville ajoute un nouveau titre d'emploi à sa liste des postes professionnels : « Conseillère ou conseiller en science des données », classe 3.",
+    "Ce poste répond à un besoin du Service de l'évaluation.",
+    "La Ville de Québec et l'Alliance du personnel professionnel ont signé une entente à ce sujet le 28 octobre 2026.",
+    "Le Service des ressources humaines ajustera les documents concernés; l'entente fait partie de la convention collective en vigueur.",
+    "La décision doit être prise par le conseil d'agglomération de Québec."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:53:59.393Z",
+   "jetons": {
+    "entree": 5422,
+    "sortie": 291
+   }
+  },
+  {
+   "id": "RH2026-899.pdf",
+   "numero": "RH2026-899",
+   "date": "2026-12-02",
+   "unite": "Ressources humaines",
+   "objet": "Approbation du contrat d'engagement entre la Ville de Québec et monsieur Habib Kamara à titre d'agent en soutien aux opérations au Service de la coordination stratégique et des relations internationales",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/RH2026-899.pdf",
+   "puces": [
+    "La Ville de Québec embauche Habib Kamara comme agent en soutien aux opérations à l'hôtel de ville, au Service de la coordination stratégique et des relations internationales.",
+    "Salaire de 31,28 $ l'heure en 2026, avec une hausse de 3 % au 1er janvier 2027, plus une gratification de 15 % qui remplace les vacances, jours fériés et l'assurance collective.",
+    "Le contrat court du 26 octobre 2026 au 31 décembre 2027, avec effet rétroactif pour tenir compte des nouvelles responsabilités assumées depuis cette date.",
+    "Horaire d'environ 40 heures par semaine, généralement du lundi au vendredi; l'employé paie ses frais de transport et de repas.",
+    "Ses tâches : accueillir les visiteurs, les diriger, contribuer à la sécurité du maire, des élus et des employés lors de séances du conseil et d'événements, et signaler les anomalies.",
+    "Il ne participe pas au régime de retraite de la Ville; chaque partie peut mettre fin au contrat avec un préavis écrit de deux semaines.",
+    "Il occupait jusqu'ici un poste d'agent de sécurité à l'hôtel de ville; les fonds sont prévus à l'activité « Gérer les relations internationales »."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "31,28 $ de l'heure",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:54:01.927Z",
+   "jetons": {
+    "entree": 6149,
+    "sortie": 552
+   }
+  },
+  {
+   "id": "AP2026-409.pdf",
+   "numero": "AP2026-409",
+   "date": "2026-12-02",
+   "unite": "Approvisionnements",
+   "objet": "Autorisation de paiement aux différents fournisseurs sélectionnés au regroupement d'achats du Centre d'acquisitions gouvernementales (CAG) 2026-8229-50 pour l'acquisition de serveurs et de solutions de stockage pour ExpoCité (Dossier 96990)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-409.pdf",
+   "puces": [
+    "La Ville autorise jusqu'à 750 000 $ (plus TPS et TVQ) d'achats de serveurs et de solutions de stockage pour le site d'ExpoCité.",
+    "Les achats passent par un regroupement d'achats du Centre d'acquisitions gouvernementales (CAG), en vigueur du 1er juillet 2026 au 30 juin 2031.",
+    "Plusieurs fournisseurs sont retenus : ceux dont le prix ne dépasse pas de plus de 10 % le prix le plus bas. Les prix sont révisés chaque trimestre.",
+    "La dépense nette pour l'agglomération est estimée à 787 406,25 $, après récupération de la TVQ.",
+    "Les sommes seront versées au fur et à mesure des besoins, sous réserve de l'adoption des budgets de 2027 à 2031.",
+    "Le directeur du Service des approvisionnements est autorisé à signer les documents du contrat."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "750 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:54:00.295Z",
+   "jetons": {
+    "entree": 3274,
+    "sortie": 418
+   }
+  },
+  {
+   "id": "AP2026-413.pdf",
+   "numero": "AP2026-413",
+   "date": "2026-12-02",
+   "unite": "Approvisionnements",
+   "objet": "Autorisation de contracter avec des entreprises n'ayant pas d'établissement au Québec, au Canada ou dans un pays membre de l'Union européenne pour l'acquisition de matériels et logiciels informatiques au bénéfice du Service des technologies de l'information",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-413.pdf",
+   "puces": [
+    "Le comité exécutif autorise le Service des approvisionnements à acheter du matériel et des logiciels informatiques auprès d'entreprises qui n'ont pas d'établissement au Québec, au Canada ou dans un pays membre de l'Union européenne.",
+    "Ces achats servent au Service des technologies de l'information de la Ville.",
+    "Depuis un règlement du gouvernement du Québec édicté le 6 mars 2025, ce type de contrat de gré à gré doit être autorisé d'avance, sans limite de valeur, même quand l'achat se fait par carte de crédit.",
+    "Le règlement vise le matériel et les logiciels informatiques, les fournitures et équipements médicaux, les produits pharmaceutiques et les instruments scientifiques.",
+    "Une seule entreprise figure en annexe : Netronix Corporation, établie en Illinois (États-Unis), pour une activation d'application mobile, payée par carte d'achat.",
+    "Le contrat visé se situe dans une fourchette de 0 $ à 33 000 $."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "De 0 $ à 33 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:54:01.021Z",
+   "jetons": {
+    "entree": 3063,
+    "sortie": 458
+   }
+  },
+  {
+   "id": "DE2026-439.pdf",
+   "numero": "DE2026-439",
+   "date": "2026-12-02",
+   "unite": "Développement économique et grands projets",
+   "objet": "Prise d'acte de la « Reddition de comptes trimestrielle - Période du 1er juillet au 30 septembre 2026 », relative au Fonds local d'investissement (FLI) de la Division du développement de l'entrepreneuriat, des entreprises et de la région du Service du développement économique et des grands projets",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/DE2026-439.pdf",
+   "puces": [
+    "Le comité exécutif prend acte du bilan trimestriel du Fonds local d'investissement (FLI) pour la période du 1er juillet au 30 septembre 2026.",
+    "Un seul prêt a été approuvé durant le trimestre : 200 000 $ à Alias, ligne de signalement inc., pour la mise en marché de ALIAS 3.0+ au Canada et en Europe, versé le 23 septembre 2026.",
+    "Le fonds FLI a reçu 138 840,78 $ en remboursements de prêts et 32 705,13 $ en intérêts durant le trimestre.",
+    "Le solde du FLI est passé de 6 407 350,15 $ au 30 juin 2026 à 6 378 896,06 $ au 30 septembre 2026.",
+    "Aucun nouveau prêt n'a été émis dans le volet d'aide d'urgence aux PME (PAUPME); les remboursements et intérêts ont totalisé 984 499,51 $.",
+    "Le solde du volet PAUPME est passé de 20 591 329,11 $ à 21 575 828,62 $."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "200 000,00 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:54:06.988Z",
+   "jetons": {
+    "entree": 4978,
+    "sortie": 468
+   }
+  },
+  {
+   "id": "RH2026-900.pdf",
+   "numero": "RH2026-900",
+   "date": "2026-12-02",
+   "unite": "Ressources humaines",
+   "objet": "Transfert et modification d'un poste de mécanicien d'équipements motorisés niveau 1, classe 12, en un poste de directeur de projet, classe 2, de la Section de l'entretien véhiculaire du secteur Ouest de la Division de la maintenance véhiculaire du Service de la gestion des équipements motorisés vers",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/RH2026-900.pdf",
+   "puces": [
+    "La Ville déplace un poste de mécanicien d'équipements motorisés (classe 12) du Service de la gestion des équipements motorisés vers la Direction générale adjointe - Citoyen et vitalité urbaine.",
+    "Ce poste, devenu vacant après le replacement d'un employé, est transformé en poste de directeur de projet, classe 2.",
+    "Le poste passe ainsi de la convention collective des employés manuels (SCFP 1638) à l'échelle salariale des emplois de direction.",
+    "Yuliana Anastasova, employée permanente, est mutée à ce poste de directrice de projet.",
+    "Son salaire reste le même qu'à son poste actuel de directrice de division de la gestion du parc véhiculaire.",
+    "Les sommes nécessaires, avantages sociaux inclus, sont déjà prévues au budget de la Direction générale."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:54:06.882Z",
+   "jetons": {
+    "entree": 3350,
+    "sortie": 383
+   }
+  },
+  {
+   "id": "CS2026-015.pdf",
+   "numero": "CS2026-015",
+   "date": "2026-12-02",
+   "unite": "Coordination stratégique et relations internationales",
+   "objet": "Participation de Mme Catherine Vallières-Roland, mairesse suppléante et membre du comité exécutif responsable des relations internationales, et de Mme Sara Tapia, directrice du Bureau des relations internationales, à une mission à Casablanca et Marrakech (Maroc), dans le cadre du Congrès internation",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CS2026-015.pdf",
+   "puces": [
+    "La Ville envoie deux personnes au Maroc du 5 au 12 décembre 2026 : la mairesse suppléante Catherine Vallières-Roland et la directrice du Bureau des relations internationales, Sara Tapia.",
+    "Elles participeront au 46e Congrès international des maires francophones, à Casablanca du 7 au 9 décembre 2026, organisé par l'Association internationale des maires francophones (AIMF).",
+    "Le congrès a pour thème « Engagées, connectées, inclusives : des villes qui rassemblent » et prévoit une réunion du Bureau de l'AIMF, une assemblée générale, des conférences et des tables rondes.",
+    "Elles s'arrêteront aussi à Marrakech, à l'invitation faite lors de la mission du maire de Québec en octobre 2026, pour amorcer des échanges sur le patrimoine, la culture, le développement économique, l'innovation municipale et le tourisme durable.",
+    "La Ville autorise une dépense maximale de 7 190 $ pour le transport, l'hébergement, les repas et les autres dépenses admissibles, sur présentation de pièces justificatives.",
+    "Un dépassement d'au plus 10 % du montant autorisé sera accepté sans autre autorisation."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "7 190 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:54:07.911Z",
+   "jetons": {
+    "entree": 4293,
+    "sortie": 525
+   }
+  },
+  {
+   "id": "PQ2026-023.pdf",
+   "numero": "PQ2026-023",
+   "date": "2026-12-02",
+   "unite": "Prévention et qualité du milieu",
+   "objet": "Virement d'un montant de 223 000 $ provenant du poste contingent de proximité vers le budget de fonctionnement du Processus prévention et qualité du milieu, sous la responsabilité de la direction de l'arrondissement de Charlesbourg",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PQ2026-023.pdf",
+   "puces": [
+    "La Ville transfère 223 000 $ vers le budget du programme de subvention pour le retrait ou le remplacement des vieux appareils de chauffage au bois.",
+    "La subvention va aux propriétaires d'appareils de chauffage à combustible solide non certifiés ou certifiés de première génération, pour les inciter à les retirer ou à les remplacer par un modèle certifié EPA ou CAN/CSA-B.415.1.",
+    "L'interdiction d'utiliser les appareils de chauffage non certifiés est entrée en vigueur le 1er septembre 2026.",
+    "La Ville estime environ 250 demandes de subvention supplémentaires d'ici la fin de 2026.",
+    "L'argent sert aussi à collecter de l'information et à mener un plan de communication sur la qualité de l'air et la combustion du bois (sondage, étude, campagne de sensibilisation).",
+    "Le budget est géré par la direction de l'arrondissement de Charlesbourg, sous l'activité « Suivre la qualité de l'air »."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "223 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:54:07.076Z",
+   "jetons": {
+    "entree": 3211,
+    "sortie": 446
+   }
+  },
+  {
+   "id": "CU2026-092.pdf",
+   "numero": "CU2026-092",
+   "date": "2026-12-02",
+   "unite": "Culture et patrimoine",
+   "objet": "Versement de subventions totalisant une somme maximale de 40 000 $ à deux organismes culturels dans le cadre de l'Entente de développement culturel pour la réalisation de projets de médiation culturelle pour les enfants à besoins particuliers",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CU2026-092.pdf",
+   "puces": [
+    "La Ville verse jusqu'à 40 000 $ à deux organismes culturels pour des ateliers artistiques destinés aux enfants de 21 ans et moins ayant des besoins particuliers.",
+    "Le Musée ambulant reçoit 20 000 $ pour une tournée d'ateliers d'arts visuels dans les camps de jour adaptés à l'été 2027.",
+    "Québec Nova Murale reçoit 20 000 $ pour des ateliers de collage avec des jeunes d'Autisme Québec, de Laura Lémerveil, du Sillage et du Patro Roc-Amadour.",
+    "Chaque projet peut être financé jusqu'à 100 % de son budget, à hauteur de 20 000 $ maximum.",
+    "L'argent provient de l'Entente de développement culturel conclue avec le ministère de la Culture et des Communications.",
+    "Les deux projets déposés lors de l'appel de 2025 ont tous les deux obtenu un soutien financier."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "40 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:54:12.907Z",
+   "jetons": {
+    "entree": 6763,
+    "sortie": 430
+   }
+  },
+  {
+   "id": "FN2026-062.pdf",
+   "numero": "FN2026-062",
+   "date": "2026-12-02",
+   "unite": "Finances",
+   "objet": "Règlement de l'agglomération sur le coût des permis et des licences, la tarification de biens et de services et les autres frais, R.A.V.Q. 1884",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/FN2026-062.pdf",
+   "puces": [
+    "La Ville de Québec hausse ses tarifs pour les permis, les licences et plusieurs biens et services de l'agglomération, selon une indexation de 3,2 % (l'indice des prix à la consommation observé du 1er septembre 2025 au 31 août 2026).",
+    "Les nouveaux tarifs entrent en vigueur le 1er janvier 2027 et remplacent le règlement R.A.V.Q. 1809.",
+    "Sont touchés notamment les activités culturelles et de loisirs, les permis et licences, le stationnement et d'autres services municipaux.",
+    "Certains tarifs sont fixés au-dessus ou en dessous du 3,2 %, pour coller au coût réel, tenir compte de la concurrence ou arrondir au dollar près.",
+    "Exemples de tarifs prévus : 0,49 $ par photocopie, 40 $ par visite à un écocentre pour un non-résident, 70 $ pour la double manipulation d'un contenant à roulement.",
+    "Les huit règlements de tarification adoptés doivent rapporter environ 2,1 M$ de revenus de plus en 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "2,1 M$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:54:13.590Z",
+   "jetons": {
+    "entree": 7557,
+    "sortie": 477
+   }
+  },
+  {
+   "id": "AP2026-404.pdf",
+   "numero": "AP2026-404",
+   "date": "2026-12-02",
+   "unite": "Approvisionnements",
+   "objet": "Adjudication d'un contrat à commandes pour la fourniture de matériel de premiers soins - Lot 1 (Appel d'offres public 96520)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-404.pdf",
+   "puces": [
+    "La Ville confie à l'entreprise 9195-6664 Québec inc. (EMRN 2008), de Montréal, la fourniture de matériel de premiers soins (pansements, compresses, bandages et autres fournitures médicales) pour tous ses services.",
+    "Le contrat court du 1er janvier 2027 au 31 décembre 2029, avec paiements jusqu'à 114 022,41 $ avant taxes.",
+    "Deux renouvellements d'un an sont possibles, ce qui porterait le total à 190 037,35 $ avant taxes jusqu'en 2031, avec une indexation annuelle des prix.",
+    "Quatre entreprises ont soumissionné; celle retenue a offert le prix le plus bas, soit 13,1 % sous l'estimation du service demandeur.",
+    "Le lot 2 de l'appel d'offres (trousses de secours) a été accordé séparément, sans passer par le conseil.",
+    "Les sommes restent conditionnelles à l'adoption des budgets de 2027 à 2031."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "114 022,41 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:54:13.156Z",
+   "jetons": {
+    "entree": 4105,
+    "sortie": 446
+   }
+  },
+  {
+   "id": "FN2026-059.pdf",
+   "numero": "FN2026-059",
+   "date": "2026-12-02",
+   "unite": "Finances",
+   "objet": "Adoption du Règlement modifiant le Règlement sur l'imposition d'une taxe sur les grandes surfaces imperméables, R.V.Q. 3582",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/FN2026-059.pdf",
+   "puces": [
+    "La Ville augmente de 3,2 % la taxe sur les grandes surfaces imperméables, à compter de l'année financière 2027.",
+    "La taxe vise les stationnements extérieurs de plus de 1 000 mètres carrés rattachés à un immeuble non résidentiel.",
+    "Les 1 000 premiers mètres carrés de chaque surface restent exonérés.",
+    "Nouveaux taux au mètre carré : 2,98 $ au centre-ville, 0,82 $ en pôle urbain régional et en corridor structurant, 0,73 $ en secteur urbain, 0,54 $ en commerce majeur.",
+    "La hausse rapporterait environ 100 000 $ de revenus additionnels par année.",
+    "Les gouvernements et leurs mandataires, les réseaux de la santé et de l'éducation ainsi que les centres de la petite enfance ne paient pas cette taxe.",
+    "La Ville dit viser la densification urbaine et le financement d'une partie des coûts de gestion des eaux pluviales."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "100 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:54:13.211Z",
+   "jetons": {
+    "entree": 4048,
+    "sortie": 444
+   }
+  },
+  {
+   "id": "GM2026-012.pdf",
+   "numero": "GM2026-012",
+   "date": "2026-12-02",
+   "unite": "Gestion des matières résiduelles et valorisation",
+   "objet": "Conclusion d'une entente entre la Ville de Québec et GoRecycle Canada inc. pour des services de collecte et de valorisation des encombrants avec halocarbures admissibles",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/GM2026-012.pdf",
+   "puces": [
+    "Dès le 4 janvier 2027, GoRecycle Canada inc. viendra ramasser gratuitement à domicile, partout sur le territoire de Québec, certains gros appareils contenant des halocarbures.",
+    "Les appareils acceptés : réfrigérateurs et congélateurs de 2,5 pi³ et plus, celliers et refroidisseurs à vin, distributeurs d'eau, déshumidificateurs, climatiseurs de fenêtre et portatifs.",
+    "Les citoyens feront leur demande de collecte sur la plateforme web de GoRecycle; les plages de rendez-vous s'ouvriront dès le 1er décembre 2026.",
+    "Le contrat actuel avec Option Métal Recyclé du Québec inc. prend fin le 31 décembre 2026.",
+    "Le service ne coûte rien à la Ville ni aux citoyens, et la Ville estime économiser 215 000 $ par année.",
+    "Les thermopompes et les climatiseurs muraux ne sont pas acceptés par GoRecycle : la Ville continue de les prendre gratuitement dans ses écocentres et dirige les citoyens vers des frigoristes certifiés.",
+    "L'entente reste en vigueur tant que RECYC-QUÉBEC reconnaît GoRecycle comme organisme responsable de ces appareils."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "215 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:54:19.892Z",
+   "jetons": {
+    "entree": 7495,
+    "sortie": 547
+   }
+  },
+  {
+   "id": "LS2026-301.pdf",
+   "numero": "LS2026-301",
+   "date": "2026-12-02",
+   "unite": "Loisirs, sports et vie communautaire",
+   "objet": "Versement d'une subvention de 60 000 $ à l'organisme Centre Mgr Marcoux inc. pour la poursuite d'un projet de cohabitation sociale",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/LS2026-301.pdf",
+   "puces": [
+    "La Ville verse 60 000 $ au Centre Mgr Marcoux inc. pour poursuivre une deuxième année son projet de cohabitation sociale, dans le quartier Maizerets.",
+    "L'argent sert à payer un intervenant qui accueille, accompagne et réfère les personnes en situation d'itinérance ou d'instabilité résidentielle, en collaboration avec l'organisme Mozaïx.",
+    "Le centre offre aussi des services de base comme l'accès aux douches, à une buanderie et des trousses d'hygiène.",
+    "La subvention passe de 58 040 $ l'an dernier à 60 000 $, en raison de la hausse du salaire d'intervention, des frais de buanderie et du nombre de trousses distribuées.",
+    "L'organisme devra mentionner la contribution de la Ville dans ses publications et remettre un bilan des activités et un bilan financier.",
+    "La Ville situe ce projet dans sa Vision en matière d'itinérance 2024-2030."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "60 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-04T06:54:19.833Z",
+   "jetons": {
+    "entree": 4013,
+    "sortie": 523
+   }
+  },
   {
    "id": "LS2026-305.pdf",
    "numero": "LS2026-305",
