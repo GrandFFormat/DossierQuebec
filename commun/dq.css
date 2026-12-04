@@ -2855,3 +2855,20 @@ html[data-theme="dark"] .lien-benevoles .paix-sombre{display:block;}
 #dq-topbar header.top{padding-left:16px; padding-right:16px;}
 #dq-topbar .brand{gap:8px;}
 .header-ctrls > .lang-toggle{padding:0 10px;}
+
+/* 4 déc. 2026 : audit de Clara. Sur téléphone, cibles d'au moins 44 px et texte courant à 16 px. */
+@media (max-width:640px){
+  :root{--h-ctrl:44px;}
+  .header-ctrls > :is(.lien-reddit,.lien-benevoles){width:44px; height:44px;}
+  .font-size-ctrl{padding:0; gap:0;}
+  .font-size-ctrl button{min-width:44px; min-height:44px; padding:0;}
+  .hamburger{width:44px; height:44px;}
+  .header-ctrls{flex-wrap:wrap; justify-content:flex-end; gap:1px; max-width:100%;}
+  .header-ctrls > .lang-toggle{padding:0 6px;}
+  .maple-flip{min-width:44px; min-height:44px; display:inline-flex; align-items:center; justify-content:center;}
+  .footer-nav a, .footer-gh, .footer-etmoi{display:inline-flex; align-items:center; min-height:44px;}
+  .footer-fb{min-width:44px; justify-content:center;}
+  .promo-mes-dossiers, .sort-toggle, .bill-more, .account-btn{min-height:44px; display:inline-flex; align-items:center;}
+  .app :is(p, li, .sub, .motion-meta, .db-vote-objet, .db-suite, .apercu-titre){font-size:16px;}
+  .app :is(.apercu-note, .motion-etape, .db-votes-titre, .db-tag, .motion-res, .db-vote-res, .tag, small, .sort-toggle){font-size:13px;}
+}
