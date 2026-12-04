@@ -2,7 +2,7 @@
 > dossiervillelevis@0.1.0 refresh
 > node scripts/refresh.js
 
-Code : commit fb2ca05 — Node v22.23.5
+Code : commit 15ecc79 — Node v22.23.5
 
 === Syntaxe du JavaScript du site ===
 
@@ -22,47 +22,49 @@ https://www.donneesquebec.ca/robots.txt : règles sur nos chemins : disallow /re
 https://levis-website-resources.s3.bhs.io.cloud.ovh.net/robots.txt : HTTP 403 Forbidden sur https://levis-website-resources.s3.bhs.io.cloud.ovh.net/robots.txt
 
 === Calendrier des séances ===
-80 séance(s) en 2026 écrites dans data/seances.json.
+81 séance(s) en 2026 écrites dans data/seances.json.
   CAD     12 séances, 8 avec procès-verbal
   CV      21 séances, 19 avec procès-verbal
   CACCO   12 séances, 9 avec procès-verbal
-  CACCE   12 séances, 10 avec procès-verbal
-  CE      23 séances, 23 avec procès-verbal
+  CACCE   12 séances, 11 avec procès-verbal
+  CE      24 séances, 24 avec procès-verbal
 ⚠ 3 entrée(s) sans instance reconnue : Forum citoyen : contribuez à l’avenir de Lévis | Forum citoyen : contribuez à l’avenir de Lévis | Forum citoyen : contribuez à l’avenir de Lévis
 
 === Décisions de l'année ===
+CE_2026-11-17 : 11 pages, 34 résolutions, 25 liées à un sommaire, 0 vote(s) nominal(aux)
+CACCE_2026-11-04 : 6 pages, 14 résolutions, 0 liées à un sommaire, 0 vote(s) nominal(aux)
 
-2418 décisions écrites dans data/decisions.json — 0 séance(s) lue(s) cette fois, 8 en attente de procès-verbal.
-0 nouveauté(s) depuis la dernière exécution.
+2468 décisions écrites dans data/decisions.json — 2 séance(s) lue(s) cette fois, 7 en attente de procès-verbal.
+50 nouveauté(s) depuis la dernière exécution.
 
 Pastilles thématiques :
-    801  Urbanisme
-    623  Procédure
-    198  Administration
-    152  Transport
-    100  Finances
-     83  Contrats
-     75  Subventions
-     74  Environnement
+    813  Urbanisme
+    635  Procédure
+    204  Administration
+    155  Transport
+    102  Finances
+     84  Contrats
+     80  Subventions
+     76  Environnement
      57  Motions et hommages
-     43  Loisirs et communauté
-     40  Travaux et infrastructures
+     44  Loisirs et communauté
+     42  Travaux et infrastructures
+     38  Logement et social
      38  Sécurité publique
-     35  Logement et social
      34  Ressources humaines
      27  Développement économique
      21  Culture et patrimoine
-     17  Immobilier
-    156  (classées par défaut — aucune règle n'a tranché)
+     18  Immobilier
+    162  (classées par défaut — aucune règle n'a tranché)
 
-=== Votes nominatifs (depuis 2026-10-03) ===
-Fenêtre depuis 2026-10-03 : 9 séance(s) relue(s), 17 vote(s) conservé(s) du fichier précédent.
+=== Votes nominatifs (depuis 2026-10-05) ===
+Fenêtre depuis 2026-10-05 : 10 séance(s) relue(s), 17 vote(s) conservé(s) du fichier précédent.
 
-20 votes nominaux écrits dans data/votes.json (9 procès-verbaux analysés).
+20 votes nominaux écrits dans data/votes.json (10 procès-verbaux analysés).
 0 portent un avertissement d'extraction (à vérifier à la main).
 
 === Contrats octroyés (SEAO) ===
-Contrats : lecture de mensuel_20261101_20261130.json… 64 octroi(s).
+Contrats : aucun nouveau fichier SEAO (411 octrois connus).
 Contrats : 0 reliés à une décision du conseil (0 décisions).
 Contrats : 411 octrois écrits dans data/contrats.json et data/contrats-page.json.
 
@@ -73,35 +75,54 @@ Finances : taux 2026 (0.6361 $/100 $), dépenses réelles 2025 (360.3 M$).
 Votes par décision : 18 décisions, 18 noms.
 
 === Lexique, mesuré sur les procès-verbaux ===
-✖ 13 procès-verbal/aux de 2026 en cache (la dernière mesure en portait 55) — cache de texte incomplet : data/lexique.json de la veille est conservé.
+✖ 15 procès-verbal/aux de 2026 en cache (la dernière mesure en portait 55) — cache de texte incomplet : data/lexique.json de la veille est conservé.
 ⚠ « Lexique, mesuré sur les procès-verbaux » a échoué (code 1) — on garde les données précédentes, ça attendra.
 
 === Résumés en langage clair ===
-Sommaires depuis 2026-10-03 pas encore résumés (plafond : 120)…
-664 déjà résumés, 0 à faire.
-Rien à générer. (--force pour tout regénérer.)
+Sommaires depuis 2026-10-05 pas encore résumés (plafond : 120)…
+664 déjà résumés, 8 à faire.
+
+--- Estimation ---
+Documents à résumer  : 8
+Modèle               : claude-opus-5
+Ratio mesuré         : 1.19 caractères/jeton (sur 8 documents)
+Jetons d'entrée      : ~27 085
+Jetons de sortie     : ~2 560
+Coût estimé          : ~0.20 $ US
+                       (moitié moins avec --batch, résultats en moins d'une heure)
+
+Génération…
+  … 4/8
+  … 8/8
+
+8 résumés générés, 672 au total dans data/resumes.json
+Coût réel : 0.23 $ US
 
 === Récapitulatifs des projets ===
-Récapitulatifs des projets : rien de nouveau.
+Récapitulatifs des projets : stations-epuration (11 dossiers), logement (14 dossiers)
+  stations-epuration           5 étape(s), 3 à surveiller · retirés : 0 mécanique, 1 contre-lecture
+  logement                     5 étape(s), 2 à surveiller · retirés : 0 mécanique, 2 contre-lecture
+  coût ≈ 0.47 $ US
 
 === Projets pour « Mes dossiers » ===
-Projets publics : 4 projets · index 2.7 Ko · fichiers de projet 57 Ko au total.
+Projets publics : 4 projets · index 3.1 Ko · fichiers de projet 57 Ko au total.
 Décisions attendues : 39 dossiers en attente, dont 0 avec une date cible · 56.2 Ko.
-Dossiers de l'année : 1802 · 1343 Ko · organismes suggérés : 108.
-Décisions récentes : 233 dossiers depuis le 2026-10-10 · 205 Ko.
+Dossiers de l'année : 1835 · 1363 Ko · organismes suggérés : 109.
+Décisions récentes : 266 dossiers depuis le 2026-10-10 · 230 Ko.
 
 === Chiffres de la page Abonnement ===
-Travail public : 3113 documents, 607 résumés, 20 votes, 4 projets.
+Travail public : 3174 documents, 615 résumés, 20 votes, 4 projets.
 
 === En bref, séance par séance ===
-Séances : 17, appels : 0, rejets : 0, coût : 0.000 $ US
+  CE_2026-11-17 : phrase rejetée (nombres absents de la source : 20770995, 20770995) — Le comité exécutif a approuvé le budget 2027 de la Société de transport de Lévis de 48,9 M$ de dépenses, des travaux de mise à niveau du 795, boulevard Alphonse-Desjardins pour 1 115 000 $ et diverses aides à des organismes communautaires pour 207 709,95 $.
+Séances : 19, appels : 2, rejets : 1, coût : 0.009 $ US
 
 === Décisions récentes dans la page (Google) ===
-levis : 30 décisions écrites dans la page des décisions (inchangé).
+levis : 30 décisions écrites dans la page des décisions.
 
 === Courriels de Lévis publiés ===
 --seance=2026-11-24 → Déjà publié : conseil-2026-11-24. Rien à faire.
---mois=2026-11 → Publié : 2026-11. Il part aux inscrits confirmés au prochain passage du cron (11 h UTC), et à chaque nouvel inscrit.
+--mois=2026-11 → Déjà publié : 2026-11. Rien à faire.
 
 === Bilan ===
   étapes         : 20

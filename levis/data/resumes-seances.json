@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T07:10:14.180Z",
+ "generatedAt": "2026-12-04T07:02:09.325Z",
  "modele": "claude-haiku-4-5",
  "genereParIA": true,
  "avertissement": "Phrase de résumé générée par IA à partir des décisions de la séance ; les points marquants sont choisis sans IA. Le procès-verbal officiel fait foi.",
@@ -98,6 +98,88 @@
    ]
   },
   {
+   "id": "CE_2026-11-17",
+   "instance": "Comité exécutif",
+   "instanceEn": "Executive committee",
+   "date": "2026-11-17",
+   "nDecisions": 26,
+   "pv": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/Proces-verbaux/2026/PV-CE-2026-11-17-CE3551-a-CE3584.pdf",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "subventions",
+     "n": 5
+    },
+    {
+     "theme": "urbanisme",
+     "n": 3
+    },
+    {
+     "theme": "social",
+     "n": 3
+    },
+    {
+     "theme": "environnement",
+     "n": 2
+    },
+    {
+     "theme": "transport",
+     "n": 2
+    },
+    {
+     "theme": "travaux",
+     "n": 2
+    }
+   ],
+   "points": [
+    {
+     "id": "CE3561",
+     "numero": "CE3561",
+     "titre": "Adoption des prévisions budgétaires 2027 et approbation du programme des immobilisations 2027-2036 de la Société de transport de Lévis",
+     "titreEn": null,
+     "montant": "16,5 M$",
+     "montantEn": null,
+     "divise": false,
+     "theme": "transport"
+    },
+    {
+     "id": "CE3566",
+     "numero": "CE3566",
+     "titre": "Financement de la dépense relative aux travaux de mises à niveau pour le 795, boulevard Alphonse-Desjardins pour l’année 2027",
+     "titreEn": null,
+     "montant": "1 115 000 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "travaux"
+    },
+    {
+     "id": "CE3560",
+     "numero": "CE3560",
+     "titre": "Financement de la dépense relative à la mise à niveau des équipements ferroviaires et à la reconstruction du pont Larochelle (secteur Saint-Étienne- de-Lauzon)",
+     "titreEn": null,
+     "montant": "946 000 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "travaux"
+    },
+    {
+     "id": "CE3579",
+     "numero": "CE3579",
+     "titre": "Bail concernant la location de salles au Complexe 2 glaces honco à intervenir avec 9296-0194 Québec inc. (275, avenue Taniata, secteur Saint-Romuald) et abrogation de la résolution CE2937 « Bail concernant la location de salles au Complexe 2 glaces honco à intervenir avec 9296 0194 Québec inc. (275, avenue Taniata, secteur Saint-Romuald) »",
+     "titreEn": null,
+     "montant": "382 451,32 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "immobilier"
+    }
+   ],
+   "signature": "26:20",
+   "rejets": 1,
+   "phrase": null,
+   "phraseEn": null,
+   "motsThemes": []
+  },
+  {
    "id": "CV_2026-11-10",
    "instance": "Conseil de la Ville",
    "instanceEn": "City council",
@@ -187,6 +269,87 @@
     "transport"
    ],
    "votes": []
+  },
+  {
+   "id": "CACCE_2026-11-04",
+   "instance": "Conseil d'arrondissement des Chutes-de-la-Chaudière-Est",
+   "instanceEn": "Chutes-de-la-Chaudière-Est borough council",
+   "date": "2026-11-04",
+   "nDecisions": 9,
+   "pv": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/11-2026-11-04_CACCE-2026-0259-a-CACCE-2026-0272.pdf",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "urbanisme",
+     "n": 7
+    },
+    {
+     "theme": "loisirs",
+     "n": 1
+    }
+   ],
+   "points": [
+    {
+     "id": "CACCE-2026-0262",
+     "numero": "CACCE-2026-0262",
+     "titre": "Rapport sur la consultation écrite",
+     "titreEn": null,
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "administration"
+    },
+    {
+     "id": "CACCE-2026-0263",
+     "numero": "CACCE-2026-0263",
+     "titre": "Demande de dérogation mineure – Superficie d’enseignes – 600, rue de la Concorde (secteur Saint-Romuald) - Lot 3 444 996 du cadastre du Québec (secteur Saint-Romuald)",
+     "titreEn": null,
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "urbanisme"
+    },
+    {
+     "id": "CACCE-2026-0264",
+     "numero": "CACCE-2026-0264",
+     "titre": "PIIA – Installation d’enseignes appliquées – 600, rue de la Concorde (secteur Saint-Romuald) – Canadian Tire",
+     "titreEn": null,
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "urbanisme"
+    },
+    {
+     "id": "CACCE-2026-0265",
+     "numero": "CACCE-2026-0265",
+     "titre": "PIIA – Installation d’une enseigne appliquée – 100-465, 3 avenue (secteur Saint-Romuald) – Les distributions ICE",
+     "titreEn": null,
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "urbanisme"
+    }
+   ],
+   "signature": "9:0",
+   "phrase": "Le conseil a approuvé plusieurs projets immobiliers : des installations d'enseignes pour Canadian Tire et Les distributions ICE, des rénovations extérieures de bâtiments à Saint-Jean-Chrysostome et secteurs patrimoniaux, ainsi que des travaux résidentiels incluant piscine et auvent à Saint-Jean-Chrysostome.",
+   "phraseEn": "The council approved several real estate projects: sign installations for Canadian Tire and Les distributions ICE, exterior renovations of buildings in Saint-Jean-Chrysostome and heritage sectors, as well as residential work including a pool and awning in Saint-Jean-Chrysostome.",
+   "motsCles": [
+    "enseignes",
+    "rénovations extérieures",
+    "installations"
+   ],
+   "motsClesEn": [
+    "sign installations",
+    "exterior renovations",
+    "installations"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-04T07:02:09.310Z",
+   "motsThemes": [
+    "urbanisme",
+    "urbanisme",
+    null
+   ]
   },
   {
    "id": "CE_2026-11-03",
@@ -1471,10 +1634,6 @@
   {
    "instance": "Conseil d'arrondissement des Chutes-de-la-Chaudière-Ouest",
    "date": "2026-11-18"
-  },
-  {
-   "instance": "Conseil d'arrondissement des Chutes-de-la-Chaudière-Est",
-   "date": "2026-11-04"
   },
   {
    "instance": "Conseil d'arrondissement de Desjardins",
