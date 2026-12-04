@@ -73,12 +73,15 @@
   function lienPied() {
     var pied = document.querySelector('footer');
     if (!pied || pied.querySelector('[data-temoins]')) return;
-    var cible = pied.querySelector('p:last-of-type') || pied;
+    // DQ : le lien rejoint « Les règles », « Abonnement »… (sinon il tombait hors colonne, collé au bord).
+    var groupe = pied.querySelector('.footer-right-group');
+    var cible = groupe || pied.querySelector('p:last-of-type') || pied;
     var a = document.createElement('a');
     a.href = '#';
     a.setAttribute('data-temoins', '');
     a.textContent = anglais() ? 'Cookies' : 'Témoins';
-    cible.appendChild(document.createTextNode(' · '));
+    if (groupe) a.className = 'footer-gh';
+    else cible.appendChild(document.createTextNode(' · '));
     cible.appendChild(a);
   }
 
