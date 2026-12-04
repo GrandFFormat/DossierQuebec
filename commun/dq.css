@@ -877,6 +877,11 @@
   .footer-gh{color:var(--paper); font-weight:700;}
   .footer-gh:hover{color:var(--yellow);}
   .footer-etmoi{color:var(--yellow);}
+  /* Thème sombre : --ink devient clair, le pied de page restait donc beige sous un texte gris (1,8:1). Il garde sa bande noire. */
+  html[data-theme="dark"] footer{background:var(--ink-bg); border-top:1px solid var(--line-soft);}
+  html[data-theme="dark"] .footer-gh,
+  html[data-theme="dark"] .footer-nav a,
+  html[data-theme="dark"] .footer-nav-villes > span:first-child{color:var(--ink);}
   .app{padding-bottom:0;}
   .dq-remonter{border:3px solid var(--ink); box-shadow:var(--shadow-sm); background:var(--yellow); color:var(--sur-clair);}
   .dq-remonter:hover{background:var(--ink-bg); color:var(--yellow);}
