@@ -2918,3 +2918,13 @@ html.etroit .city-flip{padding:0 6px;}
   html.entete-etroite .maple-flip{min-width:30px; margin-left:0;}
   html.entete-etroite .villes-menu{margin-left:4px;}
 }
+
+/* MODE SOMBRE — SURVOL DES RÉGLAGES (langue, taille du texte, thème).
+   La règle « petites surfaces jaunes » plus haut force un texte foncé
+   (--sur-clair) au survol, mais la refonte redéfinit plus loin le fond de
+   survol en --paper-2 (foncé) : texte noir sur fond noir. Sur téléphone,
+   le survol reste collé après un tap, donc « English » disparaissait du
+   menu ☰ en mode sombre. On remet le fond jaune que ce texte attend. */
+html[data-theme="dark"] .lang-toggle:hover,
+html[data-theme="dark"] .font-size-ctrl button:hover,
+html[data-theme="dark"] .theme-toggle:hover{ background:var(--yellow); }
