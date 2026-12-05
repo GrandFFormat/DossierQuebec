@@ -21,6 +21,36 @@ const PAGES = {
   elus: lienMenu('conseil-municipal'),
   lexique: lienMenu('lexique-municipal'),
 };
+// Grands projets de la ville (5 déc. 2026) : ceux du catalogue « projets de ville » de Mon dossier
+// (data/projets/index.json). Un projet qui correspond sort en premier et Entrée y mène directement.
+// On cherche dans son titre (FR et EN) et dans ces mots évidents ; jamais dans la description, trop large.
+const MOTS_PROJETS = {
+  tramway: 'tram tramcite reseau structurant transport structurant light rail streetcar',
+  logement: 'logements habitation hlm abordable social housing affordable',
+  'matieres-residuelles': 'dechets ordures recyclage compost collecte poubelles waste garbage recycling',
+  expocite: 'centre videotron videotron expo cite',
+  'milieux-humides': 'milieu humide marais tourbiere wetland wetlands',
+  'galeries-charlesbourg': 'galeries charlesbourg',
+  'interconnexion-quebec-levis': 'avenue des hotels lien levis interconnexion',
+  'namur-hippodrome': 'hippodrome blue bonnets namur',
+  'louvain-est': 'louvain ecoquartier',
+  'frederic-back': 'frederic back saint-michel carriere miron',
+  'grand-parc-ouest': 'grand parc ouest',
+  'eau-egouts': 'eau aqueduc egout egouts eau potable water sewer',
+  'securite-publique': 'police spvm pompiers securite police',
+  parcs: 'parc espaces verts parks',
+  'plan-urbanisme': 'urbanisme mobilite zonage urban plan',
+  'transport-collectif': 'stm metro autobus bus transport en commun rem transit',
+  itinerance: 'itinerants sans-abri refuge hebergement urgence homeless',
+  deneigement: 'neige deneiger snow removal',
+  velo: 'velos bixi rev piste cyclable cyclable bike bicycle cycling',
+  pietonnisation: 'pietonne pietonnes rue pietonne places publiques pedestrian',
+  canopee: 'arbres verdissement plantation trees tree canopy',
+  'stations-epuration': 'epuration eaux usees station epuration wastewater',
+  'jeux-du-quebec-2030': 'jeux du quebec finale levis 2030',
+  'guillaume-couture': 'guillaume couture boulevard guillaume-couture',
+};
+const lienProjet = (cle) => `/mon-dossier?ville=${encodeURIComponent(VILLE)}&projet=${encodeURIComponent(cle)}`;
 const avecQ = (page, q, extra = '') => `${page}?q=${encodeURIComponent(q)}${extra}`;
 const jeu = (nom) => fetch(`/${VILLE}/data/${nom}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 
@@ -36,6 +66,8 @@ function styles() {
 .rv-res a:hover, .rv-res a:focus { background: var(--accent-fond); }
 .rv-res a small { display: block; color: var(--doux); }
 .rv-res .rv-tout { color: var(--accent-encre); font-weight: 600; }
+.rv-res a.rv-projet { margin: 2px 6px 6px; padding: 8px 10px; border: 1px solid var(--accent); border-left-width: 4px; border-radius: var(--rayon); background: var(--accent-fond); font-weight: 600; }
+.rv-res a.rv-projet small { font-weight: 400; }
 .rv-res p { margin: 6px 12px; color: var(--doux); }
 @media (max-width: 640px) { .rv { flex-basis: 100%; max-width: none; margin-left: 0; } }
 .rv-trouve { outline: 3px solid var(--vedette); outline-offset: 3px; }`;
@@ -55,6 +87,8 @@ function charger() {
     lexique: jeu('lexique'),
     lexiqueEn: EN ? jeu('lexique-en') : Promise.resolve(null),
     decisions: jeu('decisions'),
+    projets: fetch(`/${VILLE}/data/projets/index.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+    projetsEn: EN ? fetch(`/${VILLE}/data/projets/en.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null) : Promise.resolve(null),
   };
   for (const [nom, p] of Object.entries(donnees)) p.then((v) => { prets[nom] = v; afficher(); });
   return donnees;
@@ -63,9 +97,23 @@ function charger() {
 
 function chercher(q) {
   const n = norm(q);
-  const out = { decisions: null, contrats: null, elus: null, lexique: null };
+  const out = { projets: null, decisions: null, contrats: null, elus: null, lexique: null };
   const contient = (...champs) => norm(champs.join(' ')).includes(n);
 
+  // Les projets : trois lettres au moins, sinon « pa » sortirait « Parcs » devant tout le reste.
+  if (prets.projets !== undefined && prets.projets && n.length >= 3) {
+    const en = prets.projetsEn?.projets ?? {};
+    const l = Object.entries(prets.projets.projets ?? {}).filter(([cle, p]) => {
+      const mots = norm([p.titre, en[cle]?.titre, MOTS_PROJETS[cle], cle.replace(/-/g, ' ')].join(' '));
+      return mots.includes(n) || n.split(/s+/).every((m) => m.length >= 3 && mots.includes(m));
+    });
+    l.sort((a, b) => (b[1].decisions ?? 0) - (a[1].decisions ?? 0));
+    out.projets = { n: l.length, l: l.slice(0, 3).map(([cle, p]) => ({
+      href: lienProjet(cle), projet: true,
+      titre: (EN && en[cle]?.titre) || p.titre,
+      sous: tr(`Grand projet · ${p.decisions} décision${p.decisions > 1 ? 's' : ''}`, `Major project · ${p.decisions} decision${p.decisions > 1 ? 's' : ''}`),
+    })) };
+  }
   if (prets.decisions !== undefined) {
     const l = (prets.decisions?.decisions ?? []).filter((d) => contient(d.objet, d.numero, d.id, (d.sommaires ?? []).join(' ')));
     l.sort((a, b) => String(b.date).localeCompare(String(a.date)));
@@ -97,6 +145,7 @@ function chercher(q) {
 
 let champ, boite;
 const SECTIONS = [
+  ['projets', 'Grands projets', 'Major projects'],
   ['decisions', 'Décisions', 'Decisions'],
   ['contrats', 'Contrats', 'Contracts'],
   ['elus', 'Élu·e·s', 'Elected officials'],
@@ -113,11 +162,11 @@ function afficher() {
   let enAttente = false;
   for (const [cle, fr, en] of SECTIONS) {
     const s = r[cle];
-    if (!PAGES[cle]) continue;
+    if (cle !== 'projets' && !PAGES[cle]) continue;
     if (!s) { if (prets[cle] === undefined) enAttente = true; continue; }
     total += s.n;
     if (!s.n) continue;
-    html += `<h3>${tr(fr, en)} (${s.n})</h3>` + s.l.map((x) => `<a href="${esc(x.href)}">${esc(court(x.titre))}${x.sous ? `<small>${esc(x.sous)}</small>` : ''}</a>`).join('');
+    html += `<h3>${tr(fr, en)} (${s.n})</h3>` + s.l.map((x) => `<a${x.projet ? ' class="rv-projet"' : ''} href="${esc(x.href)}">${esc(court(x.titre))}${x.sous ? `<small>${esc(x.sous)}</small>` : ''}</a>`).join('');
     if (cle === 'decisions' && s.n > PAR_SECTION) html += `<a class="rv-tout" href="${esc(avecQ(PAGES.decisions, q))}">${tr(`Voir les ${s.n} décisions`, `See all ${s.n} decisions`)} →</a>`;
     if (cle === 'contrats' && s.n > PAR_SECTION) html += `<a class="rv-tout" href="${esc(avecQ(PAGES.contrats, q))}">${tr(`Voir les ${s.n} contrats`, `See all ${s.n} contracts`)} →</a>`;
   }
