@@ -2926,5 +2926,9 @@ html.etroit .city-flip{padding:0 6px;}
    le survol reste collé après un tap, donc « English » disparaissait du
    menu ☰ en mode sombre. On remet le fond jaune que ce texte attend. */
 html[data-theme="dark"] .lang-toggle:hover,
-html[data-theme="dark"] .font-size-ctrl button:hover,
-html[data-theme="dark"] .theme-toggle:hover{ background:var(--yellow); }
+html[data-theme="dark"] .font-size-ctrl button:hover{ background:var(--yellow); }
+/* Le soleil du mode sombre reste jaune, même au survol / après un tap. */
+html[data-theme="dark"] .theme-toggle,
+html[data-theme="dark"] .theme-toggle:hover{
+  background:var(--card); --icone:var(--yellow); --derriere:var(--card);
+}
