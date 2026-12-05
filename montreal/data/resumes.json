@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T07:28:47.129Z",
+ "generatedAt": "2026-12-05T18:14:20.892Z",
  "modele": "claude-opus-5",
  "genereParIA": true,
  "avertissement": "Résumés produits automatiquement à partir du texte du sommaire décisionnel quand il est publié (source « sommaire »), sinon du texte de la résolution elle-même (source « resolution »), sans jugement de valeur et sans ajout extérieur au document. En cas d'écart, le PDF officiel fait foi.",
@@ -7,17 +7,17 @@
   "annee": "2026",
   "max": 40,
   "batch": true,
-  "depuis": "2026-10-05",
+  "depuis": "2026-10-06",
   "plafond": 120
  },
- "nombre": 9512,
- "genereCetteFois": 120,
+ "nombre": 9557,
+ "genereCetteFois": 45,
  "echecs": [],
  "cout": {
   "devise": "USD",
-  "montant": 2.3341,
-  "jetonsEntree": 664954,
-  "jetonsSortie": 53737
+  "montant": 0.5617,
+  "jetonsEntree": 142842,
+  "jetonsSortie": 16369
  },
  "resumes": [
   {
@@ -4993,6 +4993,1175 @@
    "jetons": {
     "entree": 5245,
     "sortie": 516
+   }
+  },
+  {
+   "id": "1265880008",
+   "numero": "1265880008",
+   "resolution": "CA26 28 193",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Accorder un contrat à Sanivac (9363-9888 Québec inc.) pour le service de nettoyage et vidange de puisards et chambres de vanne, incluant le transport et la disposition des résidus d'une durée de 3 ans - Dépense totale de 186 202,01 $, taxes incluses - Lot numéro 8 - Appel d'offres publics 26- 21520 (seul soumissionnaire conforme).",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=16",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de L'Île-Bizard–Sainte-Geneviève accorde un contrat de 186 202,01 $ (taxes incluses) à Sanivac (9363-9888 Québec inc.) pour nettoyer et vidanger ses puisards et chambres de vanne.",
+    "Le contrat couvre le nettoyage annuel des quelque 2 250 puisards de rue du territoire, ainsi que le transport et la disposition des boues récupérées.",
+    "L'entrepreneur doit remettre un rapport d'inspection de chaque puisard nettoyé, pour que l'arrondissement puisse faire les réparations nécessaires.",
+    "Le contrat s'étend du 1er janvier 2027 au 31 décembre 2029, sans possibilité de renouvellement.",
+    "L'arrondissement explique que ce nettoyage sert à prévenir les refoulements lors de fortes pluies ou de la fonte des neiges, et qu'il n'a pas les équipements requis à l'interne.",
+    "L'appel d'offres public 26-21520, mené avec 14 autres arrondissements, n'a reçu qu'un seul soumissionnaire conforme pour le lot 8.",
+    "Le contrat précédent accordé à la même entreprise en février 2024 s'élevait à 163 714,05 $."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "186 202,01 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.880Z",
+   "jetons": {
+    "entree": 5313,
+    "sortie": 542
+   }
+  },
+  {
+   "id": "CA26 08 0441",
+   "numero": null,
+   "resolution": "CA26 08 0441",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Soumis sommaire décisionnel numéro 1260299021 visant à adopter la Stratégie concertée 2026-2030 en sécurité urbaine de l’arrondissement de Saint-Laurent.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=21",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement de Saint-Laurent adopte à l'unanimité sa Stratégie concertée 2026-2030 en sécurité urbaine.",
+    "La stratégie vise à encadrer des actions coordonnées pour améliorer la sécurité et le sentiment de sécurité dans l'arrondissement.",
+    "Elle repose sur la concertation avec les institutions, les organismes communautaires, le secteur privé et les citoyennes et citoyens.",
+    "Elle découle de la Table en sécurité urbaine, que l'arrondissement a réactivée en 2024 pour élaborer la démarche.",
+    "Le document précise que la stratégie s'inscrit dans la Planification stratégique 2026-2030 de l'arrondissement et contribue aux résultats d'Agir pour Montréal 2026-2030.",
+    "Aucune somme d'argent n'est indiquée dans la décision."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.881Z",
+   "jetons": {
+    "entree": 2228,
+    "sortie": 398
+   }
+  },
+  {
+   "id": "1264364034",
+   "numero": "1264364034",
+   "resolution": "CA26 28 197",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "D'autoriser la disposition d'environ 15 000 documents retirés des collections des bibliothèques de la Ville de Montréal et leur réutilisation dans le cadre de la Vente de livres 2026 au profit de Centraide, leur don à divers organismes ou leur recyclage, selon leur état et leur potentiel de réemploi.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=32",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de L'Île-Bizard - Sainte-Geneviève se départit d'environ 15 000 documents retirés des rayons de sa bibliothèque depuis la fin de 2024 (livres et périodiques périmés, endommagés ou peu empruntés).",
+    "La vente de livres s'est tenue du 15 au 18 octobre 2026 : plus de 2 500 documents ont été vendus, et les 1 927,25 $ recueillis iront à Centraide du Grand Montréal.",
+    "Les livres, jeux, équipements et mobiliers en bon état seront offerts gratuitement aux écoles, CPE, garderies et OBNL de l'arrondissement.",
+    "Ce qui reste ira à l'organisme Les Amis de la Bibliothèque de Montréal, qui le distribuera gratuitement ou le revendra; les documents trop abîmés seront recyclés.",
+    "L'élagage libère de l'espace sur les rayons pour les nouvelles acquisitions, dans le cadre du réaménagement de la bibliothèque (programme RAC, libre-service et RFID).",
+    "Aucun impact financier pour la Ville; les achats à la vente se faisaient en argent comptant."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "1 927,25 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.881Z",
+   "jetons": {
+    "entree": 5828,
+    "sortie": 504
+   }
+  },
+  {
+   "id": "CA26 08 0420",
+   "numero": null,
+   "resolution": "CA26 08 0420",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "e Soumis sommaire décisionnel numéro 1266747004 afin d'approuver la tenue de la 6 édition de l'événement vitrine de soccer de FMS Pro Sports Management au Complexe sportif de Saint- Laurent en collaboration avec le Club de soccer de Saint-Laurent les 22, 23, 24, 29, 30 et 31 janvier 2027 et approuver une dérogation au règlement sur les tarifs pour une valeur approximative de 21 708 $, taxes incluses.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=11",
+   "source": "resolution",
+   "puces": [
+    "L'arrondissement de Saint-Laurent autorise la 6e édition de la vitrine de soccer de FMS Pro Sports Management au Complexe sportif de Saint-Laurent.",
+    "L'événement se tiendra sur deux fins de semaine : les 22, 23, 24, 29, 30 et 31 janvier 2027.",
+    "La Ville renonce aux tarifs normalement exigés pour l'utilisation des lieux, une dérogation évaluée à environ 21 708 $, taxes incluses.",
+    "Les meilleurs joueurs et joueuses de Saint-Laurent, répartis en une équipe masculine et une équipe féminine, joueront devant une quarantaine de représentants de collèges et d'universités américaines et canadiennes.",
+    "L'événement vise les joueurs de 14 à 21 ans et peut mener à des bourses d'études, selon les motifs invoqués.",
+    "L'organisme FMS Pro Sports Management agit en collaboration avec le Club de soccer de Saint-Laurent."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "21 708 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.881Z",
+   "jetons": {
+    "entree": 2605,
+    "sortie": 444
+   }
+  },
+  {
+   "id": "1267519001",
+   "numero": "1267519001",
+   "resolution": "CA26 28 199",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Règlement modifiant le règlement intérieur du conseil d'arrondissement de L'Île Bizard—Sainte- Geneviève sur la délégation de pouvoirs aux fonctionnaires et employés (CA28 0074-2) Avis de motion est donné par la mairesse d’arrondissement madame Danielle Myrand de l'inscription pour adoption à une séance subséquente du conseil d'arrondissement du règlement modifiant le Règlement intérieur du conseil d’arrondissement de L'Île Bizard—Sainte-Geneviève sur la délégation de pouvoirs aux fonctionnaires et employés (CA28 0074-2), lequel est déposé avec le sommaire décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=41",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de L'Île-Bizard—Sainte-Geneviève veut modifier son règlement sur la délégation de pouvoirs à ses fonctionnaires et employés.",
+    "Deux nouveaux niveaux sont ajoutés : le conseiller en ressources humaines (niveau 3) et l'agent conseil en ressources humaines (niveau 4).",
+    "Pour régler un litige devant la CNESST ou le Tribunal administratif du travail : le directeur d'arrondissement pourra trancher jusqu'à 50 000 $, les directeurs de direction, chefs de division, le secrétaire d'arrondissement et le conseiller en ressources humaines jusqu'à 25 000 $.",
+    "Pour régler un grief ou un litige de relations de travail : 50 000 $ et moins pour le directeur d'arrondissement, 25 000 $ et moins pour un fonctionnaire de niveau 2, 10 000 $ et moins pour un fonctionnaire de niveau 3.",
+    "La négociation des clauses locales avec les syndicats est confiée au fonctionnaire de niveau 1, qui désignera les représentants de l'employeur.",
+    "La mairesse d'arrondissement donne un avis de motion : le règlement sera adopté lors d'une séance ultérieure du conseil d'arrondissement."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "50 000$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.881Z",
+   "jetons": {
+    "entree": 4198,
+    "sortie": 543
+   }
+  },
+  {
+   "id": "1266983005",
+   "numero": "1266983005",
+   "resolution": "CA26 28 200",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Règlement sur la taxe relative aux services pour l'exercice financier 2027 de l'arrondissement de L'Île-Bizard—Sainte-Geneviève (CA28 0090). Avis de motion est donné par la mairesse d’arrondissement madame Danielle Myrand de l'inscription pour adoption à une séance subséquente du conseil d'arrondissement du règlement sur la taxe relative aux services pour l'exercice financier 2027 de l'arrondissement de L'Île-Bizard—Sainte-Geneviève, lequel est déposé avec le sommaire décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=45",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de L'Île-Bizard—Sainte-Geneviève prépare sa taxe locale de services pour 2027, prélevée sur tous les immeubles imposables de son territoire.",
+    "Le taux reste à 0,0848 $ par 100 $ d'évaluation et doit rapporter 3 862 000 $.",
+    "Le sommaire indique que la taxe locale sera indexée de 7,9 % pour 2027.",
+    "À cette séance, la mairesse d'arrondissement donne seulement l'avis de motion et dépose le règlement : l'adoption est prévue le 3 décembre 2026.",
+    "Le règlement entrerait en vigueur le 1er janvier 2027, avec publication en décembre 2026.",
+    "Les documents financiers seront mis en ligne sur le site web de l'arrondissement."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "3 862 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.881Z",
+   "jetons": {
+    "entree": 3452,
+    "sortie": 377
+   }
+  },
+  {
+   "id": "CA26 08 0440",
+   "numero": null,
+   "resolution": "CA26 08 0440",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Soumis sommaire décisionnel numéro 1260219017 relatif à la nomination d’un maire d’arrondissement suppléant ou d’une mairesse d'arrondissement suppléante pour la période du 7 novembre 2026 au 5 mars 2027.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=21",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement nomme la conseillère Vana Nazarian mairesse d'arrondissement suppléante du 7 novembre 2026 au 5 mars 2027.",
+    "Si elle ne peut pas agir, le conseiller Aref Salem prend la relève comme second maire suppléant.",
+    "Cette nomination fait suite à la fin du mandat de la conseillère Annie Gagnier à ce poste, le 6 novembre 2026.",
+    "La décision a été adoptée à l'unanimité."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.881Z",
+   "jetons": {
+    "entree": 2063,
+    "sortie": 338
+   }
+  },
+  {
+   "id": "1269606034",
+   "numero": "1269606034",
+   "resolution": "CA26 28 203",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Statuer sur la recommandation du comité consultatif d'urbanisme, conformément au Règlement sur les plans d'implantation et d'intégration architecturale (CA28 0015) de l'arrondissement de L'Île-Bizard—Sainte-Geneviève, concernant une demande de P.I.I.A. visant l'agrandissement d'une maison unifamiliale située sur la propriété sise au 593, rue Cherrier, correspondant au lot 4 589 188 du cadastre du Québec.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=57",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de L'Île-Bizard–Sainte-Geneviève approuve l'agrandissement d'une maison unifamiliale au 593, rue Cherrier.",
+    "Les travaux intègrent une partie de la galerie avant à la surface habitable, prolongent la façade avant et reconstruisent une galerie ouverte; le balcon existant est conservé.",
+    "Les matériaux extérieurs sont remplacés : revêtement de vinyle gris Chesapeake, bardeaux d'asphalte noirs, garde-corps, volets, escaliers et luminaires noirs.",
+    "Le document indique que la volumétrie, la toiture en pavillon et la hauteur du bâtiment de type American Foursquare sont conservées, sans changement d'implantation.",
+    "Le comité consultatif d'urbanisme s'est prononcé en faveur du projet le 20 octobre 2026; le conseil d'arrondissement statue le 3 novembre 2026.",
+    "Aucun aspect financier n'est rattaché au dossier."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.881Z",
+   "jetons": {
+    "entree": 4359,
+    "sortie": 442
+   }
+  },
+  {
+   "id": "CA26 08 0422",
+   "numero": null,
+   "resolution": "CA26 08 0422",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Dépôt par la directrice d’arrondissement des rapports globaux sur l’exercice des pouvoirs délégués en vertu du Règlement numéro RCA07-08-0012 sur la délégation de pouvoirs et ses amendements (sommaire décisionnel numéro 1260219013). Proposé par le conseiller Aref Salem; Appuyé par la conseillère Vana Nazarian, il est RÉSOLU À L'UNANIMITÉ : De prendre acte des rapports globaux sur l’exercice des pouvoirs délégués entre le 26 septembre et le 23 octobre 2026, en vertu du Règlement numéro RCA07-08-0012 sur la délégation de pouvoirs et ses amendements.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=12",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement prend acte des rapports sur les décisions prises par les fonctionnaires à qui des pouvoirs ont été délégués, pour la période du 26 septembre au 23 octobre 2026.",
+    "Les rapports sont déposés par la directrice d'arrondissement, puis envoyés aux archives. Aucune dépense ni mesure nouvelle n'est décidée."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.881Z",
+   "jetons": {
+    "entree": 2188,
+    "sortie": 228
+   }
+  },
+  {
+   "id": "CA26 08 0424",
+   "numero": null,
+   "resolution": "CA26 08 0424",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Soumis sommaire décisionnel numéro 1263152009 visant à offrir au conseil de la ville, en vertu de l’article 85, alinéa 2 de la Charte de la Ville de Montréal, métropole du Québec, la prise en charge par l'arrondissement de Saint-Laurent, des travaux de reconstruction des infrastructures souterraines (égout unitaire et aqueduc) et de surface (chaussée, trottoirs et bordures) sur la rue Roy, entre la rue de l'Église et le boulevard de la Côte-Vertu.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=13",
+   "source": "resolution",
+   "puces": [
+    "L'arrondissement de Saint-Laurent propose au conseil municipal de prendre en charge lui-même des travaux sur la rue Roy, entre la rue de l'Église et le boulevard de la Côte-Vertu.",
+    "Les travaux visent à reconstruire l'égout unitaire et l'aqueduc, ainsi que la chaussée, les trottoirs et les bordures.",
+    "Le Service de l'eau a signalé des déficiences hydrauliques du réseau d'égout unitaire sur ce tronçon et la nécessité d'intervenir.",
+    "La Ville invoque le bilan de l'état de ses réseaux d'eau, qui montre qu'une grande proportion nécessite des travaux de réhabilitation.",
+    "Cette façon de faire, acceptée par le conseil municipal en avril 2018, vise à réaliser plus de projets et à réduire les délais administratifs.",
+    "La décision a été adoptée à l'unanimité; le conseil de la ville doit encore accepter l'offre."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.882Z",
+   "jetons": {
+    "entree": 2594,
+    "sortie": 434
+   }
+  },
+  {
+   "id": "CA26 08 0437",
+   "numero": null,
+   "resolution": "CA26 08 0437",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Soumis sommaire décisionnel numéro 1264893010 relatif à la nomination d’un agent ou d’une agente technique en circulation et stationnement à la Section circulation et transport de la Direction des travaux publics de l'arrondissement de Saint-Laurent.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=19",
+   "source": "resolution",
+   "puces": [
+    "Saint-Laurent nomme Bruno Beni Twizere agent technique en circulation et stationnement, à la Section circulation et transport de la Direction des travaux publics.",
+    "La nomination prend effet le 14 novembre 2026, au salaire et conditions prévus à la convention collective des cols blancs.",
+    "Le poste était vacant depuis la promotion de son titulaire précédent.",
+    "Le poste a été affiché du 18 au 25 juin 2026 sous la juridiction du Service central des ressources humaines.",
+    "Le conseil d'arrondissement a adopté la nomination à l'unanimité."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.882Z",
+   "jetons": {
+    "entree": 2236,
+    "sortie": 296
+   }
+  },
+  {
+   "id": "1267982001",
+   "numero": "1267982001",
+   "resolution": "CA26 28 198",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Accepter le paiement d'une somme de 3 000,11 $ en règlement d'un recouvrement au montant de 3 431,14 $ en capital, plus intérêts et frais et à la suite du paiement du montant de 3 000,11 $, Radier des livres de la Ville la somme de 695,60 $ en capital et tout solde dû en intérêts / Compte no 80-301395-1, exercice 2023, MOD 01. / Somme réclamée à Group AK-MK Consultants en marketing et en investissements Inc. pour des frais d'annulation de travaux de démolition / IMPUTATION: arrondissement L'Île Bizard—Sainte-Geneviève.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=37",
+   "source": "sommaire",
+   "puces": [
+    "La Ville accepte 3 000,11 $ de l'entreprise Group AK-MK Consultants en marketing et en investissements Inc. en règlement complet d'une créance de 3 431,14 $.",
+    "Cette somme correspond à des frais d'annulation de travaux de démolition au 2396, chemin Bord-du-Lac, dans L'Île-Bizard—Sainte-Geneviève.",
+    "Une fois le paiement reçu, la Ville efface de ses livres le solde de 695,60 $ en capital, plus les intérêts dus.",
+    "Le Service des finances avait mandaté le recouvrement le 12 mars 2025; l'entreprise a ensuite offert un règlement.",
+    "La Ville dit accepter l'offre pour éviter les délais et les coûts d'un procès.",
+    "La radiation est imputée à l'arrondissement de L'Île-Bizard—Sainte-Geneviève."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "3 000,11 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.882Z",
+   "jetons": {
+    "entree": 3996,
+    "sortie": 407
+   }
+  },
+  {
+   "id": "1269452025",
+   "numero": "1269452025",
+   "resolution": "CA26 28 189",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Adopter le procès-verbal de la séance ordinaire du conseil d'arrondissement de L'Île-Bizard— Sainte-Geneviève du mardi 6 octobre 2026.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=4",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève approuve le procès-verbal de sa séance ordinaire du 6 octobre 2026, une formalité prévue par la Loi sur les cités et villes."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.882Z",
+   "jetons": {
+    "entree": 2943,
+    "sortie": 177
+   }
+  },
+  {
+   "id": "CA26 08 0438",
+   "numero": null,
+   "resolution": "CA26 08 0438",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Soumis sommaire décisionnel numéro 1264893011 relatif à la nomination d’un administrateur ou d’une administratrice réseaux de télécommunications à la Division des ressources informationnelles de la Direction des services administratifs et du greffe de l'arrondissement de Saint-Laurent.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=20",
+   "source": "resolution",
+   "puces": [
+    "L'arrondissement de Saint-Laurent nomme Yamina Beskri administratrice des réseaux de télécommunications à la Division des ressources informationnelles.",
+    "Le poste était vacant depuis le départ de son titulaire précédent.",
+    "Le concours a été affiché du 10 au 24 septembre 2026, sous la responsabilité du Service central des ressources humaines.",
+    "Le salaire et les conditions de travail suivent la convention collective des professionnels municipaux de Montréal (SPPMM).",
+    "La date d'entrée en fonction reste à confirmer; la décision a été adoptée à l'unanimité."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.882Z",
+   "jetons": {
+    "entree": 2287,
+    "sortie": 302
+   }
+  },
+  {
+   "id": "1267905017",
+   "numero": "1267905017",
+   "resolution": "CA26 28 194",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Approuver l'octroi d'une contribution financière à PME MTL Ouest-de-l'Île au montant de 4739 $ à titre de quote-part de l'arrondissement L'Île-Bizard—Sainte-Geneviève au frais de fonctionnement du commissariat industriel de l'organisme.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=21",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement L'Île-Bizard–Sainte-Geneviève verse 4 739 $ à PME MTL Ouest-de-l'Île pour 2026.",
+    "Cette somme est sa quote-part des frais de fonctionnement du commissariat industriel de l'organisme.",
+    "PME MTL Ouest-de-l'Île est un OBNL qui conseille les entrepreneurs, finance le démarrage et la croissance des PME, et fait la prospection d'investissements dans l'Ouest-de-l'Île.",
+    "L'organisme sert aussi de lien entre les industriels, les services d'urbanisme des villes et arrondissements et les locateurs.",
+    "Le même montant de 4 739 $ avait été versé en 2023, 2024 et 2025.",
+    "La décision doit être prise par le conseil d'arrondissement le 3 novembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "4739 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.882Z",
+   "jetons": {
+    "entree": 3983,
+    "sortie": 389
+   }
+  },
+  {
+   "id": "1264364039",
+   "numero": "1264364039",
+   "resolution": "CA26 28 195",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Approuver l'augmentation à l'IPC de 5,2 % pour l'année 2027 du loyer tel que stipulé dans la convention de bail entre le Centre de la petite enfance La Campamuse et l'arrondissement de L'Île- Bizard—Sainte-Geneviève.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=25",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de L'Île-Bizard—Sainte-Geneviève hausse de 5,2 % le loyer du Centre de la petite enfance La Campamuse pour 2027.",
+    "Le CPE loue à l'arrondissement l'immeuble du 265, boulevard Chevremont.",
+    "À partir du 1er janvier 2027, le loyer mensuel passe à 3 316,95 $ plus taxes, soit 163,96 $ de plus par mois.",
+    "L'augmentation suit l'indice des prix à la consommation (IPC) de la région de Montréal de l'année précédente, comme le prévoit le bail.",
+    "Le bail court sur cinq ans, du 1er janvier 2024 au 31 décembre 2028; le loyer sera de nouveau indexé en 2028.",
+    "Les loyers mensuels antérieurs : 2 775 $ en 2024, 2 991,45 $ en 2025 et 3 152,99 $ en 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "3 316,95 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.883Z",
+   "jetons": {
+    "entree": 4414,
+    "sortie": 426
+   }
+  },
+  {
+   "id": "CA26 08 0425",
+   "numero": null,
+   "resolution": "CA26 08 0425",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Soumis sommaire décisionnel 1269469006 visant à autoriser un projet particulier relatif à l’usage « 2212-22 salle de conditionnement physique », sur le lot 1 238 559 au cadastre du Québec, dans un bâtiment industriel situé au 3510, rue Griffith, en vertu du Règlement sur les projets particuliers de construction, de modification ou d’occupation d’un immeuble (RCA10-08- 5). Proposé par le conseiller Jacques Cohen; Appuyé par la conseillère Vana Nazarian, il est RÉSOLU À L'UNANIMITÉ : D’adopter un première résolution afin d’autoriser un projet particulier relatif à l’usage « 2212-22 salle de conditionnement physique », sur le lot 1 238 559 au cadastre du Québec, dans un bâtiment industriel",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=14",
+   "source": "resolution",
+   "puces": [
+    "Le conseil autorise, à l'unanimité, l'ouverture d'une salle de conditionnement physique dans un bâtiment industriel du 3510, rue Griffith.",
+    "Cet usage est permis malgré le zonage en vigueur dans la zone B14-020, qui ne le prévoyait pas.",
+    "L'autorisation ne vaut que pour la partie du terrain (lot 1 238 559) délimitée sur le plan joint à la résolution.",
+    "Le certificat d'autorisation d'usage ne sera délivré que si un certificat d'autorisation pour l'aménagement paysager est obtenu.",
+    "Toutes les autres règles d'urbanisme qui ne contredisent pas cette résolution continuent de s'appliquer.",
+    "Il s'agit d'une première résolution : la démarche d'approbation n'est pas terminée."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.883Z",
+   "jetons": {
+    "entree": 2956,
+    "sortie": 372
+   }
+  },
+  {
+   "id": "CA26 08 0431",
+   "numero": null,
+   "resolution": "CA26 08 0431",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Donner un avis de motion et déposer le projet de Règlement numéro RCA26-08-4 autorisant un emprunt au montant de 5 926 000 $ pour la réalisation du programme de protection des bâtiments de l'arrondissement (sommaire décisionnel 1267433004).",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=17",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement prend acte du dépôt d'un projet de règlement d'emprunt de 5 926 000 $.",
+    "L'argent servirait au programme de protection des bâtiments de l'arrondissement.",
+    "L'emprunt couvrirait les trois premières années du programme décennal d'immobilisations, soit 2027 à 2029.",
+    "Un avis de motion a été donné : le règlement sera proposé à une séance ultérieure.",
+    "Le dépôt a été pris en compte à l'unanimité."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "5 926 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.883Z",
+   "jetons": {
+    "entree": 2018,
+    "sortie": 274
+   }
+  },
+  {
+   "id": "CA26 210208",
+   "numero": null,
+   "resolution": "CA26 210208",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Déclaration en soutien au Canal de Lachine 4.0 : un levier stratégique de développement économique pour Verdun",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=3",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement de Verdun déclare son appui au projet Canal de Lachine 4.0, un projet de développement économique dans le Grand Sud-Ouest.",
+    "Le projet réunit huit partenaires : la Ville de Montréal, les arrondissements de Verdun, LaSalle, Lachine et du Sud-Ouest, PME MTL Grand Sud-Ouest, PME MTL Ouest-de-l'Île et Parcs Canada.",
+    "Verdun s'engage à tenir compte du plan d'action du Canal de Lachine 4.0 dans sa planification urbaine et ses futures résolutions.",
+    "L'arrondissement dit vouloir s'assurer d'avoir l'expertise pour soutenir les entreprises et commerces locaux, notamment dans le secteur Hickson-Dupuis.",
+    "Le conseil rappelle qu'il avait appuyé le 15 janvier 2024 la revitalisation du corridor industriel pilotée par PME MTL Grand Sud-Ouest et son plan d'action 2023-2025.",
+    "La déclaration ne prévoit aucune somme d'argent ni échéance."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.883Z",
+   "jetons": {
+    "entree": 2382,
+    "sortie": 488
+   }
+  },
+  {
+   "id": "CA26 08 0432",
+   "numero": null,
+   "resolution": "CA26 08 0432",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Donner un avis de motion et déposer le projet de Règlement numéro RCA26-08-5 autorisant un emprunt au montant de 20 743 000 $ pour la réalisation de travaux d’aménagement et de réaménagement de divers parcs (sommaire décisionnel 1267433003).",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=17",
+   "source": "resolution",
+   "puces": [
+    "Un avis de motion est donné et le projet de règlement d'emprunt RCA26-08-5 est déposé.",
+    "L'emprunt prévu est de 20 743 000 $ pour aménager et réaménager divers parcs.",
+    "Les travaux visent les trois premières années du programme décennal d'immobilisations, soit 2027 à 2029.",
+    "Le règlement devra être proposé à une séance ultérieure pour être adopté.",
+    "Le dépôt a été pris en acte à l'unanimité."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "20 743 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.883Z",
+   "jetons": {
+    "entree": 2027,
+    "sortie": 266
+   }
+  },
+  {
+   "id": "CA26 14 0257",
+   "numero": null,
+   "resolution": "CA26 14 0257",
+   "date": "2026-11-03",
+   "unite": "Direction des services administratifs et du greffe",
+   "objet": "Proclamation de la Semaine de la prévention de la criminalité, du 1er au 7 novembre 2026",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=5",
+   "source": "resolution",
+   "puces": [
+    "Le conseil de l'arrondissement Villeray–Saint-Michel–Parc-Extension proclame la semaine du 1er au 7 novembre 2026 « Semaine de la prévention de la criminalité » sur son territoire.",
+    "La proclamation vise à susciter l'organisation d'activités par les personnes concernées par la prévention de la criminalité, notamment pour éviter que des jeunes adhèrent au crime organisé.",
+    "Le conseil cite un diagnostic local du Centre International de la Prévention de la Criminalité sur le sentiment d'insécurité des filles, des femmes et des aînées du secteur.",
+    "Il rappelle que l'arrondissement agit en prévention par sa Stratégie jeunesse en prévention de la criminalité.",
+    "La semaine découle de la Semaine nationale de la prévention du crime, instaurée en 1983 par le ministère du Solliciteur général du Canada avec l'Alliance pour la prévention du crime."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.883Z",
+   "jetons": {
+    "entree": 2189,
+    "sortie": 420
+   }
+  },
+  {
+   "id": "1269606031",
+   "numero": "1269606031",
+   "resolution": "CA26 28 206",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Statuer sur la recommandation du comité consultatif d'urbanisme, conformément au Règlement sur les plans d'implantation et d'intégration architecturale (CA28 0015) de l'arrondissement de L'Île-Bizard—Sainte-Geneviève, concernant une demande de P.I.I.A. visant l'installation d'une clôture sur la propriété située au 1999, chemin Bord-du-Lac, correspondant au lot 4 589 955 du cadastre du Québec.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=69",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de L'Île-Bizard–Sainte-Geneviève approuve l'installation d'une clôture au 1999, chemin Bord-du-Lac.",
+    "La clôture est déjà en place : la demande sert à la régulariser après coup.",
+    "Il s'agit d'une clôture ornementale en métal d'environ 1,65 m de haut et 24,6 mètres de long, installée dans la cour avant.",
+    "Le terrain est visible depuis la rue et fait partie du secteur du « Parcours riverain et sa voie connexe », soumis à des critères d'intégration architecturale.",
+    "Le comité consultatif d'urbanisme s'est prononcé en faveur de la demande le 20 octobre 2026; le conseil d'arrondissement statue le 3 novembre 2026.",
+    "Aucun montant d'argent n'est associé à cette décision."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.883Z",
+   "jetons": {
+    "entree": 4121,
+    "sortie": 385
+   }
+  },
+  {
+   "id": "1264364042",
+   "numero": "1264364042",
+   "resolution": "CA26 28 209",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Autoriser une dérogation au Règlement sur les tarifs CA28 0088 (exercice 2026) afin de permettre à l'organisme à but non lucratif l'Association Sportive Bon Vieux Temps, l'utilisation d'heures de glace au Complexe Sportif Saint-Raphaël à titre gratuit, pour les activités d'initiation et de jeux libres de hockey pour les jeunes de l'arrondissement de L'Île-Bizard—Sainte-Geneviève pour la saison 2026-2027.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=82",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de L'Île-Bizard—Sainte-Geneviève accorde la gratuité des heures de glace au Complexe sportif Saint-Raphaël à l'Association Sportive du Bon Vieux Temps pour la saison 2026-2027.",
+    "Cette gratuité couvre les activités d'initiation et de hockey récréatif destinées aux jeunes de l'arrondissement.",
+    "L'organisme sans but non lucratif offre du hockey à faible coût aux jeunes de 4 à 18 ans; il bénéficiait auparavant de la gratuité pour la patinoire extérieure.",
+    "Le déménagement à l'intérieur a été demandé parce que les conditions météo et le raccourcissement des hivers faisaient perdre des heures d'activité.",
+    "L'arrondissement invoque aussi des difficultés d'entretien de la patinoire extérieure, faute de ressources et à cause du climat.",
+    "Les activités sont offertes gratuitement à tous les jeunes de l'arrondissement, avec possibilité d'emprunter du matériel sportif sans frais.",
+    "La décision sera intégrée aux ententes de prêt conclues avec l'organisme dans les mois à venir; aucun impact financier n'est chiffré."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.883Z",
+   "jetons": {
+    "entree": 4853,
+    "sortie": 513
+   }
+  },
+  {
+   "id": "1269452026",
+   "numero": "1269452026",
+   "resolution": "CA26 28 190",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Séance ordinaire du conseil d'arrondissement du mardi 3 novembre 2026 à 19 h 30 Adopter le procès-verbal de la séance extraordinaire du conseil d'arrondissement de L'Île- Bizard—Sainte-Geneviève du mercredi 14 octobre 2026.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=7",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'arrondissement de L'Île-Bizard—Sainte-Geneviève approuve le procès-verbal de sa séance extraordinaire du 14 octobre 2026, comme la loi l'exige à la séance ordinaire suivante.",
+    "Aucune dépense ni aucun engagement n'est rattaché à ce dossier."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.888Z",
+   "jetons": {
+    "entree": 2994,
+    "sortie": 210
+   }
+  },
+  {
+   "id": "CA26 08 0423",
+   "numero": null,
+   "resolution": "CA26 08 0423",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Soumis sommaire décisionnel numéro 1260524003 relatif à la délégation des membres du conseil à divers événements.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=12",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement de Saint-Laurent autorise une dépense de 780 $ pour l'achat de deux billets à 390 $ (sans taxes).",
+    "Les billets servent au Gala annuel d'Espoir pour la démence, organisé par l'équipe Hope of Dementia, le samedi 14 novembre 2026.",
+    "L'événement se tient au Crystal, au 5285, boulevard Henri-Bourassa Ouest, à Saint-Laurent.",
+    "Des membres du conseil, des membres de la direction et, s'il y a lieu, des représentants du milieu y participent.",
+    "Le conseil justifie la dépense par le fait que ces événements rapprochent les élus des citoyens.",
+    "Décision prise à l'unanimité à la séance ordinaire du 3 novembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "780 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.888Z",
+   "jetons": {
+    "entree": 2022,
+    "sortie": 371
+   }
+  },
+  {
+   "id": "CA26 210209",
+   "numero": null,
+   "resolution": "CA26 210209",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Résolution en appui à la Grande semaine des tout-petits",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=4",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement de Verdun appuie la Grande semaine des tout-petits, qui aura lieu du 16 au 22 novembre 2026 sous le thème « Un grand Québec commence petit ».",
+    "Le conseil mandate la mairesse pour proclamer verbalement cette semaine (le texte du document s'interrompt avant la fin de la décision).",
+    "La résolution rappelle que Verdun est reconnu « Municipalité amie des enfants » depuis 2017, grâce à un partenariat entre Unicef Canada et le Carrefour action municipale et famille.",
+    "Elle énumère les services offerts aux familles verdunoises : programmation jeunesse dans les bibliothèques, prêt gratuit d'équipement pour les parcs, événements familiaux.",
+    "Elle mentionne aussi les boîtes bébé offertes pendant plusieurs années dans les bibliothèques et les subventions pour les couches lavables.",
+    "La proposition a été adoptée à l'unanimité, sur proposition de la conseillère Stefana Lamasanu, appuyée par la conseillère Andréanne Moreau."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.888Z",
+   "jetons": {
+    "entree": 2850,
+    "sortie": 476
+   }
+  },
+  {
+   "id": "CA26 08 0436",
+   "numero": null,
+   "resolution": "CA26 08 0436",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Soumis sommaire décisionnel numéro 1261469007 relatif à la nomination d’un contremaître ou d’une contremaîtresse arrondissement – voirie et parcs à la Division de la voirie et de la signalisation de la Direction des travaux publics de l’arrondissement de Saint-Laurent.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=19",
+   "source": "resolution",
+   "puces": [
+    "L'arrondissement de Saint-Laurent nomme Jonathan Duguay contremaître arrondissement – voirie et parcs, à la Division de la voirie et de la signalisation de la Direction des travaux publics.",
+    "La nomination est rétroactive au 31 octobre 2026.",
+    "Le poste était permanent et vacant; il a été comblé par un concours tenu sous la responsabilité du Service des ressources humaines de la Ville de Montréal.",
+    "Ses conditions de travail sont celles des cadres administratifs de la Ville et de la Politique de rémunération des cadres.",
+    "La décision a été adoptée à l'unanimité."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.888Z",
+   "jetons": {
+    "entree": 2225,
+    "sortie": 309
+   }
+  },
+  {
+   "id": "CA26 08 0430",
+   "numero": null,
+   "resolution": "CA26 08 0430",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Donner un avis de motion et déposer le projet de Règlement numéro RCA26-08-3 autorisant un emprunt au montant de 5 008 000 $ pour les travaux de réfection routière, d’éclairage et de signalisation (sommaire décisionnel 1267433005).",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=16",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement a reçu le dépôt d'un projet de règlement d'emprunt de 5 008 000 $.",
+    "L'argent servirait à des travaux de réfection routière, d'éclairage et de signalisation.",
+    "Les travaux visés couvrent les trois premières années du programme décennal d'immobilisations, soit 2027 à 2029.",
+    "Un avis de motion a été donné : le règlement sera proposé pour adoption à une séance ultérieure.",
+    "La décision a été prise à l'unanimité à la séance du 3 novembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "5 008 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.889Z",
+   "jetons": {
+    "entree": 2053,
+    "sortie": 291
+   }
+  },
+  {
+   "id": "1269606035",
+   "numero": "1269606035",
+   "resolution": "CA26 28 202",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Statuer sur la recommandation du comité consultatif d'urbanisme, conformément au Règlement sur les plans d'implantation et d'intégration architecturale (CA28 0015) de l'arrondissement de L'Île-Bizard—Sainte-Geneviève, concernant une demande de P.I.I.A. visant l'agrandissement d'une maison unifamiliale située sur la propriété sise au 64, avenue des Cèdres, correspondant actuellement au lot 4 298 526 du cadastre du Québec.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=52",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de L'Île-Bizard–Sainte-Geneviève approuve l'agrandissement d'une maison unifamiliale au 64, avenue des Cèdres.",
+    "Les travaux prévoient un garage intégré double, de nouvelles pièces au rez-de-chaussée et au sous-sol, des ouvertures modifiées, un vestibule et des cours anglaises.",
+    "Le service d'aménagement urbain jugeait que le garage prenait trop de place visuellement en façade : il a proposé trois traitements architecturaux au comité consultatif d'urbanisme.",
+    "C'est l'option 3 qui est retenue, celle qui réduit la présence visuelle du garage; le demandeur l'a acceptée.",
+    "L'approbation est conditionnelle à la création officielle d'un nouveau lot (6 657 173), demandée le 30 septembre 2026.",
+    "La maison, construite en 1974, avait déjà été agrandie au début des années 2020 avec l'ajout d'un garage intégré."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.889Z",
+   "jetons": {
+    "entree": 6064,
+    "sortie": 434
+   }
+  },
+  {
+   "id": "CA26 08 0421",
+   "numero": null,
+   "resolution": "CA26 08 0421",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Soumis sommaire décisionnel numéro 1266747007 visant à autoriser le dépôt d'une demande de financement au Programme de soutien aux arrondissements pour l'aménagement et la réfection des jardins communautaires et collectifs publics pour l'agrandissement et la réfection du jardin communautaire du parc Saint-Laurent. Confirmer la participation financière de l'arrondissement si requis et assumer les frais d'entretien. Autoriser le directeur de la Culture, des sports, des loisirs et du développement social à signer les documents requis. Confirmer l'engagement de l'arrondissement à réaliser les activités énoncées à la demande de financement et s'assurer de la conformité du projet aux plans, à la",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=11",
+   "source": "resolution",
+   "puces": [
+    "L'arrondissement demande du financement à la Ville pour agrandir et rénover le jardin communautaire du parc Saint-Laurent.",
+    "L'argent viendrait du Programme de soutien aux arrondissements pour l'aménagement et la réfection des jardins communautaires et collectifs publics, déployé par le Bureau de la transition écologique et de la résilience de 2022 à 2031.",
+    "L'arrondissement s'engage à payer sa part si elle est exigée et à assumer les frais d'entretien du jardin.",
+    "Le directeur de la Culture, des sports, des loisirs et du développement social est autorisé à signer les documents de la demande.",
+    "L'arrondissement s'engage à réaliser les activités prévues et à respecter les plans, la réglementation d'urbanisme et les lois en vigueur.",
+    "Décision adoptée à l'unanimité; aucun montant n'est indiqué dans le texte."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.889Z",
+   "jetons": {
+    "entree": 2853,
+    "sortie": 402
+   }
+  },
+  {
+   "id": "CA26 210234",
+   "numero": null,
+   "resolution": "CA26 210234",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Motion visant le maintien du montant de la subvention octroyée à la Société de développement commercial Wellington et le report de la création d'un poste de commissaire économique local pour l'arrondissement de Verdun.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=15",
+   "source": "resolution",
+   "puces": [
+    "La motion demande de maintenir le montant de la subvention versée à la Société de développement commercial Wellington (SDC Wellington), à Verdun.",
+    "Elle demande aussi de reporter la création d'un poste de commissaire économique local pour l'arrondissement de Verdun.",
+    "Le texte rappelle que la subvention passerait de 203 297 $ cette année à 150 000 $ en 2027, 140 000 $ en 2028 et 130 000 $ en 2029, soit une baisse de 26 % dès 2027 et de 36 % en 2029.",
+    "Les motifs invoqués : la SDC Wellington gère un mandat de recrutement commercial confié par l'arrondissement en 2019 et offre une programmation culturelle gratuite.",
+    "Selon la motion, la coupe produirait des économies modestes pour l'arrondissement mais nuirait à la capacité d'action de la SDC.",
+    "Le document ne rapporte aucun vote sur la motion : la seule décision inscrite est la levée de la séance à 21 h 18."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "203 297 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.889Z",
+   "jetons": {
+    "entree": 2175,
+    "sortie": 447
+   }
+  },
+  {
+   "id": "1267905018",
+   "numero": "1267905018",
+   "resolution": "CA26 28 207",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Statuer sur la recommandation du comité consultatif d'urbanisme, conformément au Règlement sur les plans d'implantation et d'intégration architecturale (CA28 0015) de l'arrondissement de L'Île-Bizard—Sainte-Geneviève, concernant la demande de P.I.I.A. visant la modification d'éléments extérieurs par l'ajout d'allées piétonnes sur la propriété située au 15 615, boulevard Gouin, correspondant au lot 3 678 955 du cadastre du Québec.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=73",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de L'Île-Bizard–Sainte-Geneviève autorise le Cégep Gérald-Godin à aménager de nouvelles allées piétonnes sur son terrain, au 15 615, boulevard Gouin.",
+    "Une première allée reliera le site à la nouvelle halte piétonne-cycliste (angle rue du Pont et boulevard Gouin Ouest) et mènera au complexe sportif et à l'entrée principale; une seconde longera l'allée de circulation existante.",
+    "L'autorisation est donnée à condition que la portion rejoignant la halte soit en pavé uni Industria Série 300 et le reste de l'allée en pavé BLU-80.",
+    "Le cégep dit que le pavé Industria Série 300 gris calcaire ne sera pas disponible avant avril 2027, ce qui obligerait une seconde intervention au printemps 2027 pour la jonction avec la halte.",
+    "Les deux arbres le long du parcours seront conservés et protégés; aucun aménagement paysager ne sera touché, selon le document.",
+    "Le traitement de l'accès vers le stationnement arrière comprendra le même pavé uni et un marquage au sol.",
+    "Le comité consultatif d'urbanisme avait recommandé le projet, mais n'a pas examiné la nouvelle proposition de matériaux."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.889Z",
+   "jetons": {
+    "entree": 5434,
+    "sortie": 549
+   }
+  },
+  {
+   "id": "CA26 08 0427",
+   "numero": null,
+   "resolution": "CA26 08 0427",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Le Règlement numéro RCA08-08-0003-35 modifiant le Règlement numéro RCA08-08-0003 sur la régie interne des permis et certificats afin d’abroger les dispositions associées au processus d'autorisation de démolition d'un bâtiment est soumis au conseil d’arrondissement (sommaire décisionnel 1265663007).",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=15",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement adopte à l'unanimité un règlement qui modifie son règlement sur la régie interne des permis et certificats.",
+    "La modification abroge les dispositions liées au processus d'autorisation de démolition d'un bâtiment.",
+    "L'avis de motion avait été donné à la séance ordinaire du 6 octobre 2026.",
+    "Aucun montant n'est rattaché à cette décision."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.889Z",
+   "jetons": {
+    "entree": 2118,
+    "sortie": 234
+   }
+  },
+  {
+   "id": "CA26 08 0426",
+   "numero": null,
+   "resolution": "CA26 08 0426",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Le Règlement numéro RCA08-08-0001-185 modifiant le Règlement numéro RCA08-08-0001 sur le zonage afin d’y prévoir de nouvelles annexes dans le cadre de la concordance au PUM 2050 est soumis au conseil d’arrondissement (sommaire décisionnel 1265663006).",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=15",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement adopte, avec modifications, une modification au règlement de zonage RCA08-08-0001 (règlement RCA08-08-0001-185).",
+    "La modification ajoute de nouvelles annexes au règlement de zonage, pour le rendre conforme au PUM 2050.",
+    "Un avis de motion avait été donné à la séance ordinaire du 6 octobre 2026 par le conseiller Aref Salem.",
+    "La proposition, faite par le conseiller Jacques Cohen, a été adoptée à l'unanimité.",
+    "Le document ne précise pas le contenu des nouvelles annexes ni les secteurs visés."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.889Z",
+   "jetons": {
+    "entree": 2088,
+    "sortie": 314
+   }
+  },
+  {
+   "id": "1269606033",
+   "numero": "1269606033",
+   "resolution": "CA26 28 204",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Statuer sur la recommandation du comité consultatif d'urbanisme, conformément au Règlement sur les plans d'implantation et d'intégration architecturale (CA28 0015) de l'arrondissement de L'Île-Bizard—Sainte-Geneviève, concernant une demande de P.I.I.A. visant l'agrandissement d'une maison unifamiliale située sur la propriété sise au 1050, avenue Wilson, correspondant au lot 4 590 348 du cadastre du Québec.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=61",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de L'Île-Bizard–Sainte-Geneviève approuve l'agrandissement d'une maison unifamiliale au 1050, avenue Wilson.",
+    "L'ajout fait 148,1 m² et sera construit sur le côté gauche de la résidence.",
+    "Au rez-de-chaussée : un garage double et un salon à l'arrière; à l'étage : une salle d'entraînement et une salle de bain.",
+    "Le terrain, d'environ 24 544 m², est situé dans des zones inondables de faible et de grand courant selon les cartes en vigueur.",
+    "Le document indique que l'agrandissement reprend le style manoir du bâtiment existant, avec toitures à fortes pentes et pierre naturelle.",
+    "Le comité consultatif d'urbanisme s'est prononcé en faveur du projet le 20 octobre 2026; le conseil d'arrondissement statue le 3 novembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.889Z",
+   "jetons": {
+    "entree": 4595,
+    "sortie": 411
+   }
+  },
+  {
+   "id": "1264364033",
+   "numero": "1264364033",
+   "resolution": "CA26 28 208",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Autoriser l'occupation du domaine public sur le territoire de l'arrondissement de L'Île-Bizard— Sainte-Geneviève selon le site et l'horaire prévus pour chaque événement identifié au tableau intitulé: \"Liste des événements publics pour le conseil d'arrondissement du 3 novembre 2026\", jointe au sommaire décisionnel, et édicter les ordonnances applicables.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=78",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de L'Île-Bizard–Sainte-Geneviève autorise la tenue d'événements publics sur le domaine public, aux sites et horaires inscrits dans une liste jointe au dossier.",
+    "Les événements visés sont de nature communautaire, culturelle, sociale, sportive, éducative, multiculturelle, civique, commémorative ou de collecte de fonds.",
+    "Le conseil accorde des dérogations aux règlements sur la propreté et les nuisances et sur l'occupation du domaine public : cuisson d'aliments, musique et bruit, vente d'objets promotionnels ou pour levées de fonds.",
+    "Les organisateurs devront aussi obtenir, s'il y a lieu, les autorisations des pompiers, du SPVM, de la sécurité publique de l'arrondissement, des services ambulanciers et de la STM.",
+    "Les coûts du soutien de la Ville sont absorbés dans les budgets de fonctionnement des services concernés, selon le règlement sur les tarifs 2026 de l'arrondissement.",
+    "Les citoyens et intervenants touchés seront informés des impacts possibles des événements sur leur quotidien."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.889Z",
+   "jetons": {
+    "entree": 4951,
+    "sortie": 493
+   }
+  },
+  {
+   "id": "CA26 08 0439",
+   "numero": null,
+   "resolution": "CA26 08 0439",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Soumis sommaire décisionnel numéro 1261469008 relatif à la titularisation d'un employé col bleu au poste de préposé aux travaux et à l'entretien à la Division de la voirie et de la signalisation de la Direction des travaux publics de l'arrondissement de Saint-Laurent.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=20",
+   "source": "resolution",
+   "puces": [
+    "L'arrondissement de Saint-Laurent confirme (titularise) un employé col bleu au poste de préposé aux travaux et à l'entretien, à la Division de la voirie et de la signalisation des travaux publics.",
+    "La nomination prend effet rétroactivement au 31 octobre 2026.",
+    "Le poste était devenu vacant après un départ définitif.",
+    "L'arrondissement invoque le maintien du plancher d'emploi prévu à la convention collective des cols bleus.",
+    "Un processus de sélection a été tenu selon la convention collective du Syndicat des cols bleus regroupés de Montréal.",
+    "La décision a été adoptée à l'unanimité."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.889Z",
+   "jetons": {
+    "entree": 2137,
+    "sortie": 318
+   }
+  },
+  {
+   "id": "1269452027",
+   "numero": "1269452027",
+   "resolution": "CA26 28 191",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Adopter le procès-verbal de la séance extraordinaire du conseil d'arrondissement de L'Île- Bizard—Sainte-Geneviève du jeudi 22 octobre 2026.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=10",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève approuve le procès-verbal de sa séance extraordinaire du 22 octobre 2026, une formalité exigée à la séance ordinaire suivante."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.889Z",
+   "jetons": {
+    "entree": 2953,
+    "sortie": 177
+   }
+  },
+  {
+   "id": "CA26 08 0429",
+   "numero": null,
+   "resolution": "CA26 08 0429",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Le Règlement numéro RCA26-08-2 sur les projets particuliers de construction, de modification ou d’occupation d’un immeuble afin de réaliser une première phase de concordance au Plan d’urbanisme et de mobilité 2050 de la Ville de Montréal et abroger le Règlement numéro RCA10-08-5 sur les projets particuliers de construction, de modification ou d’occupation d’un immeuble est soumis au conseil d’arrondissement (sommaire décisionnel 1265663009).",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=16",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement adopte à l'unanimité, avec modifications, un nouveau règlement sur les projets particuliers de construction, de modification ou d'occupation d'un immeuble (PPCMOI).",
+    "Ce nouveau règlement remplace et abroge l'ancien règlement RCA10-08-5 qui encadrait les mêmes projets.",
+    "Le changement vise à harmoniser les règles de l'arrondissement avec le Plan d'urbanisme et de mobilité 2050 de la Ville de Montréal, en une première phase.",
+    "Un avis de motion avait été donné à la séance du 6 octobre 2026 par la conseillère Annie Gagnier; la proposition a été faite par le conseiller Jacques Cohen."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.889Z",
+   "jetons": {
+    "entree": 2337,
+    "sortie": 349
+   }
+  },
+  {
+   "id": "CA26 08 0428",
+   "numero": null,
+   "resolution": "CA26 08 0428",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Le Règlement numéro RCA26-08-1 sur la démolition des bâtiments afin de réaliser une première phase de concordance au Plan d’urbanisme et de mobilité 2050 de la Ville de Montréal et abroger le Règlement numéro RCA03-08-0002 sur la démolition des bâtiments principaux est soumis au conseil d’arrondissement (sommaire décisionnel 1265663008).",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=16",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement adopte, à l'unanimité et avec modifications, un nouveau règlement sur la démolition des bâtiments (RCA26-08-1).",
+    "Ce règlement vise une première phase de concordance avec le Plan d'urbanisme et de mobilité 2050 de la Ville de Montréal.",
+    "Il remplace l'ancien règlement sur la démolition des bâtiments principaux (RCA03-08-0002), qui est abrogé.",
+    "Un avis de motion annonçant ce règlement avait été donné à la séance ordinaire du 6 octobre 2026.",
+    "Le texte de la décision ne précise pas le contenu des règles de démolition ni les modifications apportées."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.889Z",
+   "jetons": {
+    "entree": 2222,
+    "sortie": 333
+   }
+  },
+  {
+   "id": "CA26 08 0444",
+   "numero": null,
+   "resolution": "CA26 08 0444",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Proposé par le conseiller Aref Salem; Appuyé par le conseiller Jacques Cohen, il est RÉSOLU À L’UNANIMITÉ : De lever la séance à 21 h 58. ADOPTÉ.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=23",
+   "source": "resolution",
+   "puces": [
+    "Le conseil met fin à la séance à 21 h 58, à l'unanimité."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.889Z",
+   "jetons": {
+    "entree": 1729,
+    "sortie": 120
+   }
+  },
+  {
+   "id": "1269606032",
+   "numero": "1269606032",
+   "resolution": "CA26 28 205",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Statuer sur la recommandation du comité consultatif d'urbanisme, conformément au Règlement sur les plans d'implantation et d'intégration architecturale (CA28 0015) de l'arrondissement de L'Île-Bizard—Sainte-Geneviève, concernant une demande de P.I.I.A. visant le remplacement du revêtement de toiture de la propriété située au 417, rue Closse, correspondant au lot 4 295 544 du cadastre du Québec.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=65",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de L'Île-Bizard–Sainte-Geneviève autorise le remplacement de la toiture d'une maison unifamiliale au 417, rue Closse.",
+    "Les nouveaux bardeaux d'asphalte (modèle Cambridge d'IKO, couleur « Brun double ») sont identiques à ceux déjà en place.",
+    "Aucun changement à la forme, à la pente ou à l'apparence du bâtiment n'est prévu : il s'agit d'un remplacement dû à l'usure normale.",
+    "La propriété fait partie du développement Campeau, un ensemble résidentiel des années 1970 soumis à des règles d'intégration architecturale.",
+    "Le comité consultatif d'urbanisme s'est prononcé en faveur de la demande le 20 octobre 2026; le conseil d'arrondissement devait trancher le 3 novembre 2026.",
+    "Aucun montant n'est associé à cette décision."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.889Z",
+   "jetons": {
+    "entree": 4467,
+    "sortie": 414
+   }
+  },
+  {
+   "id": "1262714007",
+   "numero": "1262714007",
+   "resolution": "CA26 28 201",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Règlement sur les tarifs de l'arrondissement de L'Île-Bizard—Sainte-Geneviève (exercice financier 2027) Avis de motion est donné par le conseiller d’arrondissement monsieur Alain Wilson de l’inscription pour adoption à une séance subséquente du conseil d'arrondissement du règlement sur les tarifs de l'arrondissement de L'Île-Bizard—Sainte-Geneviève (exercice financier 2027) », lequel est déposé avec le sommaire décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=48",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de L'Île-Bizard—Sainte-Geneviève annonce son futur règlement fixant les tarifs des biens, services et activités pour l'année 2027.",
+    "À cette étape, le conseil donne seulement un avis de motion et dépose le projet de règlement : aucun tarif n'est adopté ce soir.",
+    "L'adoption est prévue le 1er décembre 2026, pour une entrée en vigueur le 1er janvier 2027.",
+    "Le document ne précise aucun montant ni aucune grille de tarifs.",
+    "Un avis public d'entrée en vigueur sera publié sur le site internet de l'arrondissement."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.889Z",
+   "jetons": {
+    "entree": 3461,
+    "sortie": 313
+   }
+  },
+  {
+   "id": "1269452029",
+   "numero": "1269452029",
+   "resolution": "CA26 28 196",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Prendre acte du dépôt des rapports sur l'exercice des pouvoirs délégués aux fonctionnaires et employé.es, pour la période du 1er au 30 septembre 2026, en vertu du règlement CA28 0074.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=29",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil de l'arrondissement L'Île-Bizard–Sainte-Geneviève prend acte du dépôt des rapports sur les décisions prises par les fonctionnaires et employé.es dans le cadre des pouvoirs qui leur sont délégués, pour la période du 1er au 30 septembre 2026."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.889Z",
+   "jetons": {
+    "entree": 2960,
+    "sortie": 202
+   }
+  },
+  {
+   "id": "1269452028",
+   "numero": "1269452028",
+   "resolution": "CA26 28 192",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Prendre acte des procès-verbaux et des comptes rendus des comités de l'arrondissement de L'Île- Bizard—Sainte-Geneviève.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=13",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève prend acte du dépôt de deux documents de comités : le procès-verbal du comité consultatif d'urbanisme du 15 septembre 2026 et le compte rendu du comité de sécurité publique, circulation et mesures d'urgence du 21 septembre 2026. Aucune dépense ni mesure n'y est rattachée."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-05T18:14:20.889Z",
+   "jetons": {
+    "entree": 2921,
+    "sortie": 237
    }
   },
   {

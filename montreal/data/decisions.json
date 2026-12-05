@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T07:19:41.854Z",
+ "generatedAt": "2026-12-05T18:05:22.024Z",
  "source": "https://ville.montreal.qc.ca/documents/Adi_Public/",
  "licence": "Documents publics de la Ville de Montréal — reproduction avec mention de la source, lecture gratuite (voir README).",
  "parametres": {
@@ -11,11 +11,11 @@
   ]
  },
  "partiel": false,
- "totalDisponible": 8314,
- "nombre": 8314,
- "nouveauxDepuisDerniereExecution": 198,
- "seancesLues": 204,
- "seancesEnAttente": 37,
+ "totalDisponible": 8339,
+ "nombre": 8339,
+ "nouveauxDepuisDerniereExecution": 25,
+ "seancesLues": 205,
+ "seancesEnAttente": 36,
  "themes": {
   "procedure": {
    "libelle": "Procédure",
@@ -91,15 +91,15 @@
   "type": [
    {
     "valeur": "Résolution",
-    "n": 7906
+    "n": 7929
    },
    {
     "valeur": "Procès-verbal",
-    "n": 204
+    "n": 205
    },
    {
     "valeur": "Ordre du jour",
-    "n": 204
+    "n": 205
    }
   ],
   "instance": [
@@ -172,15 +172,15 @@
     "n": 216
    },
    {
+    "valeur": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+    "n": 207
+   },
+   {
     "valeur": "Conseil d'arrondissement de Rosemont–La Petite-Patrie",
     "n": 206
    },
    {
     "valeur": "Conseil d'arrondissement de Verdun",
-    "n": 182
-   },
-   {
-    "valeur": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
     "n": 182
    },
    {
@@ -1377,11 +1377,11 @@
   "theme": [
    {
     "valeur": "procedure",
-    "n": 1516
+    "n": 1525
    },
    {
     "valeur": "urbanisme",
-    "n": 1123
+    "n": 1130
    },
    {
     "valeur": "transport",
@@ -1389,7 +1389,7 @@
    },
    {
     "valeur": "environnement",
-    "n": 680
+    "n": 681
    },
    {
     "valeur": "contrats",
@@ -1397,11 +1397,11 @@
    },
    {
     "valeur": "administration",
-    "n": 544
+    "n": 545
    },
    {
     "valeur": "loisirs",
-    "n": 403
+    "n": 405
    },
    {
     "valeur": "culture",
@@ -1413,19 +1413,19 @@
    },
    {
     "valeur": "finances",
-    "n": 281
+    "n": 283
+   },
+   {
+    "valeur": "immobilier",
+    "n": 267
    },
    {
     "valeur": "travaux",
     "n": 267
    },
    {
-    "valeur": "immobilier",
-    "n": 265
-   },
-   {
     "valeur": "economie",
-    "n": 253
+    "n": 254
    },
    {
     "valeur": "honneurs",
@@ -1634,6 +1634,24 @@
    "odj": null
   },
   {
+   "id": "CA_Pmr_2026-12-09_18h30",
+   "instance": "CA_Pmr",
+   "arrondissement": "Le Plateau-Mont-Royal",
+   "nomInstance": "Conseil d'arrondissement du Plateau-Mont-Royal",
+   "date": "2026-12-09",
+   "heure": "18h30",
+   "variante": "ORDI",
+   "source": "page « Ordres du jour et procès-verbaux » de l'arrondissement (visualiseur)",
+   "documents": {
+    "ODJ": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17807"
+   },
+   "preuve": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17807",
+   "nom": "Conseil d'arrondissement du Plateau-Mont-Royal",
+   "etat": "à venir",
+   "pv": null,
+   "odj": null
+  },
+  {
    "id": "CE_2026-12-02_09h00",
    "instance": "CE",
    "nom": "Comité exécutif",
@@ -1647,7 +1665,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-12-02_09h00_FR.pdf",
@@ -1666,14 +1684,14 @@
    "source": "sondage des documents publiés",
    "preuve": "CA_Anj_ODJ_ORDI_2026-12-01_19h00_FR.pdf",
    "documents": {
-    "ODJ": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17759"
+    "ODJ": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17812"
    },
    "sourceOdj": "page de l’arrondissement (sommaires décisionnels annexés)",
    "nom": "Conseil d'arrondissement de Anjou",
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-12-01_19h00_FR.pdf",
@@ -1695,7 +1713,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-12-01_18h30_FR.pdf",
@@ -1717,7 +1735,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-12-01_19h30_FR.pdf",
@@ -1739,7 +1757,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-12-01_19h00_FR.pdf",
@@ -1761,7 +1779,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-12-01_19h00_FR.pdf",
@@ -1783,7 +1801,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-12-01_19h30_FR.pdf",
@@ -1805,7 +1823,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-12-01_19h00_FR.pdf",
@@ -1827,7 +1845,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-12-01_18h30_FR.pdf",
@@ -1849,7 +1867,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-11-25_09h00_FR.pdf",
@@ -1871,7 +1889,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_PV_EXTRA_2026-11-24_19h00_FR.pdf",
@@ -1893,7 +1911,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_EXTRA_2026-11-24_13h00_FR.pdf",
@@ -1915,7 +1933,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_PV_ORDI_2026-11-19_16h00_FR.pdf",
@@ -1937,7 +1955,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-11-17_09h00_FR.pdf",
@@ -1959,7 +1977,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-11-16_13h00_FR.pdf",
@@ -1981,7 +1999,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-11-11_09h00_FR.pdf",
@@ -2003,7 +2021,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-11-11_08h00_FR.pdf",
@@ -2025,7 +2043,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_PV_ORDI_2026-11-10_18h30_FR.pdf",
@@ -2047,7 +2065,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_PV_ORDI_2026-11-09_19h00_FR.pdf",
@@ -2106,16 +2124,12 @@
    "source": "sondage des documents publiés",
    "preuve": "CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf",
    "nom": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
-   "etat": "procès-verbal non publié",
-   "pv": null,
-   "odj": null,
-   "essaye": "2026-12-04",
-   "essais": [
-    {
-     "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf",
-     "resultat": "pas un PDF — page « 404 Page introuvable - 404 not found »"
-    }
-   ]
+   "etat": "lue",
+   "versionLecture": "13.2",
+   "pv": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf",
+   "odj": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf",
+   "nombreResolutions": 23,
+   "lueLe": "2026-12-05"
   },
   {
    "id": "CA_Out_2026-11-03_19h00",
@@ -2131,7 +2145,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf",
@@ -2243,7 +2257,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Lac/CA_Lac_PV_ORDI_2026-11-02_19h00_FR.pdf",
@@ -2265,7 +2279,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf",
@@ -2287,7 +2301,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf",
@@ -2309,7 +2323,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mtn/CA_Mtn_PV_ORDI_2026-11-02_19h00_FR.pdf",
@@ -2335,7 +2349,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pir/CA_Pir_PV_ORDI_2026-11-02_19h00_FR.pdf",
@@ -2360,7 +2374,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_PV_ORDI_2026-11-02_18h30_FR.pdf",
@@ -2382,7 +2396,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rpp/CA_Rpp_PV_ORDI_2026-11-02_19h00_FR.pdf",
@@ -2404,7 +2418,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sld/CA_Sld_PV_ORDI_2026-11-02_19h00_FR.pdf",
@@ -2462,7 +2476,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-10-20_09h00_FR.pdf",
@@ -2896,7 +2910,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-09-22_09h00_FR.pdf",
@@ -3276,7 +3290,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-08-25_09h00_FR.pdf",
@@ -3746,7 +3760,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-06-16_09h00_FR.pdf",
@@ -4234,7 +4248,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-05-12_09h00_FR.pdf",
@@ -5080,7 +5094,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-04-07_19h00_FR.pdf",
@@ -5608,7 +5622,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-02-17_09h00_FR.pdf",
@@ -6096,7 +6110,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-04",
+   "essaye": "2026-12-05",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-01-27_09h00_FR.pdf",
@@ -8402,7 +8416,7 @@
    "sommaireId": null,
    "nombreResolutions": 28,
    "nombrePages": 29,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -8424,7 +8438,7 @@
    "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -8447,7 +8461,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=2",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -8470,7 +8484,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=2",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "defaut"
   },
@@ -8493,7 +8507,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=3",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=43",
    "sommaireId": "1265612028",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "loisirs",
    "themeSource": "objet"
   },
@@ -8516,7 +8530,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=3",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=55",
    "sommaireId": "1263080001",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "contrats",
    "themeSource": "objet"
   },
@@ -8539,7 +8553,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=4",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=65",
    "sommaireId": "1269915005",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet",
    "projets": [
@@ -8565,7 +8579,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=5",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=95",
    "sommaireId": "1265612033",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "objet"
   },
@@ -8588,7 +8602,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=5",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=100",
    "sommaireId": "1265612030",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "securite",
    "themeSource": "objet"
   },
@@ -8611,7 +8625,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=6",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=108",
    "sommaireId": "1269573016",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "contrats",
    "themeSource": "objet"
   },
@@ -8634,7 +8648,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=6",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=115",
    "sommaireId": "1269573007",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -8657,7 +8671,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=7",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=130",
    "sommaireId": "1268890010",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -8680,7 +8694,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=8",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=154",
    "sommaireId": "1268890011",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -8703,7 +8717,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=8",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=173",
    "sommaireId": "1268890012",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -8726,7 +8740,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=9",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=199",
    "sommaireId": "1263178021",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -8749,7 +8763,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=9",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=210",
    "sommaireId": "1263178022",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -8772,7 +8786,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=10",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=218",
    "sommaireId": "1263178023",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -8795,7 +8809,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=10",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=227",
    "sommaireId": "1267203016",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -8818,7 +8832,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=11",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=239",
    "sommaireId": "1265612024",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "honneurs",
    "themeSource": "objet"
   },
@@ -8841,7 +8855,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=11",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=273",
    "sommaireId": "1265612014",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "finances",
    "themeSource": "objet"
   },
@@ -8864,7 +8878,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=11",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=281",
    "sommaireId": "1268890013",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -8887,7 +8901,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=13",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=307",
    "sommaireId": "1268890008",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -8910,7 +8924,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=13",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=320",
    "sommaireId": "1265612012",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -8933,7 +8947,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=14",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=356",
    "sommaireId": "1267077014",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -8956,7 +8970,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=16",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=424",
    "sommaireId": "1268890005",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -8979,7 +8993,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=21",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=506",
    "sommaireId": "1268890003",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -9002,7 +9016,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=27",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=580",
    "sommaireId": "1265612031",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -9025,7 +9039,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=28",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=585",
    "sommaireId": "1265612029",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -9048,7 +9062,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=28",
    "sommairePdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17746#page=592",
    "sommaireId": "1265612027",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -9071,9 +9085,584 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-11-03_19h00_FR.pdf#page=28",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "defaut"
+  },
+  {
+   "id": "CA_Ibs_2026-11-03_19h30_PV",
+   "numero": null,
+   "objet": "Procès-verbal — Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève, séance ordinaire du 2026-11-03",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Procès-verbal",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": null,
+   "dossier": null,
+   "resultat": null,
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf",
+   "sommairePdf": null,
+   "sommaireId": null,
+   "nombreResolutions": 23,
+   "nombrePages": 12,
+   "nouveau": true,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA_Ibs_2026-11-03_19h30_ODJ",
+   "numero": null,
+   "objet": "Ordre du jour — Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève, séance du 2026-11-03 (29 points)",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Ordre du jour",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": null,
+   "dossier": null,
+   "resultat": null,
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf",
+   "sommairePdf": null,
+   "sommaireId": null,
+   "nouveau": true,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 188",
+   "numero": "CA26 28 188",
+   "objet": "Adoption de l'ordre du jour de la séance du conseil d'arrondissement",
+   "categorie": "Adoption de l'ordre du jour de la séance du conseil d'arrondissement",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "10.02",
+   "dossier": null,
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=1",
+   "sommairePdf": null,
+   "sommaireId": null,
+   "nouveau": true,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 189",
+   "numero": "CA26 28 189",
+   "objet": "Adopter le procès-verbal de la séance ordinaire du conseil d'arrondissement de L'Île-Bizard— Sainte-Geneviève du mardi 6 octobre 2026.",
+   "categorie": "Adopter le procès-verbal de la séance ordinaire du conseil d'arrondissement de L'Île-Bizard -",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "10.07",
+   "dossier": "1269452025",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=3",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=4",
+   "sommaireId": "1269452025",
+   "nouveau": true,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 190",
+   "numero": "CA26 28 190",
+   "objet": "Séance ordinaire du conseil d'arrondissement du mardi 3 novembre 2026 à 19 h 30 Adopter le procès-verbal de la séance extraordinaire du conseil d'arrondissement de L'Île- Bizard—Sainte-Geneviève du mercredi 14 octobre 2026.",
+   "categorie": "Adopter le procès-verbal de la séance extraordinaire du conseil d'arrondissement de L'Île-Bizard -",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "10.08",
+   "dossier": "1269452026",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=3",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=7",
+   "sommaireId": "1269452026",
+   "nouveau": true,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 191",
+   "numero": "CA26 28 191",
+   "objet": "Adopter le procès-verbal de la séance extraordinaire du conseil d'arrondissement de L'Île- Bizard—Sainte-Geneviève du jeudi 22 octobre 2026.",
+   "categorie": "Adopter le procès-verbal de la séance extraordinaire du conseil d'arrondissement de L'Île-Bizard",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "10.09",
+   "dossier": "1269452027",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=4",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=10",
+   "sommaireId": "1269452027",
+   "nouveau": true,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 192",
+   "numero": "CA26 28 192",
+   "objet": "Prendre acte des procès-verbaux et des comptes rendus des comités de l'arrondissement de L'Île- Bizard—Sainte-Geneviève.",
+   "categorie": "Prendre acte des procès-verbaux et des comptes rendus des comités de l'arrondissement de",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "10.10",
+   "dossier": "1269452028",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=4",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=13",
+   "sommaireId": "1269452028",
+   "nouveau": true,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 193",
+   "numero": "CA26 28 193",
+   "objet": "Accorder un contrat à Sanivac (9363-9888 Québec inc.) pour le service de nettoyage et vidange de puisards et chambres de vanne, incluant le transport et la disposition des résidus d'une durée de 3 ans - Dépense totale de 186 202,01 $, taxes incluses - Lot numéro 8 - Appel d'offres publics 26- 21520 (seul soumissionnaire conforme).",
+   "categorie": "Accorder un contrat à Sanivac (9363-9888 Québec inc.) pour le service de nettoyage et vidange",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "20.01",
+   "dossier": "1265880008",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=5",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=16",
+   "sommaireId": "1265880008",
+   "nouveau": true,
+   "theme": "loisirs",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 194",
+   "numero": "CA26 28 194",
+   "objet": "Approuver l'octroi d'une contribution financière à PME MTL Ouest-de-l'Île au montant de 4739 $ à titre de quote-part de l'arrondissement L'Île-Bizard—Sainte-Geneviève au frais de fonctionnement du commissariat industriel de l'organisme.",
+   "categorie": "Approuver l'octroi d'une contribution financière à PME MTL Ouest-de-l'Île au montant de 4739 $ à",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "20.02",
+   "dossier": "1267905017",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=5",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=21",
+   "sommaireId": "1267905017",
+   "nouveau": true,
+   "theme": "economie",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 195",
+   "numero": "CA26 28 195",
+   "objet": "Approuver l'augmentation à l'IPC de 5,2 % pour l'année 2027 du loyer tel que stipulé dans la convention de bail entre le Centre de la petite enfance La Campamuse et l'arrondissement de L'Île- Bizard—Sainte-Geneviève.",
+   "categorie": "Approuver l'augmentation à l'IPC de 5,2 % pour l'année 2027 du loyer tel que stipulé dans la",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "20.03",
+   "dossier": "1264364039",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=5",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=25",
+   "sommaireId": "1264364039",
+   "nouveau": true,
+   "theme": "immobilier",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 196",
+   "numero": "CA26 28 196",
+   "objet": "Prendre acte du dépôt des rapports sur l'exercice des pouvoirs délégués aux fonctionnaires et employé.es, pour la période du 1er au 30 septembre 2026, en vertu du règlement CA28 0074.",
+   "categorie": "Prendre acte du dépôt des rapports sur l'exercice des pouvoirs délégués aux fonctionnaires et",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "30.01",
+   "dossier": "1269452029",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=6",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=29",
+   "sommaireId": "1269452029",
+   "nouveau": true,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 197",
+   "numero": "CA26 28 197",
+   "objet": "D'autoriser la disposition d'environ 15 000 documents retirés des collections des bibliothèques de la Ville de Montréal et leur réutilisation dans le cadre de la Vente de livres 2026 au profit de Centraide, leur don à divers organismes ou leur recyclage, selon leur état et leur potentiel de réemploi.",
+   "categorie": "D'autoriser la disposition d'environ 15 000 documents retirés des collections des bibliothèques de",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "30.02",
+   "dossier": "1264364034",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=6",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=32",
+   "sommaireId": "1264364034",
+   "nouveau": true,
+   "theme": "environnement",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 198",
+   "numero": "CA26 28 198",
+   "objet": "Accepter le paiement d'une somme de 3 000,11 $ en règlement d'un recouvrement au montant de 3 431,14 $ en capital, plus intérêts et frais et à la suite du paiement du montant de 3 000,11 $, Radier des livres de la Ville la somme de 695,60 $ en capital et tout solde dû en intérêts / Compte no 80-301395-1, exercice 2023, MOD 01. / Somme réclamée à Group AK-MK Consultants en marketing et en investissements Inc. pour des frais d'annulation de travaux de démolition / IMPUTATION: arrondissement L'Île Bizard—Sainte-Geneviève.",
+   "categorie": "Accepter le paiement d'une somme de 3 000,11 $ en règlement d'un recouvrement au montant",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "30.03",
+   "dossier": "1267982001",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=7",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=37",
+   "sommaireId": "1267982001",
+   "nouveau": true,
+   "theme": "urbanisme",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 199",
+   "numero": "CA26 28 199",
+   "objet": "Règlement modifiant le règlement intérieur du conseil d'arrondissement de L'Île Bizard—Sainte- Geneviève sur la délégation de pouvoirs aux fonctionnaires et employés (CA28 0074-2) Avis de motion est donné par la mairesse d’arrondissement madame Danielle Myrand de l'inscription pour adoption à une séance subséquente du conseil d'arrondissement du règlement modifiant le Règlement intérieur du conseil d’arrondissement de L'Île Bizard—Sainte-Geneviève sur la délégation de pouvoirs aux fonctionnaires et employés (CA28 0074-2), lequel est déposé avec le sommaire décisionnel.",
+   "categorie": "Avis de motion et dépôt - Règlement modifiant le règlement intérieur du conseil d'arrondissement",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "40.01",
+   "dossier": "1267519001",
+   "resultat": null,
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=7",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=41",
+   "sommaireId": "1267519001",
+   "nouveau": true,
+   "theme": "administration",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 200",
+   "numero": "CA26 28 200",
+   "objet": "Règlement sur la taxe relative aux services pour l'exercice financier 2027 de l'arrondissement de L'Île-Bizard—Sainte-Geneviève (CA28 0090). Avis de motion est donné par la mairesse d’arrondissement madame Danielle Myrand de l'inscription pour adoption à une séance subséquente du conseil d'arrondissement du règlement sur la taxe relative aux services pour l'exercice financier 2027 de l'arrondissement de L'Île-Bizard—Sainte-Geneviève, lequel est déposé avec le sommaire décisionnel.",
+   "categorie": "Avis de motion et dépôt - Règlement sur la taxe relative aux services pour l'exercice financier",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "40.02",
+   "dossier": "1266983005",
+   "resultat": null,
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=7",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=45",
+   "sommaireId": "1266983005",
+   "nouveau": true,
+   "theme": "finances",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 201",
+   "numero": "CA26 28 201",
+   "objet": "Règlement sur les tarifs de l'arrondissement de L'Île-Bizard—Sainte-Geneviève (exercice financier 2027) Avis de motion est donné par le conseiller d’arrondissement monsieur Alain Wilson de l’inscription pour adoption à une séance subséquente du conseil d'arrondissement du règlement sur les tarifs de l'arrondissement de L'Île-Bizard—Sainte-Geneviève (exercice financier 2027) », lequel est déposé avec le sommaire décisionnel.",
+   "categorie": "Avis de motion et dépôt - Règlement sur les tarifs de l'arrondissement de L'Île-Bizard -",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "40.03",
+   "dossier": "1262714007",
+   "resultat": null,
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=7",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=48",
+   "sommaireId": "1262714007",
+   "nouveau": true,
+   "theme": "finances",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 202",
+   "numero": "CA26 28 202",
+   "objet": "Statuer sur la recommandation du comité consultatif d'urbanisme, conformément au Règlement sur les plans d'implantation et d'intégration architecturale (CA28 0015) de l'arrondissement de L'Île-Bizard—Sainte-Geneviève, concernant une demande de P.I.I.A. visant l'agrandissement d'une maison unifamiliale située sur la propriété sise au 64, avenue des Cèdres, correspondant actuellement au lot 4 298 526 du cadastre du Québec.",
+   "categorie": "Statuer sur la recommandation du comité consultatif d'urbanisme, conformément au Règlement",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "40.04",
+   "dossier": "1269606035",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=8",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=52",
+   "sommaireId": "1269606035",
+   "nouveau": true,
+   "theme": "urbanisme",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 203",
+   "numero": "CA26 28 203",
+   "objet": "Statuer sur la recommandation du comité consultatif d'urbanisme, conformément au Règlement sur les plans d'implantation et d'intégration architecturale (CA28 0015) de l'arrondissement de L'Île-Bizard—Sainte-Geneviève, concernant une demande de P.I.I.A. visant l'agrandissement d'une maison unifamiliale située sur la propriété sise au 593, rue Cherrier, correspondant au lot 4 589 188 du cadastre du Québec.",
+   "categorie": "Statuer sur la recommandation du comité consultatif d'urbanisme, conformément au Règlement",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "40.05",
+   "dossier": "1269606034",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=8",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=57",
+   "sommaireId": "1269606034",
+   "nouveau": true,
+   "theme": "urbanisme",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 204",
+   "numero": "CA26 28 204",
+   "objet": "Statuer sur la recommandation du comité consultatif d'urbanisme, conformément au Règlement sur les plans d'implantation et d'intégration architecturale (CA28 0015) de l'arrondissement de L'Île-Bizard—Sainte-Geneviève, concernant une demande de P.I.I.A. visant l'agrandissement d'une maison unifamiliale située sur la propriété sise au 1050, avenue Wilson, correspondant au lot 4 590 348 du cadastre du Québec.",
+   "categorie": "Statuer sur la recommandation du comité consultatif d'urbanisme, conformément au Règlement",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "40.06",
+   "dossier": "1269606033",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=9",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=61",
+   "sommaireId": "1269606033",
+   "nouveau": true,
+   "theme": "urbanisme",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 205",
+   "numero": "CA26 28 205",
+   "objet": "Statuer sur la recommandation du comité consultatif d'urbanisme, conformément au Règlement sur les plans d'implantation et d'intégration architecturale (CA28 0015) de l'arrondissement de L'Île-Bizard—Sainte-Geneviève, concernant une demande de P.I.I.A. visant le remplacement du revêtement de toiture de la propriété située au 417, rue Closse, correspondant au lot 4 295 544 du cadastre du Québec.",
+   "categorie": "Statuer sur la recommandation du comité consultatif d'urbanisme, conformément au Règlement",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "40.07",
+   "dossier": "1269606032",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=9",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=65",
+   "sommaireId": "1269606032",
+   "nouveau": true,
+   "theme": "urbanisme",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 206",
+   "numero": "CA26 28 206",
+   "objet": "Statuer sur la recommandation du comité consultatif d'urbanisme, conformément au Règlement sur les plans d'implantation et d'intégration architecturale (CA28 0015) de l'arrondissement de L'Île-Bizard—Sainte-Geneviève, concernant une demande de P.I.I.A. visant l'installation d'une clôture sur la propriété située au 1999, chemin Bord-du-Lac, correspondant au lot 4 589 955 du cadastre du Québec.",
+   "categorie": "Statuer sur la recommandation du comité consultatif d'urbanisme, conformément au Règlement",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "40.08",
+   "dossier": "1269606031",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=9",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=69",
+   "sommaireId": "1269606031",
+   "nouveau": true,
+   "theme": "urbanisme",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 207",
+   "numero": "CA26 28 207",
+   "objet": "Statuer sur la recommandation du comité consultatif d'urbanisme, conformément au Règlement sur les plans d'implantation et d'intégration architecturale (CA28 0015) de l'arrondissement de L'Île-Bizard—Sainte-Geneviève, concernant la demande de P.I.I.A. visant la modification d'éléments extérieurs par l'ajout d'allées piétonnes sur la propriété située au 15 615, boulevard Gouin, correspondant au lot 3 678 955 du cadastre du Québec.",
+   "categorie": "Statuer sur la recommandation du comité consultatif d'urbanisme, conformément au Règlement",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "40.09",
+   "dossier": "1267905018",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=10",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=73",
+   "sommaireId": "1267905018",
+   "nouveau": true,
+   "theme": "urbanisme",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 208",
+   "numero": "CA26 28 208",
+   "objet": "Autoriser l'occupation du domaine public sur le territoire de l'arrondissement de L'Île-Bizard— Sainte-Geneviève selon le site et l'horaire prévus pour chaque événement identifié au tableau intitulé: \"Liste des événements publics pour le conseil d'arrondissement du 3 novembre 2026\", jointe au sommaire décisionnel, et édicter les ordonnances applicables.",
+   "categorie": "Autoriser l'occupation du domaine public sur le territoire de l'arrondissement de L'Île-Bizard -",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "40.10",
+   "dossier": "1264364033",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=10",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=78",
+   "sommaireId": "1264364033",
+   "nouveau": true,
+   "theme": "immobilier",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 209",
+   "numero": "CA26 28 209",
+   "objet": "Autoriser une dérogation au Règlement sur les tarifs CA28 0088 (exercice 2026) afin de permettre à l'organisme à but non lucratif l'Association Sportive Bon Vieux Temps, l'utilisation d'heures de glace au Complexe Sportif Saint-Raphaël à titre gratuit, pour les activités d'initiation et de jeux libres de hockey pour les jeunes de l'arrondissement de L'Île-Bizard—Sainte-Geneviève pour la saison 2026-2027.",
+   "categorie": "Dépôt de documents",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "60.01",
+   "dossier": "1264364042",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=11",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_ODJP_ORDI_2026-11-03_19h30_FR.pdf#page=82",
+   "sommaireId": "1264364042",
+   "nouveau": true,
+   "theme": "loisirs",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 28 210",
+   "numero": "CA26 28 210",
+   "objet": "Système de gestion des CA : 10.07 décisions des instances 2026/11/03 RECOMMANDATION 19:30 Dossier # : 1269452025 Unité administrative Arrondissement L'Île-Bizard - Sainte-Geneviève , Direction L'Île- responsable : Bizard - Sainte-Geneviève , Division secrétariat d'arrondissement Niveau décisionnel Conseil d'arrondissement proposé : Projet : - Objet : Adopter le procès-verbal de la séance ordinaire du conseil d'arrondissement de L'Île-Bizard – Sainte-Geneviève du mardi 6 octobre 2026. Il est recommandé : D'adopter le procès-verbal de la séance ordinaire du conseil d'arrondissement de L'Île-Bizard – Sainte-Geneviève du mardi 6 octobre 2026. Signé par Pierre Yves MORIN Le 2026-10-30 08:41",
+   "categorie": "Levée de la séance",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de L'Île-Bizard–Sainte-Geneviève",
+   "seanceId": "CA_Ibs_2026-11-03_19h30",
+   "unite": null,
+   "article": "70.01",
+   "dossier": null,
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-11-03_19h30_FR.pdf#page=11",
+   "sommairePdf": null,
+   "sommaireId": null,
+   "nouveau": true,
+   "theme": "procedure",
+   "themeSource": "objet"
   },
   {
    "id": "CA_Rdp_2026-11-03_19h00_PV",
@@ -9095,7 +9684,7 @@
    "sommaireId": null,
    "nombreResolutions": 39,
    "nombrePages": 16,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -9117,7 +9706,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -9140,7 +9729,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=1",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -9163,7 +9752,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=1",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "categorie"
   },
@@ -9186,7 +9775,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=3",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=10",
    "sommaireId": "1263873003",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "objet"
   },
@@ -9209,7 +9798,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=3",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=17",
    "sommaireId": "1269285003",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "loisirs",
    "themeSource": "objet"
   },
@@ -9232,7 +9821,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=4",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=22",
    "sommaireId": "1268274003",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "contrats",
    "themeSource": "objet"
   },
@@ -9255,7 +9844,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=4",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=27",
    "sommaireId": "1269393001",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "contrats",
    "themeSource": "objet"
   },
@@ -9278,7 +9867,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=5",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=32",
    "sommaireId": "1269285004",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "contrats",
    "themeSource": "objet"
   },
@@ -9301,7 +9890,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=5",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=36",
    "sommaireId": "1266913001",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "culture",
    "themeSource": "objet"
   },
@@ -9324,7 +9913,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=5",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=40",
    "sommaireId": "1261163001",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "environnement",
    "themeSource": "objet"
   },
@@ -9347,7 +9936,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=6",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=44",
    "sommaireId": "1266024002",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "loisirs",
    "themeSource": "objet"
   },
@@ -9370,7 +9959,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=6",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=49",
    "sommaireId": "1266024003",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "loisirs",
    "themeSource": "objet"
   },
@@ -9393,7 +9982,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=6",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=54",
    "sommaireId": "1266585004",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "honneurs",
    "themeSource": "objet"
   },
@@ -9416,7 +10005,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=7",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=58",
    "sommaireId": "1267960009",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "social",
    "themeSource": "objet"
   },
@@ -9439,7 +10028,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=7",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -9462,7 +10051,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=7",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=61",
    "sommaireId": "1269907010",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "finances",
    "themeSource": "categorie"
   },
@@ -9485,7 +10074,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=8",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=66",
    "sommaireId": "1263873002",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -9508,7 +10097,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=8",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=71",
    "sommaireId": "1263692003",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet",
    "projets": [
@@ -9534,7 +10123,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=9",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=76",
    "sommaireId": "1264860010",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "categorie"
   },
@@ -9557,7 +10146,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=9",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=81",
    "sommaireId": "1265298024",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "environnement",
    "themeSource": "objet"
   },
@@ -9580,7 +10169,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=10",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=86",
    "sommaireId": "1268559006",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "loisirs",
    "themeSource": "objet"
   },
@@ -9603,7 +10192,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=10",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=90",
    "sommaireId": "1267960022",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -9626,7 +10215,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=10",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=90",
    "sommaireId": "1267960022",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "categorie"
   },
@@ -9649,7 +10238,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=10",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=96",
    "sommaireId": "1264860012",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -9672,7 +10261,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=11",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=96",
    "sommaireId": "1264860012",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "categorie"
   },
@@ -9695,7 +10284,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=11",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=104",
    "sommaireId": "1267960030",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -9718,7 +10307,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=11",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=104",
    "sommaireId": "1267960030",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "finances",
    "themeSource": "objet"
   },
@@ -9741,7 +10330,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=11",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=112",
    "sommaireId": "1267960026",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -9764,7 +10353,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=12",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=112",
    "sommaireId": "1267960026",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "finances",
    "themeSource": "categorie"
   },
@@ -9787,7 +10376,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=12",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=120",
    "sommaireId": "1267960027",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -9810,7 +10399,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=12",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=120",
    "sommaireId": "1267960027",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "finances",
    "themeSource": "categorie"
   },
@@ -9833,7 +10422,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=12",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=128",
    "sommaireId": "1267960028",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -9856,7 +10445,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=13",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=128",
    "sommaireId": "1267960028",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "finances",
    "themeSource": "categorie"
   },
@@ -9879,7 +10468,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=13",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=136",
    "sommaireId": "1267960029",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -9902,7 +10491,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=13",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=136",
    "sommaireId": "1267960029",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "finances",
    "themeSource": "categorie"
   },
@@ -9925,7 +10514,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=13",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=144",
    "sommaireId": "1263997003",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -9948,7 +10537,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=14",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=147",
    "sommaireId": "1260394013",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -9971,7 +10560,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=14",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=153",
    "sommaireId": "1260394014",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "categorie"
   },
@@ -9994,7 +10583,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=15",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_ODJ_LPP_ORDI_2026-11-03_19h00_FR.pdf#page=159",
    "sommaireId": "1264860011",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "objet"
   },
@@ -10017,7 +10606,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-11-03_19h00_FR.pdf#page=15",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "unite"
   },
@@ -10041,7 +10630,7 @@
    "sommaireId": null,
    "nombreResolutions": 45,
    "nombrePages": 23,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -10063,7 +10652,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_ODJ_LP_ORDI_2026-11-03_19h30_FR.pdf",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -10086,7 +10675,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=1",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -10109,7 +10698,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=1",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -10132,7 +10721,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=1",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "defaut"
   },
@@ -10155,7 +10744,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=2",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "defaut"
   },
@@ -10178,7 +10767,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=3",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "securite",
    "themeSource": "objet",
    "projets": [
@@ -10204,7 +10793,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=3",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "defaut"
   },
@@ -10227,7 +10816,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=3",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "defaut"
   },
@@ -10250,7 +10839,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=4",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "defaut"
   },
@@ -10273,7 +10862,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=4",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "contrats",
    "themeSource": "objet"
   },
@@ -10296,7 +10885,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=5",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet",
    "projets": [
@@ -10322,7 +10911,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=5",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -10345,7 +10934,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=6",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "travaux",
    "themeSource": "objet"
   },
@@ -10368,7 +10957,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=7",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "culture",
    "themeSource": "objet"
   },
@@ -10391,7 +10980,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=7",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "contrats",
    "themeSource": "objet"
   },
@@ -10414,7 +11003,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=8",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "culture",
    "themeSource": "objet"
   },
@@ -10437,7 +11026,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=8",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -10460,7 +11049,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=9",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "social",
    "themeSource": "objet"
   },
@@ -10483,7 +11072,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=9",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "subventions",
    "themeSource": "objet"
   },
@@ -10506,7 +11095,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=10",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -10529,7 +11118,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=10",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "defaut"
   },
@@ -10552,7 +11141,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=11",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "loisirs",
    "themeSource": "objet"
   },
@@ -10575,7 +11164,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=11",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -10598,7 +11187,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=12",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "objet"
   },
@@ -10621,7 +11210,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=12",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "economie",
    "themeSource": "objet"
   },
@@ -10644,7 +11233,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=13",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet",
    "projets": [
@@ -10670,7 +11259,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=14",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -10693,7 +11282,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=15",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet",
    "projets": [
@@ -10719,7 +11308,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=15",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -10742,7 +11331,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=16",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet",
    "projets": [
@@ -10768,7 +11357,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=16",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet",
    "projets": [
@@ -10794,7 +11383,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=16",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -10817,7 +11406,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=17",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "finances",
    "themeSource": "objet"
   },
@@ -10840,7 +11429,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=17",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "loisirs",
    "themeSource": "objet"
   },
@@ -10863,7 +11452,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=18",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -10886,7 +11475,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=18",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -10909,7 +11498,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=18",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -10932,7 +11521,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=19",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -10955,7 +11544,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=19",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -10978,7 +11567,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=20",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "rh",
    "themeSource": "objet"
   },
@@ -11001,7 +11590,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=20",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -11024,7 +11613,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=21",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "rh",
    "themeSource": "objet"
   },
@@ -11047,7 +11636,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=21",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "securite",
    "themeSource": "objet"
   },
@@ -11070,7 +11659,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=22",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "honneurs",
    "themeSource": "objet"
   },
@@ -11093,7 +11682,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=22",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "defaut"
   },
@@ -11116,7 +11705,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=23",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "defaut"
   },
@@ -11140,7 +11729,7 @@
    "sommaireId": null,
    "nombreResolutions": 31,
    "nombrePages": 17,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -11162,7 +11751,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -11185,7 +11774,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=2",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -11208,7 +11797,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=2",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -11231,7 +11820,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=2",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -11254,7 +11843,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=3",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -11277,7 +11866,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=3",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -11300,7 +11889,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=4",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "honneurs",
    "themeSource": "objet"
   },
@@ -11323,7 +11912,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=5",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=5",
    "sommaireId": "1262586004",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -11346,7 +11935,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=5",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=12",
    "sommaireId": "1266934007",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet",
    "projets": [
@@ -11372,7 +11961,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=6",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=18",
    "sommaireId": "1268286003",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -11395,7 +11984,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=6",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=22",
    "sommaireId": "1268286004",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "finances",
    "themeSource": "objet"
   },
@@ -11418,7 +12007,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=6",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=26",
    "sommaireId": "1268286005",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -11441,7 +12030,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=6",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=29",
    "sommaireId": "1267500002",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "loisirs",
    "themeSource": "objet"
   },
@@ -11464,7 +12053,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=7",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=35",
    "sommaireId": "1264422009",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "loisirs",
    "themeSource": "objet"
   },
@@ -11487,7 +12076,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=7",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=39",
    "sommaireId": "1266960009",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet",
    "projets": [
@@ -11513,7 +12102,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=7",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=44",
    "sommaireId": "1267579006",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "objet"
   },
@@ -11536,7 +12125,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=8",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=48",
    "sommaireId": "1267579007",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "finances",
    "themeSource": "objet"
   },
@@ -11559,7 +12148,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=8",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=52",
    "sommaireId": "1267185005",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -11582,7 +12171,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=9",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=57",
    "sommaireId": "1267185006",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "travaux",
    "themeSource": "objet"
   },
@@ -11605,7 +12194,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=9",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=62",
    "sommaireId": "1267185007",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "environnement",
    "themeSource": "objet",
    "projets": [
@@ -11631,7 +12220,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=9",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=67",
    "sommaireId": "1262959006",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -11654,7 +12243,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=10",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=72",
    "sommaireId": "1262959007",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -11677,7 +12266,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=10",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=77",
    "sommaireId": "1267185004",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "finances",
    "themeSource": "objet"
   },
@@ -11700,7 +12289,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=11",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=84",
    "sommaireId": "1267680001",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -11723,7 +12312,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=11",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=92",
    "sommaireId": "1265291003",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -11746,7 +12335,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=12",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=100",
    "sommaireId": "1267325011",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -11769,7 +12358,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=13",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=106",
    "sommaireId": "1265676007",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "economie",
    "themeSource": "objet"
   },
@@ -11792,7 +12381,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=13",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=110",
    "sommaireId": "1264422007",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -11815,7 +12404,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=14",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=114",
    "sommaireId": "1267579008",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -11838,7 +12427,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=14",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=118",
    "sommaireId": "1267579009",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -11861,7 +12450,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=14",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=122",
    "sommaireId": "1260102004",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -11884,7 +12473,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-11-03_19h00_FR.pdf#page=15",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -11908,7 +12497,7 @@
    "sommaireId": null,
    "nombreResolutions": 20,
    "nombrePages": 14,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -11930,7 +12519,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_ODJ_LPP_ORDI_2026-11-03_18h30_FR.pdf",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -11953,7 +12542,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=1",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -11976,7 +12565,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=2",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -11999,7 +12588,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=2",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -12022,7 +12611,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=5",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "honneurs",
    "themeSource": "objet"
   },
@@ -12045,7 +12634,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=6",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_ODJ_LPP_ORDI_2026-11-03_18h30_FR.pdf#page=28",
    "sommaireId": "1260465002",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "immobilier",
    "themeSource": "objet"
   },
@@ -12068,7 +12657,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=6",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_ODJ_LPP_ORDI_2026-11-03_18h30_FR.pdf#page=42",
    "sommaireId": "1264518011",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet",
    "projets": [
@@ -12094,7 +12683,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=7",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_ODJ_LPP_ORDI_2026-11-03_18h30_FR.pdf#page=48",
    "sommaireId": "1264518010",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "categorie"
   },
@@ -12117,7 +12706,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=7",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_ODJ_LPP_ORDI_2026-11-03_18h30_FR.pdf#page=67",
    "sommaireId": "1264539008",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "environnement",
    "themeSource": "objet"
   },
@@ -12140,7 +12729,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=8",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_ODJ_LPP_ORDI_2026-11-03_18h30_FR.pdf#page=76",
    "sommaireId": "1264539007",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "culture",
    "themeSource": "objet"
   },
@@ -12163,7 +12752,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=8",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_ODJ_LPP_ORDI_2026-11-03_18h30_FR.pdf#page=85",
    "sommaireId": "1263356005",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "loisirs",
    "themeSource": "objet"
   },
@@ -12186,7 +12775,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=8",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_ODJ_LPP_ORDI_2026-11-03_18h30_FR.pdf#page=93",
    "sommaireId": "1269574009",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "loisirs",
    "themeSource": "objet"
   },
@@ -12209,7 +12798,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=9",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_ODJ_LPP_ORDI_2026-11-03_18h30_FR.pdf#page=147",
    "sommaireId": "1266495002",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -12232,7 +12821,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=9",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_ODJ_LPP_ORDI_2026-11-03_18h30_FR.pdf#page=160",
    "sommaireId": "1269574007",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "finances",
    "themeSource": "objet"
   },
@@ -12255,7 +12844,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=10",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_ODJ_LPP_ORDI_2026-11-03_18h30_FR.pdf#page=167",
    "sommaireId": "1269574008",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "finances",
    "themeSource": "objet"
   },
@@ -12278,7 +12867,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=10",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_ODJ_LPP_ORDI_2026-11-03_18h30_FR.pdf#page=174",
    "sommaireId": "1269574004",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "culture",
    "themeSource": "objet"
   },
@@ -12301,7 +12890,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=11",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_ODJ_LPP_ORDI_2026-11-03_18h30_FR.pdf#page=181",
    "sommaireId": "1269574003",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "loisirs",
    "themeSource": "objet"
   },
@@ -12324,7 +12913,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=12",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_ODJ_LPP_ORDI_2026-11-03_18h30_FR.pdf#page=188",
    "sommaireId": "1269533009",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -12347,7 +12936,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=12",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_ODJ_LPP_ORDI_2026-11-03_18h30_FR.pdf#page=226",
    "sommaireId": "1266996011",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -12370,7 +12959,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=13",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_ODJ_LPP_ORDI_2026-11-03_18h30_FR.pdf#page=290",
    "sommaireId": "1260014005",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -12393,7 +12982,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-11-03_18h30_FR.pdf#page=14",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_ODJ_LPP_ORDI_2026-11-03_18h30_FR.pdf#page=324",
    "sommaireId": "1269248010",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "rh",
    "themeSource": "objet"
   },
@@ -12417,7 +13006,7 @@
    "sommaireId": null,
    "nombreResolutions": 23,
    "nombrePages": 18,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -12439,7 +13028,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_ODJ_LPP_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -12462,7 +13051,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -12485,7 +13074,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -12508,7 +13097,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -12531,7 +13120,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -12554,7 +13143,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_ODJ_LPP_ORDI_2026-11-02_18h30_FR.pdf#page=25",
    "sommaireId": "1265284009",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "environnement",
    "themeSource": "objet"
   },
@@ -12577,7 +13166,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_ODJ_LPP_ORDI_2026-11-02_18h30_FR.pdf#page=63",
    "sommaireId": "1263091002",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "loisirs",
    "themeSource": "objet"
   },
@@ -12600,7 +13189,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_ODJ_LPP_ORDI_2026-11-02_18h30_FR.pdf#page=97",
    "sommaireId": "1265284010",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "environnement",
    "themeSource": "objet"
   },
@@ -12623,7 +13212,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_ODJ_LPP_ORDI_2026-11-02_18h30_FR.pdf#page=145",
    "sommaireId": "1269223014",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "subventions",
    "themeSource": "objet"
   },
@@ -12646,7 +13235,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_ODJ_LPP_ORDI_2026-11-02_18h30_FR.pdf#page=172",
    "sommaireId": "1266290036",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "subventions",
    "themeSource": "categorie"
   },
@@ -12669,7 +13258,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_ODJ_LPP_ORDI_2026-11-02_18h30_FR.pdf#page=207",
    "sommaireId": "1266880005",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -12692,7 +13281,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_ODJ_LPP_ORDI_2026-11-02_18h30_FR.pdf#page=213",
    "sommaireId": "1266290035",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "categorie"
   },
@@ -12715,7 +13304,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_ODJ_LPP_ORDI_2026-11-02_18h30_FR.pdf#page=217",
    "sommaireId": "1266290034",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -12738,7 +13327,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_ODJ_LPP_ORDI_2026-11-02_18h30_FR.pdf#page=222",
    "sommaireId": "1263982008",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "immobilier",
    "themeSource": "objet"
   },
@@ -12761,7 +13350,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_ODJ_LPP_ORDI_2026-11-02_18h30_FR.pdf#page=232",
    "sommaireId": "1269223012",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -12784,7 +13373,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_ODJ_LPP_ORDI_2026-11-02_18h30_FR.pdf#page=251",
    "sommaireId": "1266460007",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -12807,7 +13396,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_ODJ_LPP_ORDI_2026-11-02_18h30_FR.pdf#page=257",
    "sommaireId": "1263930005",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -12830,7 +13419,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_ODJ_LPP_ORDI_2026-11-02_18h30_FR.pdf#page=264",
    "sommaireId": "1266290033",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -12853,7 +13442,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_ODJ_LPP_ORDI_2026-11-02_18h30_FR.pdf#page=322",
    "sommaireId": "1263751031",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -12876,7 +13465,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_ODJ_LPP_ORDI_2026-11-02_18h30_FR.pdf#page=343",
    "sommaireId": "1263751021",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "environnement",
    "themeSource": "objet"
   },
@@ -12899,7 +13488,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_ODJ_LPP_ORDI_2026-11-02_18h30_FR.pdf#page=375",
    "sommaireId": "1267479009",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -12922,7 +13511,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_ODJ_LPP_ORDI_2026-11-02_18h30_FR.pdf#page=393",
    "sommaireId": "1266792001",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "culture",
    "themeSource": "objet"
   },
@@ -12945,7 +13534,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_ODJ_LPP_ORDI_2026-11-02_18h30_FR.pdf#page=420",
    "sommaireId": "1266290037",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "categorie"
   },
@@ -12968,7 +13557,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_ODJ_LPP_ORDI_2026-11-02_18h30_FR.pdf#page=424",
    "sommaireId": "1266290038",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "honneurs",
    "themeSource": "objet"
   },
