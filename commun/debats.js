@@ -24,6 +24,27 @@ const T = {
 };
 const echapper = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const dateLongue = (iso, lang) => { const [a, m, j] = iso.split('-').map(Number); const d = new Date(Date.UTC(a, m - 1, j)); return lang === 'en' ? `${JOURS.en[d.getUTCDay()]}, ${MOIS.en[m - 1]} ${j}, ${a}` : `${JOURS.fr[d.getUTCDay()]} ${j === 1 ? '1er' : j} ${MOIS.fr[m - 1]} ${a}`; };
+// Le Journal des débats écrit l'heure en lettres (« Onze heures quarante-trois minutes ») : on
+// l'affiche « 11 h 43 », comme l'heure de fin. Si un mot n'est pas reconnu, on garde le texte d'origine.
+const NOMBRES = ['zéro','une','deux','trois','quatre','cinq','six','sept','huit','neuf','dix','onze','douze','treize','quatorze','quinze','seize','dix-sept','dix-huit','dix-neuf'];
+const DIZAINES = { vingt: 20, trente: 30, quarante: 40, cinquante: 50 };
+function nombre(mots) {
+  const m = mots.toLowerCase().replace(/\s+et\s+/g, '-et-').trim();
+  if (m === 'un') return 1;
+  const i = NOMBRES.indexOf(m); if (i >= 0) return i;
+  const r = m.match(/^(vingt|trente|quarante|cinquante)(?:-et-(un|une)|-(.+))?$/);
+  if (!r) return null;
+  if (r[2]) return DIZAINES[r[1]] + 1;
+  if (!r[3]) return DIZAINES[r[1]];
+  const u = r[3] === 'un' ? 1 : NOMBRES.indexOf(r[3]);
+  return u > 0 && u < 10 ? DIZAINES[r[1]] + u : null;
+}
+function heureEnChiffres(t) {
+  const r = t.match(/^(.+?) heures?(?: (.+?) minutes?)?$/i);
+  const h = r && nombre(r[1]), mn = r && r[2] ? nombre(r[2]) : 0;
+  if (h == null || mn == null) return t;
+  return `${h} h${mn ? ` ${String(mn).padStart(2, '0')}` : ''}`;
+}
 
 function chargerStyle() {
   if (document.querySelector(`link[href="${FEUILLE}"]`)) return;
@@ -38,7 +59,7 @@ function carte(s, lang, t, { lienFiche = true, ouvert = false } = {}) {
   const titre = s.sujets?.[0] ?? '';
   // « Étude détaillée du projet de loi n° 1, Loi constitutionnelle… » → le titre de loi, après la virgule.
   const loi = titre.replace(/^.*?projet de loi n[°o]\s*\d+\s*,\s*/i, '');
-  const heures = s.heures?.debut && s.heures?.fin ? `${s.heures.debut.replace(/^(\S+) heures?(?: (.+) minutes?)?$/, (m, h, mn) => `${h} h${mn ? ` ${mn}` : ''}`)} – ${s.heures.fin}` : '';
+  const heures = s.heures?.debut && s.heures?.fin ? `${heureEnChiffres(s.heures.debut)} – ${s.heures.fin}` : '';
   const votes = (r.votes ?? []).map((v) => {
     const total = v.pour + v.contre + v.abstentions || 1;
     return `<div class="db-vote">

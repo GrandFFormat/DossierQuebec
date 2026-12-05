@@ -460,6 +460,7 @@ const translations = {
     'promo.diss':"The bills of the 43rd legislature died when the Assembly was dissolved on August 27: following will resume with the first bills of the new legislature, convened on December 1, 2026.",
     'promo.compte.h':"Your account",
     'promo.mesdossiers':"My file →",
+    'saut.contenu':"Skip to content",
     'footer.villes':"Cities:",
     'maj.sub':"What changed on DossierQuébec, newest first",
     'bd.intro1':"Hi! My name is",
@@ -5853,8 +5854,9 @@ function renderTicker(){
   // donnait 0 partout depuis le découpage : /votes n'a pas les projets, /sources n'a rien.
   // Sans stats (fichier perdu), on se tait plutôt que d'afficher un faux zéro.
   if(stats){
-    parts.push(`${stats.votes} ${isEn ? 'recorded divisions' : 'votes nominatifs enregistrés'}`);
-    parts.push(`${stats.projets} ${isEn ? 'bills tracked' : 'projets de loi suivis'}`);
+    const pl = n => n > 1;   // français : 0 et 1 au singulier
+    parts.push(`${stats.votes} ${isEn ? (stats.votes === 1 ? 'recorded division' : 'recorded divisions') : (pl(stats.votes) ? 'votes nominatifs enregistrés' : 'vote nominatif enregistré')}`);
+    parts.push(`${stats.projets} ${isEn ? (stats.projets === 1 ? 'bill tracked' : 'bills tracked') : (pl(stats.projets) ? 'projets de loi suivis' : 'projet de loi suivi')}`);
     parts.push(`${stats.ministres} ${isEn ? 'ministers in Cabinet' : 'ministres au Conseil'}`);
   }
   parts.push(isEn ? 'Independent citizen site · real public data' : 'Site citoyen indépendant · vraies données publiques');

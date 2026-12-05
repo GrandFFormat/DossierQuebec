@@ -118,6 +118,7 @@
 <link rel="stylesheet" href="/commun/dq.css">
 </head>
 <body data-page="projets" data-donnees="bills,deputesRaw,stats">
+<a class="saut-contenu" href="#contenu" data-i18n="saut.contenu">Aller au contenu</a>
 
 <!-- Ticker brutaliste : bande noire défilante — contenu rempli avec les VRAIES
      données par renderTicker() (appelé une fois les datasets chargés). -->
@@ -250,7 +251,7 @@ function goToFederal(evt){
 })();
 </script>
 
-<div class="app">
+<div class="app" id="contenu" tabindex="-1">
 
   <!-- APERÇU -->
   <section class="view active" id="view-projets">

@@ -54,7 +54,7 @@
        qui change d'accent change ces trois-là avec --gold et --gold-bg, et rien n'est en dur
        ailleurs dans la feuille. */
     --gold-hover:#08307A;   /* l'accent au survol d'un bloc plein */
-    --gold-pale:#A9C6FF;    /* texte secondaire posé sur un bloc d'accent */
+    --gold-pale:#C2D7FF;    /* texte secondaire posé sur un bloc d'accent */
     --gold-paler:#D6E4FF;   /* texte courant posé sur un bloc d'accent */
     /* Même raisonnement pour le noir : là où il sert de SURFACE sous du texte
        jaune (pastilles actives, onglet courant), il doit rester sombre dans les
@@ -103,7 +103,7 @@
     --slate:#A9A498;
     --gold:#7BA9FF;
     --gold-bg:#0E4FC1;   /* identique au clair : un bloc bleu saturé se tient très bien sur fond sombre, et l'éclaircir faisait passer son texte sous le seuil de lisibilité */
-    --gold-hover:#08307A; --gold-pale:#A9C6FF; --gold-paler:#D6E4FF;   /* posées sur le bloc bleu, qui ne bascule pas : identiques au clair */
+    --gold-hover:#08307A; --gold-pale:#C2D7FF; --gold-paler:#D6E4FF;   /* posées sur le bloc bleu, qui ne bascule pas : identiques au clair */
     --ink-bg:#0E0D0B;
     --gold-soft:#1C2C4C;
     --yellow:#FFD24D;
@@ -2872,3 +2872,14 @@ html[data-theme="dark"] .lien-benevoles .paix-sombre{display:block;}
   .app :is(p, li, .sub, .motion-meta, .db-vote-objet, .db-suite, .apercu-titre){font-size:16px;}
   .app :is(.apercu-note, .motion-etape, .db-votes-titre, .db-tag, .motion-res, .db-vote-res, .tag, small, .sort-toggle){font-size:13px;}
 }
+
+/* Lien « Aller au contenu » : caché jusqu'à la première touche Tab (audit jury de Clara, 4 déc. 2026). */
+.saut-contenu{position:fixed; left:8px; top:-80px; z-index:2147483001; padding:10px 16px; background:var(--yellow,#FFD24D); color:#131313; font-weight:700; border:2px solid #131313; text-decoration:none;}
+.saut-contenu:focus{top:8px;}
+#contenu:focus{outline:none;}
+
+/* Liens des cartes de commission et « Mon dossier → » : 44 px au doigt. Air au-dessus du grand titre pour l'accent du È. */
+.db-liens a{display:inline-flex; align-items:center; min-height:44px;}
+.db-liens{row-gap:0;}
+.promo-mes-dossiers{display:inline-flex; align-items:center; min-height:44px;}
+.hero-h1 .hero-sujet + span{padding-top:0.1em;}
