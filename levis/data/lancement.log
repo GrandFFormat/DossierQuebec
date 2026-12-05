@@ -2,7 +2,7 @@
 > dossiervillelevis@0.1.0 refresh
 > node scripts/refresh.js
 
-Code : commit 15ecc79 — Node v22.23.5
+Code : commit 0da5f77 — Node v22.23.5
 
 === Syntaxe du JavaScript du site ===
 
@@ -31,11 +31,9 @@ https://levis-website-resources.s3.bhs.io.cloud.ovh.net/robots.txt : HTTP 403 Fo
 ⚠ 3 entrée(s) sans instance reconnue : Forum citoyen : contribuez à l’avenir de Lévis | Forum citoyen : contribuez à l’avenir de Lévis | Forum citoyen : contribuez à l’avenir de Lévis
 
 === Décisions de l'année ===
-CE_2026-11-17 : 11 pages, 34 résolutions, 25 liées à un sommaire, 0 vote(s) nominal(aux)
-CACCE_2026-11-04 : 6 pages, 14 résolutions, 0 liées à un sommaire, 0 vote(s) nominal(aux)
 
-2468 décisions écrites dans data/decisions.json — 2 séance(s) lue(s) cette fois, 7 en attente de procès-verbal.
-50 nouveauté(s) depuis la dernière exécution.
+2468 décisions écrites dans data/decisions.json — 0 séance(s) lue(s) cette fois, 7 en attente de procès-verbal.
+0 nouveauté(s) depuis la dernière exécution.
 
 Pastilles thématiques :
     813  Urbanisme
@@ -57,8 +55,8 @@ Pastilles thématiques :
      18  Immobilier
     162  (classées par défaut — aucune règle n'a tranché)
 
-=== Votes nominatifs (depuis 2026-10-05) ===
-Fenêtre depuis 2026-10-05 : 10 séance(s) relue(s), 17 vote(s) conservé(s) du fichier précédent.
+=== Votes nominatifs (depuis 2026-10-06) ===
+Fenêtre depuis 2026-10-06 : 10 séance(s) relue(s), 17 vote(s) conservé(s) du fichier précédent.
 
 20 votes nominaux écrits dans data/votes.json (10 procès-verbaux analysés).
 0 portent un avertissement d'extraction (à vérifier à la main).
@@ -79,30 +77,12 @@ Votes par décision : 18 décisions, 18 noms.
 ⚠ « Lexique, mesuré sur les procès-verbaux » a échoué (code 1) — on garde les données précédentes, ça attendra.
 
 === Résumés en langage clair ===
-Sommaires depuis 2026-10-05 pas encore résumés (plafond : 120)…
-664 déjà résumés, 8 à faire.
-
---- Estimation ---
-Documents à résumer  : 8
-Modèle               : claude-opus-5
-Ratio mesuré         : 1.19 caractères/jeton (sur 8 documents)
-Jetons d'entrée      : ~27 085
-Jetons de sortie     : ~2 560
-Coût estimé          : ~0.20 $ US
-                       (moitié moins avec --batch, résultats en moins d'une heure)
-
-Génération…
-  … 4/8
-  … 8/8
-
-8 résumés générés, 672 au total dans data/resumes.json
-Coût réel : 0.23 $ US
+Sommaires depuis 2026-10-06 pas encore résumés (plafond : 120)…
+672 déjà résumés, 0 à faire.
+Rien à générer. (--force pour tout regénérer.)
 
 === Récapitulatifs des projets ===
-Récapitulatifs des projets : stations-epuration (11 dossiers), logement (14 dossiers)
-  stations-epuration           5 étape(s), 3 à surveiller · retirés : 0 mécanique, 1 contre-lecture
-  logement                     5 étape(s), 2 à surveiller · retirés : 0 mécanique, 2 contre-lecture
-  coût ≈ 0.47 $ US
+Récapitulatifs des projets : rien de nouveau.
 
 === Projets pour « Mes dossiers » ===
 Projets publics : 4 projets · index 3.1 Ko · fichiers de projet 57 Ko au total.
@@ -114,11 +94,11 @@ Décisions récentes : 266 dossiers depuis le 2026-10-10 · 230 Ko.
 Travail public : 3174 documents, 615 résumés, 20 votes, 4 projets.
 
 === En bref, séance par séance ===
-  CE_2026-11-17 : phrase rejetée (nombres absents de la source : 20770995, 20770995) — Le comité exécutif a approuvé le budget 2027 de la Société de transport de Lévis de 48,9 M$ de dépenses, des travaux de mise à niveau du 795, boulevard Alphonse-Desjardins pour 1 115 000 $ et diverses aides à des organismes communautaires pour 207 709,95 $.
-Séances : 19, appels : 2, rejets : 1, coût : 0.009 $ US
+  CE_2026-11-17 : phrase rejetée (nombres absents de la source : 20770995, 20770995, mot de jugement « totalisant ») — Le comité exécutif a approuvé des aides financières totalisant 207 709,95 $ à Centraide, à des organismes communautaires et culturels, ainsi que la mise à niveau du bâtiment administratif du 795, boulevard Alphonse-Desjardins pour 1 115 000 $.
+Séances : 19, appels : 1, rejets : 1, coût : 0.005 $ US
 
 === Décisions récentes dans la page (Google) ===
-levis : 30 décisions écrites dans la page des décisions.
+levis : 30 décisions écrites dans la page des décisions (inchangé).
 
 === Courriels de Lévis publiés ===
 --seance=2026-11-24 → Déjà publié : conseil-2026-11-24. Rien à faire.
