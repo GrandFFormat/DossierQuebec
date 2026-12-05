@@ -2883,3 +2883,38 @@ html[data-theme="dark"] .lien-benevoles .paix-sombre{display:block;}
 .db-liens{row-gap:0;}
 .promo-mes-dossiers{display:inline-flex; align-items:center; min-height:44px;}
 .hero-h1 .hero-sujet + span{padding-top:0.1em;}
+
+/* Téléphone : l'en-tête sur une rangée, les réglages au bas du menu ☰ (déplacés par dq.js). */
+@media (max-width:640px){
+  .header-ctrls{flex-wrap:nowrap; flex:0 0 auto; margin-left:auto;}
+  nav.tabs .menu-reglages{display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:10px;
+    width:min(320px, calc(100% - 48px)); margin:18px auto 0; padding-top:18px; border-top:2px solid var(--ink);}
+  nav.tabs .menu-reglages > *{display:inline-flex; align-items:center; justify-content:center; box-sizing:border-box;
+    min-width:44px; height:44px; padding:0 10px; margin:0; border:2px solid var(--ink); background:var(--card); color:var(--ink);}
+  nav.tabs .menu-reglages a{border-left:2px solid var(--ink); text-align:center; font-size:inherit;}
+  nav.tabs .menu-reglages .font-size-ctrl{padding:0 4px; gap:2px;}
+  nav.tabs .menu-reglages .font-size-ctrl button{min-width:40px; min-height:40px; border:0; background:transparent;}
+  nav.tabs .menu-reglages .lang-toggle{font-weight:700; font-size:13px;}
+}
+@media (max-width:640px){
+  header.top{flex-wrap:nowrap; column-gap:8px;}
+  .brand{flex-wrap:nowrap; gap:4px; min-width:0;}
+  .maple-flip{margin-left:0;}
+}
+/* Sous 360 px (.etroit), le logo, la feuille, Villes et ☰ restent sur une rangée au lieu de passer Villes dessous. */
+html.etroit #dq-topbar .brand{flex-wrap:nowrap; gap:4px;}
+html.etroit .villes-menu{margin-left:4px;}
+html.etroit .maple-flip{margin-left:0; min-width:32px;}
+html.etroit .maple-flip svg{width:24px; height:24px;}
+html.etroit #dq-topbar header.top{padding-left:10px; padding-right:10px; column-gap:6px;}
+html.etroit .brand-text .brand-title{font-size:15px;}
+html.etroit .maple-flip{min-width:28px;}
+html.etroit .villes-menu{margin-left:2px;}
+html.etroit .city-flip{padding:0 6px;}
+/* De 360 à 420 px (.entete-etroite), même rangée unique, un cran moins serrée. */
+@media (max-width:640px){
+  html.entete-etroite #dq-topbar .brand{flex-wrap:nowrap; gap:4px;}
+  html.entete-etroite:not(.etroit) .brand-text .brand-title{font-size:17px;}
+  html.entete-etroite .maple-flip{min-width:30px; margin-left:0;}
+  html.entete-etroite .villes-menu{margin-left:4px;}
+}

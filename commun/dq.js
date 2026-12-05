@@ -5606,6 +5606,27 @@ document.getElementById('hamburgerBtn')?.addEventListener('click', ()=>{
 });
 document.getElementById('closeMenuBtn')?.addEventListener('click', closeMobileMenu);
 
+// Téléphone (≤ 640 px) : A− A+, thème, English, Reddit et Bénévoles passent dans le menu ☰ pour
+// que l'en-tête tienne sur une rangée (audit jury de Clara, 4 déc. 2026). On DÉPLACE les vrais
+// boutons, sans copie : leurs id et leurs écouteurs restent valides. Ils reviennent au-delà de 640 px.
+(function(){
+  const ctrls = document.querySelector('.header-ctrls'), nav = document.querySelector('nav.tabs');
+  if(!ctrls || !nav) return;
+  const sel = ['.lien-reddit','.lien-benevoles','.font-size-ctrl','.theme-toggle','.lang-toggle'];
+  const items = sel.map(s => ctrls.querySelector(':scope > ' + s)).filter(Boolean);
+  if(!items.length) return;
+  const boite = document.createElement('div');
+  boite.className = 'menu-reglages';
+  const mq = matchMedia('(max-width:640px)');
+  const hamb = document.getElementById('hamburgerBtn');
+  function placer(){
+    if(mq.matches){ items.forEach(el => boite.appendChild(el)); if(!boite.parentNode) nav.appendChild(boite); }
+    else { items.forEach(el => ctrls.insertBefore(el, hamb)); boite.remove(); }
+  }
+  placer();
+  mq.addEventListener ? mq.addEventListener('change', placer) : mq.addListener(placer);
+})();
+
 const backToTopBtn = document.getElementById('backToTop');
 window.addEventListener('scroll', ()=>{
   backToTopBtn.classList.toggle('visible', window.scrollY > 400);
