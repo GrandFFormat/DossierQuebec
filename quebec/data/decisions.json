@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T17:23:04.502Z",
+ "generatedAt": "2026-12-07T22:02:23.963Z",
  "source": "https://decisions.ville.quebec.qc.ca/",
  "licence": "Documents publics de la Ville de Québec — reproduction avec mention de la source, usage non commercial.",
  "parametres": {
@@ -12,9 +12,9 @@
    "Tableaux des décisions"
   ]
  },
- "totalDisponible": 6402,
- "nombre": 6402,
- "nouveauxDepuisDerniereExecution": 2,
+ "totalDisponible": 6442,
+ "nombre": 6442,
+ "nouveauxDepuisDerniereExecution": 40,
  "themes": {
   "procedure": {
    "libelle": "Procédure",
@@ -95,7 +95,7 @@
   "logement": {
    "titre": "Logement social et abordable",
    "description": "Programmes, réserves, subventions et prêts aux organismes, terrains pour du logement social ou abordable.",
-   "n": 78
+   "n": 81
   },
   "matieres-residuelles": {
    "titre": "Matières résiduelles",
@@ -124,15 +124,15 @@
   }
  },
  "statuts": {
-  "termines": 1853,
-  "enCours": 149,
+  "termines": 1878,
+  "enCours": 124,
   "inconnus": 0
  },
  "facettes": {
   "type": [
    {
     "valeur": "Résolutions",
-    "n": 4074
+    "n": 4111
    },
    {
     "valeur": "Sommaires et mémoires",
@@ -140,7 +140,7 @@
    },
    {
     "valeur": "Procès-verbaux",
-    "n": 216
+    "n": 219
    },
    {
     "valeur": "Tableaux des décisions",
@@ -154,11 +154,11 @@
    },
    {
     "valeur": "Conseil de la ville",
-    "n": 1005
+    "n": 1012
    },
    {
     "valeur": "Conseil d'agglomération de Québec",
-    "n": 643
+    "n": 676
    },
    {
     "valeur": "Conseil de l'Arrondissement de La Cité-Limoilou",
@@ -338,27 +338,27 @@
   "theme": [
    {
     "valeur": "urbanisme",
-    "n": 1164
+    "n": 1165
    },
    {
     "valeur": "procedure",
-    "n": 923
+    "n": 938
    },
    {
     "valeur": "subventions",
-    "n": 728
+    "n": 737
    },
    {
     "valeur": "transport",
-    "n": 719
+    "n": 720
    },
    {
     "valeur": "contrats",
-    "n": 673
+    "n": 678
    },
    {
     "valeur": "immobilier",
-    "n": 383
+    "n": 384
    },
    {
     "valeur": "loisirs",
@@ -366,15 +366,15 @@
    },
    {
     "valeur": "finances",
-    "n": 235
+    "n": 238
    },
    {
     "valeur": "administration",
-    "n": 221
+    "n": 223
    },
    {
     "valeur": "travaux",
-    "n": 212
+    "n": 214
    },
    {
     "valeur": "rh",
@@ -382,7 +382,7 @@
    },
    {
     "valeur": "culture",
-    "n": 177
+    "n": 178
    },
    {
     "valeur": "environnement",
@@ -408,6 +408,36 @@
  },
  "decisions": [
   {
+   "id": "PV_CAG_EX_2026-12-03_16h30.pdf",
+   "numero": null,
+   "objet": "Procès-verbal de la séance extraordinaire du conseil d'agglomération de Québec tenue le jeudi 03 décembre 2026 à 16h30",
+   "date": "2026-12-03",
+   "annee": "2026",
+   "type": "Procès-verbaux",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PV_CAG_EX_2026-12-03_16h30.pdf",
+   "nouveau": true,
+   "sommaireId": null,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "PV_CV_EX_2026-12-03_00h00.pdf",
+   "numero": null,
+   "objet": "Procès-verbal de la séance extraordinaire du conseil de la ville tenue le jeudi 03 décembre 2026 à 16h00",
+   "date": "2026-12-03",
+   "annee": "2026",
+   "type": "Procès-verbaux",
+   "instance": "Conseil de la ville",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PV_CV_EX_2026-12-03_00h00.pdf",
+   "nouveau": true,
+   "sommaireId": null,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
    "id": "TD_CAG_PL_2026-12-03_16h30.pdf",
    "numero": null,
    "objet": "Tableau des décisions de la séance extraordinaire du conseil d'agglomération de Québec tenue le jeudi 03 décembre 2026 à 16h30",
@@ -417,7 +447,7 @@
    "instance": "Conseil d'agglomération de Québec",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/TD_CAG_PL_2026-12-03_16h30.pdf",
-   "nouveau": true,
+   "nouveau": false,
    "sommaireId": null,
    "theme": "procedure",
    "themeSource": "objet"
@@ -432,8 +462,159 @@
    "instance": "Conseil de la ville",
    "unite": null,
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/TD_CV_PL_2026-12-03_00h00.pdf",
+   "nouveau": false,
+   "sommaireId": null,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "AM-2026-1008.pdf",
+   "numero": "AM-2026-1008",
+   "objet": "Avis de motion relatif au Règlement sur l'imposition des taxes et des compensations pour l'exercice financier de 2027, R.V.Q. 3584, et dépôt du projet de règlement",
+   "date": "2026-12-03",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil de la ville",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AM-2026-1008.pdf",
+   "nouveau": true,
+   "sommaireId": "FN2026-060.pdf",
+   "statutDossier": "en_cours",
+   "etapeFinale": "Conseil de la ville",
+   "theme": "finances",
+   "themeSource": "objet"
+  },
+  {
+   "id": "AM-2026-1009.pdf",
+   "numero": "AM-2026-1009",
+   "objet": "Avis de motion relatif au Règlement sur le coût des permis et des licences, la tarification de biens et de services et les autres frais, R.V.Q. 3585, et dépôt du projet de règlement",
+   "date": "2026-12-03",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil de la ville",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AM-2026-1009.pdf",
+   "nouveau": true,
+   "sommaireId": "FN2026-061.pdf",
+   "statutDossier": "en_cours",
+   "etapeFinale": "Conseil de la ville",
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "AM-2026-1010.pdf",
+   "numero": "AM-2026-1010",
+   "objet": "Avis de motion relatif au Règlement modifiant le Règlement sur l'imposition d'une taxe sur les grandes surfaces imperméables, R.V.Q. 3582, et dépôt du projet de règlement",
+   "date": "2026-12-03",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil de la ville",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AM-2026-1010.pdf",
+   "nouveau": true,
+   "sommaireId": "FN2026-059.pdf",
+   "statutDossier": "en_cours",
+   "etapeFinale": "Conseil de la ville",
+   "theme": "finances",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0636.pdf",
+   "numero": "CA-2026-0636",
+   "objet": "Adoption de l'ordre du jour",
+   "date": "2026-12-03",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0636.pdf",
    "nouveau": true,
    "sommaireId": null,
+   "statutDossier": "termine",
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CAAM-2026-0637.pdf",
+   "numero": "CAAM-2026-0637",
+   "objet": "Avis de motion relatif au Règlement modifiant le Règlement de l'agglomération sur l'établissement d'une redevance sur les quantités excédentaires de certaines matières rejetées dans les eaux de procédés de certains établissements industriels, R.A.V.Q. 1883, et dépôt du projet de règlement",
+   "date": "2026-12-03",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CAAM-2026-0637.pdf",
+   "nouveau": true,
+   "sommaireId": "FN2026-058.pdf",
+   "statutDossier": "en_cours",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CAAM-2026-0638.pdf",
+   "numero": "CAAM-2026-0638",
+   "objet": "Avis de motion relatif au Règlement de l'agglomération sur le coût des permis et des licences, la tarification de biens et de services et les autres frais, R.A.V.Q. 1884, et dépôt du projet de règlement",
+   "date": "2026-12-03",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CAAM-2026-0638.pdf",
+   "nouveau": true,
+   "sommaireId": "FN2026-062.pdf",
+   "statutDossier": "en_cours",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CV-2026-1007.pdf",
+   "numero": "CV-2026-1007",
+   "objet": "Adoption de l'ordre du jour",
+   "date": "2026-12-03",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil de la ville",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CV-2026-1007.pdf",
+   "nouveau": true,
+   "sommaireId": null,
+   "statutDossier": "termine",
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CV-2026-1011.pdf",
+   "numero": "CV-2026-1011",
+   "objet": "Autorisation de soumettre, au conseil d'agglomération, l'adoption du Règlement de l'agglomération sur le coût des permis et des licences, la tarification de biens et de services et les autres frais, R.A.V.Q. 1884",
+   "date": "2026-12-03",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil de la ville",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CV-2026-1011.pdf",
+   "nouveau": true,
+   "sommaireId": "FN2026-062.pdf",
+   "statutDossier": "en_cours",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CV-2026-1012.pdf",
+   "numero": "CV-2026-1012",
+   "objet": "Autorisation de soumettre, au conseil d'agglomération, le Règlement modifiant le Règlement de l'agglomération sur l'établissement d'une redevance sur les quantités excédentaires de certaines matières rejetées dans les eaux de procédés de certains établissements industriels, R.A.V.Q. 1883",
+   "date": "2026-12-03",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil de la ville",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CV-2026-1012.pdf",
+   "nouveau": true,
+   "sommaireId": "FN2026-058.pdf",
+   "statutDossier": "en_cours",
+   "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -558,6 +739,21 @@
    "themeSource": "objet"
   },
   {
+   "id": "PV_CAG_PL_2026-12-02_13h00.pdf",
+   "numero": null,
+   "objet": "Procès-verbal de la séance planifiée du conseil d'agglomération de Québec tenue le mercredi 02 décembre 2026 à 13h00",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Procès-verbaux",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PV_CAG_PL_2026-12-02_13h00.pdf",
+   "nouveau": true,
+   "sommaireId": null,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
    "id": "AJ2026-033.pdf",
    "numero": "AJ2026-033",
    "objet": "Règlement hors tribunal du dossier relatif à l'expropriation du lot 6 692 673, situé au coin des rues Saint-Vallier Est et Dorchester (Ville de Québec c. Trudel Innovation inc., SAI-Q-263635-2209)",
@@ -606,7 +802,7 @@
    "nouveau": false,
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "contrats",
    "themeSource": "objet"
@@ -741,6 +937,496 @@
    "themeSource": "objet"
   },
   {
+   "id": "CA-2026-0608.pdf",
+   "numero": "CA-2026-0608",
+   "objet": "Adoption de l'ordre du jour",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0608.pdf",
+   "nouveau": true,
+   "sommaireId": null,
+   "statutDossier": "termine",
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0609.pdf",
+   "numero": "CA-2026-0609",
+   "objet": "Approbation du procès-verbal",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0609.pdf",
+   "nouveau": true,
+   "sommaireId": null,
+   "statutDossier": "termine",
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0610.pdf",
+   "numero": "CA-2026-0610",
+   "objet": "Entente entre la Ville de Québec et le Programme d'encadrement clinique et d'hébergement (PECH) relativement à des services en soutien aux interventions policières sur le territoire de la ville de Québec (Dossier 96714)",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0610.pdf",
+   "nouveau": true,
+   "sommaireId": "AP2026-360.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "theme": "contrats",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0611.pdf",
+   "numero": "CA-2026-0611",
+   "objet": "Entente relative au versement annuel d'une subvention entre la Ville de Québec et La Remise culturelle - ressourcerie concernant la revalorisation de matières artistiques résiduelles, pour les années 2026, 2027 et 2028",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0611.pdf",
+   "nouveau": true,
+   "sommaireId": "CU2026-091.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "theme": "culture",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0612.pdf",
+   "numero": "CA-2026-0612",
+   "objet": "Adoption de la Politique de gestion d'actifs de la Ville de Québec",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0612.pdf",
+   "nouveau": true,
+   "sommaireId": "DG2026-044.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération",
+   "echeance": "2026-12-02",
+   "theme": "administration",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0613.pdf",
+   "numero": "CA-2026-0613",
+   "objet": "Règlement hors tribunal du dossier relatif à l'expropriation du lot 6 676 525 du cadastre du Québec, situé aux 504¿512, boulevard René-Lévesque Ouest (Ville de Québec c. Jean Hébert et Michèle Côté, SAI¿Q¿278765¿2412)",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0613.pdf",
+   "nouveau": true,
+   "sommaireId": "AJ2026-034.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "theme": "immobilier",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0614.pdf",
+   "numero": "CA-2026-0614",
+   "objet": "Attribution d'un contrat à commandes pour un coordonnateur en santé et sécurité au travail pour la rénovation du Stade Canac (Appel d'offres public 96486)",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0614.pdf",
+   "nouveau": true,
+   "sommaireId": "AP2026-391.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "echeance": "2026-12-02",
+   "theme": "contrats",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0615.pdf",
+   "numero": "CA-2026-0615",
+   "objet": "Attribution d'un contrat pour la location d'une presse numérique monochrome à haut volume (Appel d'offres public 96547)",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0615.pdf",
+   "nouveau": true,
+   "sommaireId": "AP2026-392.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "theme": "contrats",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0616.pdf",
+   "numero": "CA-2026-0616",
+   "objet": "Entente entre la Ville de Québec et Forrest Green Solutions Ltd. relativement à la mise en oeuvre d'une plateforme Web de gestion en ligne des demandes de vérification d'antécédents judiciaires (Dossier 97068)",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0616.pdf",
+   "nouveau": true,
+   "sommaireId": "AP2026-414.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "theme": "contrats",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0617.pdf",
+   "numero": "CA-2026-0617",
+   "objet": "Convention de financement entre la Ville de Québec et MES-PMP Solutions inc., relative à l'octroi d'un financement, dans le cadre du Programme d'aide d'urgence aux petites et moyennes entreprises - Tarifs douaniers américains du Fonds local d'investissement, à titre de Fonds de roulement d'urgence d",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0617.pdf",
+   "nouveau": true,
+   "sommaireId": "DE2026-429.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "theme": "subventions",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0618.pdf",
+   "numero": "CA-2026-0618",
+   "objet": "Entente entre la Ville de Québec et GIT société inc., relative au versement d'une subvention, dans le cadre du volet Politique d'investissement du Fonds régions et ruralité de la Vision entrepreneuriale Québec 2030, pour réaliser le projet Centre d'expertise sur le retour et le maintien en emploi de",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0618.pdf",
+   "nouveau": true,
+   "sommaireId": "DE2026-440.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "theme": "subventions",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0619.pdf",
+   "numero": "CA-2026-0619",
+   "objet": "Prise d'acte du dépôt du Plan de gestion des actifs en eau 2026",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0619.pdf",
+   "nouveau": true,
+   "sommaireId": "DG2026-042.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération",
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0620.pdf",
+   "numero": "CA-2026-0620",
+   "objet": "Appropriation de sommes à même le Fonds réservé à la réfection et à l'entretien de certaines voies publiques en financement de dépenses admissibles sur des règlements d'emprunt pour l'exercice financier 2026",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0620.pdf",
+   "nouveau": true,
+   "sommaireId": "FN2026-050.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération",
+   "theme": "travaux",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0621.pdf",
+   "numero": "CA-2026-0621",
+   "objet": "Dépôt d'une demande de soutien financier au ministère de l'Immigration et de l'Intégration relativement à la poursuite du plan d'action en immigration de la Ville de Québec pour 2027-2030, dans le cadre du Programme d'appui aux collectivités",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0621.pdf",
+   "nouveau": true,
+   "sommaireId": "LS2026-275.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "echeance": "2026-12-02",
+   "theme": "subventions",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0622.pdf",
+   "numero": "CA-2026-0622",
+   "objet": "Entente entre la Ville de Québec et le Tournoi International de Hockey Pee-Wee de Québec relativement au versement d'une subvention et à la fourniture à titre gratuit de services municipaux, à titre d'assistance, dans le cadre de la tenue de l'événement Tournoi International de Hockey Pee-Wee de Qué",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0622.pdf",
+   "nouveau": true,
+   "sommaireId": "LS2026-306.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "theme": "subventions",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0623.pdf",
+   "numero": "CA-2026-0623",
+   "objet": "Entente entre la Ville de Québec et le Groupe Pentathlon relativement au versement d'une subvention et à la fourniture à titre gratuit de services municipaux, à titre d'assistance, dans le cadre de la tenue de l'événement Pentathlon des neiges, en 2027",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0623.pdf",
+   "nouveau": true,
+   "sommaireId": "LS2026-308.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "theme": "subventions",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0624.pdf",
+   "numero": "CA-2026-0624",
+   "objet": "Entente de gestion du Programme de supplément au loyer Québec entre la Ville de Québec, l'Office municipal d'habitation de Québec et la Société d'habitation du Québec",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0624.pdf",
+   "nouveau": true,
+   "sommaireId": "OM2026-002.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "projets": [
+    "logement"
+   ],
+   "theme": "contrats",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0625.pdf",
+   "numero": "CA-2026-0625",
+   "objet": "Approbation du Règlement n° 2026¿770 modifiant le Règlement n° 2025¿748 de zonage afin d'autoriser la classe d'usage I¿2 (industrie légère) dans la zone I¿306 de la Ville de Saint-Augustin¿de¿Desmaures, aux fins de la délivrance du certificat de conformité au Schéma d'aménagement et de développement",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0625.pdf",
+   "nouveau": true,
+   "sommaireId": "PA2026-152.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "echeance": "2026-12-02",
+   "theme": "urbanisme",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0626.pdf",
+   "numero": "CA-2026-0626",
+   "objet": "Entente entre la Ville de Québec et la Maison Marie Frédéric relative au versement d'une subvention, dans le cadre du Programme d'habitation abordable Québec, afin de permettre la construction d'un bâtiment de 40 logements abordables situé sur la rue de la Pointe-aux-Lièvres aux intersections des ru",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0626.pdf",
+   "nouveau": true,
+   "sommaireId": "PA2026-153.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "echeance": "2026-12-02",
+   "projets": [
+    "logement"
+   ],
+   "theme": "subventions",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0627.pdf",
+   "numero": "CA-2026-0627",
+   "objet": "Avenant à l'entente de subvention entre la Ville de Québec et la Coopérative d'habitation Les Jardins d'Alchémilles relative au versement d'une subvention afin de permettre à l'organisme d'acquérir l'immeuble situé au 545, rue Kirouac et d'une subvention hors programme pour la décontamination de l'i",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0627.pdf",
+   "nouveau": true,
+   "sommaireId": "PA2026-154.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "echeance": "2026-12-02",
+   "theme": "subventions",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0628.pdf",
+   "numero": "CA-2026-0628",
+   "objet": "Modification de la résolution CA¿2026¿0120, relative à l'entente entre la Ville de Québec et la Coopérative d'habitation Les Jardins d'Alchémilles, relative au versement d'une subvention afin de permettre la construction d'un bâtiment de 28 unités de logements sociaux et abordables, situé au 545, ru",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0628.pdf",
+   "nouveau": true,
+   "sommaireId": "PA2026-155.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "echeance": "2026-12-02",
+   "projets": [
+    "logement"
+   ],
+   "theme": "subventions",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0629.pdf",
+   "numero": "CA-2026-0629",
+   "objet": "Modifications aux règles portant sur le stationnement sur le réseau artériel à l'échelle de l'agglomération concernant le boulevard René-Lévesque Ouest - Arrondissement de La Cité-Limoilou",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0629.pdf",
+   "nouveau": true,
+   "sommaireId": "TM2026-275.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "theme": "transport",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0630.pdf",
+   "numero": "CA-2026-0630",
+   "objet": "Entente entre la Ville de Québec et le Défilé de la Saint-Patrick de Québec relativement au versement d'une subvention et à la fourniture à titre gratuit de services municipaux, à titre d'assistance, dans le cadre de la tenue de l'événement La Saint-Patrick à Québec, en 2027",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0630.pdf",
+   "nouveau": true,
+   "sommaireId": "LS2026-305.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "theme": "subventions",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0632.pdf",
+   "numero": "CA-2026-0632",
+   "objet": "Appropriation d'un montant de 8 550 000 $ au fonds général",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0632.pdf",
+   "nouveau": true,
+   "sommaireId": "IN2026-016.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "theme": "finances",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0633.pdf",
+   "numero": "CA-2026-0633",
+   "objet": "Règlement de l'agglomération sur la gestion contractuelle, R.A.V.Q. 1870",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0633.pdf",
+   "nouveau": true,
+   "sommaireId": "AP2026-387.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "theme": "administration",
+   "themeSource": "defaut"
+  },
+  {
+   "id": "CA-2026-0634.pdf",
+   "numero": "CA-2026-0634",
+   "objet": "Règlement modifiant le Règlement de l'agglomération sur la Réserve financière pour le paiement de la dette d'agglomération relativement à la date de terminaison de la réserve financière, R.A.V.Q. 1885",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0634.pdf",
+   "nouveau": true,
+   "sommaireId": "FN2026-046.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA-2026-0635.pdf",
+   "numero": "CA-2026-0635",
+   "objet": "Règlement modifiant le Règlement de l'agglomération sur le partage des dépenses mixtes afin de préciser l'application de certaines dispositions et d'y prévoir de nouveaux critères de partage, R.A.V.Q. 1888, tel que modifié",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CA-2026-0635.pdf",
+   "nouveau": true,
+   "sommaireId": "FN2026-070.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CAAM-2026-0631.pdf",
+   "numero": "CAAM-2026-0631",
+   "objet": "Avis de motion relatif au Règlement de l'agglomération sur des travaux de réfection et de construction d'infrastructures municipales de nature mixte et sur l'emprunt nécessaire au paiement des coûts qui y sont rattachés, R.A.V.Q. 1892, et dépôt du projet de règlement",
+   "date": "2026-12-02",
+   "annee": "2026",
+   "type": "Résolutions",
+   "instance": "Conseil d'agglomération de Québec",
+   "unite": null,
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CAAM-2026-0631.pdf",
+   "nouveau": true,
+   "sommaireId": "IN2026-016.pdf",
+   "statutDossier": "termine",
+   "etapeFinale": "Conseil d'agglomération de Québec",
+   "theme": "travaux",
+   "themeSource": "objet"
+  },
+  {
    "id": "CS2026-015.pdf",
    "numero": "CS2026-015",
    "objet": "Participation de Mme Catherine Vallières-Roland, mairesse suppléante et membre du comité exécutif responsable des relations internationales, et de Mme Sara Tapia, directrice du Bureau des relations internationales, à une mission à Casablanca et Marrakech (Maroc), dans le cadre du Congrès internation",
@@ -861,7 +1547,7 @@
    "nouveau": false,
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "subventions",
    "themeSource": "objet"
@@ -897,7 +1583,7 @@
    "nouveau": false,
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil de la ville et conseil d'agglomération",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération",
    "theme": "procedure",
    "themeSource": "objet"
@@ -916,7 +1602,7 @@
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil de la ville et conseil d'agglomération",
    "dateCible": "2026-12-02",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération",
    "echeance": "2026-12-02",
    "theme": "administration",
@@ -974,7 +1660,7 @@
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
    "dateCible": "2026-12-02",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "echeance": "2026-12-02",
    "theme": "subventions",
@@ -1030,7 +1716,7 @@
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
    "dateCible": "2026-12-02",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "echeance": "2026-12-02",
    "projets": [
@@ -1142,7 +1828,7 @@
    "nouveau": false,
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "transport",
    "themeSource": "objet"
@@ -1175,7 +1861,7 @@
    "nouveau": false,
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "contrats",
    "themeSource": "objet"
@@ -1193,7 +1879,7 @@
    "nouveau": false,
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "culture",
    "themeSource": "objet"
@@ -1229,7 +1915,7 @@
    "nouveau": false,
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "procedure",
    "themeSource": "objet"
@@ -1247,7 +1933,7 @@
    "nouveau": false,
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "subventions",
    "themeSource": "objet"
@@ -1265,7 +1951,7 @@
    "nouveau": false,
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "subventions",
    "themeSource": "objet"
@@ -1283,7 +1969,7 @@
    "nouveau": false,
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "projets": [
     "logement"
@@ -1445,7 +2131,7 @@
    "nouveau": false,
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "immobilier",
    "themeSource": "objet"
@@ -1500,7 +2186,7 @@
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
    "dateCible": "2026-12-02",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "echeance": "2026-12-02",
    "theme": "contrats",
@@ -1575,7 +2261,7 @@
    "nouveau": false,
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "contrats",
    "themeSource": "objet"
@@ -1592,7 +2278,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1399.pdf",
    "nouveau": false,
    "sommaireId": "AJ2026-034.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "immobilier",
    "themeSource": "objet"
@@ -1609,7 +2295,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1400.pdf",
    "nouveau": false,
    "sommaireId": "AP2026-391.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "echeance": "2026-12-02",
    "theme": "contrats",
@@ -1627,7 +2313,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1401.pdf",
    "nouveau": false,
    "sommaireId": "AP2026-392.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "contrats",
    "themeSource": "objet"
@@ -1644,7 +2330,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1402.pdf",
    "nouveau": false,
    "sommaireId": "AP2026-414.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "contrats",
    "themeSource": "objet"
@@ -1661,7 +2347,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1403.pdf",
    "nouveau": false,
    "sommaireId": "DE2026-429.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "subventions",
    "themeSource": "objet"
@@ -1678,7 +2364,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1404.pdf",
    "nouveau": false,
    "sommaireId": "DE2026-440.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "subventions",
    "themeSource": "objet"
@@ -1695,7 +2381,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1405.pdf",
    "nouveau": false,
    "sommaireId": "DG2026-042.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération",
    "theme": "procedure",
    "themeSource": "objet"
@@ -1712,7 +2398,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1406.pdf",
    "nouveau": false,
    "sommaireId": "FN2026-050.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération",
    "theme": "travaux",
    "themeSource": "objet"
@@ -1729,7 +2415,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1407.pdf",
    "nouveau": false,
    "sommaireId": "FN2026-070.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "procedure",
    "themeSource": "objet"
@@ -1746,7 +2432,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1408.pdf",
    "nouveau": false,
    "sommaireId": "IN2026-016.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "travaux",
    "themeSource": "objet"
@@ -1763,7 +2449,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1409.pdf",
    "nouveau": false,
    "sommaireId": "LS2026-275.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "echeance": "2026-12-02",
    "theme": "subventions",
@@ -1781,7 +2467,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1410.pdf",
    "nouveau": false,
    "sommaireId": "OM2026-002.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "projets": [
     "logement"
@@ -1801,7 +2487,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1411.pdf",
    "nouveau": false,
    "sommaireId": "PA2026-152.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "echeance": "2026-12-02",
    "theme": "urbanisme",
@@ -1819,7 +2505,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1412.pdf",
    "nouveau": false,
    "sommaireId": "PA2026-153.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "echeance": "2026-12-02",
    "projets": [
@@ -1840,7 +2526,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1413.pdf",
    "nouveau": false,
    "sommaireId": "PA2026-154.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "echeance": "2026-12-02",
    "theme": "subventions",
@@ -1858,7 +2544,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1414.pdf",
    "nouveau": false,
    "sommaireId": "PA2026-155.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "echeance": "2026-12-02",
    "theme": "subventions",
@@ -1876,7 +2562,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1415.pdf",
    "nouveau": false,
    "sommaireId": "TM2026-275.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "transport",
    "themeSource": "objet"
@@ -1893,7 +2579,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1416.pdf",
    "nouveau": false,
    "sommaireId": "LS2026-306.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "subventions",
    "themeSource": "objet"
@@ -1910,7 +2596,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1417.pdf",
    "nouveau": false,
    "sommaireId": "LS2026-308.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "subventions",
    "themeSource": "objet"
@@ -2202,7 +2888,7 @@
    "nouveau": false,
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "subventions",
    "themeSource": "objet"
@@ -2238,7 +2924,7 @@
    "nouveau": false,
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil de la ville et conseil d'agglomération",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération",
    "theme": "travaux",
    "themeSource": "objet"
@@ -2274,7 +2960,7 @@
    "nouveau": false,
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "travaux",
    "themeSource": "objet"
@@ -2310,7 +2996,7 @@
    "nouveau": false,
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "subventions",
    "themeSource": "objet"
@@ -2329,7 +3015,7 @@
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
    "dateCible": "2026-12-02",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "echeance": "2026-12-02",
    "theme": "urbanisme",
@@ -2349,7 +3035,7 @@
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
    "dateCible": "2026-12-02",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "echeance": "2026-12-02",
    "theme": "subventions",
@@ -2369,7 +3055,7 @@
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
    "dateCible": "2026-12-02",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "echeance": "2026-12-02",
    "projets": [
@@ -4584,7 +5270,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1398.pdf",
    "nouveau": false,
    "sommaireId": "DG2026-044.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération",
    "echeance": "2026-12-02",
    "theme": "administration",
@@ -5082,7 +5768,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CAAM-2026-0604.pdf",
    "nouveau": false,
    "sommaireId": "FN2026-046.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "procedure",
    "themeSource": "objet"
@@ -5099,7 +5785,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CAAM-2026-0605.pdf",
    "nouveau": false,
    "sommaireId": "AP2026-387.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "procedure",
    "themeSource": "objet"
@@ -5116,7 +5802,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1389.pdf",
    "nouveau": false,
    "sommaireId": "AP2026-360.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "contrats",
    "themeSource": "objet"
@@ -5133,7 +5819,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1390.pdf",
    "nouveau": false,
    "sommaireId": "CU2026-091.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "culture",
    "themeSource": "objet"
@@ -5572,7 +6258,7 @@
    "nouveau": false,
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "procedure",
    "themeSource": "objet"
@@ -5811,7 +6497,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CV-2026-0944.pdf",
    "nouveau": false,
    "sommaireId": "FN2026-046.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "procedure",
    "themeSource": "objet"
@@ -5948,7 +6634,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CV-2026-0952.pdf",
    "nouveau": false,
    "sommaireId": "AP2026-387.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "procedure",
    "themeSource": "objet"
@@ -7959,7 +8645,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1355.pdf",
    "nouveau": false,
    "sommaireId": "AP2026-387.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "procedure",
    "themeSource": "objet"
@@ -9985,7 +10671,7 @@
    "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CE-2026-1337.pdf",
    "nouveau": false,
    "sommaireId": "FN2026-046.pdf",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "procedure",
    "themeSource": "objet"
@@ -10378,7 +11064,7 @@
    "nouveau": false,
    "sommaireId": null,
    "instanceDecisionnelle": "Conseil d'agglomération de Québec",
-   "statutDossier": "en_cours",
+   "statutDossier": "termine",
    "etapeFinale": "Conseil d'agglomération de Québec",
    "theme": "procedure",
    "themeSource": "objet"

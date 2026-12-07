@@ -1,10 +1,246 @@
 {
- "generatedAt": "2026-12-05T17:23:06.945Z",
+ "generatedAt": "2026-12-07T22:02:38.448Z",
  "modele": "claude-haiku-4-5",
  "genereParIA": true,
  "avertissement": "Phrase de résumé générée par IA à partir des décisions de la séance ; les points marquants sont choisis sans IA. Le procès-verbal officiel fait foi.",
  "page": "decisions-de-la-ville-de-quebec",
  "seances": [
+  {
+   "id": "2026-12-03__Conseil d'agglomération de Québec",
+   "instance": "Conseil d'agglomération de Québec",
+   "instanceEn": "Québec agglomeration council",
+   "date": "2026-12-03",
+   "nDecisions": 3,
+   "pv": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PV_CAG_EX_2026-12-03_16h30.pdf",
+   "votes": [],
+   "themes": [],
+   "points": [],
+   "signature": "3:0",
+   "phrase": null,
+   "phraseEn": null,
+   "motsThemes": []
+  },
+  {
+   "id": "2026-12-03__Conseil de la ville",
+   "instance": "Conseil de la ville",
+   "instanceEn": "City council",
+   "date": "2026-12-03",
+   "nDecisions": 6,
+   "pv": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PV_CV_EX_2026-12-03_00h00.pdf",
+   "votes": [
+    {
+     "numero": "CV-2026-1011",
+     "titre": "Autorisation de soumettre, au conseil d'agglomération, l'adoption du Règlement de l'agglomération sur le coût des permis et des licences, la tarification de biens et de services et les autres frais, R.A.V.Q. 1884",
+     "pour": 15,
+     "contre": 3,
+     "resultat": "Adoptée à la majorité"
+    },
+    {
+     "numero": "CV-2026-1012",
+     "titre": "Autorisation de soumettre, au conseil d'agglomération, le Règlement modifiant le Règlement de l'agglomération sur l'établissement d'une redevance sur les quantités excédentaires de certaines matières rejetées dans les eaux de procédés de certains établissements industriels, R.A.V.Q. 1883",
+     "pour": 15,
+     "contre": 3,
+     "resultat": "Adoptée à la majorité"
+    }
+   ],
+   "themes": [
+    {
+     "theme": "finances",
+     "n": 2
+    }
+   ],
+   "points": [
+    {
+     "id": "AM-2026-1008.pdf",
+     "numero": "AM-2026-1008",
+     "titre": "Avis de motion relatif au Règlement sur l'imposition des taxes et des compensations pour l'exercice financier de 2027, R.V.Q. 3584, et dépôt du projet de règlement",
+     "titreEn": null,
+     "montant": "47,9 M$",
+     "montantEn": "$47.9M",
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "AM-2026-1010.pdf",
+     "numero": "AM-2026-1010",
+     "titre": "Avis de motion relatif au Règlement modifiant le Règlement sur l'imposition d'une taxe sur les grandes surfaces imperméables, R.V.Q. 3582, et dépôt du projet de règlement",
+     "titreEn": null,
+     "montant": "100 000 $",
+     "montantEn": "$100,000",
+     "divise": false,
+     "theme": "finances"
+    }
+   ],
+   "signature": "6:2",
+   "phrase": "Le conseil a adopté le règlement d'imposition pour 2027 fixant les taxes et compensations à 47,9 M$ et augmenté de 3,2 % la taxe sur les grandes surfaces imperméables.",
+   "phraseEn": "The council adopted the 2027 taxation bylaw setting taxes and compensations at 47.9 M$ and increased the tax on large impermeable surfaces by 3.2%.",
+   "motsCles": [
+    "taxes et compensations"
+   ],
+   "motsClesEn": [
+    "taxes and compensations",
+    "tax on large impermeable surfaces"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-07T22:02:34.351Z",
+   "motsThemes": [
+    "finances"
+   ]
+  },
+  {
+   "id": "2026-12-02__Conseil d'agglomération de Québec",
+   "instance": "Conseil d'agglomération de Québec",
+   "instanceEn": "Québec agglomeration council",
+   "date": "2026-12-02",
+   "nDecisions": 28,
+   "pv": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PV_CAG_PL_2026-12-02_13h00.pdf",
+   "votes": [
+    {
+     "numero": "CA-2026-0613",
+     "titre": "Règlement hors tribunal du dossier relatif à l'expropriation du lot 6 676 525 du cadastre du Québec, situé aux 504¿512, boulevard René-Lévesque Ouest (Ville de Québec c. Jean Hébert et Michèle Côté, SAI¿Q¿278765¿2412)",
+     "pour": 6,
+     "contre": 1,
+     "resultat": "Adoptée à la majorité"
+    },
+    {
+     "numero": "CA-2026-0615",
+     "titre": "Attribution d'un contrat pour la location d'une presse numérique monochrome à haut volume (Appel d'offres public 96547)",
+     "pour": 6,
+     "contre": 1,
+     "resultat": "Adoptée à la majorité"
+    },
+    {
+     "numero": "CA-2026-0620",
+     "titre": "Appropriation de sommes à même le Fonds réservé à la réfection et à l'entretien de certaines voies publiques en financement de dépenses admissibles sur des règlements d'emprunt pour l'exercice financier 2026",
+     "pour": 6,
+     "contre": 1,
+     "resultat": "Adoptée à la majorité"
+    },
+    {
+     "numero": "CA-2026-0622",
+     "titre": "Entente entre la Ville de Québec et le Tournoi International de Hockey Pee-Wee de Québec relativement au versement d'une subvention et à la fourniture à titre gratuit de services municipaux, à titre d'assistance, dans le cadre de la tenue de l'événement Tournoi International de Hockey Pee-Wee de Qué",
+     "pour": 6,
+     "contre": 1,
+     "resultat": "Adoptée à la majorité"
+    },
+    {
+     "numero": "CA-2026-0623",
+     "titre": "Entente entre la Ville de Québec et le Groupe Pentathlon relativement au versement d'une subvention et à la fourniture à titre gratuit de services municipaux, à titre d'assistance, dans le cadre de la tenue de l'événement Pentathlon des neiges, en 2027",
+     "pour": 6,
+     "contre": 1,
+     "resultat": "Adoptée à la majorité"
+    },
+    {
+     "numero": "CA-2026-0630",
+     "titre": "Entente entre la Ville de Québec et le Défilé de la Saint-Patrick de Québec relativement au versement d'une subvention et à la fourniture à titre gratuit de services municipaux, à titre d'assistance, dans le cadre de la tenue de l'événement La Saint-Patrick à Québec, en 2027",
+     "pour": 6,
+     "contre": 1,
+     "resultat": "Adoptée à la majorité"
+    },
+    {
+     "numero": "CA-2026-0632",
+     "titre": "Appropriation d'un montant de 8 550 000 $ au fonds général",
+     "pour": 6,
+     "contre": 1,
+     "resultat": "Adoptée à la majorité"
+    },
+    {
+     "numero": "CA-2026-0635",
+     "titre": "Règlement modifiant le Règlement de l'agglomération sur le partage des dépenses mixtes afin de préciser l'application de certaines dispositions et d'y prévoir de nouveaux critères de partage, R.A.V.Q. 1888, tel que modifié",
+     "pour": 5,
+     "contre": 2,
+     "resultat": "Adoptée à la majorité"
+    }
+   ],
+   "themes": [
+    {
+     "theme": "subventions",
+     "n": 9
+    },
+    {
+     "theme": "contrats",
+     "n": 5
+    },
+    {
+     "theme": "travaux",
+     "n": 2
+    },
+    {
+     "theme": "culture",
+     "n": 1
+    },
+    {
+     "theme": "immobilier",
+     "n": 1
+    },
+    {
+     "theme": "urbanisme",
+     "n": 1
+    }
+   ],
+   "points": [
+    {
+     "id": "CA-2026-0620.pdf",
+     "numero": "CA-2026-0620",
+     "titre": "Appropriation de sommes à même le Fonds réservé à la réfection et à l'entretien de certaines voies publiques en financement de dépenses admissibles sur des règlements d'emprunt pour l'exercice financier 2026",
+     "titreEn": null,
+     "montant": "2 763 089 $",
+     "montantEn": "$2,763,089",
+     "divise": false,
+     "theme": "travaux"
+    },
+    {
+     "id": "CA-2026-0632.pdf",
+     "numero": "CA-2026-0632",
+     "titre": "Appropriation d'un montant de 8 550 000 $ au fonds général",
+     "titreEn": null,
+     "montant": "57 000 000 $",
+     "montantEn": "$57,000,000",
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CAAM-2026-0631.pdf",
+     "numero": "CAAM-2026-0631",
+     "titre": "Avis de motion relatif au Règlement de l'agglomération sur des travaux de réfection et de construction d'infrastructures municipales de nature mixte et sur l'emprunt nécessaire au paiement des coûts qui y sont rattachés, R.A.V.Q. 1892, et dépôt du projet de règlement",
+     "titreEn": null,
+     "montant": "57 000 000 $",
+     "montantEn": "$57,000,000",
+     "divise": false,
+     "theme": "travaux"
+    },
+    {
+     "id": "CA-2026-0613.pdf",
+     "numero": "CA-2026-0613",
+     "titre": "Règlement hors tribunal du dossier relatif à l'expropriation du lot 6 676 525 du cadastre du Québec, situé aux 504¿512, boulevard René-Lévesque Ouest (Ville de Québec c. Jean Hébert et Michèle Côté, SAI¿Q¿278765¿2412)",
+     "titreEn": null,
+     "montant": "63 861,42 $",
+     "montantEn": "$63,861.42",
+     "divise": false,
+     "theme": "immobilier"
+    }
+   ],
+   "signature": "28:22",
+   "phrase": "Le conseil a approuvé un emprunt de 57 000 000 $ pour des travaux d'infrastructures municipales, versé 3 137 902 $ à Maison Marie Frédéric pour construire 40 logements abordables et accordé 4 498 500 $ au plan d'action en immigration.",
+   "phraseEn": "Council approved a 57 000 000 $ loan for municipal infrastructure work, allocated 3 137 902 $ to Maison Marie Frédéric to build 40 affordable housing units, and granted 4 498 500 $ for the immigration action plan.",
+   "motsCles": [
+    "travaux d'infrastructures",
+    "logements abordables",
+    "immigration"
+   ],
+   "motsClesEn": [
+    "infrastructure work",
+    "affordable housing units",
+    "immigration"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-07T22:02:38.420Z",
+   "motsThemes": [
+    "travaux",
+    "subventions",
+    "subventions"
+   ]
+  },
   {
    "id": "2026-11-25__Comité exécutif",
    "instance": "Comité exécutif",
