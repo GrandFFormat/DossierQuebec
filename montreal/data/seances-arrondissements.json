@@ -1,24 +1,24 @@
 {
- "generatedAt": "2026-12-05T18:04:55.420Z",
+ "generatedAt": "2026-12-07T22:48:33.435Z",
  "source": "https://ville.montreal.qc.ca/documents/Adi_Public/",
  "licence": "Documents publics de la Ville de Montréal — reproduction avec mention de la source, lecture gratuite (voir README).",
  "methode": "Sondage des noms de fichiers publiés : l'existence du document prouve la séance. Les séances extraordinaires, dont l'heure est imprévisible, ne sont pas couvertes. Le Plateau-Mont-Royal, qui publie par sa page et non sous Adi_Public, est lu depuis cette page : la date vient du document lui-même (voir lib/plateau.js).",
  "annee": 2026,
  "partiel": false,
- "nombre": 173,
- "requetes": 2159,
+ "nombre": 181,
+ "requetes": 2081,
  "parArrondissement": [
   {
    "arrondissement": "Ahuntsic-Cartierville",
-   "seances": 8,
-   "nouvelles": 0,
-   "requetes": 147
+   "seances": 9,
+   "nouvelles": 1,
+   "requetes": 150
   },
   {
    "arrondissement": "Anjou",
    "seances": 11,
    "nouvelles": 0,
-   "requetes": 44
+   "requetes": 43
   },
   {
    "arrondissement": "Côte-des-Neiges–Notre-Dame-de-Grâce",
@@ -28,15 +28,15 @@
   },
   {
    "arrondissement": "Lachine",
-   "seances": 9,
-   "nouvelles": 0,
-   "requetes": 103
+   "seances": 10,
+   "nouvelles": 1,
+   "requetes": 89
   },
   {
    "arrondissement": "LaSalle",
-   "seances": 10,
-   "nouvelles": 0,
-   "requetes": 62
+   "seances": 11,
+   "nouvelles": 1,
+   "requetes": 48
   },
   {
    "arrondissement": "L'Île-Bizard–Sainte-Geneviève",
@@ -46,15 +46,15 @@
   },
   {
    "arrondissement": "Mercier–Hochelaga-Maisonneuve",
-   "seances": 6,
-   "nouvelles": 0,
-   "requetes": 228
+   "seances": 7,
+   "nouvelles": 1,
+   "requetes": 215
   },
   {
    "arrondissement": "Montréal-Nord",
-   "seances": 7,
-   "nouvelles": 0,
-   "requetes": 187
+   "seances": 8,
+   "nouvelles": 1,
+   "requetes": 175
   },
   {
    "arrondissement": "Outremont",
@@ -64,15 +64,15 @@
   },
   {
    "arrondissement": "Pierrefonds-Roxboro",
-   "seances": 10,
-   "nouvelles": 0,
-   "requetes": 65
+   "seances": 11,
+   "nouvelles": 1,
+   "requetes": 53
   },
   {
    "arrondissement": "Le Plateau-Mont-Royal",
    "seances": 11,
-   "nouvelles": 1,
-   "requetes": 2
+   "nouvelles": 0,
+   "requetes": 1
   },
   {
    "arrondissement": "Rivière-des-Prairies–Pointe-aux-Trembles",
@@ -84,7 +84,7 @@
    "arrondissement": "Rosemont–La Petite-Patrie",
    "seances": 9,
    "nouvelles": 0,
-   "requetes": 103
+   "requetes": 110
   },
   {
    "arrondissement": "Saint-Laurent",
@@ -94,15 +94,15 @@
   },
   {
    "arrondissement": "Saint-Léonard",
-   "seances": 8,
-   "nouvelles": 0,
-   "requetes": 145
+   "seances": 9,
+   "nouvelles": 1,
+   "requetes": 131
   },
   {
    "arrondissement": "Le Sud-Ouest",
-   "seances": 7,
-   "nouvelles": 0,
-   "requetes": 186
+   "seances": 8,
+   "nouvelles": 1,
+   "requetes": 172
   },
   {
    "arrondissement": "Verdun",
@@ -114,7 +114,7 @@
    "arrondissement": "Ville-Marie",
    "seances": 9,
    "nouvelles": 0,
-   "requetes": 103
+   "requetes": 110
   },
   {
    "arrondissement": "Villeray–Saint-Michel–Parc-Extension",
@@ -2170,6 +2170,102 @@
    "variante": "ORDI",
    "source": "sondage des documents publiés",
    "preuve": "CA_Vsm_ODJ_LPP_ORDI_2026-12-01_18h30_FR.pdf"
+  },
+  {
+   "id": "CA_Ahu_2026-12-07_19h00",
+   "instance": "CA_Ahu",
+   "arrondissement": "Ahuntsic-Cartierville",
+   "nomInstance": "Conseil d'arrondissement de Ahuntsic-Cartierville",
+   "date": "2026-12-07",
+   "heure": "19h00",
+   "variante": "ORDI",
+   "source": "sondage des documents publiés",
+   "preuve": "CA_Ahu_ODJP_ORDI_2026-12-07_19h00_FR.pdf",
+   "documents": {
+    "ODJ": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17810"
+   },
+   "sourceOdj": "page de l’arrondissement (sommaires décisionnels annexés)"
+  },
+  {
+   "id": "CA_Lac_2026-12-07_19h00",
+   "instance": "CA_Lac",
+   "arrondissement": "Lachine",
+   "nomInstance": "Conseil d'arrondissement de Lachine",
+   "date": "2026-12-07",
+   "heure": "19h00",
+   "variante": "ORDI",
+   "source": "sondage des documents publiés",
+   "preuve": "CA_Lac_ODJ_LPP_ORDI_2026-12-07_19h00_FR.pdf"
+  },
+  {
+   "id": "CA_Las_2026-12-07_19h00",
+   "instance": "CA_Las",
+   "arrondissement": "LaSalle",
+   "nomInstance": "Conseil d'arrondissement de LaSalle",
+   "date": "2026-12-07",
+   "heure": "19h00",
+   "variante": "ORDI",
+   "source": "sondage des documents publiés",
+   "preuve": "CA_Las_ODJ_LPP_ORDI_2026-12-07_19h00_FR.pdf"
+  },
+  {
+   "id": "CA_Mhm_2026-12-07_18h30",
+   "instance": "CA_Mhm",
+   "arrondissement": "Mercier–Hochelaga-Maisonneuve",
+   "nomInstance": "Conseil d'arrondissement de Mercier–Hochelaga-Maisonneuve",
+   "date": "2026-12-07",
+   "heure": "18h30",
+   "variante": "ORDI",
+   "source": "sondage des documents publiés",
+   "preuve": "CA_Mhm_ODJP_ORDI_2026-12-07_18h30_FR.pdf"
+  },
+  {
+   "id": "CA_Mtn_2026-12-07_19h00",
+   "instance": "CA_Mtn",
+   "arrondissement": "Montréal-Nord",
+   "nomInstance": "Conseil d'arrondissement de Montréal-Nord",
+   "date": "2026-12-07",
+   "heure": "19h00",
+   "variante": "ORDI",
+   "source": "sondage des documents publiés",
+   "preuve": "CA_Mtn_ODJ_LP_ORDI_2026-12-07_19h00_FR.pdf"
+  },
+  {
+   "id": "CA_Pir_2026-12-07_19h00",
+   "instance": "CA_Pir",
+   "arrondissement": "Pierrefonds-Roxboro",
+   "nomInstance": "Conseil d'arrondissement de Pierrefonds-Roxboro",
+   "date": "2026-12-07",
+   "heure": "19h00",
+   "variante": "ORDI",
+   "source": "sondage des documents publiés",
+   "preuve": "CA_Pir_ODJ_ORDI_2026-12-07_19h00_FR.pdf",
+   "documents": {
+    "ODJ": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17800"
+   },
+   "sourceOdj": "page de l’arrondissement (sommaires décisionnels annexés)"
+  },
+  {
+   "id": "CA_Sld_2026-12-07_19h00",
+   "instance": "CA_Sld",
+   "arrondissement": "Saint-Léonard",
+   "nomInstance": "Conseil d'arrondissement de Saint-Léonard",
+   "date": "2026-12-07",
+   "heure": "19h00",
+   "variante": "ORDI",
+   "source": "sondage des documents publiés",
+   "preuve": "CA_Sld_ODJ_LPP_ORDI_2026-12-07_19h00_FR.pdf"
+  },
+  {
+   "id": "CA_Sud_2026-12-07_19h00",
+   "instance": "CA_Sud",
+   "arrondissement": "Le Sud-Ouest",
+   "nomInstance": "Conseil d'arrondissement du Sud-Ouest",
+   "date": "2026-12-07",
+   "heure": "19h00",
+   "variante": "ORDI",
+   "source": "sondage des documents publiés",
+   "preuve": "CA_Sud_ODJ_LPP_ORDI_2026-12-07_19h00_FR.pdf"
   },
   {
    "id": "CA_Pmr_2026-12-09_18h30",
