@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-07T22:02:25.958Z",
+ "generatedAt": "2026-12-09T23:36:41.381Z",
  "source": "https://decisions.ville.quebec.qc.ca/",
  "methode": "Extraction par analyse du texte des résolutions (champ « content » de l'index de la Ville). Les noms sont lus dans les passages « Ont voté en faveur / Ont voté contre ». Chaque vote conserve le texte brut et signale tout écart avec le décompte officiel.",
  "parametres": {
   "annee": "2026",
   "max": 1000,
-  "depuis": "2026-10-08"
+  "depuis": "2026-10-10"
  },
  "totalDisponible": 308,
  "documentsAnalyses": 45,
  "nombre": 308,
- "nouveauxDepuisDerniereExecution": 10,
+ "nouveauxDepuisDerniereExecution": 0,
  "avecAvertissement": 11,
  "themes": {
   "procedure": {
@@ -121,7 +121,7 @@
    "texteSourceDegrade": false,
    "avertissements": [],
    "brut": "Ont voté en faveur : mesdames les conseillères Marie-Pierre Boucher, Marylou Boulianne, Mélissa Coulombe-Leduc, Catherine Deschamps, Elainie Lepage, Catherine Vallières-Roland, et Marianne White et messieurs les conseillers Clément Bourdeau, Éric Courtemanche Baril, Maxime Elmaleh, Yannick Fauteux, Claude Lavoie, Jean-Luc Lavoie, Raphaël Lebailly et Raymond Poirier. | Ont voté contre : madame la conseillère Mélanie Sauvé et messieurs les conseillers Stéphane Lachance et Marc Roussin.",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -163,7 +163,7 @@
    "texteSourceDegrade": false,
    "avertissements": [],
    "brut": "Ont voté en faveur : mesdames les conseillères Marie-Pierre Boucher, Marylou Boulianne, Mélissa Coulombe-Leduc, Catherine Deschamps, Elainie Lepage, Catherine Vallières-Roland, et Marianne White et messieurs les conseillers Clément Bourdeau, Éric Courtemanche Baril, Maxime Elmaleh, Yannick Fauteux, Claude Lavoie, Jean-Luc Lavoie, Raphaël Lebailly et Raymond Poirier. | Ont voté contre : madame la conseillère Mélanie Sauvé et messieurs les conseillers Stéphane Lachance et Marc Roussin.",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -194,7 +194,7 @@
    "texteSourceDegrade": false,
    "avertissements": [],
    "brut": "Ont voté en faveur : monsieur le maire Gaétan Pageau, mesdames les conseillères Marie-Pierre Boucher, Catherine Deschamps, Elainie Lepage et Catherine Vallières-Roland et monsieur le conseiller Gabriel Dusablon. | Ont voté contre : monsieur le conseiller Richard Levesque.",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "immobilier",
    "themeSource": "objet"
   },
@@ -225,7 +225,7 @@
    "texteSourceDegrade": false,
    "avertissements": [],
    "brut": "Ont voté en faveur : monsieur le maire Gaétan Pageau, mesdames les conseillères Marie-Pierre Boucher, Catherine Deschamps, Elainie Lepage et Catherine Vallières-Roland et monsieur le conseiller Gabriel Dusablon. | Ont voté contre : monsieur le conseiller Richard Levesque.",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "contrats",
    "themeSource": "objet"
   },
@@ -256,7 +256,7 @@
    "texteSourceDegrade": false,
    "avertissements": [],
    "brut": "Ont voté en faveur : monsieur le maire Gaétan Pageau, mesdames les conseillères Marie-Pierre Boucher, Catherine Deschamps, Elainie Lepage et Catherine Vallières-Roland et monsieur le conseiller Gabriel Dusablon. | Ont voté contre : monsieur le conseiller Richard Levesque.",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "travaux",
    "themeSource": "objet"
   },
@@ -287,7 +287,7 @@
    "texteSourceDegrade": false,
    "avertissements": [],
    "brut": "Ont voté en faveur : monsieur le maire Gaétan Pageau, mesdames les conseillères Marie-Pierre Boucher, Catherine Deschamps, Elainie Lepage et Catherine Vallières-Roland et monsieur le conseiller Gabriel Dusablon. | Ont voté contre : monsieur le conseiller Richard Levesque.",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "subventions",
    "themeSource": "objet"
   },
@@ -318,7 +318,7 @@
    "texteSourceDegrade": false,
    "avertissements": [],
    "brut": "Ont voté en faveur : monsieur le maire Gaétan Pageau, mesdames les conseillères Marie-Pierre Boucher, Catherine Deschamps, Elainie Lepage et Catherine Vallières-Roland et monsieur le conseiller Gabriel Dusablon. | Ont voté contre : monsieur le conseiller Richard Levesque.",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "subventions",
    "themeSource": "objet"
   },
@@ -349,7 +349,7 @@
    "texteSourceDegrade": false,
    "avertissements": [],
    "brut": "Ont voté en faveur : monsieur le maire Gaétan Pageau, mesdames les conseillères Marie-Pierre Boucher, Catherine Deschamps, Elainie Lepage et Catherine Vallières-Roland et monsieur le conseiller Gabriel Dusablon. | Ont voté contre : monsieur le conseiller Richard Levesque.",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "subventions",
    "themeSource": "objet"
   },
@@ -380,7 +380,7 @@
    "texteSourceDegrade": false,
    "avertissements": [],
    "brut": "Ont voté en faveur : monsieur le maire Gaétan Pageau, mesdames les conseillères Marie-Pierre Boucher, Catherine Deschamps, Elainie Lepage et Catherine Vallières-Roland et monsieur le conseiller Gabriel Dusablon. | Ont voté contre : monsieur le conseiller Richard Levesque.",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "finances",
    "themeSource": "objet"
   },
@@ -411,7 +411,7 @@
    "texteSourceDegrade": false,
    "avertissements": [],
    "brut": "Ont voté en faveur : mesdames les conseillères Marie-Pierre Boucher, Catherine Deschamps, Elainie Lepage et Catherine Vallières-Roland et monsieur le conseiller Gabriel Dusablon. | Ont voté contre : monsieur le maire Gaétan Pageau et monsieur le conseiller Richard Levesque.",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
