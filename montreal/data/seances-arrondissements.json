@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-07T22:48:33.435Z",
+ "generatedAt": "2026-12-10T00:11:51.928Z",
  "source": "https://ville.montreal.qc.ca/documents/Adi_Public/",
  "licence": "Documents publics de la Ville de Montréal — reproduction avec mention de la source, lecture gratuite (voir README).",
  "methode": "Sondage des noms de fichiers publiés : l'existence du document prouve la séance. Les séances extraordinaires, dont l'heure est imprévisible, ne sont pas couvertes. Le Plateau-Mont-Royal, qui publie par sa page et non sous Adi_Public, est lu depuis cette page : la date vient du document lui-même (voir lib/plateau.js).",
  "annee": 2026,
  "partiel": false,
- "nombre": 181,
- "requetes": 2081,
+ "nombre": 182,
+ "requetes": 1987,
  "parArrondissement": [
   {
    "arrondissement": "Ahuntsic-Cartierville",
    "seances": 9,
-   "nouvelles": 1,
-   "requetes": 150
+   "nouvelles": 0,
+   "requetes": 124
   },
   {
    "arrondissement": "Anjou",
@@ -29,14 +29,14 @@
   {
    "arrondissement": "Lachine",
    "seances": 10,
-   "nouvelles": 1,
-   "requetes": 89
+   "nouvelles": 0,
+   "requetes": 82
   },
   {
    "arrondissement": "LaSalle",
    "seances": 11,
-   "nouvelles": 1,
-   "requetes": 48
+   "nouvelles": 0,
+   "requetes": 41
   },
   {
    "arrondissement": "L'Île-Bizard–Sainte-Geneviève",
@@ -47,14 +47,14 @@
   {
    "arrondissement": "Mercier–Hochelaga-Maisonneuve",
    "seances": 7,
-   "nouvelles": 1,
-   "requetes": 215
+   "nouvelles": 0,
+   "requetes": 207
   },
   {
    "arrondissement": "Montréal-Nord",
    "seances": 8,
-   "nouvelles": 1,
-   "requetes": 175
+   "nouvelles": 0,
+   "requetes": 166
   },
   {
    "arrondissement": "Outremont",
@@ -65,8 +65,8 @@
   {
    "arrondissement": "Pierrefonds-Roxboro",
    "seances": 11,
-   "nouvelles": 1,
-   "requetes": 53
+   "nouvelles": 0,
+   "requetes": 45
   },
   {
    "arrondissement": "Le Plateau-Mont-Royal",
@@ -84,7 +84,7 @@
    "arrondissement": "Rosemont–La Petite-Patrie",
    "seances": 9,
    "nouvelles": 0,
-   "requetes": 110
+   "requetes": 113
   },
   {
    "arrondissement": "Saint-Laurent",
@@ -95,14 +95,14 @@
   {
    "arrondissement": "Saint-Léonard",
    "seances": 9,
-   "nouvelles": 1,
-   "requetes": 131
+   "nouvelles": 0,
+   "requetes": 124
   },
   {
    "arrondissement": "Le Sud-Ouest",
    "seances": 8,
-   "nouvelles": 1,
-   "requetes": 172
+   "nouvelles": 0,
+   "requetes": 165
   },
   {
    "arrondissement": "Verdun",
@@ -112,9 +112,9 @@
   },
   {
    "arrondissement": "Ville-Marie",
-   "seances": 9,
-   "nouvelles": 0,
-   "requetes": 110
+   "seances": 10,
+   "nouvelles": 1,
+   "requetes": 92
   },
   {
    "arrondissement": "Villeray–Saint-Michel–Parc-Extension",
@@ -2241,7 +2241,7 @@
    "source": "sondage des documents publiés",
    "preuve": "CA_Pir_ODJ_ORDI_2026-12-07_19h00_FR.pdf",
    "documents": {
-    "ODJ": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17800"
+    "ODJ": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17817"
    },
    "sourceOdj": "page de l’arrondissement (sommaires décisionnels annexés)"
   },
@@ -2266,6 +2266,17 @@
    "variante": "ORDI",
    "source": "sondage des documents publiés",
    "preuve": "CA_Sud_ODJ_LPP_ORDI_2026-12-07_19h00_FR.pdf"
+  },
+  {
+   "id": "CA_Vma_2026-12-08_18h30",
+   "instance": "CA_Vma",
+   "arrondissement": "Ville-Marie",
+   "nomInstance": "Conseil d'arrondissement de Ville-Marie",
+   "date": "2026-12-08",
+   "heure": "18h30",
+   "variante": "ORDI",
+   "source": "sondage des documents publiés",
+   "preuve": "CA_Vma_ODJ_LPP_ORDI_2026-12-08_18h30_FR.pdf"
   },
   {
    "id": "CA_Pmr_2026-12-09_18h30",
