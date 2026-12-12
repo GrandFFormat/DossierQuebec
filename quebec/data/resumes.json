@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T23:37:16.424Z",
+ "generatedAt": "2026-12-12T01:46:52.316Z",
  "modele": "claude-opus-5",
  "genereParIA": true,
  "avertissement": "Résumés produits automatiquement à partir du texte du sommaire décisionnel, sans jugement de valeur et sans ajout extérieur au document. En cas d'écart, le PDF officiel fait foi.",
@@ -7,19 +7,1461 @@
   "annee": "2026",
   "max": 40,
   "batch": false,
-  "depuis": "2026-10-10",
+  "depuis": "2026-10-13",
   "plafond": 120
  },
- "nombre": 1999,
- "genereCetteFois": 18,
+ "nombre": 2055,
+ "genereCetteFois": 56,
  "echecs": [],
  "cout": {
   "devise": "USD",
-  "montant": 0.6519,
-  "jetonsEntree": 92690,
-  "jetonsSortie": 7537
+  "montant": 2.4629,
+  "jetonsEntree": 354043,
+  "jetonsSortie": 27706
  },
  "resumes": [
+  {
+   "id": "FN2026-063.pdf",
+   "numero": "FN2026-063",
+   "date": "2026-12-10",
+   "unite": "Finances",
+   "objet": "Règlement de l'Arrondissement de La Cité-Limoilou sur le coût des permis et des licences, la tarification de biens et de services et les autres frais, R.C.A.1V.Q. 585",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/FN2026-063.pdf",
+   "puces": [
+    "L'arrondissement de La Cité-Limoilou adopte un nouveau règlement de tarification pour les permis, les licences et divers biens et services.",
+    "Les tarifs sont indexés de 3,2 %, soit la variation de l'indice des prix à la consommation pour la région de Québec entre le 1er septembre 2025 et le 31 août 2026.",
+    "Certains tarifs sont arrondis au dollar près et peuvent donc être un peu plus ou moins élevés que l'indexation de 3,2 %.",
+    "La tarification des demandes de modification aux règlements d'urbanisme a été révisée.",
+    "Sont touchées les activités culturelles et de loisirs, les permis et licences, le stationnement et d'autres services municipaux.",
+    "Les nouveaux tarifs entrent en vigueur le 1er janvier 2027 et remplacent le règlement précédent (R.C.A.1V.Q. 563).",
+    "La Ville évalue à 2,1 M$ les revenus supplémentaires en 2027 pour l'ensemble des huit règlements de tarification."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "2,1 M$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:32.486Z",
+   "jetons": {
+    "entree": 7587,
+    "sortie": 459
+   }
+  },
+  {
+   "id": "FN2026-076.pdf",
+   "numero": "FN2026-076",
+   "date": "2026-12-10",
+   "unite": "Finances",
+   "objet": "Adoption du budget de fonctionnement pour l'exercice financier 2027",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/FN2026-076.pdf",
+   "puces": [
+    "La Ville adopte son budget de fonctionnement 2027, équilibré, totalisant 2 167,6 M$.",
+    "C'est une hausse de 3,3 % par rapport au budget 2026, soit 69,6 M$ de plus.",
+    "Le total comprend 1 929,6 M$ de dépenses, 163,0 M$ pour payer comptant des immobilisations et 75,0 M$ versés à la réserve d'infrastructures pour changements climatiques.",
+    "La somme se divise en 1 174,1 M$ pour l'agglomération et 993,5 M$ pour les services de proximité.",
+    "Les revenus prévus incluent 1 641,7 M$ de taxes et compensations, 65 M$ de droits de mutation immobilière et 53,2 M$ de quotes-parts de L'Ancienne-Lorette et Saint-Augustin-de-Desmaures.",
+    "Un document explicatif du budget 2027 sera distribué dans un journal diffusé sur le territoire de la ville.",
+    "Le budget et les documents liés ont été remis aux élus le 2 décembre 2026 pour étude en comité plénier."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "2 167,6 M$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:33.577Z",
+   "jetons": {
+    "entree": 8860,
+    "sortie": 482
+   }
+  },
+  {
+   "id": "FN2026-073.pdf",
+   "numero": "FN2026-073",
+   "date": "2026-12-10",
+   "unite": "Finances",
+   "objet": "Adoption du budget pour l'exercice financier 2027 du Réseau de transport de la Capitale (RTC)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/FN2026-073.pdf",
+   "puces": [
+    "Le conseil d'agglomération de Québec doit adopter le budget 2027 du Réseau de transport de la Capitale (RTC), déposé par le conseil d'administration du RTC le 11 novembre 2026.",
+    "Le budget est équilibré à 375,6 M$, soit 16 % (52,3 M$) de plus que les dépenses prévues en 2026.",
+    "Le RTC pige 39,4 M$ dans son excédent accumulé de fonctionnement et reçoit une aide ponctuelle de 8,8 M$ du gouvernement du Québec pour compenser le déficit des sociétés de transport.",
+    "8,1 M$ de revenus restent à confirmer : ce sont des demandes de financement en attente de réponse de Québec.",
+    "Si cet argent n'arrive pas, le RTC dit qu'il coupera des dépenses et augmentera ses revenus autonomes pour équilibrer 2027.",
+    "Le RTC vise 5 M$ en mesures d'optimisation des dépenses d'exploitation, poursuit son Plan de développement 2025-2028 (ajustement du service d'autobus et de Flexibus, ajout de service àVélo) et limite la hausse tarifaire.",
+    "Le RTC indique qu'il anticipe un manque à gagner d'environ 50 M$ dès 2028 sans nouvelles sources de revenus."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "375,6 M$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:12.010Z",
+   "jetons": {
+    "entree": 6910,
+    "sortie": 561
+   }
+  },
+  {
+   "id": "FN2026-071.pdf",
+   "numero": "FN2026-071",
+   "date": "2026-12-10",
+   "unite": "Finances",
+   "objet": "Adoption du programme des immobilisations 2027-2036",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/FN2026-071.pdf",
+   "puces": [
+    "La Ville adopte son plan d'investissements pour 2027 à 2036, totalisant 8 302,2 M$, incluant le Réseau de transport de la Capitale.",
+    "De cette somme, 3 513,3 M$ touchent les services de proximité et 4 788,9 M$ relèvent de l'agglomération.",
+    "Les dépenses prévues en 2027 atteignent 1 183,7 M$, soit 410,6 M$ en proximité et 773,1 M$ en agglomération.",
+    "Les montants annuels diminuent ensuite : 1 079,7 M$ en 2028, 1 042,3 M$ en 2029, 914,7 M$ en 2030, puis entre 639,1 M$ et 711,8 M$ de 2031 à 2036.",
+    "Le financement vient de 3 112,8 M$ d'emprunts par obligations, 2 566,8 M$ de financement externe, 1 585,0 M$ du budget de fonctionnement et 1 037,6 M$ de réserves et fonds divers.",
+    "La Ville fera distribuer un document explicatif du programme dans un journal diffusé sur son territoire.",
+    "Le détail des projets par service est publié dans le « Cahier 2 : Programme des immobilisations 2027-2036 »."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "8 302,2 M$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:25.136Z",
+   "jetons": {
+    "entree": 6331,
+    "sortie": 527
+   }
+  },
+  {
+   "id": "AP2026-369.pdf",
+   "numero": "AP2026-369",
+   "date": "2026-12-09",
+   "unite": "Approvisionnements",
+   "objet": "Conclusion d'un contrat à commandes entre la Ville de Québec et Microsoft Canada inc. par le biais de l'entente-cadre du Courtier en infonuagique et en technologies spécialisées du Secrétariat du Conseil du trésor pour les offres infonuagiques de solutions IaaS, PaaS et SaaS - 2027-2029 (Dossier 967",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-369.pdf",
+   "puces": [
+    "La Ville de Québec signe un contrat avec Microsoft Canada inc. pour ses services infonuagiques (Azure) du 1er janvier 2027 au 31 décembre 2029.",
+    "Les dépenses autorisées vont jusqu'à 6 857 800 $ (plus TPS et TVQ), sous réserve de l'approbation des budgets 2027 à 2029.",
+    "La dépense nette est estimée à 7 199 832,78 $ après récupération de la TVQ.",
+    "La Ville paiera aussi au Secrétariat du Conseil du trésor des frais de courtage de 2 % de la valeur du contrat, jusqu'à 75 000 $ (plus taxes).",
+    "Le contrat est conclu de gré à gré, par l'entente-cadre du Courtier en infonuagique du Secrétariat du Conseil du trésor, avec le fournisseur qualifié offrant les plus bas prix.",
+    "Ces services soutiennent l'infrastructure technologique des applications municipales, utilisée quotidiennement par les employés de la Ville.",
+    "La décision revient au conseil d'agglomération de Québec."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "6 857 800 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:18.378Z",
+   "jetons": {
+    "entree": 7809,
+    "sortie": 481
+   }
+  },
+  {
+   "id": "CU2026-095.pdf",
+   "numero": "CU2026-095",
+   "date": "2026-12-09",
+   "unite": "Culture et patrimoine",
+   "objet": "Versement de subventions totalisant une somme maximale de 40 000 $ à deux organismes culturels dans le cadre de l'Entente de développement culturel pour la réalisation de projets de médiation culturelle dans les centres communautaires",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CU2026-095.pdf",
+   "puces": [
+    "La Ville verse 40 000 $ à deux organismes culturels pour des ateliers d'art dans des centres communautaires.",
+    "Québec Nova Murale reçoit 20 000 $ pour « Immersion dans l'art urbain » : neuf ateliers de graffiti et d'art de rue pour des jeunes, avec un artiste de Québec.",
+    "Engramme reçoit 20 000 $ pour « Reliefs habités » : neuf ateliers de dessin et de linogravure ouverts à tous les âges.",
+    "Les activités se tiendront dans sept centres communautaires et de loisirs de Sainte-Foy–Sillery–Cap-Rouge, La Cité-Limoilou, Charlesbourg et Des Rivières, avec six organismes communautaires partenaires.",
+    "Quatre projets ont été soumis lors de cet appel de projets; deux ont été retenus.",
+    "L'argent provient de l'Entente de développement culturel conclue avec le ministère de la Culture et des Communications."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "40 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:17.583Z",
+   "jetons": {
+    "entree": 4995,
+    "sortie": 438
+   }
+  },
+  {
+   "id": "DE2026-446.pdf",
+   "numero": "DE2026-446",
+   "date": "2026-12-09",
+   "unite": "Développement économique et grands projets",
+   "objet": "Entente entre la Ville de Québec et l'Université Laval (Institut en environnement, développement et société), relative au versement d'une subvention maximale de 260 000 $, dans le cadre du volet Soutien aux organismes d'entrepreneuriat, de développement économique et d'accompagnement d'entreprises d",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/DE2026-446.pdf",
+   "puces": [
+    "La Ville de Québec verse une subvention maximale de 260 000 $ à l'Université Laval (Institut en environnement, développement et société).",
+    "L'argent finance la phase 2 du projet « Mouvement Entreprises Vertes Québec », qui accompagne les entreprises de la région vers une économie verte.",
+    "Le projet prévoit des webinaires, des ateliers, des cercles d'expertise, du réseautage, des suivis personnalisés et des outils pratiques.",
+    "Objectifs annoncés : rejoindre au moins 300 entreprises, accompagner de 40 à 65 entreprises dans des cercles d'expertise et tenir un événement de clôture d'environ 200 participants.",
+    "Le projet coûte 402 000 $ au total : 260 000 $ de la Ville, 60 000 $ du ministère du Développement économique, 60 000 $ de partenaires privés et 22 000 $ en inscriptions d'entreprises.",
+    "Le siège du projet se trouve dans l'arrondissement de Sainte-Foy–Sillery–Cap-Rouge; un emploi serait créé.",
+    "La décision revient au conseil d'agglomération de Québec."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "260 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:18.651Z",
+   "jetons": {
+    "entree": 7476,
+    "sortie": 495
+   }
+  },
+  {
+   "id": "AP2026-425.pdf",
+   "numero": "AP2026-425",
+   "date": "2026-12-09",
+   "unite": "Approvisionnements",
+   "objet": "Adjudication d'un contrat pour le renouvellement des souscriptions pour le soutien technique et les abonnements de sécurité pour les équipements Fortinet (Appel d'offres public 96751)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-425.pdf",
+   "puces": [
+    "La Ville accorde un contrat à Précicom Technologies inc., de Thetford Mines, pour renouveler le soutien technique et les abonnements de sécurité de ses équipements informatiques Fortinet.",
+    "Le contrat vaut 489 716 $ avant taxes et couvre du 1er janvier 2027 au 31 décembre 2029.",
+    "La dépense nette est de 514 140,63 $, répartie en trois versements de 171 380,21 $ (2027, 2028, 2029).",
+    "Ces équipements sont des pare-feux qui protègent les communications réseau de la Ville contre les virus, les intrusions, les pourriels et les logiciels malveillants.",
+    "Quatre entreprises ont soumissionné; Précicom a offert le prix le plus bas. Une soumission a été jugée non conforme parce que la formule de soumission n'était pas signée.",
+    "L'estimation du service demandeur était de 605 283,35 $ avant taxes, soit 19,1 % de plus que la soumission retenue.",
+    "Le contrat dépend de l'approbation des budgets 2027 à 2029 par les autorités compétentes."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "489 716 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:18.430Z",
+   "jetons": {
+    "entree": 3899,
+    "sortie": 479
+   }
+  },
+  {
+   "id": "LS2026-304.pdf",
+   "numero": "LS2026-304",
+   "date": "2026-12-09",
+   "unite": "Loisirs, sports et vie communautaire",
+   "objet": "Versement d'une subvention d'un montant maximal de 20 000 $ à la Fraternité Saint-Alphonse (2009) pour la réalisation d'un projet visant à améliorer l'accès aux services de base",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/LS2026-304.pdf",
+   "puces": [
+    "La Ville de Québec verse jusqu'à 20 000 $ à la Fraternité Saint-Alphonse (2009), située au 3812, boulevard Sainte-Anne, dans Beauport.",
+    "L'argent sert à améliorer l'accès à des services de base : buanderie, douches et casiers.",
+    "L'organisme veut aussi ajouter une intervention de proximité et augmenter sa capacité d'hébergement.",
+    "Le projet vise les personnes en situation d'itinérance ou d'instabilité résidentielle, et les personnes vivant avec des dépendances.",
+    "La majorité du financement du projet vient de Santé Québec Capitale-Nationale - Universitaire.",
+    "L'organisme doit mentionner la contribution de la Ville dans ses publications et remettre un bilan des activités et un bilan financier au 15 octobre 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "20 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:23.685Z",
+   "jetons": {
+    "entree": 3493,
+    "sortie": 386
+   }
+  },
+  {
+   "id": "PA2026-158.pdf",
+   "numero": "PA2026-158",
+   "date": "2026-12-09",
+   "unite": "Planification de l'aménagement et de l'environnement",
+   "objet": "Projet majeur résidentiel générant la réalisation de travaux municipaux relatifs au déplacement d'une conduite d'égout pluvial - Projet Le Beaubois - Arrondissement de Charlesbourg",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PA2026-158.pdf",
+   "puces": [
+    "La Ville autorise le projet résidentiel Le Beaubois, au 15070, boulevard Henri-Bourassa, sur le terrain de l'ancien concessionnaire Maison Chrysler, dans Charlesbourg.",
+    "Le promoteur S.E.C. 15070 Henri-Bourassa construira un bâtiment de quatre à huit étages comptant environ 469 logements locatifs, pour un investissement estimé à 131,32 M$ (environ 280 000 $ par logement).",
+    "Pour permettre le projet, une conduite d'égout pluvial de 375 mm doit être déplacée sur le terrain.",
+    "Les travaux sont estimés à 107 691,46 $ et seront payés entièrement par le promoteur; la Ville ne verse aucune contribution financière.",
+    "Le promoteur cédera gratuitement à la Ville les infrastructures réalisées, une fois les travaux acceptés.",
+    "La servitude d'égout en faveur de la Ville, publiée en 1982, sera modifiée pour suivre le nouveau tracé de la conduite.",
+    "Le promoteur devra faire préparer les plans et devis et, si requis, les soumettre au ministre de l'Environnement après avis favorable du Service de l'ingénierie."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "107 691,46 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:24.690Z",
+   "jetons": {
+    "entree": 8912,
+    "sortie": 525
+   }
+  },
+  {
+   "id": "GT2026-381.pdf",
+   "numero": "GT2026-381",
+   "date": "2026-12-09",
+   "unite": "Gestion du territoire",
+   "objet": "Adoption du Règlement modifiant le Règlement de l'Arrondissement de Charlesbourg sur l'urbanisme relativement aux zones 42110Ha, 42111Ra et 42113Ca, R.C.A.4V.Q. 265 (1496, avenue des Platanes, quartier d'Orsainville, district électoral de Louis-XIV)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/GT2026-381.pdf",
+   "puces": [
+    "La Ville modifie le zonage autour du 1496, avenue des Platanes, dans le quartier d'Orsainville (arrondissement de Charlesbourg), un secteur situé à l'est du boulevard Henri-Bourassa et au nord de la rue de Savoie.",
+    "Le terrain commercial visé (zone 42113Ca) est supprimé et intégré à la zone résidentielle voisine 42110Ha, ce qui y permet désormais l'habitation.",
+    "Le lot 1 026 536, retiré de la zone récréative 42111Ra, est lui aussi versé dans la zone résidentielle 42110Ha.",
+    "Dans la zone 42110Ha, le nombre maximal de logements passe de 2 à 3 par bâtiment isolé et de 1 à 2 par bâtiment jumelé, sans changer les règles de gabarit ni d'implantation.",
+    "Le demandeur veut acheter environ 80 mètres carrés du terrain voisin pour agrandir le bâtiment existant, occupé par son entreprise, et le convertir en immeuble de trois logements.",
+    "Le règlement contient des dispositions susceptibles d'approbation référendaire; le conseil de quartier d'Orsainville tiendra l'assemblée publique de consultation et les citoyens auront sept jours après celle-ci pour soumettre des observations écrites.",
+    "La Ville n'organise pas de participation publique active, jugeant la modification mineure, mais prévoit des mesures d'information et de rétroaction."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:27.267Z",
+   "jetons": {
+    "entree": 8724,
+    "sortie": 604
+   }
+  },
+  {
+   "id": "FN2026-072.pdf",
+   "numero": "FN2026-072",
+   "date": "2026-12-09",
+   "unite": "Finances",
+   "objet": "Approbation du Règlement No 454 décrétant un emprunt n'excédant pas 11 046 000 $ concernant le remplacement du système de ressources humaines du Réseau de transport de la Capitale (RTC)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/FN2026-072.pdf",
+   "puces": [
+    "Le conseil d'agglomération de Québec doit approuver un règlement d'emprunt du Réseau de transport de la Capitale (RTC) d'au plus 11 046 000 $.",
+    "L'argent servira à remplacer le système informatique de gestion des ressources humaines du RTC.",
+    "La somme se répartit ainsi : 10 724 000 $ pour les services professionnels, licences, équipements, main-d'œuvre, contingences et taxes, et 322 000 $ en frais de financement.",
+    "L'emprunt sera remboursé sur 10 ans, avec des intérêts prévus de 2 572 700 $, pour un total de 13 618 700 $.",
+    "Toute subvention ou contribution reçue réduira l'emprunt, et le RTC pourra payer une partie des coûts comptant à même son budget d'exploitation.",
+    "Le projet s'inscrit dans le programme d'immobilisations 2026-2035 du RTC, qui prévoit 92 M$ pour le maintien des systèmes d'information numériques.",
+    "Le conseil d'administration du RTC a adopté le règlement le 11 novembre 2026; la décision d'agglomération est visée pour le 16 décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "11 046 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:24.344Z",
+   "jetons": {
+    "entree": 7015,
+    "sortie": 505
+   }
+  },
+  {
+   "id": "DE2026-418.pdf",
+   "numero": "DE2026-418",
+   "date": "2026-12-09",
+   "unite": "Développement économique et grands projets",
+   "objet": "Acquisition, de gré à gré ou par expropriation, à des fins municipales, d'un immeuble sis aux 7690 à 7700, boulevard Wilfrid-Hamel, connu et désigné comme étant une partie du lot 6 167 867 du cadastre du Québec, circonscription foncière de Québec Arrondissement de Sainte-Foy-Sillery-Cap-Rouge",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/DE2026-418.pdf",
+   "puces": [
+    "La Ville veut acquérir un terrain de 424,4 m² aux 7690-7700, boulevard Wilfrid-Hamel, dans Sainte-Foy–Sillery–Cap-Rouge.",
+    "L'acquisition se fera de gré à gré avec le propriétaire ou, à défaut d'entente, par expropriation.",
+    "Le terrain servira à mettre à niveau la route Jean-Gauvin, dans le cadre du projet de parc industriel au sud de l'aéroport.",
+    "L'immeuble complet (terrain et bâtiment) est inscrit au rôle d'évaluation 2025-2026-2027 à 476 000 $, soit 139,92 $ le mètre carré.",
+    "Le Service des affaires juridiques est autorisé à lancer les procédures, et la Division de l'arpentage préparera les plans et opérations cadastrales.",
+    "L'argent vient du règlement d'emprunt R.V.Q. 3577 sur l'acquisition d'immeubles à des fins municipales."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "476 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:34.621Z",
+   "jetons": {
+    "entree": 5973,
+    "sortie": 560
+   }
+  },
+  {
+   "id": "AP2026-418.pdf",
+   "numero": "AP2026-418",
+   "date": "2026-12-09",
+   "unite": "Approvisionnements",
+   "objet": "Conclusion d'un contrat pour les services de soutien à l'évolution annuelle du progiciel de paie et de gestion des ressources humaines (VIP) (Dossier 97092)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-418.pdf",
+   "puces": [
+    "La Ville confie à l'entreprise DLGL Technologies Corporation, de Blainville, le soutien à l'évolution de son logiciel de paie et de gestion des ressources humaines (VIP).",
+    "Le contrat couvre du 1er janvier au 31 décembre 2027 pour 142 500 $, plus les taxes.",
+    "Après récupération de la TVQ, la dépense nette s'élève à 149 607,18 $.",
+    "Les travaux incluent les ajustements du logiciel liés aux conventions collectives et des améliorations aux modules Paie, Dotation, Formation, SST, GTA/FTE et Pension.",
+    "Le contrat est accordé sans appel d'offres, la loi permettant d'attribuer de gré à gré un contrat qu'une seule entreprise peut remplir en raison d'un droit exclusif.",
+    "La Ville utilise le logiciel VIP depuis un contrat de licences conclu en 1995, maintenu après les fusions municipales de 2001.",
+    "Les fonds proviennent du règlement d'emprunt R.A.V.Q. 1873 sur les solutions d'affaires en technologies de l'information."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "142 500 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:33.116Z",
+   "jetons": {
+    "entree": 3760,
+    "sortie": 486
+   }
+  },
+  {
+   "id": "CU2026-103.pdf",
+   "numero": "CU2026-103",
+   "date": "2026-12-09",
+   "unite": "Culture et patrimoine",
+   "objet": "Virement de fonds du poste contingent de proximité vers le budget de fonctionnement du Service de la culture et du patrimoine afin de verser une compensation financière à L'Institut canadien de Québec pour des coûts liés à des postes en service détaché, abolis et au remplacement temporaire de postes",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CU2026-103.pdf",
+   "puces": [
+    "La Ville verse une compensation à L'Institut canadien de Québec, l'organisme qui gère les bibliothèques de Québec, pour des coûts de personnel de 2025 et 2026.",
+    "Pour financer ce versement, la Ville transfère 302 310 $ de son poste contingent vers le budget du Service de la culture et du patrimoine.",
+    "La compensation totale atteint un maximum de 372 445,06 $ : 126 309,27 $ pour 2025 et 246 135,79 $ pour 2026. Le Service avait déjà 70 136 $ en main.",
+    "Les coûts viennent de postes abolis et du remplacement temporaire d'employés absents (retraite, maladie, invalidité, horaire allégé).",
+    "Le document précise que ce versement est ponctuel, non récurrent, et ne crée pas d'obligation pour l'avenir : chaque demande future sera analysée séparément.",
+    "La Ville et L'ICQ sont liés par une entente de gestion des bibliothèques allant du 1er juillet 2023 au 31 décembre 2028."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "302 310 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:40.394Z",
+   "jetons": {
+    "entree": 4734,
+    "sortie": 459
+   }
+  },
+  {
+   "id": "AP2026-407.pdf",
+   "numero": "AP2026-407",
+   "date": "2026-12-09",
+   "unite": "Approvisionnements",
+   "objet": "Adjudication d'un contrat à commandes pour des services professionnels - Conseiller en infrastructures technologiques Microsoft 365 (Appel d'offres sur invitation 96821)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-407.pdf",
+   "puces": [
+    "La Ville confie à l'entreprise Idexia inc., de Québec, les services d'un conseiller en infrastructures technologiques Microsoft 365 (SharePoint, Power Platform, Dataverse, intelligence artificielle).",
+    "Le contrat couvre 12 mois à partir de son adjudication, avec une option de renouvellement de 12 mois de plus.",
+    "La Ville autorise des paiements jusqu'à 248 640 $ (avant taxes) pour la première année et jusqu'à 498 960 $ pour l'ensemble du contrat, renouvellement inclus.",
+    "Le conseiller accompagnera les équipes du Service des technologies de l'information dans la mise en place de solutions infonuagiques.",
+    "Une seule soumission a été reçue; après négociation, le fournisseur a baissé son prix de 250 320 $ à 248 640 $ pour la première année.",
+    "Le prix retenu dépasse de 9,6 % l'estimation de 226 800 $ faite par le service demandeur.",
+    "Les fonds du renouvellement dépendent de l'adoption des budgets 2027 et 2028."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "248 640 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:40.362Z",
+   "jetons": {
+    "entree": 4281,
+    "sortie": 475
+   }
+  },
+  {
+   "id": "CU2026-077.pdf",
+   "numero": "CU2026-077",
+   "date": "2026-12-09",
+   "unite": "Culture et patrimoine",
+   "objet": "Versement de subventions totalisant 73 700 $ à cinq lieux culturels pour l'acquisition d'équipements, l'amélioration des installations et des conditions de pratique",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CU2026-077.pdf",
+   "puces": [
+    "La Ville verse 73 700 $ en subventions à cinq lieux culturels de Québec pour acheter de l'équipement et améliorer leurs installations.",
+    "Le Groupe Danse Partout inc. reçoit 25 000 $ pour améliorer les installations de la Maison pour la danse, dont il est propriétaire.",
+    "La Société culturelle de Vanier reçoit 15 000 $ pour remplacer la console d'éclairage de La Chapelle - spectacles, dans l'arrondissement des Rivières.",
+    "L'Oeil de Poisson reçoit 15 000 $ pour compléter son équipement audiovisuel et accueillir des artistes en résidence l'an prochain.",
+    "Le Théâtre Périscope reçoit 10 000 $ pour accueillir des artistes en résidence.",
+    "Productions Rhizome reçoit 8 700 $ pour ouvrir son studio de création, situé au Centre culture et environnement Frédéric Back, aux artistes littéraires.",
+    "L'argent vient de deux règlements d'emprunt (25 000 $ et 23 700 $) et du budget de fonctionnement du Service de la culture et du patrimoine (25 000 $)."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "73 700 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:39.692Z",
+   "jetons": {
+    "entree": 4241,
+    "sortie": 504
+   }
+  },
+  {
+   "id": "AP2026-423.pdf",
+   "numero": "AP2026-423",
+   "date": "2026-12-09",
+   "unite": "Approvisionnements",
+   "objet": "Adjudication d'un contrat pour le remplacement d'unités de mécanique à la Sécurité civile (Appel d'offres public 96806)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-423.pdf",
+   "puces": [
+    "La Ville confie à Lévis Construction inc. (Lévis) le remplacement de trois unités de mécanique sur le toit du bâtiment de la Sécurité civile, au 2780, rue de la Faune, dans l'arrondissement de La Haute-Saint-Charles.",
+    "Le contrat est de 650 000 $ avant taxes; la dépense nette pour la Ville s'élève à 682 418,75 $.",
+    "Les travaux comprennent l'adaptation des bases des unités, des renforts structuraux, de la démolition préalable et des travaux d'électricité et d'architecture, notamment aux plafonds.",
+    "Le chantier se déroulera en deux phases pendant que le bâtiment reste occupé, pour ne pas interrompre les opérations de la Sécurité civile.",
+    "Cinq entreprises ont soumissionné, toutes jugées conformes; Lévis Construction a déposé le plus bas prix, 28,6 % sous l'estimation de 910 594 $ du service demandeur.",
+    "Le financement provient de deux règlements d'emprunt d'agglomération : 399 272,71 $ et 283 146,04 $ (taxes nettes).",
+    "Le comité exécutif devait trancher le 9 décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "650 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:40.987Z",
+   "jetons": {
+    "entree": 3706,
+    "sortie": 519
+   }
+  },
+  {
+   "id": "AP2026-388.pdf",
+   "numero": "AP2026-388",
+   "date": "2026-12-09",
+   "unite": "Approvisionnements",
+   "objet": "Conclusion d'une entente entre la Ville de Québec et l'organisme Point de Repères (1990) pour la fourniture de services relative à la récupération de seringues souillées dans les parcs et les espaces publics (Dossier 96918)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-388.pdf",
+   "puces": [
+    "La Ville de Québec confie à l'organisme Point de Repères (1990) la récupération de seringues souillées dans les parcs et les espaces publics de son territoire.",
+    "L'entente couvre trois ans, du 1er janvier 2027 au 31 décembre 2029.",
+    "Le coût estimé est de 257 957,31 $ (exonéré de la TPS et de la TVQ), soit 85 985,77 $ par année.",
+    "Les sommes doivent encore être approuvées lors de l'adoption des budgets 2027 à 2029.",
+    "L'organisme embauche les ressources affectées au ramassage dans les parcs et espaces publics jugés à risque.",
+    "La Ville collabore avec Point de Repères depuis 2006 : corvées de ramassage, sensibilisation, formation et tournées dans l'arrondissement de La Cité-Limoilou.",
+    "Le dossier doit être décidé par le conseil d'agglomération de Québec."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "257 957,31 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:46.151Z",
+   "jetons": {
+    "entree": 7306,
+    "sortie": 418
+   }
+  },
+  {
+   "id": "GT2026-375.pdf",
+   "numero": "GT2026-375",
+   "date": "2026-12-09",
+   "unite": "Gestion du territoire",
+   "objet": "Adoption du Règlement modifiant le Règlement de l'Arrondissement des Rivières sur l'urbanisme relativement à une autorisation personnelle à Conseil de direction de l'Armée du Salut du Canada sur le lot numéro 4 085 817 du cadastre du Québec, R.V.Q. 3606 (3660, boulevard Wilfrid-Hamel, quartier de D",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/GT2026-375.pdf",
+   "puces": [
+    "La Ville propose d'autoriser l'Armée du Salut à occuper le 3660, boulevard Wilfrid-Hamel, dans le quartier de Duberger-Les Saules.",
+    "L'organisme pourrait y tenir des célébrations religieuses et des activités communautaires, deux usages normalement interdits dans cette zone.",
+    "L'Armée du Salut doit quitter le 815, boulevard Wilfrid-Hamel, car le bâtiment sera démoli pour faire place à un immeuble résidentiel de huit étages d'environ 300 logements.",
+    "Les services offerts incluent l'aide alimentaire, une friperie, un café, l'alphabétisation, un groupe de soutien et l'intégration des immigrants.",
+    "L'autorisation vaudrait 100 ans, ne serait pas transférable à un autre organisme et s'appliquerait seulement à ce terrain.",
+    "Le conseil de quartier de Duberger-Les Saules sera consulté et tiendra une assemblée publique; la décision n'est pas soumise à un référendum."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:46.577Z",
+   "jetons": {
+    "entree": 8366,
+    "sortie": 453
+   }
+  },
+  {
+   "id": "GT2026-380.pdf",
+   "numero": "GT2026-380",
+   "date": "2026-12-09",
+   "unite": "Gestion du territoire",
+   "objet": "Modification avant adoption d'une résolution autorisant un projet immobilier dérogatoire sur les lots 3 467 593 et 4 243 232 du cadastre du Québec (2140, chemin Saint-Louis, quartier de Sillery, district électoral de Saint-Louis-Sillery) en vertu de l'article 145.45 de la Loi sur l'aménagement et",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/GT2026-380.pdf",
+   "puces": [
+    "La Ville autorise l'agrandissement du bâtiment du 2140, chemin Saint-Louis, dans Sillery, pour y ajouter des logements destinés à des personnes âgées autonomes.",
+    "Le projet déroge à la règle qui limite à 160 le nombre de logements par bâtiment isolé dans cette zone.",
+    "Après la consultation publique du 15 octobre 2026, la Ville fixe à 410 le nombre maximal de logements dans le bâtiment agrandi et à trois le nombre de bâtiments principaux sur le site.",
+    "Les sentiers reliant la rue De Lino et l'avenue Belcourt, ainsi que celui menant au chemin Saint-Louis, devront être ouverts au public à l'année.",
+    "La zone boisée à l'est et au sud du terrain est protégée à 100 % et la Commission d'urbanisme et de conservation de Québec encadre l'architecture et les aménagements du site.",
+    "La Ville demandera au promoteur un plan pour maintenir des liens piétons sécurisés pendant toute la durée du chantier.",
+    "Contrevenir aux conditions expose à une amende de 1 000 $ pour une personne et de 2 000 $ dans les autres cas, doublée en cas de récidive."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:49.062Z",
+   "jetons": {
+    "entree": 7660,
+    "sortie": 684
+   }
+  },
+  {
+   "id": "DE2026-449.pdf",
+   "numero": "DE2026-449",
+   "date": "2026-12-09",
+   "unite": "Développement économique et grands projets",
+   "objet": "Entente entre la Ville de Québec et Lime Santé inc., relative au versement d'une subvention maximale de 177 500 $, dans le cadre du volet Capitale-Innovation de la Vision entrepreneuriale Québec 2030, pour réaliser le projet « Expansion et implantation stratégique de Lime Santé inc. en Suisse »",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/DE2026-449.pdf",
+   "puces": [
+    "La Ville de Québec versera jusqu'à 177 500 $ à Lime Santé inc., une entreprise de Saint-Augustin-de-Desmaures qui exploite une plateforme numérique en santé.",
+    "L'argent servira à un projet d'expansion commerciale en Suisse, dans trois cantons, pour faire connaître l'entreprise en Suisse et en Europe.",
+    "Le projet coûte 355 000 $ au total : 177 500 $ de la Ville, 100 500 $ de l'entreprise et 77 000 $ en prêt de Desjardins.",
+    "L'entreprise prévoit maintenir ses 18 emplois actuels et en créer 2 nouveaux.",
+    "La subvention provient du volet Capitale-Innovation de la Vision entrepreneuriale Québec 2030, un fonds confié à la Ville par le gouvernement du Québec.",
+    "Le comité d'analyse de ce fonds a recommandé le projet le 10 novembre 2026; la décision revient au conseil d'agglomération.",
+    "La Ville avait déjà accordé 85 888 $ à Lime Santé inc. en 2025 pour un projet de commercialisation aux États-Unis et en Europe."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "177 500 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:46.631Z",
+   "jetons": {
+    "entree": 7556,
+    "sortie": 507
+   }
+  },
+  {
+   "id": "DE2026-457.pdf",
+   "numero": "DE2026-457",
+   "date": "2026-12-09",
+   "unite": "Développement économique et grands projets",
+   "objet": "Entente entre la Ville de Québec et Gestion Chaletô inc., relative au versement d'une subvention maximale de 250 000 $, dans le cadre du volet Capitale-Innovation de la Vision entrepreneuriale Québec 2030, pour réaliser le projet « Commercialisation hors Québec de la plateforme Chaletô »",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/DE2026-457.pdf",
+   "puces": [
+    "La Ville de Québec verse une subvention d'au plus 250 000 $ à Gestion Chaletô inc., une entreprise de Québec créée en 2022 qui gère de la location touristique à court terme.",
+    "L'argent sert à vendre la plateforme Chaletô à l'extérieur du Québec : traduction et adaptation de la plateforme, publicité numérique, prospection d'investisseurs et participation à trois événements internationaux.",
+    "Le projet coûte 500 000 $ au total; l'entreprise paie l'autre moitié, soit 250 000 $, de ses propres liquidités.",
+    "L'entreprise prévoit maintenir ses 14 emplois actuels et en créer 5 nouveaux. Le projet est situé dans le parc industriel Métrobec.",
+    "La subvention vient du volet Capitale-Innovation de la Vision entrepreneuriale Québec 2030, financé par le gouvernement du Québec et géré par la Ville.",
+    "Le comité d'analyse de la Vision entrepreneuriale s'est prononcé en faveur du projet le 17 novembre 2026; la décision revient au conseil d'agglomération de Québec.",
+    "Le suivi du projet se fera au moyen d'un formulaire de retombées économiques."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "250 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:55.045Z",
+   "jetons": {
+    "entree": 7682,
+    "sortie": 523
+   }
+  },
+  {
+   "id": "AP2026-401.pdf",
+   "numero": "AP2026-401",
+   "date": "2026-12-09",
+   "unite": "Approvisionnements",
+   "objet": "Conclusion d'un contrat à commandes entre la Ville de Québec et le fournisseur Aréo-Feu ltée pour le service de réparation de camions d'incendie chez le concessionnaire Rosenbauer (Dossier 96944)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-401.pdf",
+   "puces": [
+    "La Ville de Québec confie à l'entreprise Aréo-Feu ltée, de Longueuil, la réparation de ses camions d'incendie de marque Rosenbauer.",
+    "Le contrat couvre du 1er mars 2027 au 28 février 2030.",
+    "Les paiements à Aréo-Feu peuvent atteindre 270 862,39 $, plus les taxes.",
+    "La dépense nette pour l'agglomération est estimée à 284 371,65 $, une fois la récupération de la TVQ prise en compte.",
+    "La flotte visée compte deux camions d'incendie Rosenbauer; les ateliers du Service de la gestion des équipements motorisés utiliseront le contrat.",
+    "Le contrat a été donné sans appel d'offres public, la loi le permettant quand une seule entreprise peut l'exécuter (garantie, droit exclusif).",
+    "Les sommes restent conditionnelles à l'adoption des budgets 2027 à 2030."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "270 862,39 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:54.454Z",
+   "jetons": {
+    "entree": 7580,
+    "sortie": 426
+   }
+  },
+  {
+   "id": "A4DA2026-007.pdf",
+   "numero": "A4DA2026-007",
+   "date": "2026-12-09",
+   "unite": "Arrondissement de Charlesbourg",
+   "objet": "Versement d'une subvention de 500 $ à l'organisme Société d'histoire et de généalogie de Charlesbourg",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/A4DA2026-007.pdf",
+   "puces": [
+    "L'Arrondissement de Charlesbourg verse 500 $ à la Société d'histoire et de généalogie de Charlesbourg.",
+    "L'argent sert à soutenir la mission et les activités de l'organisme.",
+    "La demande vient de la conseillère Marie-Pierre Boucher.",
+    "Les fonds proviennent du budget du conseil d'arrondissement de Charlesbourg.",
+    "Le chèque est émis à l'organisme, situé au 7655, chemin Samuel, à Québec.",
+    "Le conseil d'arrondissement a adopté la résolution le 9 décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "500 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:52.904Z",
+   "jetons": {
+    "entree": 2587,
+    "sortie": 298
+   }
+  },
+  {
+   "id": "PA2026-108.pdf",
+   "numero": "PA2026-108",
+   "date": "2026-12-09",
+   "unite": "Planification de l'aménagement et de l'environnement",
+   "objet": "Ouverture de deux nouvelles rues au nord de l'avenue du Golf-de-Bélair - Arrondissement de La Haute-Saint-Charles - District électoral de Val-Bélair",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PA2026-108.pdf",
+   "puces": [
+    "La Ville autorise 9355-4616 Québec inc. à construire deux nouvelles rues, d'environ 450 mètres au total, au nord de l'avenue du Golf-de-Bélair, dans Val-Bélair (arrondissement de La Haute-Saint-Charles).",
+    "Les rues desserviront 40 nouveaux terrains résidentiels : 36 maisons unifamiliales isolées et 4 jumelées. Les rues auront 8 mètres de largeur et seront bordées de noues drainantes.",
+    "Le promoteur investit plus de 30 M$ au total; les infrastructures municipales sont estimées à 3 M$. La Ville verse 69 960 $ avant taxes (73 449,26 $ nets) pour la portion de rue devant ses propres terrains.",
+    "Le promoteur cédera gratuitement à la Ville deux terrains pour des bassins de rétention, ainsi que des servitudes permanentes pour les noues drainantes et pour déplacer une conduite d'égout.",
+    "La Ville récupérera environ 8,5 hectares de l'ancien golf, destinés à un parc de conservation avec des sentiers accessibles au public et la restauration de milieux humides.",
+    "La Ville acceptera gratuitement les infrastructures une fois les travaux acceptés et demandera au Comité de commémoration et de toponymie de nommer les nouvelles rues et les bassins.",
+    "Dossier prévu au conseil de la ville du 15 décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "69 960 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:45:57.967Z",
+   "jetons": {
+    "entree": 7809,
+    "sortie": 734
+   }
+  },
+  {
+   "id": "AP2026-427.pdf",
+   "numero": "AP2026-427",
+   "date": "2026-12-09",
+   "unite": "Approvisionnements",
+   "objet": "Conclusion d'une entente entre la Ville de Québec et la Fondation Québec Philanthrope (Fondation Dévo) pour le service de mobilisation de la communauté d'affaires en faveur de la lutte et l'adaptation aux changements climatiques (Dossier 97109)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-427.pdf",
+   "puces": [
+    "La Ville de Québec confie à la Fondation Québec Philanthrope (Fondation Dévo) un contrat de 750 000 $, exonéré de TPS et de TVQ, pour mobiliser la communauté d'affaires autour de la lutte et de l'adaptation aux changements climatiques.",
+    "L'entente court de la date de sa signature jusqu'au 31 décembre 2029.",
+    "Les activités se dérouleront sous la bannière Québec Capitale Climat, une initiative qui vise à mobiliser les milieux économiques, philanthropiques, institutionnels et communautaires de l'agglomération de Québec.",
+    "L'organisme devra organiser un sommet annuel, animer un comité de mobilisation, proposer des engagements collectifs aux membres et en assurer le suivi.",
+    "Il devra aussi animer des chantiers de concertation entre secteurs, appuyer des projets collectifs et diffuser les connaissances liées aux actions de Québec Capitale Climat.",
+    "L'argent provient du règlement d'emprunt R.V.Q. 3446 lié au plan de transition et d'action climatique.",
+    "Le contrat est accordé de gré à gré, une possibilité prévue pour les organismes à but non lucratif."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "750 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:04.428Z",
+   "jetons": {
+    "entree": 7522,
+    "sortie": 517
+   }
+  },
+  {
+   "id": "AP2026-424.pdf",
+   "numero": "AP2026-424",
+   "date": "2026-12-09",
+   "unite": "Approvisionnements",
+   "objet": "Adjudication d'un contrat à commandes pour des services de pompage et de nettoyage des ouvrages d'assainissement des eaux usées et d'eau potable - Lots 1 et 2 (Appel d'offres public 96877)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-424.pdf",
+   "puces": [
+    "La Ville confie à l'entreprise 9363-9888 Québec inc. (Notre-Dame-de-l'Île-Perrot) le pompage et le nettoyage des ouvrages d'eaux usées et d'eau potable, pour les lots 1 (travaux planifiés) et 2 (travaux non planifiés).",
+    "Le contrat court de la date d'adjudication jusqu'au 31 décembre 2028, avec deux options de renouvellement de 12 mois et une hausse des prix de 2 % par année.",
+    "Pour la période initiale : jusqu'à 429 640 $ avant taxes pour le lot 1 et jusqu'à 122 395 $ avant taxes pour le lot 2.",
+    "Si les renouvellements sont exercés, les montants atteignent 872 255,13 $ (lot 1) et 248 486,33 $ (lot 2), avant taxes.",
+    "La dépense nette est estimée à 579 567,75 $ pour la période initiale et à 597 070,69 $ de plus si les options sont exercées.",
+    "Deux entreprises ont soumissionné; 9363-9888 Québec inc. a déposé le prix le plus bas pour les deux lots.",
+    "Une erreur dans le formulaire de soumission a fait que les prix soumis couvraient un an au lieu de deux; une fois doublés, l'écart avec l'estimation de la Ville est de -12 % (lot 1) et -3 % (lot 2).",
+    "Le lot 3 (aspiration industrielle à haute capacité) est attribué ailleurs, selon la délégation de pouvoirs."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "429 640,00 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:05.490Z",
+   "jetons": {
+    "entree": 5174,
+    "sortie": 630
+   }
+  },
+  {
+   "id": "GA2026-017.pdf",
+   "numero": "GA2026-017",
+   "date": "2026-12-09",
+   "unite": "Greffe et archives",
+   "objet": "Rejet de la requête en modification des limites du district de la Société de développement commercial Vieux-Québec et arrêt des procédures",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/GA2026-017.pdf",
+   "puces": [
+    "La Ville rejette la demande d'agrandissement du district commercial de la Société de développement commercial (SDC) Vieux-Québec et met fin aux démarches.",
+    "La SDC avait déposé sa requête le 23 septembre 2026 pour étendre son district à l'intérieur de la zone commerciale Vieux-Québec.",
+    "Un registre tenu le 24 novembre 2026 a recueilli 19 signatures d'opposition, soit exactement le nombre requis pour déclencher un référendum.",
+    "La SDC a ensuite transmis à la Ville une résolution retirant elle-même sa requête.",
+    "Aucun scrutin référendaire ne sera tenu et les limites du district restent inchangées."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:02.261Z",
+   "jetons": {
+    "entree": 4411,
+    "sortie": 332
+   }
+  },
+  {
+   "id": "PA2026-159.pdf",
+   "numero": "PA2026-159",
+   "date": "2026-12-09",
+   "unite": "Planification de l'aménagement et de l'environnement",
+   "objet": "Conclusion d'un avenant à l'entente intervenue le 24 septembre 2026 entre la Ville de Québec et Trudel Innovation inc. en vertu de la résolution CV-2026-0693 relativement à la réalisation de travaux municipaux dans le cadre de la requalification de l'Îlot Dorchester - Arrondissement de La Cité-Limoi",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PA2026-159.pdf",
+   "puces": [
+    "La Ville de Québec modifie son entente avec le promoteur Trudel Innovation inc. pour le projet immobilier de l'Îlot Dorchester, dans La Cité-Limoilou.",
+    "Elle autorise un investissement de 1 539 000 $, excluant les taxes, pour acheter des terrains et des servitudes nécessaires aux travaux municipaux.",
+    "La Ville verse 400 000 $ plus taxes pour une servitude permanente lui permettant d'aménager et d'entretenir un passage piétonnier et cyclable à travers le projet; elle en assumera l'entretien.",
+    "Le promoteur garde certains usages du passage, dont des accès au bâtiment et des terrasses saisonnières.",
+    "La Ville achète pour 1 114 000 $ plus taxes deux portions de terrain : une pour une future voie publique et une autre, à l'angle des rues Caron et De Sainte-Hélène, pour un espace vert.",
+    "Elle verse 25 000 $ plus taxes de plus pour une servitude permanente visant un trottoir et un débarcadère publics.",
+    "La dépense nette, après récupération de la TVQ, s'élève à 1 615 757,63 $, financée par un règlement d'emprunt."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "1 539 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:04.039Z",
+   "jetons": {
+    "entree": 8050,
+    "sortie": 520
+   }
+  },
+  {
+   "id": "DE2026-006.pdf",
+   "numero": "DE2026-006",
+   "date": "2026-12-09",
+   "unite": "Développement économique et grands projets",
+   "objet": "Vente d'un immeuble connu et désigné comme étant le lot 6 459 379 du cadastre du Québec, situé dans le Parc industriel de Val-Bélair, à des fins industrielles, para-industrielles ou de recherche. Constitution par la Ville, par destination du propriétaire, d'une servitude réelle et perpétuelle de bo",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/DE2026-006.pdf",
+   "puces": [
+    "La Ville vend un terrain de 800,7 mètres carrés dans le parc industriel de Val-Bélair, dans l'arrondissement de La Haute-Saint-Charles, à l'entreprise 9283-2187 Québec inc.",
+    "Le prix convenu est de 68 950 $, plus les taxes, soit 86,11 $ le mètre carré; l'argent ira au Fonds général.",
+    "L'acheteur, qui exploite Excavation J.F. Caron, agrandira son bâtiment du 1565 à 1569, avenue des Affaires et aménagera des espaces de stationnement.",
+    "L'acheteur a 24 mois après la signature de l'acte pour commencer la construction de l'agrandissement.",
+    "L'investissement total est évalué à près de 718 948 $; le projet prévoit le maintien de 5 emplois et la création de 2 nouveaux, pour 7 au total.",
+    "La Ville crée aussi une servitude permanente de borne d'incendie sur une partie du terrain, d'une superficie de 0,3 mètre carré.",
+    "La Ville évalue la contribution fiscale nette du projet à 45 081 $ sur 15 ans."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "68 950 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:11.362Z",
+   "jetons": {
+    "entree": 8610,
+    "sortie": 494
+   }
+  },
+  {
+   "id": "AP2026-408.pdf",
+   "numero": "AP2026-408",
+   "date": "2026-12-09",
+   "unite": "Approvisionnements",
+   "objet": "Adjudication d'un contrat à commandes pour la fourniture de produits chimiques et le suivi de la qualité de l'eau des tours de refroidissement et des condenseurs évaporatifs (Appel d'offres public 96630)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-408.pdf",
+   "puces": [
+    "La Ville confie à NCH Canada inc. (Brampton, Ontario) le contrat de fourniture de produits chimiques et de suivi de la qualité de l'eau de 15 tours de refroidissement et condenseurs évaporatifs de ses édifices.",
+    "Le contrat court de la date d'adjudication jusqu'au 31 décembre 2028, avec deux options de renouvellement de 12 mois chacune, indexées à l'IPC.",
+    "Les paiements sont autorisés jusqu'à 214 145 $ (plus taxes) pour la période initiale et jusqu'à 430 615 $ (plus taxes) si les renouvellements sont exercés.",
+    "Le programme vise à prévenir la corrosion, l'entartrage, les micro-organismes, les algues et les limons dans l'eau de ces équipements.",
+    "Deux soumissions ont été reçues : NCH Canada à 214 145 $ et Rochester Midland Canada à 256 923,65 $ (avant taxes); l'estimation de la Ville était de 223 860,61 $.",
+    "Les fonds proviendront des budgets de fonctionnement du Service de la gestion des immeubles, sous réserve de l'approbation des budgets 2027 à 2030."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "214 145 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:11.746Z",
+   "jetons": {
+    "entree": 4092,
+    "sortie": 516
+   }
+  },
+  {
+   "id": "AP2026-426.pdf",
+   "numero": "AP2026-426",
+   "date": "2026-12-09",
+   "unite": "Approvisionnements",
+   "objet": "Conclusion d'un contrat pour l'entretien et le soutien annuel des modules Web de la solution ICO Incendie (Dossier 97101)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-426.pdf",
+   "puces": [
+    "La Ville de Québec accorde un contrat à ICO Technologies inc., de Rimouski, pour l'entretien et le soutien des modules Web du logiciel ICO Incendie.",
+    "Le contrat couvre du 1er janvier au 31 décembre 2027 et coûte 273 305,43 $ (plus TPS et TVQ); la dépense nette est de 286 936,54 $.",
+    "Le contrat est accordé sans appel d'offres parce qu'ICO Technologies est propriétaire du logiciel et seule à pouvoir l'entretenir.",
+    "Le logiciel sert au Service de protection contre l'incendie, au Service de police et au Bureau de la sécurité civile, entre autres pour la prévention, la formation et les équipements.",
+    "Les modules Web permettent au personnel d'accéder aux données directement sur les lieux des opérations et de les mettre à jour en temps réel.",
+    "La soumission inclut 1 000 licences d'utilisateurs et une banque de 325 heures de services professionnels à utiliser avant le 31 décembre 2027.",
+    "Les sommes dépendent de l'approbation du budget 2027 par les autorités compétentes."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "273 305,43 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:10.976Z",
+   "jetons": {
+    "entree": 6982,
+    "sortie": 495
+   }
+  },
+  {
+   "id": "AP2026-403.pdf",
+   "numero": "AP2026-403",
+   "date": "2026-12-09",
+   "unite": "Approvisionnements",
+   "objet": "Conclusion d'un contrat à commandes entre la Ville de Québec et Microsoft Canada inc. par le biais de l'entente-cadre du Courtier en infonuagique et en technologies spécialisées du Secrétariat du Conseil du trésor pour les offres infonuagiques de collaboration et de bureautique - Solutions SaaS - Co",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-403.pdf",
+   "puces": [
+    "La Ville de Québec conclut un contrat avec Microsoft Canada inc. pour ses services infonuagiques, du 1er janvier 2027 au 31 décembre 2029.",
+    "Le contrat peut atteindre 22 420 000 $ (plus TPS et TVQ), avec une dépense nette estimée à 23 538 197,50 $.",
+    "Il couvre Office 365, Teams, SharePoint, Exchange, OneDrive, Planner, les outils de sécurité, l'intelligence artificielle et la suite Power Platform.",
+    "Il inclut aussi Dynamics 365, Power Pages et Customer Insights, qui soutiennent le service 311, la solution Sésame et d'autres interactions avec les citoyens.",
+    "La Ville versera au Secrétariat du Conseil du trésor des frais de courtier de 2 % de la valeur du contrat, jusqu'à 75 000 $ (plus taxes).",
+    "Le contrat est conclu de gré à gré par le biais de l'entente-cadre du Courtier en infonuagique du Secrétariat du Conseil du trésor.",
+    "Les sommes restent conditionnelles à l'adoption des budgets 2027 à 2029; la décision relève du conseil d'agglomération."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "22 420 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:19.212Z",
+   "jetons": {
+    "entree": 7655,
+    "sortie": 633
+   }
+  },
+  {
+   "id": "AP2026-429.pdf",
+   "numero": "AP2026-429",
+   "date": "2026-12-09",
+   "unite": "Approvisionnements",
+   "objet": "Adjudication d'un contrat pour les travaux de réaménagement du centre communautaire Paul-Émile-Beaulieu - Scénario 1 (Appel d'offres public 96549)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-429.pdf",
+   "puces": [
+    "La Ville confie à Max Leclerc Construction inc. (Stoneham-et-Tewkesbury) les travaux de réaménagement du centre communautaire Paul-Émile-Beaulieu, dans La Haute-Saint-Charles.",
+    "Le contrat est de 4 611 554 $ avant TPS et TVQ; la dépense nette pour la Ville s'élève à 4 841 555,25 $.",
+    "Les travaux touchent aussi la bibliothèque Le Tournesol, située dans le même bâtiment, et font suite à une décontamination après un incendie.",
+    "Le chantier comprend l'architecture, la structure, le génie civil, l'électromécanique, ainsi que le mobilier et les électroménagers.",
+    "La Ville retient le scénario 1 : acceptation provisoire des travaux au plus tard le 30 juin 2027, plutôt que le 31 août 2027.",
+    "Cinq soumissions ont été reçues pour ce scénario; le prix retenu est 6,4 % sous l'estimation du service demandeur.",
+    "Le financement vient des règlements d'emprunt R.V.Q. 3253 (4 000 000 $) et R.V.Q. 3396 (841 555,25 $)."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "4 611 554 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:17.770Z",
+   "jetons": {
+    "entree": 4289,
+    "sortie": 514
+   }
+  },
+  {
+   "id": "FN2026-066.pdf",
+   "numero": "FN2026-066",
+   "date": "2026-12-09",
+   "unite": "Finances",
+   "objet": "Règlement de l'Arrondissement de Charlesbourg sur le coût des permis et des licences, la tarification de biens et de services et les autres frais, R.C.A.4V.Q. 263",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/FN2026-066.pdf",
+   "puces": [
+    "L'arrondissement de Charlesbourg adopte un nouveau règlement qui fixe le prix des permis, des licences et des services municipaux, en vigueur le 1er janvier 2027.",
+    "Les tarifs sont haussés selon l'indice des prix à la consommation de la région de Québec, établi à 3,2 % pour la période du 1er septembre 2025 au 31 août 2026.",
+    "Les hausses touchent notamment les activités culturelles et de loisirs, les permis et licences, le stationnement et d'autres services.",
+    "La tarification pour les demandes de modification aux règlements d'urbanisme a été révisée; certains tarifs sont arrondis au dollar, donc au-dessus ou en dessous de 3,2 %.",
+    "Les demandes faites par un organisme de charité enregistré ou une institution religieuse, dans le cadre de leur mission, sont exemptées des frais d'urbanisme.",
+    "Les frais de consentement municipal pour les entreprises de réseaux (câbles, conduits) vont de 139 $ à 1 669 $ selon les travaux, avec 557 $ pour un traitement accéléré.",
+    "La Ville évalue à 2,1 M$ les revenus supplémentaires générés en 2027 par les huit règlements de tarification."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "2,1 M$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:18.271Z",
+   "jetons": {
+    "entree": 7557,
+    "sortie": 529
+   }
+  },
+  {
+   "id": "DE2026-450.pdf",
+   "numero": "DE2026-450",
+   "date": "2026-12-09",
+   "unite": "Développement économique et grands projets",
+   "objet": "Entente entre la Ville de Québec et 9350-7705 Québec inc. (Forcier ébénisterie), relative au versement d'une subvention maximale de 240 000 $, dans le cadre du volet Capitale-Productivité de la Vision entrepreneuriale Québec 2030, pour réaliser le projet « Amélioration de la productivité pour accélé",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/DE2026-450.pdf",
+   "puces": [
+    "La Ville de Québec verse une subvention d'au plus 240 000 $ à Forcier ébénisterie (9350-7705 Québec inc.), une entreprise de mobilier sur mesure du parc industriel Jean-Talon.",
+    "L'argent sert à acheter et installer des équipements automatisés : machine à commande numérique, plaqueuse de chants, convoyeur et système de dépoussiérage.",
+    "Le projet coûte 600 657 $ au total : 240 000 $ de la Ville, 120 394 $ de l'entreprise et 240 263 $ en prêt de Desjardins.",
+    "L'entreprise prévoit maintenir ses 25 emplois et en créer 5 nouveaux.",
+    "Selon le document, l'automatisation réduirait d'environ 20 % les pertes de matières premières, les erreurs et les reprises.",
+    "La subvention vient du volet Capitale-Productivité de la Vision entrepreneuriale Québec 2030, qui plafonne l'aide à 500 000 $ et à 40 % des dépenses admissibles par projet.",
+    "Le comité d'analyse du programme a donné un avis favorable le 10 novembre 2026; la décision revient au conseil d'agglomération."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "240 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:18.258Z",
+   "jetons": {
+    "entree": 7617,
+    "sortie": 511
+   }
+  },
+  {
+   "id": "CU2026-096.pdf",
+   "numero": "CU2026-096",
+   "date": "2026-12-09",
+   "unite": "Culture et patrimoine",
+   "objet": "Versement de subventions totalisant une somme maximale de 168 500 $ à plusieurs organismes culturels dans le cadre du volet Produire de l'Entente de développement culturel",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CU2026-096.pdf",
+   "puces": [
+    "La Ville verse jusqu'à 168 500 $ à des organismes culturels pour soutenir 12 projets de production artistique diffusés à Québec.",
+    "L'argent vient de l'Entente de développement culturel entre la Ville et le ministère de la Culture et des Communications, volet Produire.",
+    "Les montants vont de 2 500 $ à 19 000 $ par projet : entre autres 19 000 $ à Alan Lake Factory et 19 000 $ à La Chipie, 18 500 $ au Punch Club (Festival d'Impro de Québec) et 18 500 $ à Entr'actes.",
+    "Autres bénéficiaires : Erreur de type 27 (10 000 $), Ensemble vent et percussion de Québec (10 000 $), Collectif des sœurs Amar (17 000 $), Théâtre Kill ta peur (17 000 $), Centre de création Limoilou (13 500 $), Productions Strada (11 500 $), La Charpente des fauves (12 000 $), Ligue d'improvisation musicale de Québec (2 500 $).",
+    "Les projets se déroulent en 2027 dans des lieux comme le Palais Montcalm, le Théâtre Périscope, le Musée de la civilisation, l'Impérial Bell, l'église St-Charles de Limoilou et quatre églises de Québec.",
+    "Un comité formé de gens du milieu et du Service de la culture et du patrimoine a évalué les demandes selon l'impact sur les artistes, les citoyens et le réalisme du budget.",
+    "Le financement provient d'un règlement d'emprunt (154 021 $) et de transferts en culture et patrimoine (14 479 $)."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "168 500 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:26.209Z",
+   "jetons": {
+    "entree": 7047,
+    "sortie": 668
+   }
+  },
+  {
+   "id": "PA2026-156.pdf",
+   "numero": "PA2026-156",
+   "date": "2026-12-09",
+   "unite": "Planification de l'aménagement et de l'environnement",
+   "objet": "Appui à la démarche « Mobilisation régionale en conservation - Capitale-Nationale et Chaudière-Appalaches » de Capitale Nature, visant à créer une enveloppe budgétaire dédiée au financement de projets soutenant la conservation des milieux naturels de la région",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PA2026-156.pdf",
+   "puces": [
+    "L'agglomération de Québec appuie la démarche de l'organisme Capitale Nature pour créer une enveloppe budgétaire régionale destinée à financer des projets de conservation des milieux naturels en Capitale-Nationale et en Chaudière-Appalaches.",
+    "L'appui est moral : la Ville ne verse aucune somme, elle adopte une résolution de soutien, comme Capitale Nature le demande aux MRC de la région.",
+    "Capitale Nature veut devenir partenaire officiel du programme gouvernemental « Accélérer la conservation dans le sud du Québec » (ACSQ), doté de 144 millions de dollars sur cinq exercices (2023-2028); aucun organisme de la Capitale-Nationale n'est partenaire officiel actuellement.",
+    "Le programme entre dans sa dernière année financière et les démarches de renouvellement sont déjà amorcées.",
+    "La Ville rappelle ses propres cibles : conserver de 70 à 90 hectares de milieux humides et hydriques d'ici 2032 et 40 % du territoire d'ici 2040.",
+    "La Ville indique que plusieurs de ses projets de conservation dépendent de l'obtention de financement.",
+    "Le dossier doit être étudié par le conseil d'agglomération le 16 décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:25.462Z",
+   "jetons": {
+    "entree": 4648,
+    "sortie": 538
+   }
+  },
+  {
+   "id": "FN2026-075.pdf",
+   "numero": "FN2026-075",
+   "date": "2026-12-09",
+   "unite": "Finances",
+   "objet": "Adoption du programme des immobilisations du Réseau de transport de la Capitale pour les exercices financiers 2027 à 2036",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/FN2026-075.pdf",
+   "puces": [
+    "Le conseil d'agglomération de Québec doit approuver le programme des immobilisations du Réseau de transport de la Capitale (RTC) pour les années 2027 à 2036.",
+    "Le conseil d'administration du RTC a adopté ce programme le 11 novembre 2026 et l'a transmis à la Ville pour approbation.",
+    "Une copie du programme est aussi envoyée au ministre des Transports et de la Mobilité durable du Québec.",
+    "Le document ne détaille aucun montant ni aucun projet précis; le contenu du programme est déposé en annexe.",
+    "La décision était visée pour la séance du conseil d'agglomération du 16 décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:23.060Z",
+   "jetons": {
+    "entree": 3261,
+    "sortie": 320
+   }
+  },
+  {
+   "id": "AP2026-415.pdf",
+   "numero": "AP2026-415",
+   "date": "2026-12-09",
+   "unite": "Approvisionnements",
+   "objet": "Adjudication d'un contrat à commandes pour l'impression du bulletin municipal (Appel d'offres public 96667)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-415.pdf",
+   "puces": [
+    "La Ville confie l'impression de son bulletin municipal à Imprimerie FL Web inc., de Saint-Germain-de-Grantham.",
+    "Le contrat court de la date d'adjudication jusqu'au 31 octobre 2028, période pendant laquelle la Ville prévoit publier six numéros.",
+    "La Ville autorise des dépenses jusqu'à 333 554 $ (avant taxes) pour cette période initiale.",
+    "Avec les deux options de renouvellement de 12 mois, la facture pourrait atteindre 678 228 $ (avant taxes) jusqu'en 2030, avec indexation annuelle à l'IPC.",
+    "Une seule entreprise a soumissionné à l'appel d'offres public 96667; après négociation, elle a révisé son prix à la baisse.",
+    "Le prix retenu dépasse de 11,2 % l'estimation du service demandeur, qui était de 300 000 $ avant taxes.",
+    "Les sommes restent conditionnelles à l'adoption des budgets 2027 à 2030."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "333 554 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:32.683Z",
+   "jetons": {
+    "entree": 4007,
+    "sortie": 551
+   }
+  },
+  {
+   "id": "AP2026-417.pdf",
+   "numero": "AP2026-417",
+   "date": "2026-12-09",
+   "unite": "Approvisionnements",
+   "objet": "Conclusion d'un contrat pour le soutien et l'entretien annuel des logiciels et des progiciels Unicité, Constat Express et Genero (Dossier 97065)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-417.pdf",
+   "puces": [
+    "La Ville confie à PG Solutions inc. (Rimouski) le soutien et l'entretien des logiciels Unicité, Constat Express et Genero pour 245 204 $ (plus TPS et TVQ).",
+    "Le contrat couvre la période du 1er janvier au 31 décembre 2027 et inclut les mises à jour.",
+    "Ces logiciels servent à gérer les dossiers de la Cour municipale, les constats d'infraction et les séances de la Cour.",
+    "Le contrat est accordé sans appel d'offres, PG Solutions détenant un droit exclusif sur ces logiciels.",
+    "La dépense nette pour l'agglomération s'élève à 257 433,54 $, une fois la récupération de la TVQ prise en compte.",
+    "Le contrat dépend de l'approbation des sommes au budget 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "245 204 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:30.450Z",
+   "jetons": {
+    "entree": 3415,
+    "sortie": 378
+   }
+  },
+  {
+   "id": "DE2026-458.pdf",
+   "numero": "DE2026-458",
+   "date": "2026-12-09",
+   "unite": "Développement économique et grands projets",
+   "objet": "Entente entre la Ville de Québec et le Centre québécois de développement durable, relative au versement d'une subvention maximale de 215 793 $, dans le cadre du volet Soutien aux organismes d'entrepreneuriat, de développement économique et d'accompagnement d'entreprises de la Vision entrepreneuriale",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/DE2026-458.pdf",
+   "puces": [
+    "La Ville de Québec versera jusqu'à 215 793 $ au Centre québécois de développement durable, un organisme à but non lucratif fondé en 1995.",
+    "L'argent servira à accompagner 30 entreprises de l'agglomération de Québec dans l'élaboration et la mise en œuvre d'un plan d'action en durabilité.",
+    "Le projet comprend des diagnostics environnementaux, sociaux et de gouvernance (ESG), l'outil numérique « Activateur 360 » et l'orientation des entreprises vers des ressources techniques et financières.",
+    "Le projet coûte 431 586 $ au total : la Ville paie la moitié, l'organisme fournit l'autre moitié.",
+    "L'organisme créera 1 emploi spécialisé en développement durable sur le territoire de la ville de Québec.",
+    "Les fonds proviennent de la Vision entrepreneuriale Québec 2030, volet Soutien aux organismes d'entrepreneuriat, qui peut accorder jusqu'à 1 000 000 $ par projet.",
+    "La décision revient au conseil d'agglomération de Québec."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "215 793 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:32.369Z",
+   "jetons": {
+    "entree": 7418,
+    "sortie": 477
+   }
+  },
+  {
+   "id": "GT2026-314.pdf",
+   "numero": "GT2026-314",
+   "date": "2026-12-09",
+   "unite": "Gestion du territoire",
+   "objet": "Contribution aux fins de parcs, terrains de jeux et espaces naturels à la suite d'une opération cadastrale sur les lots 6 609 652 à 6 609 693, 6 609 695 et 6 609 696 (quartier de Val-Bélair, district électoral de Val-Bélair, Arrondissement de La Haute-Saint-Charles)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/GT2026-314.pdf",
+   "puces": [
+    "La Ville accepte qu'un promoteur, la compagnie 9355-4616 Québec inc., lui cède un terrain plutôt que de verser de l'argent, en contrepartie du découpage de ses lots pour un projet résidentiel.",
+    "Le terrain cédé (lot 6 609 696) mesure 4 728,3 mètres carrés, soit 10 % de la superficie totale des lots visés (47 282,6 mètres carrés).",
+    "Les terrains se trouvent dans le quartier de Val-Bélair, arrondissement de La Haute-Saint-Charles.",
+    "La cession est une condition à remplir avant que la Ville approuve le plan de découpage des lots.",
+    "La Ville indique vouloir renaturaliser la partie est de l'ancien golf de Bélair pour en faire un espace naturel de conservation ouvert au public."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:31.028Z",
+   "jetons": {
+    "entree": 3101,
+    "sortie": 380
+   }
+  },
+  {
+   "id": "DE2026-423.pdf",
+   "numero": "DE2026-423",
+   "date": "2026-12-09",
+   "unite": "Développement économique et grands projets",
+   "objet": "Acquisition à des fins municipales d'une partie d'un immeuble sis au 2166, boulevard Louis-XIV, à Québec, connu et désigné comme étant trois parties du lot 2 036 111 du cadastre du Québec, circonscription foncière de Québec Arrondissement de Beauport",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/DE2026-423.pdf",
+   "puces": [
+    "La Ville de Québec achète trois parcelles de terrain au 2166, boulevard Louis-XIV, dans Beauport, pour 385 000 $ plus taxes.",
+    "Le vendeur est l'entreprise Brahim Daroui Investissements inc. La vente se fait sans garantie légale.",
+    "Les terrains totalisent environ 3 062,50 mètres carrés et incluent un bâtiment.",
+    "Une parcelle (2 355,1 m²) servira à aménager un parc de voisinage dans le secteur de la rue George-Sand, décrit comme sous-desservi en parcs.",
+    "Une autre parcelle permettra de boucler la rue George-Sand, et une troisième servira d'emprise pour la future rue Phillis-Wheatley, liée à un projet immobilier voisin.",
+    "Le bâtiment et ses dépendances seront démolis plus tard; les fonds pour la démolition seront autorisés ultérieurement.",
+    "L'achat du terrain du parc (403 203,33 $ taxes nettes) est payé par le fonds de parcs de l'arrondissement de Beauport. L'immeuble est évalué à 950 000 $ au rôle 2025-2026-2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "385 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:39.584Z",
+   "jetons": {
+    "entree": 8338,
+    "sortie": 505
+   }
+  },
+  {
+   "id": "GT2026-353.pdf",
+   "numero": "GT2026-353",
+   "date": "2026-12-09",
+   "unite": "Gestion du territoire",
+   "objet": "Contribution aux fins de parcs, terrains de jeux et espaces naturels à la suite d'une opération cadastrale sur les lots 2 163 331 à 2 163 336 (Quartier de l'Aéroport, district électoral de Cap-Rouge-Laurentien)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/GT2026-353.pdf",
+   "puces": [
+    "La Ville accepte que la Société en commandite YQC lui cède deux terrains (lots 6 698 637 et 6 698 638) plutôt que de verser de l'argent.",
+    "Ces terrains totalisent 29 037,1 mètres carrés, soit 10 % de la superficie visée par l'opération cadastrale.",
+    "L'opération touche le quartier de l'Aéroport, dans le district électoral de Cap-Rouge-Laurentien.",
+    "Le promoteur fait cette opération cadastrale pour développer un projet industriel sur des terrains de 290 371 mètres carrés au total.",
+    "La cession est une condition à remplir avant que la Ville approuve le plan d'opération cadastrale.",
+    "Selon le document, ces terrains serviront à bonifier la desserte en parcs et espaces verts du secteur."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:37.630Z",
+   "jetons": {
+    "entree": 3035,
+    "sortie": 371
+   }
+  },
+  {
+   "id": "PA2026-157.pdf",
+   "numero": "PA2026-157",
+   "date": "2026-12-09",
+   "unite": "Planification de l'aménagement et de l'environnement",
+   "objet": "Adoption du Règlement de l'agglomération sur le versement de contributions visant la réalisation de projets de logements sociaux et de logements privés abordables et sur l'emprunt nécessaire au paiement des coûts qui y sont rattachés, R.A.V.Q. 1891",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PA2026-157.pdf",
+   "puces": [
+    "La Ville de Québec autorise une dépense de 20 000 000 $ pour contribuer à la réalisation de projets de logements sociaux et de logements privés abordables.",
+    "Elle emprunte le même montant de 20 000 000 $, remboursable sur cinq ans, à même les revenus généraux.",
+    "Les projets financés sont ceux approuvés dans le cadre des programmes de la Société d'habitation du Québec ou de Maisons Canada et de décrets du gouvernement.",
+    "L'argent peut servir à des subventions, à l'embauche de personnel, à des études et plans, à l'achat d'immeubles ou de servitudes, et à des projets de démonstration.",
+    "Le projet couvre l'ensemble du territoire de l'agglomération de Québec.",
+    "La Ville prend 3 000 000 $ dans son fonds général (15 % de la dépense), somme qui sera remboursée quand le règlement entrera en vigueur.",
+    "La somme de 20 000 000 $ est prévue à l'année 2027 du plan d'investissement 2026-2035; adoption visée au conseil d'agglomération du 16 décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "20 000 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:38.772Z",
+   "jetons": {
+    "entree": 6391,
+    "sortie": 484
+   }
+  },
+  {
+   "id": "LS2026-310.pdf",
+   "numero": "LS2026-310",
+   "date": "2026-12-09",
+   "unite": "Loisirs, sports et vie communautaire",
+   "objet": "Conclusion d'une entente entre la Ville de Québec et le Carnaval de Québec inc. relativement au versement d'une subvention de 800 000 $ et à la fourniture à titre gratuit de services municipaux pour une somme maximale de 360 000 $, à titre d'assistance, totalisant un soutien de 1 160 000 $ dans le c",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/LS2026-310.pdf",
+   "puces": [
+    "La Ville verse 800 000 $ au Carnaval de Québec inc. pour l'édition 2027 et lui fournit gratuitement des services municipaux d'une valeur maximale de 360 000 $, pour un soutien total de 1 160 000 $.",
+    "Le Carnaval se tiendra du 5 au 14 février 2027, avec le cœur des festivités sur la colline Parlementaire et la course en canot à glace sur le fleuve Saint-Laurent le 7 février.",
+    "Deux défilés de nuit sont prévus : le 6 février dans Limoilou et le 13 février sur la Grande Allée.",
+    "Les services gratuits viennent de la gestion des immeubles, des travaux publics, de la police, de la protection contre l'incendie et des relations citoyennes (temps de travail et prêt d'équipements normalement facturés).",
+    "Le budget prévu de l'événement est de 14 105 967 $; la subvention de la Ville en représente 5,7 %.",
+    "L'aide est conditionnelle à un apport suffisant des autres partenaires; la Ville paie 480 000 $ en 2026 et 320 000 $ en 2027, sous réserve de l'adoption du budget 2027.",
+    "L'an dernier, pour l'édition 2026, la Ville avait accordé la même subvention de 800 000 $ et des services gratuits jusqu'à 300 000 $."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "1 160 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:39.322Z",
+   "jetons": {
+    "entree": 7653,
+    "sortie": 568
+   }
+  },
+  {
+   "id": "AP2026-400.pdf",
+   "numero": "AP2026-400",
+   "date": "2026-12-09",
+   "unite": "Approvisionnements",
+   "objet": "Conclusion d'un contrat à commandes entre la Ville de Québec et le fournisseur Techno-Feu inc. pour le service de réparation de camions d'incendie chez le concessionnaire E-One (Dossier 96885)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-400.pdf",
+   "puces": [
+    "La Ville de Québec confie à Techno-Feu inc., de Saint-François-du-Lac, la réparation de ses camions d'incendie de marque E-One.",
+    "Le contrat court du 21 février 2027 au 20 février 2030.",
+    "Les paiements au fournisseur sont plafonnés à 332 251,45 $, plus les taxes.",
+    "La dépense nette pour l'agglomération est estimée à 348 822,49 $, une fois la TVQ récupérée.",
+    "Le contrat vise trois camions d'incendie E-One et sera utilisé par les ateliers du Service de la gestion des équipements motorisés.",
+    "Il est accordé sans appel d'offres public, parce qu'une seule entreprise peut l'exécuter en raison d'un droit exclusif.",
+    "Les sommes restent conditionnelles à l'adoption des budgets de 2027 à 2030."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "332 251,45 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:44.736Z",
+   "jetons": {
+    "entree": 7534,
+    "sortie": 396
+   }
+  },
+  {
+   "id": "AP2026-411.pdf",
+   "numero": "AP2026-411",
+   "date": "2026-12-09",
+   "unite": "Approvisionnements",
+   "objet": "Conclusion d'une convention entre la Ville de Québec et La Compagnie des chemins de fer nationaux du Canada pour la modification du système d'avertissement de la rue de la Promenade (Dossier 97035)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-411.pdf",
+   "puces": [
+    "La Ville de Québec conclut une entente avec le CN pour modifier le système d'avertissement du passage à niveau de la rue de la Promenade, dans l'arrondissement de Sainte-Foy–Sillery–Cap-Rouge.",
+    "Les travaux consistent à ajouter des feux clignotants supplémentaires et un détecteur à temps constant.",
+    "Le CN réalise les travaux; la Ville paie 50 % des coûts, soit une part estimée à 340 566 $ (exonérée de TPS et TVQ).",
+    "La Ville sera facturée selon les frais réellement encourus et le CN remboursera les sommes inutilisées.",
+    "Le CN demande une subvention fédérale; si elle est accordée, la part de la Ville et celle du CN diminuent chacune de la moitié de cette contribution.",
+    "La Ville paie aussi 50 % des frais d'entretien du système d'avertissement.",
+    "La décision est conditionnelle à l'approbation du sommaire FN2026-051; le conseil de ville doit se prononcer le 15 décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "340 566 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:44.703Z",
+   "jetons": {
+    "entree": 7641,
+    "sortie": 462
+   }
+  },
+  {
+   "id": "PA2026-160.pdf",
+   "numero": "PA2026-160",
+   "date": "2026-12-09",
+   "unite": "Planification de l'aménagement et de l'environnement",
+   "objet": "Prise d'acte de la décision relative à la demande d'autorisation pour la démolition d'un bâtiment accessoire identifié comme immeuble patrimonial sis au 1161, avenue Royale et confirmation que le conseil d'agglomération de Québec n'entend pas se prévaloir du pouvoir de désaveu",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PA2026-160.pdf",
+   "puces": [
+    "La Ville autorise la démolition d'un garage situé derrière la maison du 1161, avenue Royale, à Beauport, un bâtiment construit entre 1900 et 1931.",
+    "La Commission d'urbanisme et de conservation de Québec a rendu sa décision le 21 octobre 2026, en invoquant l'état de détérioration du garage et l'ampleur des travaux qu'une remise en état exigerait.",
+    "Après la démolition, le terrain devra être nettoyé, nivelé et végétalisé.",
+    "Aucune demande de révision n'a été déposée dans le délai de 30 jours, et personne ne s'est opposé lors de la séance publique.",
+    "Le conseil d'agglomération confirme qu'il n'annulera pas cette décision et raccourcit le délai d'attente de 90 jours, ce qui accélère la délivrance du certificat d'autorisation.",
+    "Comme la propriété est dans un site patrimonial, les travaux ne peuvent commencer avant l'autorisation du ministère de la Culture.",
+    "Aucun impact financier pour la Ville."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:45.585Z",
+   "jetons": {
+    "entree": 7659,
+    "sortie": 459
+   }
+  },
+  {
+   "id": "PQ2026-024.pdf",
+   "numero": "PQ2026-024",
+   "date": "2026-12-09",
+   "unite": "Prévention et qualité du milieu",
+   "objet": "Adoption du Règlement sur le programme de subvention favorisant le retrait ou le remplacement d'appareils à combustible solide, R.V.Q. 3564",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PQ2026-024.pdf",
+   "puces": [
+    "La Ville crée un nouveau programme de subvention pour faire retirer ou remplacer des appareils de chauffage au bois dans les bâtiments résidentiels de Québec.",
+    "Le propriétaire qui retire définitivement un appareil au bois non certifié ou certifié de première génération reçoit 100 $ par appareil.",
+    "Le remplacement d'un foyer décoratif ou d'ambiance au bois par un appareil certifié, un foyer au gaz ou un foyer électrique donne droit à 90 % des coûts admissibles, jusqu'à 1 000 $ par appareil.",
+    "Le programme ne paie plus pour remplacer un appareil de chauffage au bois non certifié par un appareil neuf certifié, contrairement au programme précédent.",
+    "Un budget annuel de 140 000 $ est prévu; les subventions sont versées selon les fonds disponibles chaque année.",
+    "Le programme vise la transition avant le 1er septembre 2030, date à laquelle l'usage des foyers décoratifs ou d'ambiance non certifiés sera interdit.",
+    "Les commerces, industries et institutions sont exclus; le demandeur doit avoir déclaré son appareil et fournir les documents requis dans les délais."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "1 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:45.412Z",
+   "jetons": {
+    "entree": 7438,
+    "sortie": 515
+   }
+  },
+  {
+   "id": "PA2026-161.pdf",
+   "numero": "PA2026-161",
+   "date": "2026-12-09",
+   "unite": "Planification de l'aménagement et de l'environnement",
+   "objet": "Prise d'acte de la décision relative à la demande d'autorisation pour la démolition d'un bâtiment accessoire identifié comme immeuble patrimonial sis au 2050, avenue Royale et confirmation que le conseil d'agglomération de Québec n'entend pas se prévaloir du pouvoir de désaveu",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PA2026-161.pdf",
+   "puces": [
+    "La Ville autorise la démolition d'un garage situé au 2050, avenue Royale, dans un secteur patrimonial de Beauport.",
+    "Ce bâtiment accessoire, construit entre 1880 et 1900, est reconnu comme immeuble patrimonial.",
+    "La Commission d'urbanisme et de conservation a approuvé la demande le 21 octobre 2026, en invoquant les faibles qualités constructives du bâtiment et l'ampleur des travaux nécessaires pour le remettre en état.",
+    "Après la démolition, le propriétaire devra nettoyer, niveler et végétaliser le terrain.",
+    "Aucune demande de révision n'a été déposée dans le délai de 30 jours.",
+    "Le conseil d'agglomération confirme qu'il ne renversera pas la décision et abrège le délai d'attente de 90 jours, ce qui ouvre la voie à l'émission du certificat d'autorisation.",
+    "Les travaux ne peuvent pas commencer avant l'autorisation du ministère de la Culture, du Patrimoine, des Communications et de la Langue française."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:51.495Z",
+   "jetons": {
+    "entree": 7668,
+    "sortie": 465
+   }
+  },
+  {
+   "id": "PQ2026-022.pdf",
+   "numero": "PQ2026-022",
+   "date": "2026-12-09",
+   "unite": "Prévention et qualité du milieu",
+   "objet": "Entente entre la Ville de Québec et la municipalité des cantons unis de Stoneham-et-Tewkesbury relative au versement d'une subvention pour compenser les coûts associés à son programme de subvention sur les frais d'entretien des systèmes de traitement tertiaire avec déphosphatation et désinfection pa",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PQ2026-022.pdf",
+   "puces": [
+    "La Ville de Québec versera 200 000 $ à la municipalité de Stoneham-et-Tewkesbury pour financer son programme de remboursement des frais d'entretien d'installations septiques.",
+    "L'argent sert aux secteurs de forte vulnérabilité autour du lac Saint-Charles, la source d'eau potable de Québec qui alimente plus de 300 000 personnes.",
+    "Les propriétaires visés doivent remplacer les installations septiques de plus de 30 ans par des systèmes de traitement tertiaire avec déphosphatation et désinfection aux rayons ultraviolets, qui exigent deux entretiens par année.",
+    "La subvention sera payée en quatre versements de 50 000 $ : le premier au plus tard le 28 février 2027, puis un par année jusqu'en 2029.",
+    "Les versements de 2028 et 2029 dépendent de redditions de comptes et d'un nombre minimal d'immeubles ayant profité du programme (plus de 5, puis plus de 10).",
+    "L'aide couvre jusqu'à 30 ans de programme; un bilan après 20 ans servira à décider de prolonger l'entente de 10 ans.",
+    "Une aide financière sera aussi offerte aux citoyens de la ville de Québec."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "200 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:52.315Z",
+   "jetons": {
+    "entree": 7479,
+    "sortie": 526
+   }
+  },
+  {
+   "id": "PA2026-166.pdf",
+   "numero": "PA2026-166",
+   "date": "2026-12-09",
+   "unite": "Planification de l'aménagement et de l'environnement",
+   "objet": "Autorisation pour le dépôt d'une demande d'aide financière au Fonds d'action québécois pour le développement durable dans le cadre de l'appel de projets du volet 2 du Fonds Écoleader - Soutien aux entreprises qui s'engagent pour la biodiversité",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PA2026-166.pdf",
+   "puces": [
+    "La Ville demande une aide financière au Fonds d'action québécois pour le développement durable, dans le cadre du Fonds Écoleader (volet 2) sur la biodiversité.",
+    "Le projet réunirait cinq entreprises dans une cohorte coordonnée par l'équipe de la Région de biosphère de Québec, désignée par l'UNESCO le 5 juin dernier.",
+    "Les entreprises obtiendraient un diagnostic biodiversité, des études de terrain (inventaires, caractérisation de milieux naturels) et des plans d'action.",
+    "L'Institut en environnement, développement et société de l'Université Laval agirait comme partenaire expert pour accompagner les entreprises et aider au recrutement.",
+    "Le budget prévu est de 495 000 $ : le FAQDD financerait 396 000 $ (80 %) et verserait 49 500 $ de frais de coordination à la Ville.",
+    "La Ville assumerait les 20 % restants en ressources humaines et matérielles.",
+    "Le projet se déroulerait de février à octobre 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "495 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:50.771Z",
+   "jetons": {
+    "entree": 4191,
+    "sortie": 457
+   }
+  },
+  {
+   "id": "TM2026-066.pdf",
+   "numero": "TM2026-066",
+   "date": "2026-12-09",
+   "unite": "Transport et mobilité intelligente",
+   "objet": "Ordonnances numéros O-572, O-573, O-574, O-575 et O-576 concernant des modifications aux règles portant sur le stationnement et la circulation sur le réseau local relativement à la 3e Avenue Est et la 57e Rue Est - Arrondissement de Charlesbourg - Districts électoraux de Saint-Rodrigue et de Louis-X",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/TM2026-066.pdf",
+   "puces": [
+    "La Ville modifie les règles de stationnement et de circulation sur la 3e Avenue Est et la 57e Rue Est, dans Charlesbourg (districts Saint-Rodrigue et Louis-XIV).",
+    "Les bandes cyclables de la 3e Avenue Est sont élargies entre la 79e Rue Est et la 76e Rue Est, et de nouvelles bandes sont aménagées de la 76e Rue Est jusqu'au boulevard Henri-Bourassa.",
+    "Les voies cyclables de la 3e Avenue Est, utilisables du 1er mai au 31 octobre, deviennent accessibles en tout temps.",
+    "Environ 205 espaces de stationnement sont touchés; la Ville indique que le taux d'occupation actuel est faible.",
+    "Le virage à droite au feu rouge est interdit sur la 57e Rue Est et des arrêts obligatoires sont ajoutés sur la 3e Avenue Est.",
+    "L'aménagement crée un corridor VivaCité reliant la 3e Avenue Est et la 57e Rue Est au corridor des Cheminots.",
+    "Une modification au règlement visant le réseau artériel sera traitée dans un dossier distinct."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T01:46:51.474Z",
+   "jetons": {
+    "entree": 8908,
+    "sortie": 507
+   }
+  },
   {
    "id": "FN2026-064.pdf",
    "numero": "FN2026-064",

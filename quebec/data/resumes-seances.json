@@ -1,10 +1,341 @@
 {
- "generatedAt": "2026-12-09T23:37:59.009Z",
+ "generatedAt": "2026-12-12T01:48:16.681Z",
  "modele": "claude-haiku-4-5",
  "genereParIA": true,
  "avertissement": "Phrase de résumé générée par IA à partir des décisions de la séance ; les points marquants sont choisis sans IA. Le procès-verbal officiel fait foi.",
  "page": "decisions-de-la-ville-de-quebec",
  "seances": [
+  {
+   "id": "2026-12-10__Conseil d'agglomération de Québec",
+   "instance": "Conseil d'agglomération de Québec",
+   "instanceEn": "Québec agglomeration council",
+   "date": "2026-12-10",
+   "nDecisions": 7,
+   "pv": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PV_CAG_EX_2026-12-10_11h00.pdf",
+   "votes": [
+    {
+     "numero": "CA-2026-0642",
+     "titre": "Adoption du budget pour l'exercice financier 2027 du Réseau de transport de la Capitale",
+     "pour": 5,
+     "contre": 1,
+     "resultat": "Adoptée à la majorité"
+    },
+    {
+     "numero": "CA-2026-0643",
+     "titre": "Adoption du Programme des immobilisations du Réseau de transport de la Capitale pour les exercices financiers 2027 à 2036",
+     "pour": 5,
+     "contre": 1,
+     "resultat": "Adoptée à la majorité"
+    }
+   ],
+   "themes": [
+    {
+     "theme": "finances",
+     "n": 2
+    },
+    {
+     "theme": "transport",
+     "n": 2
+    }
+   ],
+   "points": [
+    {
+     "id": "CA-2026-0641.pdf",
+     "numero": "CA-2026-0641",
+     "titre": "Adoption du Programme des immobilisations 2027-2036 relié aux compétences d'agglomération",
+     "titreEn": null,
+     "montant": "8 302,2 M$",
+     "montantEn": "$8,302.2M",
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CA-2026-0640.pdf",
+     "numero": "CA-2026-0640",
+     "titre": "Adoption du budget de fonctionnement pour l'exercice financier 2027 relié aux compétences d'agglomération",
+     "titreEn": null,
+     "montant": "2 167,6 M$",
+     "montantEn": "$2,167.6M",
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CA-2026-0642.pdf",
+     "numero": "CA-2026-0642",
+     "titre": "Adoption du budget pour l'exercice financier 2027 du Réseau de transport de la Capitale",
+     "titreEn": null,
+     "montant": "375,6 M$",
+     "montantEn": "$375.6M",
+     "divise": false,
+     "theme": "transport"
+    },
+    {
+     "id": "CA-2026-0643.pdf",
+     "numero": "CA-2026-0643",
+     "titre": "Adoption du Programme des immobilisations du Réseau de transport de la Capitale pour les exercices financiers 2027 à 2036",
+     "titreEn": null,
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "transport"
+    }
+   ],
+   "signature": "7:4",
+   "phrase": "Le conseil a adopté le budget de fonctionnement 2027 de 2 167,6 M$ et le programme des immobilisations 2027-2036 de 8 302,2 M$, incluant le Réseau de transport de la Capitale.",
+   "phraseEn": "The council adopted the 2027 operating budget of 2 167,6 M$ and the 2027-2036 capital program of 8 302,2 M$, including the Réseau de transport de la Capitale.",
+   "motsCles": [
+    "budget de fonctionnement 2027",
+    "programme des immobilisations 2027-2036",
+    "Réseau de transport de la Capitale"
+   ],
+   "motsClesEn": [
+    "2027 operating budget",
+    "2027-2036 capital program",
+    "Réseau de transport de la Capitale"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-12T01:48:10.756Z",
+   "motsThemes": [
+    "finances",
+    "finances",
+    "transport"
+   ]
+  },
+  {
+   "id": "2026-12-10__Conseil de l'Arrondissement de La Cité-Limoilou",
+   "instance": "Conseil de l'Arrondissement de La Cité-Limoilou",
+   "instanceEn": "Cité-Limoilou borough council",
+   "date": "2026-12-10",
+   "nDecisions": 2,
+   "pv": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PV_CA1_EX_2026-12-10_00h00.pdf",
+   "votes": [],
+   "themes": [],
+   "points": [],
+   "signature": "2:0",
+   "phrase": null,
+   "phraseEn": null,
+   "motsThemes": []
+  },
+  {
+   "id": "2026-12-10__Conseil de la ville",
+   "instance": "Conseil de la ville",
+   "instanceEn": "City council",
+   "date": "2026-12-10",
+   "nDecisions": 9,
+   "pv": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PV_CV_EX_2026-12-10_00h00.pdf",
+   "votes": [
+    {
+     "numero": "CV-2026-1014",
+     "titre": "Adoption du budget de fonctionnement pour l'exercice financier 2027 relié aux compétences de proximité - Autorisation de soumettre, au conseil d'agglomération, l'adoption du budget de fonctionnement pour l'exercice financier 2027 relié aux compétences d'agglomération",
+     "pour": 16,
+     "contre": 3,
+     "resultat": "Adoptée à la majorité"
+    },
+    {
+     "numero": "CV-2026-1015",
+     "titre": "Adoption du programme des immobilisations 2027-2036 relié aux compétences de proximité - Autorisation de soumettre, au conseil d'agglomération, l'adoption du Programme des immobilisations 2027-2036 relié aux compétences d'agglomération de Québec",
+     "pour": 16,
+     "contre": 3,
+     "resultat": "Adoptée à la majorité"
+    },
+    {
+     "numero": "CV-2026-1016",
+     "titre": "Autorisation de soumettre, au conseil d'agglomération, l'adoption du budget pour l'exercice financier 2027 du Réseau de transport de la Capitale",
+     "pour": 16,
+     "contre": 3,
+     "resultat": "Adoptée à la majorité"
+    },
+    {
+     "numero": "CV-2026-1017",
+     "titre": "Autorisation de soumettre, au conseil d'agglomération, l'adoption du Programme des immobilisations du Réseau de transport de la Capitale pour les exercices financiers 2027 à 2036",
+     "pour": 16,
+     "contre": 3,
+     "resultat": "Adoptée à la majorité"
+    },
+    {
+     "numero": "CV-2026-1018",
+     "titre": "Adoption du Règlement sur l'imposition des taxes et des compensations pour l'exercice financier de 2027, R.V.Q. 3584",
+     "pour": 16,
+     "contre": 3,
+     "resultat": "Adoptée à la majorité"
+    },
+    {
+     "numero": "CV-2026-1019",
+     "titre": "Adoption du Règlement sur le coût des permis et des licences, la tarification de biens et de services et les autres frais, R.V.Q. 3585",
+     "pour": 16,
+     "contre": 3,
+     "resultat": "Adoptée à la majorité"
+    },
+    {
+     "numero": "CV-2026-1020",
+     "titre": "Adoption du Règlement modifiant le Règlement sur l'imposition d'une taxe sur les grandes surfaces imperméables, R.V.Q. 3582",
+     "pour": 16,
+     "contre": 3,
+     "resultat": "Adoptée à la majorité"
+    },
+    {
+     "numero": "CV-2026-1021",
+     "titre": "Modification de la résolution CV-2006-1077 relative aux services municipaux rendus sur les rues privées",
+     "pour": 16,
+     "contre": 3,
+     "resultat": "Adoptée à la majorité"
+    }
+   ],
+   "themes": [
+    {
+     "theme": "finances",
+     "n": 4
+    },
+    {
+     "theme": "transport",
+     "n": 2
+    }
+   ],
+   "points": [
+    {
+     "id": "CV-2026-1018.pdf",
+     "numero": "CV-2026-1018",
+     "titre": "Adoption du Règlement sur l'imposition des taxes et des compensations pour l'exercice financier de 2027, R.V.Q. 3584",
+     "titreEn": null,
+     "montant": "47,9 M$",
+     "montantEn": "$47.9M",
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CV-2026-1015.pdf",
+     "numero": "CV-2026-1015",
+     "titre": "Adoption du programme des immobilisations 2027-2036 relié aux compétences de proximité - Autorisation de soumettre, au conseil d'agglomération, l'adoption du Programme des immobilisations 2027-2036 relié aux compétences d'agglomération de Québec",
+     "titreEn": null,
+     "montant": "8 302,2 M$",
+     "montantEn": "$8,302.2M",
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CV-2026-1014.pdf",
+     "numero": "CV-2026-1014",
+     "titre": "Adoption du budget de fonctionnement pour l'exercice financier 2027 relié aux compétences de proximité - Autorisation de soumettre, au conseil d'agglomération, l'adoption du budget de fonctionnement pour l'exercice financier 2027 relié aux compétences d'agglomération",
+     "titreEn": null,
+     "montant": "2 167,6 M$",
+     "montantEn": "$2,167.6M",
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CV-2026-1016.pdf",
+     "numero": "CV-2026-1016",
+     "titre": "Autorisation de soumettre, au conseil d'agglomération, l'adoption du budget pour l'exercice financier 2027 du Réseau de transport de la Capitale",
+     "titreEn": null,
+     "montant": "375,6 M$",
+     "montantEn": "$375.6M",
+     "divise": false,
+     "theme": "transport"
+    }
+   ],
+   "signature": "9:6",
+   "phrase": "Le conseil a adopté son budget de fonctionnement 2027 de 2 167,6 M$ et son plan d'investissements 2027-2036 de 8 302,2 M$, incluant le Réseau de transport de la Capitale.",
+   "phraseEn": "Council adopted its 2027 operating budget of 2 167,6 M$ and its 2027-2036 investment plan of 8 302,2 M$, including the Réseau de transport de la Capitale.",
+   "motsCles": [
+    "budget de fonctionnement",
+    "plan d'investissements",
+    "Réseau de transport de la Capitale"
+   ],
+   "motsClesEn": [
+    "operating budget",
+    "investment plan",
+    "Réseau de transport de la Capitale"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-12T01:48:13.463Z",
+   "motsThemes": [
+    "finances",
+    null,
+    "transport"
+   ]
+  },
+  {
+   "id": "2026-12-09__Conseil de l'Arrondissement de Charlesbourg",
+   "instance": "Conseil de l'Arrondissement de Charlesbourg",
+   "instanceEn": "Charlesbourg borough council",
+   "date": "2026-12-09",
+   "nDecisions": 7,
+   "pv": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PV_CA4_OR_2026-12-09_17h30.pdf",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "urbanisme",
+     "n": 2
+    },
+    {
+     "theme": "transport",
+     "n": 1
+    },
+    {
+     "theme": "subventions",
+     "n": 1
+    }
+   ],
+   "points": [
+    {
+     "id": "CA4-2026-0126.pdf",
+     "numero": "CA4-2026-0126",
+     "titre": "Approbation du projet de modification intitulé Règlement modifiant le Règlement de l'Arrondissement de Charlesbourg sur l'urbanisme relativement aux zones 42110Ha, 42111Ra et 42113Ca, R.C.A.4V.Q. 265 (1496, avenue des Platanes, quartier d'Orsainville, district électoral de Louis-XIV)",
+     "titreEn": null,
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "urbanisme"
+    },
+    {
+     "id": "CA4-2026-0130.pdf",
+     "numero": "CA4-2026-0130",
+     "titre": "Adoption du Règlement modifiant le Règlement de l'Arrondissement de Charlesbourg sur l'urbanisme relativement aux zones 44047Mb, 44058Hb, 44064Hb, 44092Mb, 45085Mb et 45095Hb, R.C.A.4V.Q. 259 (235-237, 61e Rue Est, quartier des Jésuites et quartier 4-5, district électoral de Saint-Rodrigue)",
+     "titreEn": null,
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "urbanisme"
+    },
+    {
+     "id": "CA4-2026-0127.pdf",
+     "numero": "CA4-2026-0127",
+     "titre": "Ordonnances numéros O-572, O-573, O-574, O-575 et O-576 concernant des modifications aux règles portant sur le stationnement et la circulation sur le réseau local relativement à la 3e Avenue Est et la 57e Rue Est - Districts électoraux de Saint-Rodrigue et de Louis-XIV",
+     "titreEn": null,
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "transport"
+    },
+    {
+     "id": "CA4-2026-0128.pdf",
+     "numero": "CA4-2026-0128",
+     "titre": "Versement d'une subvention de 500 $ à l'organisme Société d'histoire et de généalogie de Charlesbourg",
+     "titreEn": null,
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "subventions"
+    }
+   ],
+   "signature": "7:3",
+   "phrase": "Le conseil a modifié le zonage au 1496, avenue des Platanes à Orsainville et a accordé une subvention de 500 $ à la Société d'histoire et de généalogie de Charlesbourg.",
+   "phraseEn": "The council modified zoning at 1496, avenue des Platanes in Orsainville and granted a 500 $ subsidy to the Société d'histoire et de généalogie de Charlesbourg.",
+   "motsCles": [
+    "zonage",
+    "subvention"
+   ],
+   "motsClesEn": [
+    "zoning",
+    "subsidy"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-12T01:48:16.658Z",
+   "motsThemes": [
+    "urbanisme",
+    "subventions"
+   ]
+  },
   {
    "id": "2026-12-08__Conseil de l'Arrondissement de Beauport",
    "instance": "Conseil de l'Arrondissement de Beauport",
@@ -5038,100 +5369,6 @@
     null,
     "transport",
     "transport"
-   ],
-   "votes": []
-  },
-  {
-   "id": "2026-09-09__Comité exécutif",
-   "instance": "Comité exécutif",
-   "instanceEn": "Executive committee",
-   "date": "2026-09-09",
-   "nDecisions": 33,
-   "pv": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PV_CE_PL_2026-09-09_00h00.pdf",
-   "themes": [
-    {
-     "theme": "immobilier",
-     "n": 9
-    },
-    {
-     "theme": "subventions",
-     "n": 7
-    },
-    {
-     "theme": "travaux",
-     "n": 2
-    },
-    {
-     "theme": "loisirs",
-     "n": 2
-    },
-    {
-     "theme": "contrats",
-     "n": 2
-    },
-    {
-     "theme": "transport",
-     "n": 1
-    }
-   ],
-   "points": [
-    {
-     "id": "CE-2026-1115.pdf",
-     "numero": "CE-2026-1115",
-     "titre": "Autorisation de soumettre au conseil d'agglomération - Règlement hors tribunal du dossier relatif à l'expropriation du lot 6 697 154 du cadastre du Québec, situé sur le boulevard René-Lévesque Ouest (Ville de Québec c. Renée Lévesque et Ginette Goulet, SAI-Q-280543-2503)",
-     "titreEn": null,
-     "montant": "59 458,47 $",
-     "montantEn": "$59,458.47",
-     "divise": false,
-     "theme": "immobilier"
-    },
-    {
-     "id": "CE-2026-1114.pdf",
-     "numero": "CE-2026-1114",
-     "titre": "Autorisation de soumettre au conseil d'agglomération - Règlement hors tribunal du dossier relatif à l'expropriation de servitudes sur des parties du lot 1 302 593 du cadastre du Québec, situé au 1092, rue du Parc-Thornhill (Ville de Québec c. Axel Benhamed et Amaury Gossiôme, SAI¿Q¿282121¿2506)",
-     "titreEn": null,
-     "montant": "39 000,00 $",
-     "montantEn": "$39,000.00",
-     "divise": false,
-     "theme": "immobilier"
-    },
-    {
-     "id": "CE-2026-1116.pdf",
-     "numero": "CE-2026-1116",
-     "titre": "Autorisation de soumettre au conseil d'agglomération - Adjudication de contrats pour l'opération des dépôts à neige Jonquière, Saint¿Thomas¿d'Aquin et Godin (Appel d'offres public 94888)",
-     "titreEn": null,
-     "montant": "8 426 165,50 $",
-     "montantEn": "$8,426,165.50",
-     "divise": false,
-     "theme": "transport"
-    },
-    {
-     "id": "CE-2026-1133.pdf",
-     "numero": "CE-2026-1133",
-     "titre": "Adjudication d'un contrat pour la collecte de porte en porte et le transport des ordures et résidus verts (Appel d'offres public 95650)",
-     "titreEn": null,
-     "montant": "6 273 400 $",
-     "montantEn": "$6,273,400",
-     "divise": false,
-     "theme": "contrats"
-    }
-   ],
-   "signature": "33:29",
-   "phrase": "Le comité exécutif a approuvé l'acquisition d'un terrain de 22 167,40 mètres carrés au boulevard Pierre-Bertrand pour 4 230 000 $, l'opération de trois dépôts à neige pour 8 426 165,50 $ et l'amendement relatif à la construction de 100 logements sociaux et abordables pour 4 861 124,68 $.",
-   "phraseEn": "The executive committee approved the acquisition of a 22,167.40 square metre lot on boulevard Pierre-Bertrand for 4 230 000 $, the operation of three snow storage yards for 8 426 165,50 $ and the amendment related to the construction of 100 social and affordable housing units for 4 861 124,68 $.",
-   "motsCles": [
-    "dépôts à neige",
-    "logements sociaux et abordables"
-   ],
-   "motsClesEn": [
-    "lot on boulevard Pierre-Bertrand",
-    "snow storage yards",
-    "social and affordable housing units"
-   ],
-   "genereLe": "2026-11-13T11:30:52.729Z",
-   "motsThemes": [
-    "transport",
-    null
    ],
    "votes": []
   }
