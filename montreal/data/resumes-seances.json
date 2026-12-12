@@ -1,10 +1,236 @@
 {
- "generatedAt": "2026-12-10T00:23:54.720Z",
+ "generatedAt": "2026-12-12T02:36:20.135Z",
  "modele": "claude-haiku-4-5",
  "genereParIA": true,
  "avertissement": "Phrase de résumé générée par IA à partir des décisions de la séance ; les points marquants sont choisis sans IA. Le procès-verbal officiel fait foi.",
  "page": "decisions-de-la-ville-de-montreal",
  "seances": [
+  {
+   "id": "CA_Pmr_2026-11-19_13h30",
+   "instance": "Conseil d'arrondissement du Plateau-Mont-Royal",
+   "instanceEn": "Plateau-Mont-Royal borough council",
+   "date": "2026-11-19",
+   "nDecisions": 3,
+   "pv": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=pv&doc=8607",
+   "votes": [],
+   "themes": [],
+   "points": [
+    {
+     "id": "CA26 25 0294",
+     "numero": "CA26 25 0294",
+     "titre": "Modification de la date et du lieu de la séance ordinaire du conseil d'arrondissement du Plateau- Mont-Royal du mois de décembre 2026",
+     "titreEn": "Change of date and place of the regular meeting of the borough council of Le Plateau-Mont-Royal for the month of December 2026",
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "administration"
+    },
+    {
+     "id": "CA26 25 0295",
+     "numero": "CA26 25 0295",
+     "titre": null,
+     "titreEn": null,
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "administration"
+    }
+   ],
+   "signature": "3:2",
+   "rejets": 1,
+   "phrase": null,
+   "phraseEn": null,
+   "motsThemes": []
+  },
+  {
+   "id": "CA_Vma_2026-11-10_18h30",
+   "instance": "Conseil d'arrondissement de Ville-Marie",
+   "instanceEn": "Ville-Marie borough council",
+   "date": "2026-11-10",
+   "nDecisions": 53,
+   "pv": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_PV_ORDI_2026-11-10_18h30_FR.pdf",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "transport",
+     "n": 14
+    },
+    {
+     "theme": "urbanisme",
+     "n": 11
+    },
+    {
+     "theme": "culture",
+     "n": 5
+    },
+    {
+     "theme": "loisirs",
+     "n": 2
+    },
+    {
+     "theme": "environnement",
+     "n": 2
+    },
+    {
+     "theme": "finances",
+     "n": 2
+    }
+   ],
+   "points": [
+    {
+     "id": "CA26 240480",
+     "numero": "CA26 240480",
+     "titre": "Adopter un règlement portant approbation du budget de fonctionnement de la Société de développement commercial Montréal Centre-ville et imposant une cotisation pour la période du er 1 janvier au 31 décembre 2027 - Avis de motion et dépôt Avis de motion est donné par la mairesse Soraya Martinez Ferrada annonçant l’adoption d’un règlement intitulé « Règlement portant approbation du budget de fonctionnement de la Société de développement er commercial Montréal Centre-Ville, pour la période du 1 janvier au 31 décembre 2027 et imposant une cotisation », et lequel est déposé avec le dossier décisionnel.",
+     "titreEn": "Adopt a by-law approving the operating budget of the Société de développement commercial Montréal Centre-ville and imposing an assessment for the period from January 1 to December 31, 2027 - Notice of Motion and Tabling Notice of motion is given by Mayor Soraya Martinez Ferrada announcing the adoption of a by-law entitled \"Règlement portant approbation du budget de fonctionnement de la Société de développement commercial Montréal Centre-Ville, pour la période du 1er janvier au 31 décembre 2027 et imposant une cotisation\", which is tabled with the decision-making file.",
+     "montant": "4 800 000,00 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "transport"
+    },
+    {
+     "id": "CA26 240483",
+     "numero": "CA26 240483",
+     "titre": "Adopter un règlement portant approbation du budget de fonctionnement de la Société de er développement commercial du Village et imposant une cotisation pour la période du 1 janvier au 31 décembre 2027- Avis de motion et dépôt Avis de motion est donné par la mairesse Soraya Martinez Ferrada annonçant l’adoption d’un règlement intitulé « Règlement portant approbation du budget de fonctionnement de la Société de développement er commercial du Village, pour la période du 1 janvier au 31 décembre 2027 et imposant une cotisation », et lequel est déposé avec le dossier décisionnel.",
+     "titreEn": "Adopt a by-law approving the operating budget of the Société de développement commercial du Village and imposing an assessment for the period from January 1 to December 31, 2027 - Notice of Motion and Tabling Notice of motion is given by Mayor Soraya Martinez Ferrada announcing the adoption of a by-law entitled \"Règlement portant approbation du budget de fonctionnement de la Société de développement commercial du Village, pour la période du 1er janvier au 31 décembre 2027 et imposant une cotisation\", which is tabled with the decision-making file.",
+     "montant": "2 365 818 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "transport"
+    },
+    {
+     "id": "CA26 240481",
+     "numero": "CA26 240481",
+     "titre": "Adopter un règlement portant approbation du budget de fonctionnement de la Société de développement commercial du Vieux-Montréal - Quartier historique et imposant une cotisation er pour la période du 1 janvier au 31 décembre 2027 - Avis de motion et dépôt Avis de motion est donné par la mairesse Soraya Martinez Ferrada annonçant l’adoption d’un règlement intitulé « Règlement portant approbation du budget de fonctionnement de la Société de développement er commercial du Vieux-Montréal - Quartier historique, pour la période du 1 janvier au 31 décembre 2027 et imposant une cotisation », et lequel est déposé avec le dossier décisionnel.",
+     "titreEn": "Adopt a by-law approving the operating budget of the Société de développement commercial du Vieux-Montréal - Quartier historique and imposing an assessment for the period from January 1 to December 31, 2027 - Notice of Motion and Tabling Notice of motion is given by Mayor Soraya Martinez Ferrada announcing the adoption of a by-law entitled \"Règlement portant approbation du budget de fonctionnement de la Société de développement commercial du Vieux-Montréal - Quartier historique, pour la période du 1er janvier au 31 décembre 2027 et imposant une cotisation\", which is tabled with the decision-making file.",
+     "montant": "1 911 130 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "transport"
+    },
+    {
+     "id": "CA26 240482",
+     "numero": "CA26 240482",
+     "titre": "Adopter un règlement portant approbation du budget de fonctionnement de la Société de er développement du Quartier latin et imposant une cotisation pour la période du 1 janvier au 31 décembre 2027 - Avis de motion et dépôt Avis de motion est donné par la mairesse Soraya Martinez Ferrada annonçant l’adoption d’un règlement intitulé « Règlement portant approbation du budget de fonctionnement de la Société de développement er du Quartier latin, pour la période du 1 janvier au 31 décembre 2027 et imposant une cotisation », et lequel est déposé avec le dossier décisionnel.",
+     "titreEn": "Adopt a by-law approving the operating budget of the Société de développement du Quartier latin and imposing an assessment for the period from January 1 to December 31, 2027 - Notice of Motion and Tabling Notice of motion is given by Mayor Soraya Martinez Ferrada announcing the adoption of a by-law entitled \"Règlement portant approbation du budget de fonctionnement de la Société de développement du Quartier latin, pour la période du 1er janvier au 31 décembre 2027 et imposant une cotisation\", which is tabled with the decision-making file.",
+     "montant": "1 775 584,24 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "transport"
+    }
+   ],
+   "signature": "53:40",
+   "phrase": "Le conseil a approuvé des contrats de déneigement pour 199 194,18 $ et de prolongation des services d'entretien des toilettes publiques autonettoyantes pour 117 505,84 $, ainsi que l'entretien ménager du centre communautaire Sanaaq pour 374 075,85 $.",
+   "phraseEn": "The council approved snow removal contracts for 199 194,18 $, renewal of maintenance services for public self-cleaning toilets for 117 505,84 $, and janitorial services for the Sanaaq community and cultural centre for 374 075,85 $.",
+   "motsCles": [
+    "déneigement",
+    "toilettes publiques autonettoyantes",
+    "entretien ménager"
+   ],
+   "motsClesEn": [
+    "snow removal",
+    "public self-cleaning toilets",
+    "janitorial services"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-12T02:35:59.732Z",
+   "motsThemes": [
+    "transport",
+    "contrats",
+    "culture"
+   ]
+  },
+  {
+   "id": "CA_Sud_2026-11-09_19h00",
+   "instance": "Conseil d'arrondissement du Sud-Ouest",
+   "instanceEn": "Sud-Ouest borough council",
+   "date": "2026-11-09",
+   "nDecisions": 23,
+   "pv": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_PV_ORDI_2026-11-09_19h00_FR.pdf",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "urbanisme",
+     "n": 5
+    },
+    {
+     "theme": "finances",
+     "n": 3
+    },
+    {
+     "theme": "economie",
+     "n": 3
+    },
+    {
+     "theme": "loisirs",
+     "n": 2
+    },
+    {
+     "theme": "transport",
+     "n": 2
+    },
+    {
+     "theme": "honneurs",
+     "n": 1
+    }
+   ],
+   "points": [
+    {
+     "id": "CA26 22 0230",
+     "numero": "CA26 22 0230",
+     "titre": "Rendre une décision, en vertu du Règlement régissant la démolition d'immeubles de l'arrondissement du Sud-Ouest (RCA25 22010) envers une demande de révision de la décision du comité d'étude des demandes de démolition du 10 septembre 2026, relative à la demande de permis de démolition de l'immeuble situé au 1871, rue Galt",
+     "titreEn": "Render a decision, under the Règlement régissant la démolition d'immeubles de l'arrondissement du Sud-Ouest (RCA25 22010), on a request for review of the decision of the demolition permit application review committee of September 10, 2026, relating to the application for a demolition permit for the building located at 1871, rue Galt",
+     "montant": "300 000 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "urbanisme"
+    },
+    {
+     "id": "CA26 22 0222",
+     "numero": "CA26 22 0222",
+     "titre": "Donner un avis de motion et déposer un projet de Règlement sur la taxe relative aux services (exercice financier 2027) Le conseiller Jonathan Burnham donne avis de motion qu'il sera présenté, pour adoption à une séance ultérieure, un Règlement sur la taxe relative aux services (exercice financier 2027).",
+     "titreEn": "Give notice of motion and table a draft By-law concerning the tax related to services (2027 fiscal year) Councillor Jonathan Burnham gives notice of motion that a By-law concerning the tax related to services (2027 fiscal year) will be presented for adoption at a subsequent meeting.",
+     "montant": "13 670 700 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CA26 22 0224",
+     "numero": "CA26 22 0224",
+     "titre": "Donner un avis de motion et déposer un projet de Règlement portant approbation du budget de fonctionnement de la Société de développement commercial Les Quartiers du canal pour la er période du 1 janvier au 31 décembre 2027 et imposant une cotisation La conseillère Élise Tanguay donne avis de motion qu'il sera présenté, pour adoption à une séance ultérieure, un Règlement portant approbation du budget de fonctionnement de la Société de er développement commercial Les Quartiers du canal pour la période du 1 janvier au 31 décembre 2027 et imposant une cotisation.",
+     "titreEn": "Give notice of motion and table a draft By-law approving the operating budget of the Société de développement commercial Les Quartiers du canal for the period from January 1 to December 31, 2027 and imposing an assessment Councillor Élise Tanguay gives notice of motion that a By-law approving the operating budget of the Société de développement commercial Les Quartiers du canal for the period from January 1 to December 31, 2027 and imposing an assessment will be presented for adoption at a subsequent meeting.",
+     "montant": "611 900 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "transport"
+    },
+    {
+     "id": "CA26 22 0215",
+     "numero": "CA26 22 0215",
+     "titre": "Attribuer un contrat à 9363-9888 Québec inc. pour des services de nettoyage de puisards, au montant de 566 113,91 $ - Appel d'offres public 26-21520 (lot 3) - 3 soumissionnaires",
+     "titreEn": "Award a contract to 9363-9888 Québec inc. for catch basin cleaning services, in the amount of $566,113.91 - Public call for tenders 26-21520 (lot 3) - 3 bidders",
+     "montant": "566 113,91 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "contrats"
+    }
+   ],
+   "signature": "23:20",
+   "phrase": "Le conseil a approuvé le nettoyage des puisards pour 566 113,91 $, autorisé jusqu'à 120 500 $ pour des animations hivernales au parc Ignace-Bourget et versé 14 500 $ en contributions à des organismes locaux.",
+   "phraseEn": "The council approved the cleaning of catch basins for 566 113,91 $, authorized up to 120 500 $ for winter activities at Ignace-Bourget park and contributed 14 500 $ to local organizations.",
+   "motsCles": [
+    "animations hivernales"
+   ],
+   "motsClesEn": [
+    "cleaning of catch basins",
+    "winter activities"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-12T02:36:03.271Z",
+   "motsThemes": [
+    "loisirs"
+   ]
+  },
   {
    "id": "CE_2026-11-04_09h00",
    "instance": "Comité exécutif",
@@ -787,7 +1013,7 @@
      "titre": "Avis de motion, présentation et dépôt du projet de règlement - Règlement numéro RCA27-19002 portant sur l'approbation du budget de fonctionnement de la Société de développement er commercial rue Notre-Dame à Lachine pour la période du 1 janvier au 31 décembre 2027 et imposant une cotisation Avis de motion est donné par le conseiller de la Ville Dominic ROUSSEL de l’inscription pour adoption, à une séance subséquente du conseil d’arrondissement de Lachine, du Règlement numéro RCA27-19002 portant sur l'approbation du budget de fonctionnement de la Société de développement commercial er rue Notre-Dame à Lachine pour la période du 1 janvier au 31 décembre 2027 et imposant une cotisation, lequel",
      "titreEn": "Notice of motion, presentation and tabling of the draft by-law - By-law number RCA27-19002 regarding the approval of the operating budget of the Société de développement commercial rue Notre-Dame à Lachine for the period from January 1 to December 31, 2027 and imposing an assessment Notice of motion is given by city councillor Dominic ROUSSEL for the inscription for adoption, at a subsequent meeting of the Lachine borough council, of By-law number RCA27-19002 regarding the approval of the operating budget of the Société de développement commercial rue Notre-Dame à Lachine for the period from January 1 to December 31, 2027 and imposing an assessment, which",
      "montant": "285 518 $",
-     "montantEn": null,
+     "montantEn": "$285,518",
      "divise": false,
      "theme": "transport"
     },
@@ -807,7 +1033,7 @@
      "titre": "Adoption du premier projet de résolution - Projet particulier de construction, de modification ou d'occupation d'un immeuble (PPCMOI) afin d'autoriser la démolition d'une structure métallique (dôme) attenante au bâtiment existant situé au 400, rue Norman, l'agrandissement de ce bâtiment, le réaménagement des aires de stationnement et de manoeuvre des autobus et véhicules, ainsi que l'installation des équipements et infrastructures nécessaires à l'alimentation et à la recharge d'autobus et véhicules, sur les lots 1 702 858, 1 705 744 et 1 705 746 du cadastre du Québec, lesquels sont tous grevés d'une servitude en faveur d'Hydro-Québec",
      "titreEn": "Adoption of the first draft resolution - Specific construction, alteration or occupancy project for an immovable (PPCMOI) to authorize the demolition of a metal structure (dome) attached to the existing building located at 400, rue Norman, the expansion of this building, the redevelopment of parking and bus and vehicle maneuvering areas, as well as the installation of equipment and infrastructure necessary for the power supply and charging of buses and vehicles, on lots 1 702 858, 1 705 744 and 1 705 746 of the Quebec cadastre, all of which are encumbered by a servitude in favour of Hydro-Québec",
      "montant": "25 000 $",
-     "montantEn": null,
+     "montantEn": "$25,000",
      "divise": false,
      "theme": "urbanisme"
     },
@@ -817,19 +1043,28 @@
      "titre": "Approuver la convention entre la Ville de Montréal - arrondissement de Lachine et PME MTL Ouest-de-L'Île pour l'année 2026 et octroyer une contribution financière au montant de 15 000 $ à titre de quote-part de l'arrondissement au financement des opérations régulières du Commissariat industriel de l'organisme",
      "titreEn": "Approve the agreement between the Ville de Montréal - arrondissement de Lachine and PME MTL Ouest-de-L'Île for the year 2026 and grant a financial contribution in the amount of $15,000 as the borough's share of the financing of the regular operations of the organization's Commissariat industriel",
      "montant": "15 000 $",
-     "montantEn": null,
+     "montantEn": "$15,000",
      "divise": false,
      "theme": "economie"
     }
    ],
    "signature": "23:15",
-   "phrase": "Le conseil d'arrondissement de Lachine a versé 15 000 $ à PME MTL Ouest-de-l'Île et 12 900 $ en contributions à divers organismes, et a adopté trois projets de construction/démolition industrielle rue Norman.",
-   "phraseEn": "The Lachine borough council allocated 15 000 $ to PME MTL Ouest-de-l'Île and 12 900 $ in contributions to various organizations, and adopted three industrial construction/demolition projects on Norman Street.",
-   "motsCles": [],
-   "motsClesEn": [],
-   "motsEssais": 1,
-   "genereLe": "2026-12-10T00:21:58.983Z",
-   "motsThemes": []
+   "phrase": "Le conseil a versé 15 000 $ à PME MTL Ouest-de-l'Île et 12 900 $ à divers organismes, et approuvé trois projets de reconstruction de réseaux d'aqueduc, d'égout et de voirie sur plusieurs rues.",
+   "phraseEn": "The council granted 15 000 $ to PME MTL Ouest-de-l'Île and 12 900 $ to various organizations, and approved three infrastructure projects involving the reconstruction of water, sewage and road networks on several streets.",
+   "motsCles": [
+    "réseaux d'aqueduc, d'égout et de voirie",
+    "organismes"
+   ],
+   "motsClesEn": [
+    "water, sewage and road networks",
+    "organizations"
+   ],
+   "motsEssais": 2,
+   "genereLe": "2026-12-12T02:36:06.128Z",
+   "motsThemes": [
+    "transport",
+    "finances"
+   ]
   },
   {
    "id": "CA_Mtn_2026-11-02_19h00",
@@ -872,7 +1107,7 @@
      "titre": "Donner un avis de motion, présenter et déposer en vue d'adopter à une séance ultérieure le projet de Règlement RGCA25-10-0003-001 modifiant le Règlement RGCA25-10-0003 concernant les travaux d'éclairage de rue, de remplacement de lampadaires, des travaux de réfection de pavages et trottoirs, pour un montant total d'emprunt de 4 730 000 $. AVIS est donné par M. Jean Marc Poirier, conseiller d’arrondissement, en vue d'adopter à une séance ultérieure, le projet de Règlement RGCA25-10-0003-001 modifiant le Règlement RGCA25-10-0003, lequel prévoit un emprunt de 5 981 000 $ et autorisant une diminution de 1 251 000$ $ pour les travaux d'éclairage de rue, de remplacement de lampadaires, des travaux",
      "titreEn": "Give notice of motion, present and file for adoption at a later meeting the draft By-law RGCA25-10-0003-001 amending By-law RGCA25-10-0003 concerning street lighting work, streetlight replacement, and pavement and sidewalk repair work, for a total borrowing amount of $4,730,000. NOTICE is given by Mr. Jean Marc Poirier, borough councillor, for the adoption at a later meeting, of the draft By-law RGCA25-10-0003-001 amending By-law RGCA25-10-0003, which provides for a loan of $5,981,000 and authorizing a decrease of $1,251,000 for street lighting work, streetlight replacement, and repair work",
      "montant": "4 730 000 $",
-     "montantEn": null,
+     "montantEn": "$4,730,000",
      "divise": false,
      "theme": "environnement"
     },
@@ -882,7 +1117,7 @@
      "titre": "Donner un avis de motion, présenter et déposer en vue d'adopter à une séance ultérieure le projet de Règlement RGCA25-10-0005-001 modifiant le Règlement RGCA25-10-0005 concernant la construction et le programme de réfection et de protection des bâtiments de l'arrondissement, pour un montant total d'emprunt de 4 153 000 $. Avis est donné par M. Philippe Thermidor, conseiller d'arrondissement, en vue d'adopter à une séance ultérieure, le Règlement RGCA25-10-0005-001 modifiant le Règlement RGCA25-10-0005, lequel prévoit un emprunt de 1 935 000 $ et autorisant un emprunt supplémentaire de 2 218 000 $ pour la construction et le programme de réfection et de protection des bâtiments de",
      "titreEn": "Give notice of motion, present and file for adoption at a later meeting the draft By-law RGCA25-10-0005-001 amending By-law RGCA25-10-0005 concerning the construction and the repair and protection program for the borough's buildings, for a total borrowing amount of $4,153,000. Notice is given by Mr. Philippe Thermidor, borough councillor, for the adoption at a later meeting, of By-law RGCA25-10-0005-001 amending By-law RGCA25-10-0005, which provides for a loan of $1,935,000 and authorizing an additional loan of $2,218,000 for the construction and the repair and protection program for the buildings of",
      "montant": "4 153 000 $",
-     "montantEn": null,
+     "montantEn": "$4,153,000",
      "divise": false,
      "theme": "travaux"
     },
@@ -892,7 +1127,7 @@
      "titre": "Autoriser une dépense supplémentaire d'un montant de 11 141,08 $, taxes incluses, auprès de BC2 Groupe Conseil Inc., pour la révision linguistique en lien avec le contrat de service professionnel en urbanisme dans le cadre de la révision réglementaire et de la concordance des règlements au Plan d'urbanisme et de mobilité (PUM) de l'arrondissement de Montréal-Nord, et ce, faisant augmenter la dépense de l'appel d'offres public 1171 de 76 116,67 $ à 87 257,75 $, taxes et contingences incluses.",
      "titreEn": "Authorize an additional expenditure in the amount of $11,141.08, taxes included, with BC2 Groupe Conseil Inc., for the linguistic revision related to the professional services contract in urban planning as part of the regulatory review and concordance of by-laws with the Plan d'urbanisme et de mobilité (PUM) of the borough of Montréal-Nord, thereby increasing the expenditure of public call for tenders 1171 from $76,116.67 to $87,257.75, taxes and contingencies included.",
      "montant": "11 141,08 $",
-     "montantEn": null,
+     "montantEn": "$11,141.08",
      "divise": false,
      "theme": "urbanisme"
     },
@@ -902,7 +1137,7 @@
      "titre": "Donner un avis de motion, présenter et déposer en vue d'adopter à une séance ultérieure le projet de Règlement RGCA26-10-0004-001 modifiant le Règlement RGCA26-10-0004 concernant les travaux de réaménagement de parcs, espaces verts et pistes cyclables, pour un montant total d'emprunt de 2 418 000 $. AVIS est donné par M. Jean Marc Poirier, conseiller d’arrondissement, en vue d'adopter à une séance ultérieure, Règlement RGCA26-10-0004-001 modifiant le Règlement RGCA26-10-0004, lequel prévoit un emprunt de 3 518 000 $ et autorisant une diminution de 1 100 000 $ pour les travaux de réaménagement de parcs, espaces verts et pistes cyclables, pour un montant total d’emprunt de 2 418 000 $; ET QUE",
      "titreEn": "Give notice of motion, present and file for adoption at a later meeting the draft By-law RGCA26-10-0004-001 amending By-law RGCA26-10-0004 concerning the redevelopment work of parks, green spaces and bicycle paths, for a total borrowing amount of $2,418,000. NOTICE is given by Mr. Jean Marc Poirier, borough councillor, for the adoption at a later meeting, of By-law RGCA26-10-0004-001 amending By-law RGCA26-10-0004, which provides for a loan of $3,518,000 and authorizing a decrease of $1,100,000 for the redevelopment work of parks, green spaces and bicycle paths, for a total borrowing amount of $2,418,000; AND THAT",
      "montant": "2 418 000 $",
-     "montantEn": null,
+     "montantEn": "$2,418,000",
      "divise": false,
      "theme": "loisirs"
     }
@@ -965,7 +1200,7 @@
      "titre": "AVIS DE MOTION ET DÉPÔT DU PROJET DE RÈGLEMENT NUMÉRO CA29 0158 Avis de motion est donné par le conseiller Chahi (Sharkie) Tarakjian de l’inscription pour adoption à une séance subséquente du Règlement CA29 0158 sur la taxe relative aux services pour l’exercice financier 2027; Le projet de règlement est déposé avec le sommaire décisionnel.",
      "titreEn": "NOTICE OF MOTION AND TABLING OF DRAFT BY-LAW NUMBER CA29 0158 Notice of motion is given by Councillor Chahi (Sharkie) Tarakjian for the inscription for adoption at a subsequent meeting of By-law CA29 0158 on the services tax for the 2027 fiscal year; The draft by-law is tabled with the decision summary.",
      "montant": "10 134 200 $",
-     "montantEn": null,
+     "montantEn": "$10,134,200",
      "divise": false,
      "theme": "finances"
     },
@@ -975,7 +1210,7 @@
      "titre": "Avis de motion est donné par le conseiller Benoit Langevin de l’inscription pour adoption à une séance subséquente du Règlement CA29 0159 autorisant un emprunt de 5 000 000 $ pour la réalisation de travaux de réfection de rues et travaux connexes dans l’arrondissement de Pierrefonds-Roxboro; Le projet de règlement est déposé avec le sommaire décisionnel.",
      "titreEn": "Notice of motion is given by Councillor Benoit Langevin for the inscription for adoption at a subsequent meeting of By-law CA29 0159 authorizing a loan of $5,000,000 for the carrying out of street resurfacing work and related work in the borough of Pierrefonds-Roxboro; The draft by-law is tabled with the decision summary.",
      "montant": "5 000 000 $",
-     "montantEn": null,
+     "montantEn": "$5,000,000",
      "divise": false,
      "theme": "travaux"
     },
@@ -995,7 +1230,7 @@
      "titre": "ORDONNANCE – EXEMPTION DE STATIONNEMENT 4 519, BOULEVARD DES SOURCES",
      "titreEn": "ORDINANCE – PARKING EXEMPTION 4,519 BOULEVARD DES SOURCES",
      "montant": "2 000$",
-     "montantEn": null,
+     "montantEn": "$2,000",
      "divise": false,
      "theme": "transport"
     }
@@ -1070,7 +1305,7 @@
      "titre": "APPROUVER LE PROJET DE CONVENTION ET ACCORDER UNE AIDE FINANCIÈRE DE 70 000 $ À LA SOCIÉTÉ DE DÉVELOPPEMENT COMMERCIAL DE LA RUE JEAN-TALON À SAINT-LÉONARD POUR L'ANNÉE 2026.",
      "titreEn": "APPROVE THE DRAFT AGREEMENT AND GRANT FINANCIAL ASSISTANCE OF $70,000 TO THE SOCIÉTÉ DE DÉVELOPPEMENT COMMERCIAL DE LA RUE JEAN-TALON À SAINT-LÉONARD FOR THE YEAR 2026.",
      "montant": "70 000 $",
-     "montantEn": null,
+     "montantEn": "$70,000",
      "divise": false,
      "theme": "transport"
     },
@@ -1080,7 +1315,7 @@
      "titre": "APPROUVER LE PROJET DE CONVENTION ET ACCORDER UNE AIDE FINANCIÈRE DE 10 000 $ À LA MAISON DE JEUNES DE SAINT-LÉONARD POUR LE PROJET « BRIGADE NEIGE SAINT-LÉONARD », POUR L'ANNÉE 2027.",
      "titreEn": "APPROVE THE DRAFT AGREEMENT AND GRANT FINANCIAL ASSISTANCE OF $10,000 TO THE MAISON DE JEUNES DE SAINT-LÉONARD FOR THE PROJECT \"BRIGADE NEIGE SAINT-LÉONARD\", FOR THE YEAR 2027.",
      "montant": "10 000 $",
-     "montantEn": null,
+     "montantEn": "$10,000",
      "divise": false,
      "theme": "subventions"
     },
@@ -1090,7 +1325,7 @@
      "titre": "ACCORDER UNE AIDE FINANCIÈRE TOTALISANT 2 000 $ À CENTRAIDE DU GRAND MONTRÉAL ET À LA SOCIÉTÉ CANADIENNE DE LA CROIX-ROUGE POUR L'ANNÉE 2027.",
      "titreEn": "GRANT FINANCIAL ASSISTANCE TOTALLING $2,000 TO CENTRAIDE DU GRAND MONTRÉAL AND TO THE SOCIÉTÉ CANADIENNE DE LA CROIX-ROUGE FOR THE YEAR 2027.",
      "montant": "2 000 $",
-     "montantEn": null,
+     "montantEn": "$2,000",
      "divise": false,
      "theme": "subventions"
     }
@@ -1110,6 +1345,103 @@
    "genereLe": "2026-12-10T00:22:09.404Z",
    "motsThemes": [
     "subventions",
+    "travaux"
+   ]
+  },
+  {
+   "id": "CA_Pmr_2026-11-02_18h30",
+   "instance": "Conseil d'arrondissement du Plateau-Mont-Royal",
+   "instanceEn": "Plateau-Mont-Royal borough council",
+   "date": "2026-11-02",
+   "nDecisions": 32,
+   "pv": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=pv&doc=8606",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "environnement",
+     "n": 4
+    },
+    {
+     "theme": "transport",
+     "n": 3
+    },
+    {
+     "theme": "urbanisme",
+     "n": 3
+    },
+    {
+     "theme": "culture",
+     "n": 2
+    },
+    {
+     "theme": "contrats",
+     "n": 2
+    },
+    {
+     "theme": "rh",
+     "n": 1
+    }
+   ],
+   "points": [
+    {
+     "id": "CA26 25 0265",
+     "numero": "CA26 25 0265",
+     "titre": "Ratification du contrat de services de gré à gré conclu avec l'organisme Les YMCA du Québec et octroi du contrat de services de gré à gré à l'organisme Plein Milieu pour réaliser des interventions en cohabitation sociale au montant total de 621 504,23 $, toutes taxes applicables, dans le cadre du Programme d'appui aux arrondissements - Cohabitation sociale et campements (PAACC)- Approbation des conventions à cet effet",
+     "titreEn": "Ratification of the sole-source service contract entered into with the organization Les YMCA du Québec and granting of the sole-source service contract to the organization Plein Milieu to carry out social cohabitation interventions for a total amount of $621,504.23, all applicable taxes included, under the Programme d'appui aux arrondissements - Cohabitation sociale et campements (PAACC) - Approval of the related agreements",
+     "montant": "621 504,23 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "contrats"
+    },
+    {
+     "id": "CA26 25 0267",
+     "numero": "CA26 25 0267",
+     "titre": "Attribution d'un contrat à l'entreprise MGB Associés Inc. au montant de 314 392,24 $, taxes incluses, pour les travaux de restauration et de sécurisation d'une sortie de secours sur l'avenue Laurier au Centre du Plateau, pour une dépense totale de 392 990,30 $, taxes incluses - Appel d'offres public DSA54-26-11 (5 soumissionnaires)",
+     "titreEn": "Awarding of a contract to the company MGB Associés Inc. in the amount of $314,392.24, taxes included, for restoration and securing work on an emergency exit on avenue Laurier at the Centre du Plateau, for a total expenditure of $392,990.30, taxes included - Public call for tenders DSA54-26-11 (5 bidders)",
+     "montant": "314 392,24 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "travaux"
+    },
+    {
+     "id": "CA26 25 0266",
+     "numero": "CA26 25 0266",
+     "titre": "Résiliation du contrat de services professionnels octroyé à Groupe Carbonic inc. ainsi que les contrats incidents accordés à Parallèle 54 - Expert conseil inc. et à Acoustikalab dans le cadre du projet de remplacement des unités de ventilation de la Maison de la culture et Bibliothèque Mont- Royal Conformément aux clauses contractuelles de résiliation prévues à leurs contrats respectifs ;",
+     "titreEn": "Termination of the professional services contract granted to Groupe Carbonic inc. as well as the incidental contracts granted to Parallèle 54 - Expert conseil inc. and to Acoustikalab under the project to replace the ventilation units of the Maison de la culture et Bibliothèque Mont-Royal, in accordance with the contractual termination clauses provided for in their respective contracts;",
+     "montant": "273 822,22 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "culture"
+    },
+    {
+     "id": "CA26 25 0270",
+     "numero": "CA26 25 0270",
+     "titre": "Autorisation d'un virement de 230 000 $ provenant de la réserve neige afin d'assurer le financement nécessaire pour réaliser les opérations de déneigement requises d'ici la fin de l'exercice 2026",
+     "titreEn": "Authorization of a transfer of $230,000 from the snow reserve to ensure the funding needed to carry out the snow removal operations required by the end of the 2026 fiscal year",
+     "montant": "230 000,00 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "transport"
+    }
+   ],
+   "signature": "32:19",
+   "phrase": "Le conseil a approuvé une contribution de 10 000 $ au festival Noël dans le parc, une allocation de 621 504,23 $ pour la cohabitation sociale et campements, et des travaux de restauration à la sortie de secours du Centre du Plateau pour 314 392,24 $.",
+   "phraseEn": "The council approved a contribution of $10,000 to the Christmas in the Park festival, an allocation of $621,504.23 for social cohabitation and encampments, and restoration work at the emergency exit of Centre du Plateau for $314,392.24.",
+   "motsCles": [
+    "festival Noël dans le parc",
+    "cohabitation sociale et campements",
+    "sortie de secours du Centre du Plateau"
+   ],
+   "motsClesEn": [
+    "Christmas in the Park festival",
+    "social cohabitation and encampments",
+    "emergency exit of Centre du Plateau"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-12T02:36:09.925Z",
+   "motsThemes": [
+    "culture",
+    "contrats",
     "travaux"
    ]
   },
@@ -5230,198 +5562,6 @@
      "resultat": "Adoptée à l'unanimité"
     }
    ]
-  },
-  {
-   "id": "CE_2026-08-19_09h00",
-   "instance": "Comité exécutif",
-   "instanceEn": "Executive committee",
-   "date": "2026-08-19",
-   "nDecisions": 40,
-   "pv": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-08-19_09h00_FR.pdf",
-   "themes": [
-    {
-     "theme": "environnement",
-     "n": 7
-    },
-    {
-     "theme": "transport",
-     "n": 7
-    },
-    {
-     "theme": "urbanisme",
-     "n": 4
-    },
-    {
-     "theme": "contrats",
-     "n": 2
-    },
-    {
-     "theme": "social",
-     "n": 2
-    },
-    {
-     "theme": "travaux",
-     "n": 1
-    }
-   ],
-   "points": [
-    {
-     "id": "CE26 1280",
-     "numero": "CE26 1280",
-     "titre": "grands parcs et milieux naturels - 1269767001 Adopter le Règlement autorisant un emprunt de 46 375 000 $ afin de financer la réalisation du Plan de la forêt urbaine (volet ville centrale)",
-     "titreEn": "large parks and natural environments - 1269767001 Adopt the By-law authorizing a loan of $46,375,000 to finance the implementation of the Plan de la forêt urbaine (central city component)",
-     "montant": "46 375 000 $",
-     "montantEn": "$46,375,000",
-     "divise": false,
-     "theme": "environnement"
-    },
-    {
-     "id": "CE26 1263",
-     "numero": "CE26 1263",
-     "titre": "En vertu du paragraphe 8 de l'article 8 du Règlement intérieur du comité exécutif relatif à la conduite de ses affaires (RCE 04-008), ce dossier sera traité à huis clos",
-     "titreEn": "Pursuant to paragraph 8 of section 8 of the Internal By-law of the Executive Committee Respecting the Conduct of its Affairs (RCE 04-008), this matter will be dealt with in camera",
-     "montant": "43 678 781 $",
-     "montantEn": "$43,678,781",
-     "divise": false,
-     "theme": "administration"
-    },
-    {
-     "id": "CE26 1270",
-     "numero": "CE26 1270",
-     "titre": "Ce dossier concerne le règlement d'un litige. En vertu du paragraphe 5 de l'article 8 du Règlement intérieur du comité exécutif relatif à la conduite de ses affaires (RCE 04-008), il sera traité à huis clos",
-     "titreEn": "This file concerns the settlement of a dispute. Under paragraph 5 of section 8 of the Internal By-law of the Executive Committee Respecting the Conduct of its Business (RCE 04-008), it will be dealt with in camera",
-     "montant": "38 739 187 $",
-     "montantEn": "$38,739,187",
-     "divise": false,
-     "theme": "administration"
-    },
-    {
-     "id": "CE26 1254",
-     "numero": "CE26 1254",
-     "titre": "En vertu du paragraphe 8 de l'article 8 du Règlement intérieur du comité exécutif relatif à la conduite de ses affaires (RCE 04-008), ce dossier sera traité à huis clos",
-     "titreEn": "Pursuant to paragraph 8 of section 8 of the Internal By-law of the Executive Committee Respecting the Conduct of its Affairs (RCE 04-008), this matter will be dealt with in camera",
-     "montant": "20 968 089,50 $",
-     "montantEn": "$20,968,089.50",
-     "divise": false,
-     "theme": "administration"
-    }
-   ],
-   "signature": "40:35",
-   "phrase": "Le comité exécutif a approuvé des contrats d'entretien des systèmes de chauffage pour 2 874 122,94 $, le déneigement de quatre arrondissements pour 20 968 089,50 $, et des appareils respiratoires pour pompiers pour 28 412 011,46 $.",
-   "phraseEn": "The executive committee approved maintenance contracts for heating systems for 2 874 122,94 $, snow removal in four boroughs for 20 968 089,50 $, and breathing apparatus for firefighters for 28 412 011,46 $.",
-   "motsCles": [
-    "entretien des systèmes de chauffage",
-    "déneigement",
-    "appareils respiratoires"
-   ],
-   "motsClesEn": [
-    "snow removal",
-    "breathing apparatus"
-   ],
-   "genereLe": "2026-11-13T11:33:11.997Z",
-   "motsThemes": [
-    "environnement",
-    "transport",
-    null
-   ],
-   "votes": []
-  },
-  {
-   "id": "CE_2026-08-12_09h00",
-   "instance": "Comité exécutif",
-   "instanceEn": "Executive committee",
-   "date": "2026-08-12",
-   "nDecisions": 109,
-   "pv": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-08-12_09h00_FR.pdf",
-   "votes": [],
-   "themes": [
-    {
-     "theme": "contrats",
-     "n": 17
-    },
-    {
-     "theme": "environnement",
-     "n": 13
-    },
-    {
-     "theme": "transport",
-     "n": 11
-    },
-    {
-     "theme": "securite",
-     "n": 8
-    },
-    {
-     "theme": "loisirs",
-     "n": 8
-    },
-    {
-     "theme": "subventions",
-     "n": 6
-    }
-   ],
-   "points": [
-    {
-     "id": "CE26 1241",
-     "numero": "CE26 1241",
-     "titre": "(AJOUT) Approuver le Règlement R-216-1, modifiant le Règlement R-216 autorisant un emprunt de 500 000 000 $ pour financer le projet « Réno-Systèmes - phase 6 » / Approuver la modification du livre Programme des immobilisations (PI) 2026-2035",
-     "titreEn": "(ADDITION) Approve By-law R-216-1, amending By-law R-216 authorizing a loan of $500,000,000 to finance the project \"Réno-Systèmes - phase 6\" / Approve the amendment to the Programme des immobilisations (PI) 2026-2035 book",
-     "montant": "710 000 000 $",
-     "montantEn": "$710,000,000",
-     "divise": false,
-     "theme": "finances"
-    },
-    {
-     "id": "CE26 1240",
-     "numero": "CE26 1240",
-     "titre": "(AJOUT) Approuver le Règlement R-215-1, modifiant le Règlement R-215 de la Société de transport de Montréal autorisant un emprunt de 400 000 000 $ pour financer le projet « Réno-Infrastructures - phase 4 / Approuver la modification du livre Programme des immobilisations (PI) 2026-2035",
-     "titreEn": "(ADDITION) Approve By-law R-215-1, amending By-law R-215 of the Société de transport de Montréal authorizing a loan of $400,000,000 to finance the project \"Réno-Infrastructures - phase 4\" / Approve the amendment to the Programme des immobilisations (PI) 2026-2035 book",
-     "montant": "640 000 000 $",
-     "montantEn": null,
-     "divise": false,
-     "theme": "loisirs"
-    },
-    {
-     "id": "CE26 1239",
-     "numero": "CE26 1239",
-     "titre": "(AJOUT) Approuver le Règlement R-200-1 modifiant le Règlement R-200 de la Société de transport de Montréal autorisant un emprunt de 120 900 925 $ pour financer le projet « Programme de réfection des infrastructures (PRI Surface) - phase 2 » / Approuver la modification du livre Programme des immobilisations (PI) 2026-2035",
-     "titreEn": "(ADDITION) Approve By-law R-200-1 amending By-law R-200 of the Société de transport de Montréal authorizing a loan of $120,900,925 to finance the project \"Programme de réfection des infrastructures (PRI Surface) - phase 2\" / Approve the amendment to the Programme des immobilisations (PI) 2026-2035 book",
-     "montant": "190 300 925 $",
-     "montantEn": "$190,300,925",
-     "divise": false,
-     "theme": "loisirs"
-    },
-    {
-     "id": "CE26 1238",
-     "numero": "CE26 1238",
-     "titre": "(AJOUT) Approuver le Règlement R-015-3 modifiant le Règlement CA-113, tel que modifié par les Règlements R-015, R-015-1 et R-015-2 de la Société de transport de Montréal autorisant un emprunt additionnel de 28 423 532 $ pour financer le projet « Programme mesures préférentielles pour bus (MPB) » / Approuver la modification du livre Programme des immobilisations (PI) 2026-2035",
-     "titreEn": "(ADDITION) Approve By-law R-015-3 amending By-law CA-113, as amended by By-laws R-015, R-015-1 and R-015-2 of the Société de transport de Montréal authorizing an additional loan of $28,423,532 to finance the project \"Programme mesures préférentielles pour bus (MPB)\" / Approve the amendment to the Programme des immobilisations (PI) 2026-2035 book",
-     "montant": "28 423 532 $",
-     "montantEn": "$28,423,532",
-     "divise": false,
-     "theme": "loisirs"
-    }
-   ],
-   "signature": "109:104",
-   "phrase": "Le comité exécutif a approuvé des contrats pour 8 groupes motopompes à la station McTavish (16 072 956,61 $), le réaménagement de bureaux à l'édifice Louis-Charland (4 356 147,45 $) et le sentier du parc La Fontaine (4 011 678,85 $).",
-   "phraseEn": "The executive committee approved contracts for 8 pumping units at the McTavish station (16 072 956,61 $), the renovation of offices at the Louis-Charland building (4 356 147,45 $) and the Parc La Fontaine trail (4 011 678,85 $).",
-   "motsCles": [
-    "groupes motopompes",
-    "station McTavish",
-    "réaménagement"
-   ],
-   "motsClesEn": [
-    "pumping units",
-    "McTavish station",
-    "renovation"
-   ],
-   "motsEssais": 1,
-   "genereLe": "2026-11-13T17:34:10.236Z",
-   "motsThemes": [
-    "contrats",
-    "contrats",
-    "loisirs"
-   ]
   }
  ],
  "ordresDuJour": [
@@ -5508,8 +5648,8 @@
    "genereLe": "2026-12-10T00:22:57.289Z",
    "motsThemes": [
     "travaux",
-    "loisirs",
-    "social"
+    null,
+    null
    ]
   },
   {
@@ -5597,7 +5737,7 @@
    "motsThemes": [
     "environnement",
     "environnement",
-    "immobilier"
+    null
    ]
   },
   {
@@ -5682,8 +5822,8 @@
    "motsEssais": 1,
    "genereLe": "2026-12-10T00:23:40.862Z",
    "motsThemes": [
-    "loisirs",
-    "loisirs",
+    "environnement",
+    null,
     "loisirs"
    ]
   },
@@ -5783,7 +5923,7 @@
      "montant": "1 238 828 $",
      "theme": "subventions",
      "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Lac/CA_Lac_ODJ_LPP_ORDI_2026-12-07_19h00_FR.pdf#page=4",
-     "titreEn": "Approve seven (7) agreements between the City of Montreal - Lachine borough and six (6) designated organizations, for the period and amounts indicated for each of them, and grant financial contributions totalling 1 238 828 $, including taxes, if applicable, as part of the Prevention Montreal Lachine 2027-2030 project call"
+     "titreEn": "Approve seven (7) agreements between the City of Montréal - Lachine borough and six (6) designated organizations, for the period and amounts indicated beside each of them, and grant total financial contribution of 1 238 828 $, taxes included, if applicable, as part of the Prévention Montréal Lachine 2027-2030 call for projects"
     },
     {
      "article": "20.03",
@@ -5791,7 +5931,7 @@
      "montant": "141 300 $",
      "theme": "subventions",
      "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Lac/CA_Lac_ODJ_LPP_ORDI_2026-12-07_19h00_FR.pdf#page=3",
-     "titreEn": "Grant financial assistance totalling 141 300 $, including taxes, if applicable, to twenty-seven (27) recognized organizations, as part of the annual support provided for under the Recognition and Support Policy for non-profit organizations of Lachine borough, for the year 2026"
+     "titreEn": "Grant financial aid totalling 141 300 $, taxes included, if applicable, to twenty-seven (27) recognized organizations, as part of the annual support provided for in the Policy for Recognition and Support of Nonprofit Organizations of the Lachine borough, for the year 2026"
     },
     {
      "article": "20.05",
@@ -5799,7 +5939,7 @@
      "montant": "65 000 $",
      "theme": "transport",
      "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Lac/CA_Lac_ODJ_LPP_ORDI_2026-12-07_19h00_FR.pdf#page=3",
-     "titreEn": "Approve the agreement between the City of Montreal - Lachine borough and the Commercial Development Society of Notre-Dame Street in Lachine and grant a financial contribution in the amount of 65 000 $, including taxes, if applicable, as financial contribution for the 2027 financial year"
+     "titreEn": "Approve the agreement between the City of Montréal - Lachine borough and the Commercial Development Society of Notre-Dame Street in Lachine and grant a financial contribution in the amount of 65 000 $, taxes included, if applicable, as financial contribution for the 2027 financial year"
     },
     {
      "article": "20.04",
@@ -5807,12 +5947,12 @@
      "montant": "18 900 $",
      "theme": "finances",
      "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Lac/CA_Lac_ODJ_LPP_ORDI_2026-12-07_19h00_FR.pdf#page=3",
-     "titreEn": "Authorization to grant financial contributions to various organizations in the total amount of 18 900 $, including taxes, if applicable"
+     "titreEn": "Authorization to grant financial contributions to various organizations in the total amount of 18 900 $, taxes included, if applicable"
     }
    ],
    "phrase": null,
    "phraseEn": null,
-   "rejets": 1,
+   "rejets": 2,
    "motsThemes": []
   },
   {
@@ -6282,7 +6422,7 @@
    "motsEssais": 2,
    "genereLe": "2026-12-10T00:23:54.710Z",
    "motsThemes": [
-    "transport"
+    "immobilier"
    ]
   },
   {
@@ -7064,14 +7204,6 @@
    "date": "2026-11-11"
   },
   {
-   "instance": "Conseil d'arrondissement de Ville-Marie",
-   "date": "2026-11-10"
-  },
-  {
-   "instance": "Conseil d'arrondissement du Sud-Ouest",
-   "date": "2026-11-09"
-  },
-  {
    "instance": "Conseil d'arrondissement de Outremont",
    "date": "2026-11-03"
   },
@@ -7081,10 +7213,6 @@
   },
   {
    "instance": "Conseil d'arrondissement de Mercier–Hochelaga-Maisonneuve",
-   "date": "2026-11-02"
-  },
-  {
-   "instance": "Conseil d'arrondissement du Plateau-Mont-Royal",
    "date": "2026-11-02"
   },
   {

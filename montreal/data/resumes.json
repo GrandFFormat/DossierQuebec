@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T00:21:54.770Z",
+ "generatedAt": "2026-12-12T02:35:52.793Z",
  "modele": "claude-opus-5",
  "genereParIA": true,
  "avertissement": "Résumés produits automatiquement à partir du texte du sommaire décisionnel quand il est publié (source « sommaire »), sinon du texte de la résolution elle-même (source « resolution »), sans jugement de valeur et sans ajout extérieur au document. En cas d'écart, le PDF officiel fait foi.",
@@ -7,19 +7,1874 @@
   "annee": "2026",
   "max": 40,
   "batch": true,
-  "depuis": "2026-10-10",
+  "depuis": "2026-10-13",
   "plafond": 120
  },
- "nombre": 9653,
- "genereCetteFois": 96,
+ "nombre": 9748,
+ "genereCetteFois": 95,
  "echecs": [],
  "cout": {
   "devise": "USD",
-  "montant": 1.5034,
-  "jetonsEntree": 408933,
-  "jetonsSortie": 38484
+  "montant": 1.9445,
+  "jetonsEntree": 555915,
+  "jetonsSortie": 44379
  },
  "resumes": [
+  {
+   "id": "CA26 25 0295",
+   "numero": null,
+   "resolution": "CA26 25 0295",
+   "date": "2026-11-19",
+   "unite": "Direction des services administratifs",
+   "objet": null,
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=pv&doc=8607#page=2",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement met fin à sa séance extraordinaire du 19 novembre 2026, à 13 h 37."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 1592,
+    "sortie": 137
+   }
+  },
+  {
+   "id": "1267566013",
+   "numero": "1267566013",
+   "resolution": "CA26 25 0294",
+   "date": "2026-11-19",
+   "unite": "Direction des services administratifs",
+   "objet": "Modification de la date et du lieu de la séance ordinaire du conseil d'arrondissement du Plateau- Mont-Royal du mois de décembre 2026",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17830#page=3",
+   "source": "sommaire",
+   "puces": [
+    "La séance du conseil d'arrondissement du Plateau-Mont-Royal de décembre 2026 est déplacée du lundi 7 décembre au mercredi 9 décembre 2026.",
+    "Le lieu change aussi : la séance se tiendra au restaurant Robin des Bois plutôt qu'à la Maison de la culture.",
+    "L'heure reste la même, soit 18 h 30.",
+    "Motif : des élections partielles fédérales dans Laurier-Sainte-Marie ont lieu le 7 décembre, et la Maison de la culture n'est pas disponible les jours suivants.",
+    "L'arrondissement annoncera le changement par un avis public sur son site web, son infolettre et sa page Facebook."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.791Z",
+   "jetons": {
+    "entree": 3340,
+    "sortie": 335
+   }
+  },
+  {
+   "id": "CA26 240472",
+   "numero": null,
+   "resolution": "CA26 240472",
+   "date": "2026-11-10",
+   "unite": null,
+   "objet": "Adopter, conformément à l'article 145.35.1 de la Loi sur l'aménagement et l'urbanisme, le e Règlement relatif au zonage incitatif de l'arrondissement de Ville-Marie (CA-24-419) - 2 projet de règlement",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_PV_ORDI_2026-11-10_18h30_FR.pdf#page=18",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement de Ville-Marie adopte le deuxième projet de règlement sur le « zonage incitatif » (CA-24-419).",
+    "Le premier projet avait été adopté le 13 octobre 2026.",
+    "Une consultation publique sur l'objet du règlement et ses conséquences a eu lieu le 28 octobre 2026.",
+    "Le texte ne décrit pas le contenu des règles de zonage incitatif ni les secteurs visés.",
+    "Décision prise à la séance ordinaire du 10 novembre 2026."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.787Z",
+   "jetons": {
+    "entree": 1992,
+    "sortie": 279
+   }
+  },
+  {
+   "id": "1267768045",
+   "numero": "1267768045",
+   "resolution": "CA26 240440",
+   "date": "2026-11-10",
+   "unite": "Direction des services administratifs",
+   "objet": "Prendre acte du dépôt du rapport de suivi des questions écrites des citoyens posées aux membres du conseil d'arrondissement durant la période du 8 au 13 octobre 2026",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=138",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'arrondissement de Ville-Marie prend acte du dépôt d'un rapport de suivi des questions écrites posées par des citoyens du 8 au 13 octobre 2026.",
+    "Le rapport fait état de six questions, portant notamment sur le bruit et les vibrations dans un immeuble mixte, le site de Spectre de Rue, un projet de 100 logements sociaux à l'ancien YWCA (1355, boulevard René-Lévesque Ouest), les contrats donnés à des firmes privées d'architecture et d'urbanisme, une terrasse sur le toit de l'Hôtel Place d'Armes et le nouveau réseau de camionnage.",
+    "Les suivis ont été faits entre le 15 octobre et le 3 novembre 2026, par courriel, en séance ou par transfert aux services concernés.",
+    "Aucune somme d'argent ni nouvelle obligation ne découle de ce dépôt."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.788Z",
+   "jetons": {
+    "entree": 6169,
+    "sortie": 414
+   }
+  },
+  {
+   "id": "1265497002",
+   "numero": "1265497002",
+   "resolution": "CA26 240480",
+   "date": "2026-11-10",
+   "unite": "Direction d'arrondissement",
+   "objet": "Adopter un règlement portant approbation du budget de fonctionnement de la Société de développement commercial Montréal Centre-ville et imposant une cotisation pour la période du er 1 janvier au 31 décembre 2027 - Avis de motion et dépôt Avis de motion est donné par la mairesse Soraya Martinez Ferrada annonçant l’adoption d’un règlement intitulé « Règlement portant approbation du budget de fonctionnement de la Société de développement er commercial Montréal Centre-Ville, pour la période du 1 janvier au 31 décembre 2027 et imposant une cotisation », et lequel est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=646",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie dépose un projet de règlement qui approuve le budget 2027 de la Société de développement commercial (SDC) Montréal Centre-Ville.",
+    "Le budget de fonctionnement de la SDC pour 2027 est fixé à 9 128 527,53 $, contre 8 165 500 $ en 2026.",
+    "La SDC demande à l'arrondissement de percevoir 4 800 000 $ en cotisations auprès de ses commerces membres, une hausse de 3,23 % par rapport à 2026.",
+    "Le Service des finances fixe le taux de cotisation selon la valeur foncière pondérée de chaque établissement membre.",
+    "Principaux postes de dépenses prévus : embellissement et aménagement (2 979 673,06 $), propreté, sécurité et cohabitation (2 525 922,87 $), communications et promotion (1 399 212,84 $).",
+    "Étapes à venir : avis de motion le 10 novembre, adoption du règlement le 8 décembre, entrée en vigueur le 1er janvier 2027, avis public en décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "4 800 000,00 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.788Z",
+   "jetons": {
+    "entree": 8697,
+    "sortie": 477
+   }
+  },
+  {
+   "id": "1262678013",
+   "numero": "1262678013",
+   "resolution": "CA26 240452",
+   "date": "2026-11-10",
+   "unite": "Direction des services administratifs",
+   "objet": "Adopter le calendrier et les lieux des séances ordinaires du conseil d'arrondissement de Ville- Marie pour l'année 2027",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=276",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie fixe les dates de ses 10 séances publiques du conseil pour 2027.",
+    "Les séances auront lieu les 9 février, 9 mars, 13 avril, 11 mai, 8 juin, 6 juillet, 14 septembre, 12 octobre, 9 novembre et 7 décembre.",
+    "Chaque séance commence à 18 h 30, à la salle du conseil du 800, boulevard De Maisonneuve Est (rez-de-chaussée).",
+    "Aucune séance n'est prévue en janvier et en août.",
+    "Le calendrier doit être publié dans Le Devoir et sur le site Internet de l'arrondissement le 14 novembre 2026.",
+    "La loi oblige le conseil à établir ce calendrier avant le début de chaque année civile."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 4508,
+    "sortie": 368
+   }
+  },
+  {
+   "id": "1260222001",
+   "numero": "1260222001",
+   "resolution": "CA26 240454",
+   "date": "2026-11-10",
+   "unite": "Direction de la culture_des sports_des loisirs et du développement social",
+   "objet": "Accepter la contribution financière de 14 672 $ octroyée à la Direction de la culture, des sports, des loisirs et du développement social dans le cadre du « Programme d'aide à l'intégration en emploi des membres des Premières Nations et des Inuits (PAIPNI) » du ministère de l'Emploi et de la Solidarité sociale pour l'embauche d'une personne issue des Premières Nations et Inuits au centre Sanaaq",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=301",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement Ville-Marie accepte une subvention de 14 672 $ du ministère de l'Emploi et de la Solidarité sociale.",
+    "L'argent sert à embaucher une personne issue des Premières Nations ou inuite comme surveillant d'installation au centre Sanaaq, dans le quartier Peter-McGill.",
+    "La subvention couvre 80 % du salaire pendant 26 semaines (12 672 $), plus 2 000 $ pour l'accompagnement de la personne embauchée.",
+    "La personne embauchée sera jumelée en tout temps avec un autre membre de l'équipe de surveillants, pour apprendre les tâches et le français progressivement.",
+    "Le candidat a été identifié avec l'organisme Ivirtivik, qui travaille à l'intégration socioprofessionnelle des personnes autochtones en milieu urbain.",
+    "L'embauche et la signature du contrat sont prévues le 14 juillet 2026; l'entente prend fin le 8 février 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "14 672 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 7821,
+    "sortie": 440
+   }
+  },
+  {
+   "id": "1267768042",
+   "numero": "1267768042",
+   "resolution": "CA26 240439",
+   "date": "2026-11-10",
+   "unite": "Direction des services administratifs",
+   "objet": "Prendre acte du dépôt du procès-verbal de la réunion du comité consultatif d'urbanisme tenue le 15 octobre 2026",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=44",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'arrondissement de Ville-Marie prend acte du dépôt du procès-verbal du comité consultatif d'urbanisme du 15 octobre 2026.",
+    "Le document est déposé pour information : aucune décision, dépense ni obligation n'en découle.",
+    "Le procès-verbal joint contient les avis du comité sur une quarantaine de dossiers d'urbanisme (projets particuliers, dérogations mineures, usage conditionnel, révisions de projet, surhauteur), que le conseil devra trancher séparément."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 8124,
+    "sortie": 277
+   }
+  },
+  {
+   "id": "CA26 240470",
+   "numero": null,
+   "resolution": "CA26 240470",
+   "date": "2026-11-10",
+   "unite": null,
+   "objet": "Adopter le Règlement sur la taxe relative aux services (exercice financier 2027) - Adoption",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_PV_ORDI_2026-11-10_18h30_FR.pdf#page=17",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement adopte le règlement CA-24-420 sur la taxe relative aux services pour l'exercice financier 2027.",
+    "L'avis de motion et le dépôt du projet de règlement avaient eu lieu à la séance du 13 octobre 2026.",
+    "Le règlement et le dossier décisionnel ont été remis aux membres du conseil plus de 72 heures avant la séance.",
+    "Le document ne précise ni les taux ni les montants de la taxe : ils se trouvent dans le règlement lui-même."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 2000,
+    "sortie": 274
+   }
+  },
+  {
+   "id": "1265703014",
+   "numero": "1265703014",
+   "resolution": "CA26 240457",
+   "date": "2026-11-10",
+   "unite": "Direction de la culture_des sports_des loisirs et du développement social",
+   "objet": "Autoriser l'occupation du domaine public et édicter les ordonnances du 16 novembre au 7 décembre 2026 pour des initiatives culturelles",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=331",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie autorise des organismes à occuper le domaine public (parcs, squares, rues fermées) du 16 novembre au 7 décembre 2026 pour des initiatives culturelles locales.",
+    "Le bruit d'appareils sonores extérieurs est permis sur les sites et aux heures prévus, jusqu'à 80 dBA et 100 dBC mesurés à 35 mètres; les mégaphones restent interdits sauf pour la sécurité.",
+    "La vente d'objets promotionnels, d'aliments et de boissons non alcoolisées est permise sur ces sites, dans des contenants en plastique.",
+    "Les organisateurs peuvent installer des fanions sur les lampadaires (ignifugés, à retirer après l'événement) et distribuer des échantillons de commanditaires depuis des kiosques.",
+    "Les événements sont gratuits et ouverts à tous; les coûts des services de la Ville sont absorbés par les budgets de fonctionnement existants.",
+    "Les ordonnances entrent en vigueur le jour de la publication d'un avis dans Le Devoir, et la résolution est transmise au SPVM."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 7871,
+    "sortie": 482
+   }
+  },
+  {
+   "id": "1265497004",
+   "numero": "1265497004",
+   "resolution": "CA26 240482",
+   "date": "2026-11-10",
+   "unite": "Direction d'arrondissement",
+   "objet": "Adopter un règlement portant approbation du budget de fonctionnement de la Société de er développement du Quartier latin et imposant une cotisation pour la période du 1 janvier au 31 décembre 2027 - Avis de motion et dépôt Avis de motion est donné par la mairesse Soraya Martinez Ferrada annonçant l’adoption d’un règlement intitulé « Règlement portant approbation du budget de fonctionnement de la Société de développement er du Quartier latin, pour la période du 1 janvier au 31 décembre 2027 et imposant une cotisation », et lequel est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=702",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie amorce l'adoption d'un règlement approuvant le budget 2027 de la Société de développement du Quartier latin, fixé à 1 775 584,24 $.",
+    "La SDC demande de percevoir 528 447,05 $ en cotisations auprès de ses membres commerçants du Quartier latin.",
+    "Les commerces au rez-de-chaussée paieraient un taux de 0,1974 % de la base de cotisation plus 0,402944 $ le pied carré; ailleurs dans l'immeuble, 0,1875 % plus 0,382797 $ le pied carré, taxes en sus.",
+    "La cotisation ne pourrait dépasser 19 000 $ au rez-de-chaussée et 18 000 $ ailleurs, avec un minimum de 400 $ dans les deux cas.",
+    "Les comptes de moins de 300 $ sont payables en un versement dans les 30 jours; au-delà, le paiement peut se faire en deux versements.",
+    "Une demande de correction de la superficie doit être faite au Service des finances dans les 60 jours suivant l'envoi du compte.",
+    "Avis de motion le 10 novembre 2026, adoption prévue le 8 décembre 2026, entrée en vigueur le 1er janvier 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "1 775 584,24 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 8060,
+    "sortie": 538
+   }
+  },
+  {
+   "id": "1269184003",
+   "numero": "1269184003",
+   "resolution": "CA26 240450",
+   "date": "2026-11-10",
+   "unite": "Direction des travaux publics",
+   "objet": "Accepter, en vertu de l'article 85, alinéa 1, de la Charte de la Ville de Montréal, métropole du Québec (RLRQ, c. C-11.4), la prise en charge, par la Division des grands projets de mobilité de la Direction des projets d'aménagement urbain du Service de l'urbanisme et de la mobilité, de la planification et de la réalisation des travaux d'aménagement permanent de la place du Village, incluant la maîtrise d'ouvrage, dans le cadre du projet Sainte-Catherine Est, selon les modalités de gouvernance et de financement convenues entre les parties",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=254",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie confie aux services centraux de la Ville la planification et la réalisation de l'aménagement permanent de la place du Village, à l'angle des rues Atateken et Sainte-Catherine Est.",
+    "Le projet est intégré au chantier de réaménagement de la rue Sainte-Catherine Est, pour coordonner la conception, les échéanciers et la gestion des travaux.",
+    "L'arrondissement reste présent : il participe aux rencontres de suivi technique et aux grandes étapes de planification et d'exécution.",
+    "Les orientations issues de l'avant-projet préliminaire et de la Stratégie d'intervention collective pour le Village doivent être prises en compte (sécurité, vivre-ensemble, culture, identité, espace public, développement socio-économique).",
+    "Financement : la conception est payée conjointement par l'arrondissement et le Service de l'urbanisme et de la mobilité; les travaux sont payés par l'arrondissement à même les budgets d'aménagement des parcs et espaces publics.",
+    "Calendrier prévu : avant-projet en 2026-2027, plans et devis en 2027-2028, contrat de construction en 2028, travaux en 2028-2029."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 7403,
+    "sortie": 507
+   }
+  },
+  {
+   "id": "1267768046",
+   "numero": "1267768046",
+   "resolution": "CA26 240453",
+   "date": "2026-11-10",
+   "unite": "Direction des services administratifs",
+   "objet": "Prendre acte du dépôt des rapports sur l'exercice des pouvoirs délégués aux fonctionnaires er (systèmes « GDD » et « Simon »), pour la période du 1 au 31 octobre 2026",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=283",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'arrondissement de Ville-Marie prend acte du dépôt des rapports sur les décisions prises par des fonctionnaires en vertu de pouvoirs qui leur sont délégués, pour le mois d'octobre 2026.",
+    "Les rapports viennent des systèmes « GDD » et « Simon » et comprennent la liste des factures sans bon de commande et la liste des bons de commande approuvés.",
+    "Il s'agit d'un dépôt d'information : aucune dépense ni autorisation nouvelle n'est votée dans ce dossier."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 8901,
+    "sortie": 285
+   }
+  },
+  {
+   "id": "CA26 240471",
+   "numero": null,
+   "resolution": "CA26 240471",
+   "date": "2026-11-10",
+   "unite": null,
+   "objet": "Adopter un nouveau Règlement relatif à la circulation des camions et des véhicules-outils dans le territoire de l'arrondissement de Ville-Marie, remplaçant le Règlement relatif à la circulation des camions et des véhicules-outils de l'arrondissement dans le territoire de l'arrondissement de Ville- Marie (CA-24-195) - Adoption",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_PV_ORDI_2026-11-10_18h30_FR.pdf#page=18",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement de Ville-Marie adopte un nouveau règlement sur la circulation des camions et des véhicules-outils sur son territoire (CA-24-418).",
+    "Ce règlement remplace et abroge l'ancien règlement sur le même sujet (CA-24-195), ses annexes et ses modifications.",
+    "Il annule aussi tout autre règlement portant sur les mêmes objets.",
+    "Le texte de la résolution ne précise pas le contenu des nouvelles règles : elles se trouvent dans le règlement et le dossier décisionnel.",
+    "L'avis de motion et le dépôt du projet de règlement avaient eu lieu à la séance du 13 octobre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 2291,
+    "sortie": 332
+   }
+  },
+  {
+   "id": "1268966007",
+   "numero": "1268966007",
+   "resolution": "CA26 240443",
+   "date": "2026-11-10",
+   "unite": "Direction des travaux publics",
+   "objet": "Autoriser une affectation de surplus temporaire de 181 890,84 $, net de ristournes, et attribuer 2 contrats à Benco Canada inc. (lots 1 et 2), pour des locations d'épandeurs sans opérateurs, avec entretien et accessoires pour les opérations de déneigement de la saison hiver 2026-2027 - Autoriser une dépense totale de 199 194,18 $, taxes et contingences incluses (appel d'offres public 26-21572 - 1 soumissionnaire)",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=153",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie loue 2 camions 6 roues 4x4 équipés d'épandeurs (sans chauffeur), avec entretien et accessoires, pour l'épandage d'abrasifs durant l'hiver 2026-2027.",
+    "Les contrats (lots 1 et 2) vont à Benco Canada inc., seule entreprise à avoir soumissionné sur l'appel d'offres public 26-21572.",
+    "La location coûte 181 085,62 $ taxes incluses, plus 18 108,56 $ de contingences, pour une dépense totale autorisée de 199 194,18 $.",
+    "Le prix soumis est de 15 750 $ par mois sans taxes, sous l'estimation de la Ville de 16 000 $ par mois.",
+    "La location court du 15 novembre 2026 au 30 avril 2027, soit 5 mois.",
+    "Ville-Marie avance 181 890,84 $ de son surplus; le Service de la concertation des arrondissements doit la rembourser.",
+    "Le document indique que le dossier nuit à la carboneutralité de la Ville ou augmente les vulnérabilités climatiques."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "199 194,18 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 8403,
+    "sortie": 489
+   }
+  },
+  {
+   "id": "1267768044",
+   "numero": "1267768044",
+   "resolution": "CA26 240441",
+   "date": "2026-11-10",
+   "unite": "Direction des services administratifs",
+   "objet": "Prendre acte du dépôt du rapport de la séance d'assemblée publique de consultation du 28 octobre 2026",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=145",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'arrondissement de Ville-Marie prend acte du dépôt du compte rendu de l'assemblée publique de consultation tenue le 28 octobre 2026.",
+    "Cette assemblée, au 800, boulevard De Maisonneuve Est, a réuni environ 6 personnes et a duré de 17 h 30 à 18 h 23.",
+    "Deux sujets y ont été présentés : l'agrandissement du territoire d'application d'un café-terrasse à l'Hôtel Place d'Armes (53-59, rue Saint-Jacques et 701, côte de la Place-d'Armes), et le projet de règlement sur le zonage incitatif de Ville-Marie.",
+    "Sur la terrasse, les participants ont soulevé le bruit lié à l'achalandage et demandé une étude de simulations sonores.",
+    "Sur le zonage incitatif, les commentaires ont porté sur l'exclusion du logement social et abordable, l'avenir du Règlement pour une métropole mixte, les garanties bancaires, et la densité et la surhauteur dans le Faubourg des Récollets.",
+    "Des participants ont déploré la réduction des consultations publiques pour les projets visés par le zonage incitatif et l'absence d'approbation référendaire."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 5477,
+    "sortie": 523
+   }
+  },
+  {
+   "id": "1269177003",
+   "numero": "1269177003",
+   "resolution": "CA26 240479",
+   "date": "2026-11-10",
+   "unite": "Direction des services administratifs",
+   "objet": "Adopter le Règlement sur les tarifs de l'arrondissement de Ville-Marie - exercice financier 2027 - Avis de motion et dépôt Avis de motion est donné par la mairesse Soraya Martinez Ferrada annonçant l’adoption d’un règlement intitulé « Règlement sur les tarifs de l'arrondissement de Ville-Marie – exercice financier 2027 », et lequel est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=598",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie dépose son nouveau règlement de tarifs pour 2027 : avis de motion donné le 10 novembre 2026, adoption prévue le 8 décembre 2026 et entrée en vigueur le 1er janvier 2027.",
+    "L'ensemble des tarifs augmente de 5 % par rapport à 2026; les tarifs des bibliothèques de la Ville restent gelés.",
+    "Les tarifs liés à la construction ou l'élimination d'un bateau de trottoir et aux travaux d'excavation augmentent de plus de 5 %, pour suivre le marché.",
+    "La réduction du tarif de permis de stationnement réservé aux résidents pour les personnes à faible revenu est supprimée.",
+    "De nouveaux frais apparaissent pour l'analyse et la délivrance de permis liés au zonage incitatif, ainsi que pour les frais de publication de ces projets.",
+    "Un nouveau mécanisme réduit les tarifs d'occupation temporaire du domaine public selon le nombre de logements dans un projet de construction.",
+    "Les locations mensuelles d'espaces dans les centres communautaires et sportifs sont ajustées, et de nouveaux cours de natation et de premiers soins s'ajoutent."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 7984,
+    "sortie": 525
+   }
+  },
+  {
+   "id": "1269276003",
+   "numero": "1269276003",
+   "resolution": "CA26 240464",
+   "date": "2026-11-10",
+   "unite": "Direction de l'aménagement urbain et de la mobilité",
+   "objet": "Accorder une dérogation mineure relativement à l'emplacement d'équipements mécaniques dans la cour latérale gauche (nord) pour le bâtiment situé au 1221, rue Guy, conformément au Règlement sur les dérogations mineures [Chez Doris]",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=400",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie accorde une dérogation mineure au 1221, rue Guy (maison James-Edward-Major / Maison Fulford), occupée par l'organisme Chez Doris.",
+    "La dérogation permet d'installer trois conduits d'évacuation sur le mur latéral nord, à 1,2 à 1,4 m de la limite de lot, alors que le règlement d'urbanisme exige 3 m et interdit ces équipements en marge latérale.",
+    "Les conduits servent à évacuer les équipements de la cuisine au sous-sol et montent jusqu'à la toiture; deux conduits déjà en place seront retirés et remplacés.",
+    "La Ville invoque que faire passer les conduits à l'intérieur obligerait à modifier une salle à manger dont les aménagements sont classés par le ministère de la Culture et des Communications.",
+    "Condition imposée : réaliser le projet conformément au plan de la firme Archi- estampillé par l'arrondissement le 22 octobre 2026.",
+    "Le comité consultatif d'urbanisme a donné un avis favorable le 15 octobre 2026; un avis public a été publié le 24 octobre 2026 et l'adoption était prévue le 10 novembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 7766,
+    "sortie": 517
+   }
+  },
+  {
+   "id": "1266645008",
+   "numero": "1266645008",
+   "resolution": "CA26 240465",
+   "date": "2026-11-10",
+   "unite": "Direction de l'aménagement urbain et de la mobilité",
+   "objet": "Accorder une dérogation mineure relativement aux enseignes de nom d'immeuble et plaques communes d'affichage pour le bâtiment situé au 747, rue du Square-Victoria, conformément au Règlement sur les dérogations mineures [Centre de commerce mondial de Montréal]",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=411",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie accorde une dérogation mineure au Centre de commerce mondial de Montréal, au 747, rue du Square-Victoria, pour son nouvel affichage extérieur.",
+    "Le programme prévoit 9 enseignes de nom d'immeuble et 4 plaques communes d'affichage identifiant les locataires, en acier noir et acier inoxydable patiné, sans éclairage.",
+    "La dérogation permet de dépasser la limite d'une enseigne de nom d'immeuble par façade : 2 sur Saint-Antoine, 2 sur Saint-Pierre et 4 sur Saint-Jacques.",
+    "Elle permet aussi des plaques de 60 à 71 cm de haut (maximum de 45 cm dans le Vieux-Montréal) et des enseignes de 13,63 m² (Saint-Antoine) et 1,19 m² (Saint-Pierre) au-dessus des entrées de stationnement, où la limite est de 1 m².",
+    "Certaines enseignes pourront être posées hors de la zone d'entablement du rez-de-chaussée, en raison des ornements à préserver et de la dénivellation du site.",
+    "Condition imposée : installer les enseignes de façon substantiellement conforme aux plans de BLTA estampillés par l'arrondissement le 29 octobre 2026.",
+    "Les enseignes des commerces du rez-de-chaussée ayant une entrée indépendante ne sont pas visées et resteront soumises aux règles habituelles et à l'autorisation de la Division du patrimoine."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 7470,
+    "sortie": 629
+   }
+  },
+  {
+   "id": "1261920008",
+   "numero": "1261920008",
+   "resolution": "CA26 240448",
+   "date": "2026-11-10",
+   "unite": "Direction de la culture_des sports_des loisirs et du développement social",
+   "objet": "Approuver l'addendum à la convention de partenariat et d'utilisation du terrain sportif du parc Rutherford conclue entre la Ville de Montréal et l'Université McGill afin d'établir les modalités de participation de l'Université aux coûts de réfection du terrain sportif et de confirmer l'intention des parties de poursuivre leur partenariat au-delà de l'échéance actuelle de la convention, sous réserve de la conclusion d'une nouvelle entente dont les modalités devront être définies et approuvées en 2027",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=237",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie modifie son entente avec l'Université McGill sur le terrain sportif du parc Rutherford, partagé entre la Ville et l'Université.",
+    "Une évaluation technique du 14 mai 2026 a conclu que le gazon synthétique est en fin de vie utile et doit être refait à court terme.",
+    "Le coût des travaux est estimé à 1 640 000 $ avant taxes; McGill en assume 42 %, soit 689 000 $, selon son niveau d'utilisation du terrain.",
+    "McGill versera 566 622 $ en argent : 200 000 $ au plus tard le 30 mars 2027 et 366 622 $ au plus tard le 1er juin 2027.",
+    "Le reste, 122 378 $, sera payé en nature : des heures d'accès à la piscine de l'Université offertes à la Ville jusqu'au 20 décembre 2037.",
+    "Les travaux de réfection sont prévus au printemps 2027.",
+    "Les deux parties disent vouloir prolonger leur partenariat au-delà du 20 décembre 2027, jusqu'à dix ans de plus, mais une nouvelle entente devra être négociée et approuvée en 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "689 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 7578,
+    "sortie": 508
+   }
+  },
+  {
+   "id": "1265497006",
+   "numero": "1265497006",
+   "resolution": "CA26 240484",
+   "date": "2026-11-10",
+   "unite": "Direction d'arrondissement",
+   "objet": "Adopter un Règlement sur les subventions aux sociétés de développement commercial de l'arrondissement de Ville-Marie pour la réalisation de projets de piétonnisation en 2027 - Avis de motion et dépôt Avis de motion est donné par la mairesse Soraya Martinez Ferrada annonçant l’adoption d’un règlement intitulé « Règlement sur les subventions aux sociétés de développement commercial de l’arrondissement de Ville-Marie pour la réalisation de projets de piétonnisation en 2027 », et lequel est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=730",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie prépare un règlement qui permettra de verser des subventions aux sociétés de développement commercial (SDC) pour piétonniser des rues en 2027.",
+    "Pour un projet déjà financé en 2025 et 2026 : jusqu'à 66 % du coût, avec un plafond de 425 $ le mètre linéaire de rue piétonnisée ou 700 000 $.",
+    "Pour tout autre projet : jusqu'à 66 % des dépenses admissibles, avec un plafond de 425 $ le mètre linéaire ou 180 000 $.",
+    "Les SDC doivent déposer leur demande au plus tard le 5 février 2027, avec plan d'aménagement, budget, échéancier et états financiers vérifiés.",
+    "La subvention est versée en deux temps : 75 % au départ, le solde après remise des documents de fin de projet.",
+    "Les dépenses admissibles couvrent le mobilier, l'animation, la signalétique, la sécurité, la gestion du site et l'aménagement.",
+    "Avis de motion donné le 10 novembre 2026; adoption prévue le 8 décembre 2026 et entrée en vigueur en décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "700 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 7528,
+    "sortie": 506
+   }
+  },
+  {
+   "id": "1265289008",
+   "numero": "1265289008",
+   "resolution": "CA26 240478",
+   "date": "2026-11-10",
+   "unite": "Direction de l'aménagement urbain et de la mobilité",
+   "objet": "Adopter une résolution autorisant l'usage « café-terrasse » sur le toit d'un l'immeuble situé au 204, place D'Youville, conformément au Règlement sur les projets particuliers de construction, de er modification ou d'occupation d'un immeuble (CA-24-011) - 1 projet de résolution",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=585",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie autorise un café-terrasse sur le toit de l'Hôtel Uville, au 204, place D'Youville, dans le Vieux-Montréal.",
+    "La terrasse d'environ 64 m² existe déjà depuis un permis de 2025 : l'autorisation permettrait d'y offrir un service d'alcool aux clients.",
+    "Le projet déroge à la règle qui interdit un café-terrasse sur un toit voisin d'un bâtiment avec logements — l'immeuble au sud compte 5 logements.",
+    "Comme mesures contre le bruit : garde-corps en verre de 7 pieds côtés sud et ouest, de 4 pieds côté nord, plus des jardinières de bois.",
+    "La Ville exige que la demande de permis passe par une révision de projet favorisant des aménagements de toit plus sobres et mieux intégrés au bâtiment.",
+    "La danse, les spectacles, les appareils sonores et la cuisson d'aliments restent interdits sur un café-terrasse.",
+    "Étapes à venir : consultation publique le 25 novembre 2026, 2e projet de résolution le 8 décembre 2026, adoption finale en février 2027. La résolution est susceptible d'approbation référendaire."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 7736,
+    "sortie": 522
+   }
+  },
+  {
+   "id": "1267768043",
+   "numero": "1267768043",
+   "resolution": "CA26 240438",
+   "date": "2026-11-10",
+   "unite": "Direction des services administratifs",
+   "objet": "Adopter le procès-verbal de la séance du conseil d'arrondissement du 13 octobre 2026",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=17",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'arrondissement de Ville-Marie adopte le procès-verbal de sa séance du 13 octobre 2026 : une formalité qui confirme officiellement le compte rendu de la réunion.",
+    "Aucune nouvelle dépense, obligation ou mesure pour les citoyens ne découle de cette décision."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 7771,
+    "sortie": 203
+   }
+  },
+  {
+   "id": "1265819002",
+   "numero": "1265819002",
+   "resolution": "CA26 240460",
+   "date": "2026-11-10",
+   "unite": "Direction de la culture_des sports_des loisirs et du développement social",
+   "objet": "Autoriser, conformément aux articles 2 et 3 de la Loi favorisant le vivre-ensemble et encadrant les er accommodements pour un motif religieux, un évènement qui se tiendra du 1 au 15 décembre 2026 sur le territoire de l'arrondissement de Ville-Marie et édicter l'ordonnance requise à cette fin",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=365",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie autorise l'événement religieux Channukah sur la Place d'Armes, du 1er au 15 décembre 2026.",
+    "Une menorah électrique illuminée sera installée sur le terrain de la Place d'Armes pendant toute la période.",
+    "Une cérémonie publique d'allumage aura lieu le 8 décembre 2026 à 18 h, d'une durée de 45 minutes, suivie de brefs discours de membres de la communauté.",
+    "Une ordonnance permet exceptionnellement le bruit d'appareils sonores extérieurs le 8 décembre, de 18 h à 20 h, avec un maximum de 80 dBA et 100 dBC mesurés à 35 mètres; les mégaphones sont interdits sauf pour la sécurité.",
+    "L'organisme responsable est le Centre Chabad du Vieux-Montréal; l'événement se tient dans l'arrondissement depuis 2013.",
+    "La Ville paie et effectue le branchement électrique sur le lampadaire.",
+    "L'ordonnance entre en vigueur le jour de la publication d'un avis dans Le Devoir; sans ces autorisations, l'illumination et la cérémonie ne pourraient pas avoir lieu."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 6805,
+    "sortie": 519
+   }
+  },
+  {
+   "id": "1265038002",
+   "numero": "1265038002",
+   "resolution": "CA26 240447",
+   "date": "2026-11-10",
+   "unite": "Direction de la culture_des sports_des loisirs et du développement social",
+   "objet": "Accorder des contributions de 500 $ à l'organisme Chez Émilie, maison d'entraide populaire et de 500 $ au Carrefour de ressources en interculturel dans le cadre du Prix Rosario-Demers 2025",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=228",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie verse 500 $ au Carrefour de ressources en interculturel et 500 $ à Chez Émilie, maison d'entraide populaire, dans le cadre du Prix Rosario-Demers 2025.",
+    "Les deux sommes récompensent des bénévoles : Samar Almsiati (catégorie 18 ans et plus) et Alycia Trudel Lévesque (catégorie jeunesse 12-17 ans).",
+    "Le prix, créé en 2015 en hommage au citoyen Rosario Demers, en est à sa 9e édition; 14 candidatures ont été reçues et analysées par un comité de sélection interne.",
+    "Les récipiendaires ont été dévoilés le 15 octobre 2026 lors de la Fête des bénévoles tenue au Centre Jean-Claude-Malépart.",
+    "Le total de 1 000 $ provient du budget de fonctionnement du cabinet des élus d'arrondissement."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "1 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 6245,
+    "sortie": 428
+   }
+  },
+  {
+   "id": "1266556004",
+   "numero": "1266556004",
+   "resolution": "CA26 240462",
+   "date": "2026-11-10",
+   "unite": "Direction de l'aménagement urbain et de la mobilité",
+   "objet": "Édicter, en vertu du Règlement sur la circulation et le stationnement (R.R.V.M., chapitre C-4.1) à l'égard de l'arrondissement de Ville-Marie, une ordonnance visant à réduire la vitesse autorisée de 50 km/h à 40 km/h sur un tronçon de l'avenue Pierre-Dupuy",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=383",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie abaisse la limite de vitesse de 50 à 40 km/h sur l'avenue Pierre-Dupuy.",
+    "Le nouveau 40 km/h s'applique sur 800 mètres, entre l'entrée du parc de Dieppe et celle du quai Mark-Drouin, un tronçon bordé d'habitations.",
+    "L'arrondissement invoque des plaintes de résidents et d'usagers sur la vitesse et sur l'accès au trottoir et à la piste cyclable depuis le parc de Dieppe.",
+    "Des dos d'âne ont déjà été repositionnés et une intersection avec arrêts et traverses piétonnes a été aménagée à l'entrée du parc, mais les problèmes de vitesse persistent, surtout lors d'événements comme le Grand Prix de Formule 1.",
+    "Des panneaux temporaires annonceront la nouvelle limite pendant 30 jours, puis les panneaux permanents de 40 km/h seront installés avec un panonceau « Nouvelle vitesse » pendant 30 à 60 jours de plus.",
+    "La signalisation et le marquage seront faits par l'arrondissement Rosemont–La Petite-Patrie, les coûts étant assumés par des charges entre unités; la résolution sera transmise au SPVM."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 7333,
+    "sortie": 548
+   }
+  },
+  {
+   "id": "1266556005",
+   "numero": "1266556005",
+   "resolution": "CA26 240463",
+   "date": "2026-11-10",
+   "unite": "Direction de l'aménagement urbain et de la mobilité",
+   "objet": "Édicter, en vertu du Règlement sur la circulation et le stationnement (R.R.V.M., chapitre C-4.1) à l'égard de l'arrondissement de Ville-Marie, une ordonnance modifiant la désignation de certaines manœuvres sur la rue Saint-Antoine en direction ouest entre les rues Peel et Jean-D'Estrées",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=392",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie change la façon d'utiliser les voies sur la rue Saint-Antoine en direction ouest, entre les rues Peel et Jean-D'Estrées.",
+    "La voie de gauche devient une voie de virage à gauche obligatoire; les voies du centre et de droite serviront uniquement à aller tout droit, et les arrêts dans la voie de rive sont retirés.",
+    "Le but : donner un accès plus direct au dépose-minute du 750, rue Peel (Carré Windsor - Phase 1), autorisé en 2020.",
+    "Selon le document, l'accès actuel est limité par le terre-plein central, le sens unique et la piste du REV, ce qui cause des virages en U non autorisés et des détours pouvant atteindre 8,6 km ou 10 à 20 minutes.",
+    "La mesure vise aussi à faciliter les livraisons, les taxis, le transport adapté et les services d'urgence.",
+    "La signalisation et le marquage seront faits par une division de l'arrondissement Rosemont-La Petite-Patrie, avec des coûts assumés en charges inter-unités.",
+    "L'ordonnance entre en vigueur le jour de la publication d'un avis dans Le Devoir; la décision est prévue à la séance du 10 novembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 5745,
+    "sortie": 536
+   }
+  },
+  {
+   "id": "1269678008",
+   "numero": "1269678008",
+   "resolution": "CA26 240485",
+   "date": "2026-11-10",
+   "unite": "Direction d'arrondissement",
+   "objet": "Adopter un règlement sur les subventions aux sociétés de développement commercial reconnues comme pôles de vitalité nocturne dans l'arrondissement de Ville-Marie pour l'année 2027 - Avis de motion et dépôt Avis de motion est donné par la mairesse Soraya Martinez Ferrada annonçant l’adoption d’un règlement intitulé « Règlement sur les subventions aux sociétés de développement commercial reconnues comme pôles de vitalité nocturne dans l'arrondissement de Ville-Marie pour l'année 2027 », et lequel est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=742",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie prépare un règlement pour verser des subventions aux sociétés de développement commercial (SDC) reconnues comme « pôles de vitalité nocturne » en 2027.",
+    "Chaque SDC qualifiée pourra recevoir jusqu'à 40 000 $, soit jusqu'à 100 % du coût de son projet.",
+    "L'argent peut servir à la gestion du bruit, à la sécurité, au bon voisinage, à la gestion des déchets la nuit, à la promotion, à la coordination des commerces et à la collecte de données.",
+    "La SDC du Village, qualifiée pôle de vitalité nocturne le 2 juillet 2025, pourra déposer une demande; les autres SDC de Ville-Marie le pourront une fois qualifiées.",
+    "Les demandes sont à déposer au plus tard le 30 septembre 2027; 80 % du montant est versé au départ et le solde après un bilan à remettre d'ici le 1er février 2028.",
+    "Le 10 novembre 2026, le conseil reçoit l'avis de motion et le dépôt du projet de règlement; l'adoption est prévue le 8 décembre et la prise d'effet le 1er janvier."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "40 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 7610,
+    "sortie": 513
+   }
+  },
+  {
+   "id": "CA26 240475",
+   "numero": null,
+   "resolution": "CA26 240475",
+   "date": "2026-11-10",
+   "unite": null,
+   "objet": "Adopter une résolution autorisant l'installation de deux enseignes sur oriflammes pour le bâtiment situé au 2250, rue Ontario Est, conformément au Règlement sur les projets particuliers de construction, de modification ou d'occupation d'un immeuble [La Relance - Jeunes et Familles] - Projet de résolution",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_PV_ORDI_2026-11-10_18h30_FR.pdf#page=20",
+   "source": "resolution",
+   "puces": [
+    "L'arrondissement de Ville-Marie autorise l'installation de deux enseignes en saillie (sur oriflammes) sur le bâtiment du 2250, rue Ontario Est, occupé par La Relance - Jeunes et Familles.",
+    "L'autorisation permet de déroger aux règles d'urbanisme du quartier sur l'emplacement des enseignes en façade et sur le nombre maximal d'enseignes en saillie par établissement.",
+    "L'emplacement et les dimensions doivent suivre le plan d'Enseignes & Lettrage Robert estampillé par l'arrondissement le 15 octobre 2026.",
+    "Les enseignes doivent servir uniquement à un usage d'activité communautaire ou socioculturelle.",
+    "Les travaux d'installation doivent commencer dans les 36 mois suivant l'adoption, sinon l'autorisation devient nulle.",
+    "Il s'agit pour l'instant d'un projet de résolution."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 2290,
+    "sortie": 418
+   }
+  },
+  {
+   "id": "1269276002",
+   "numero": "1269276002",
+   "resolution": "CA26 240468",
+   "date": "2026-11-10",
+   "unite": "Direction de l'aménagement urbain et de la mobilité",
+   "objet": "Autoriser l'exercice d'un usage conditionnel « débit de boissons alcooliques » aux 351-355, rue McGill, conformément à la procédure des usages conditionnels du Règlement d'urbanisme de l'arrondissement de Ville-Marie (01-282)",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=440",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie autorise un bar (« débit de boissons alcooliques ») aux 351-355, rue McGill, dans l'édifice Canadien Express, un immeuble de 10 étages construit en 1908 situé dans le site patrimonial déclaré de Montréal.",
+    "L'autorisation permet de contourner la règle qui limite le nombre de bars dans un rayon de 50 m, grâce à la procédure des usages conditionnels.",
+    "Condition imposée : une seule enseigne sur la façade, placée à droite de la porte principale du 351, rue McGill, selon le plan estampillé le 21 octobre 2026.",
+    "Le bar et le restaurant fonctionnent déjà au 355, rue McGill comme usages accessoires à l'hôtel du 351, chacun limité à 200 m².",
+    "La Direction de l'aménagement urbain note que le secteur de la rue McGill compte déjà commerces, bars, restaurants et hôtels, et qu'aucune plainte de citoyens n'a été reçue.",
+    "Le comité consultatif d'urbanisme a donné un avis favorable unanime le 15 octobre 2026; l'adoption par le conseil d'arrondissement était prévue le 10 novembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 5705,
+    "sortie": 520
+   }
+  },
+  {
+   "id": "1265497003",
+   "numero": "1265497003",
+   "resolution": "CA26 240481",
+   "date": "2026-11-10",
+   "unite": "Direction d'arrondissement",
+   "objet": "Adopter un règlement portant approbation du budget de fonctionnement de la Société de développement commercial du Vieux-Montréal - Quartier historique et imposant une cotisation er pour la période du 1 janvier au 31 décembre 2027 - Avis de motion et dépôt Avis de motion est donné par la mairesse Soraya Martinez Ferrada annonçant l’adoption d’un règlement intitulé « Règlement portant approbation du budget de fonctionnement de la Société de développement er commercial du Vieux-Montréal - Quartier historique, pour la période du 1 janvier au 31 décembre 2027 et imposant une cotisation », et lequel est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=691",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie prépare un règlement qui approuve le budget 2027 de la Société de développement commercial (SDC) du Vieux-Montréal – Quartier historique, fixé à 1 911 130 $.",
+    "De ce montant, 1 881 130 $ viendront des cotisations imposées aux commerçants membres de la SDC; 30 000 $ proviendraient de revenus d'intérêts prévus.",
+    "Les cotisations augmentent de 4,7 % par rapport à 2026 (1 796 686 $), selon le budget adopté en assemblée générale de la SDC le 17 septembre 2026.",
+    "La cotisation de chaque établissement est calculée au taux de 0,1082 % de la valeur foncière pondérée, avec un minimum de 350 $ et un maximum de 6 300 $, plus TPS et TVQ.",
+    "Paiement en un versement dans les 30 jours si le compte est sous 300 $; au-delà, le membre peut payer en un ou deux versements. Les corrections de superficie doivent être demandées dans les 60 jours.",
+    "Étapes prévues : avis de motion et dépôt le 10 novembre 2026, adoption du règlement le 8 décembre 2026, entrée en vigueur le 1er janvier 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "1 911 130 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 8052,
+    "sortie": 536
+   }
+  },
+  {
+   "id": "1260462007",
+   "numero": "1260462007",
+   "resolution": "CA26 240458",
+   "date": "2026-11-10",
+   "unite": "Direction de la culture_des sports_des loisirs et du développement social",
+   "objet": "e Autoriser la tenue de programmations diverses sur le domaine public (saison 2026, 9 partie A) et édicter les ordonnances",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=341",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie autorise une nouvelle série d'événements sur le domaine public pour 2026 (9e partie A), aux dates, heures et lieux listés en annexe.",
+    "Les organisateurs pourront utiliser des appareils sonores à l'extérieur, jusqu'à un maximum de 75 dBA et 90 dBC mesurés à 5 mètres des haut-parleurs; les mégaphones restent interdits, sauf pour la sécurité.",
+    "Des rues pourront être fermées sur les sites des événements, selon les horaires prévus.",
+    "La vente d'objets promotionnels, d'aliments et de boissons (alcoolisées ou non) est permise sur place, de même que la consommation de ces boissons.",
+    "Les organisateurs pourront peindre ou dessiner sur la chaussée, fixer des choses au mobilier urbain et distribuer des échantillons de commanditaires dans des kiosques prévus à cet effet.",
+    "Les événements sont gratuits et d'envergure locale; chaque promoteur doit fournir une preuve d'assurance responsabilité civile et pouvoir montrer son autorisation écrite sur le site.",
+    "Les coûts des services municipaux requis sont absorbés par les budgets de fonctionnement des directions concernées; les ordonnances entrent en vigueur le jour de la publication d'un avis dans Le Devoir."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.791Z",
+   "jetons": {
+    "entree": 7597,
+    "sortie": 567
+   }
+  },
+  {
+   "id": "1267400007",
+   "numero": "1267400007",
+   "resolution": "CA26 240476",
+   "date": "2026-11-10",
+   "unite": "Direction de l'aménagement urbain et de la mobilité",
+   "objet": "Adopter une résolution autorisant l'installation d'enseignes dans le cadre d'un plan d'affichage pour le bâtiment situé au 1000, rue de la Gauchetière Ouest, conformément au Règlement sur les projets particuliers de construction, de modification ou d'occupation d'un immeuble - Projet de résolution",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=542",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie autorise un plan d'affichage complet pour l'édifice du 1000, rue De La Gauchetière Ouest, un gratte-ciel de 51 étages qui occupe tout un îlot.",
+    "Le logo de la Banque Scotia, nouveau locataire principal des bureaux de la tour (20 400 m²), pourra être installé au sommet du tympan vitré de la façade sud, côté rue Saint-Antoine, sur 35 m² au lieu du maximum de 22,7 m² normalement permis.",
+    "Le plan prévoit aussi des enseignes pour les commerces du basilaire (au-dessus des entrées des rotondes rue De La Gauchetière et des portiques rue Saint-Antoine), pour la patinoire Atrium et pour le stationnement, dont une enseigne électronique affichant la tarification.",
+    "La stèle installée devant l'entrée principale depuis 1992 est conservée malgré ses 5,14 m de hauteur, et pourra porter neuf noms d'occupants.",
+    "Des affichages existants seront retirés : une stèle, quatre panneaux masquant les colonnes des rotondes, une enseigne de stationnement et quatre enseignes sur vitrage.",
+    "Le projet déroge à une quinzaine d'articles du règlement d'urbanisme sur la superficie, l'emplacement et le nombre d'enseignes; l'immeuble se trouve dans le site patrimonial cité du Square-Dorchester-et-de-la-Place-du-Canada.",
+    "Un premier certificat d'enseigne doit être obtenu dans les 24 mois suivant l'adoption, sinon l'autorisation tombe. Une assemblée publique de consultation est prévue avant l'adoption finale."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.791Z",
+   "jetons": {
+    "entree": 7745,
+    "sortie": 697
+   }
+  },
+  {
+   "id": "1265482011",
+   "numero": "1265482011",
+   "resolution": "CA26 240461",
+   "date": "2026-11-10",
+   "unite": "Direction de l'aménagement urbain et de la mobilité",
+   "objet": "Édicter les ordonnances afin de prohiber la circulation véhiculaire, avec exception, sur la rue Balmoral et autoriser l'occupation du domaine public dans le cadre de la piétonnisation hivernale du Quartier des spectacles",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=374",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie ferme la rue Balmoral aux autos, entre le boulevard De Maisonneuve et la rue Mayor, du 10 novembre 2026 au 10 mai 2027.",
+    "Le tronçon devient une rue piétonne : jusqu'ici, il rouvrait à la circulation après l'été.",
+    "Les livraisons restent permises de 7 h à 11 h, du lundi au vendredi.",
+    "Des cafés-terrasses pourront occuper le domaine public sur ce tronçon.",
+    "Le vélo, la planche à roulettes et les patins à roues alignées sont interdits sur la rue piétonne, sauf pour les policiers, cadets, services d'urgence, employés de la Ville et agents d'entretien du promoteur en fonction.",
+    "L'arrondissement paiera le marquage et la modification des panneaux de signalisation; la mesure entre en vigueur le jour de la publication d'un avis dans Le Devoir.",
+    "La demande vient du Partenariat du Quartier des spectacles, qui invoque la sécurité des usagers de la Place des Festivals et la continuité du parcours piéton de Sainte-Catherine."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.791Z",
+   "jetons": {
+    "entree": 6946,
+    "sortie": 489
+   }
+  },
+  {
+   "id": "1267135012",
+   "numero": "1267135012",
+   "resolution": "CA26 240487",
+   "date": "2026-11-10",
+   "unite": "Direction des services administratifs",
+   "objet": "Adopter un règlement modifiant le Règlement sur le civisme, le respect et la propreté (CA-24-085) afin de modifier des dispositions relatives aux contenants sur le domaine public - Avis de motion et dépôt Avis de motion est donné par la mairesse Soraya Martinez Ferrada annonçant l’adoption d’un règlement intitulé « Règlement modifiant le Règlement sur le civisme, le respect et la propreté (CA-24-085) afin de modifier des dispositions relatives aux contenants sur le domaine public », et lequel est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=786",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie modifie son Règlement sur le civisme, le respect et la propreté pour clarifier les règles sur les contenants placés sur le domaine public.",
+    "Les restaurants et commerces qui cuisinent avec de l'huile ou de la graisse devront utiliser un contenant conçu pour les huiles usées : propre, étanche, cadenassé en tout temps, muni d'un caisson de métal et d'un dispositif anti-éclaboussures.",
+    "Un tel contenant d'huile ne pourra rester sur le domaine public qu'avec un permis d'occupation valide; une infraction de type 1 est prévue.",
+    "Chaque établissement pourra occuper le domaine public avec au plus 5 bacs de 360 L, ou 3 bacs de 660 L, ou 3 conteneurs de métal de 2 m³ maximum, dont au moins un pour les matières valorisables; une infraction de type 2 est prévue.",
+    "Le règlement ajoute une définition de « matière valorisable » et précise que les contenants peuvent être placés dans la ruelle derrière l'établissement ou dans une ruelle adjacente.",
+    "Avis de motion et dépôt le 13 octobre 2026, adoption prévue le 10 novembre 2026; les sociétés de développement commercial serviront à informer les commerçants."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.791Z",
+   "jetons": {
+    "entree": 7120,
+    "sortie": 550
+   }
+  },
+  {
+   "id": "1265289007",
+   "numero": "1265289007",
+   "resolution": "CA26 240477",
+   "date": "2026-11-10",
+   "unite": "Direction de l'aménagement urbain et de la mobilité",
+   "objet": "Adopter une résolution autorisant des dérogations au Règlement 4777, intitulé « Approbation du plan d'ensemble de la Place Desjardins, dans le quadrilatère compris entre les rues Sainte- Catherine et Saint-Urbain, le boulevard Dorchester et la rue Jeanne Mance » ainsi qu'une modification à la résolution de projet particulier CA17 240489, afin de permettre notamment des aménagements intérieurs et extérieurs, son agrandissement, l'implantation de nouveaux usages, ainsi que la révision de l'affichage pour le bâtiment situé au 100, rue Sainte-Catherine Ouest, conformément au Règlement sur les projets particuliers de construction, de modification ou er d'occupation d'un immeuble - 1 projet de",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=571",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie autorise des dérogations au règlement de 1974 qui encadre le Complexe Desjardins, au 100, rue Sainte-Catherine Ouest, entre Sainte-Catherine, Saint-Urbain, René-Lévesque et Jeanne-Mance.",
+    "Le propriétaire pourra agrandir, transformer et occuper le bâtiment, y aménager de nouveaux usages (dont le résidentiel, jusqu'ici interdit) et revoir les espaces commerciaux intérieurs, la place centrale et la promenade.",
+    "Les trois grandes stèles d'affichage autorisées en 2017 devant l'entrée du boulevard René-Lévesque, jamais installées, sont remplacées par une seule stèle rétroéclairée de 2,03 m sur 1,12 m, à quelques mètres à l'est.",
+    "Cette enseigne doit être installée dans un délai maximal de 36 mois, sinon l'autorisation tombe.",
+    "Conditions imposées : garder les aires de chargement à l'intérieur du bâtiment et maintenir deux passages publics d'au moins 5 mètres de large, l'un reliant la Place des Arts au Complexe Guy-Favreau, l'autre la rue Sainte-Catherine au boulevard René-Lévesque.",
+    "Les demandes de permis de construction ou de transformation extérieure déposées à partir du 10 novembre 2026 passeront par une révision de projet visant à préserver la volumétrie d'origine (un basilaire et quatre tours) et à éviter balcons en saillie et persiennes.",
+    "La résolution est susceptible d'approbation référendaire, car elle déroge à des règles de hauteur, de volumétrie, de densité et d'usages."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.791Z",
+   "jetons": {
+    "entree": 7658,
+    "sortie": 698
+   }
+  },
+  {
+   "id": "1268220003",
+   "numero": "1268220003",
+   "resolution": "CA26 240444",
+   "date": "2026-11-10",
+   "unite": "Direction des travaux publics",
+   "objet": "Autoriser la première prolongation du contrat attribué à Tecksol DGE inc, pour une période d'un er an, soit du 1 janvier 2027 au 31 décembre 2027, pour la fourniture de service d'entretien électromécanique (préventif et appels de service) des toilettes publiques autonettoyantes de l'arrondissement de Ville-Marie - Autoriser une dépense supplémentaire de 117 505,84 $, majorant la dépense totale à 490 071,47 $, taxes et contingences incluses (appel d'offres public 23-19960)",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=176",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie prolonge d'un an le contrat de Tecksol DGE inc. pour l'entretien électromécanique des toilettes publiques autonettoyantes, du 1er janvier au 31 décembre 2027.",
+    "La prolongation coûte 117 505,84 $ taxes incluses : 97 921,53 $ pour les services et 19 584,31 $ en contingences (20 %) pour les imprévus.",
+    "La dépense totale du contrat passe ainsi à 490 071,47 $, taxes et contingences incluses.",
+    "Les prix sont indexés de 3,65 %, selon l'indice des prix à la consommation de Montréal (services).",
+    "Le contrat initial, de 42 mois, avait été accordé en 2023 après un appel d'offres public avec 2 soumissionnaires.",
+    "Le document indique que Tecksol DGE inc. figure sur la liste des firmes à rendement insatisfaisant de la Ville; l'arrondissement procédera à une évaluation de son rendement."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "117 505,84 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.791Z",
+   "jetons": {
+    "entree": 8304,
+    "sortie": 448
+   }
+  },
+  {
+   "id": "1260071005",
+   "numero": "1260071005",
+   "resolution": "CA26 240459",
+   "date": "2026-11-10",
+   "unite": "Direction de l'aménagement urbain et de la mobilité",
+   "objet": "Édicter, en vertu du Règlement sur la circulation et le stationnement (R.R.V.M., chapitre C-4.1), une ordonnance établissant la limite de vitesse et les sens de rue dans le Quartier des lumières",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=354",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie fixe la limite de vitesse à 30 km/h sur trois nouvelles rues du Quartier des lumières (ancien site de Radio-Canada).",
+    "Les rues visées : De La Gauchetière entre Wolfe et Panet, De la Visitation entre René-Lévesque et Viger, et Panet entre René-Lévesque et De La Gauchetière.",
+    "De La Gauchetière et De la Visitation deviennent à double sens; Panet devient à sens unique vers le nord entre De La Gauchetière et René-Lévesque.",
+    "Ces rues, prolongées par le promoteur Groupe Mach, doivent être livrées à la fin novembre 2026; la signalisation sera posée à la mi-novembre.",
+    "L'arrondissement justifie le 30 km/h par le caractère résidentiel du secteur et la construction prévue d'une école à l'angle Panet / De La Gauchetière.",
+    "L'aménagement réserve 70 % de l'espace aux piétons et au verdissement, 30 % à la circulation et au stationnement de courte durée.",
+    "Les travaux de signalisation sont payés par le promoteur : aucun frais pour la Ville."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.791Z",
+   "jetons": {
+    "entree": 9407,
+    "sortie": 497
+   }
+  },
+  {
+   "id": "1266645009",
+   "numero": "1266645009",
+   "resolution": "CA26 240466",
+   "date": "2026-11-10",
+   "unite": "Direction de l'aménagement urbain et de la mobilité",
+   "objet": "Accorder une dérogation mineure relativement à une enseigne en saillie pour le bâtiment situé au 1635, rue Saint-Denis, conformément au Règlement sur les dérogations mineures [École nationale de l'humour]",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=430",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie autorise l'École nationale de l'humour, au 1635, rue Saint-Denis, à installer une deuxième enseigne en saillie, ce que le règlement d'urbanisme interdit normalement.",
+    "L'enseigne sera posée près de l'entrée donnant sur la place Paul-Émile-Borduas, qui sert à l'accueil des spectateurs et constitue le seul accès universellement accessible du bâtiment.",
+    "Elle identifiera la salle de spectacle Yvon-Deschamps : panneau d'aluminium à deux faces, nom et logo rétroéclairés, 0,76 m de projection, 0,46 m de haut, 0,13 m d'épaisseur, installée à au moins 2,4 m du sol pour laisser passer les piétons.",
+    "L'autorisation est conditionnelle : l'emplacement et les dimensions doivent suivre les plans d'Enseignes Barbo estampillés par l'arrondissement le 15 octobre 2026.",
+    "La Ville invoque que l'entrée sur la place Paul-Émile-Borduas n'a pas d'adresse civique distincte et a donc besoin d'être signalée depuis les rues avoisinantes.",
+    "Les deux enseignes totaliseront 2,7 m² d'affichage, alors que le maximum permis pour l'établissement est de 20 m².",
+    "Le comité consultatif d'urbanisme a donné un avis favorable à l'unanimité le 15 octobre 2026; la décision est prise au conseil d'arrondissement du 10 novembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.791Z",
+   "jetons": {
+    "entree": 7611,
+    "sortie": 635
+   }
+  },
+  {
+   "id": "1268188020",
+   "numero": "1268188020",
+   "resolution": "CA26 240486",
+   "date": "2026-11-10",
+   "unite": "Direction de l'aménagement urbain et de la mobilité",
+   "objet": "Adopter un Règlement sur le bruit à l'égard de l'arrondissement de Ville-Marie afin de remplacer le Règlement sur le bruit (R.R.V.M., B-3), le Règlement sur les nuisances occasionnées par des travaux de construction (CA-24-102) ainsi que les ordonnances No 1, No 1-1, No 2 et No 3 du Règlement no 4996 sur le bruit - Avis de motion et dépôt Avis de motion est donné par la mairesse Soraya Martinez Ferrada annonçant l’adoption d’un règlement intitulé « Règlement sur le bruit à l’égard de l’arrondissement de Ville-Marie », et lequel est déposé avec le dossier décisionnel. Ledit règlement abroge le Règlement sur le bruit (R.R.V.M., B-3), le Règlement sur les nuisances occasionnées par des travaux",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=758",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie annonce un nouveau Règlement sur le bruit qui remplacera les règles actuelles : le Règlement sur le bruit (B-3), le règlement sur les nuisances liées aux travaux de construction (CA-24-102) et quatre ordonnances adoptées entre 1977 et 1982.",
+    "À cette étape, le conseil d'arrondissement donne seulement un avis de motion et dépose le projet de règlement; l'adoption est prévue le 8 décembre 2026 et l'entrée en vigueur le jour de la publication d'un avis dans Le Devoir.",
+    "Le projet fixe des niveaux sonores à ne pas dépasser dans les lieux habités (incluant balcons, cours et terrasses) et encadre le bruit des équipements mécaniques situés sur le domaine privé.",
+    "Le volet sur le bruit des véhicules est retiré : le SPVM s'appuiera plutôt sur le Code de la sécurité routière. Le SPVM garde les articles sur le tapage et le bruit excessif, sauf pour les salles de spectacle, qui relèveront de la Direction de l'aménagement urbain et de la mobilité.",
+    "Le règlement prévoit une exception permettant de faire des travaux sur le domaine public en dehors des heures autorisées, dans le but d'accélérer les chantiers publics.",
+    "L'arrondissement dit avoir consulté des citoyens et des acteurs de la vie nocturne lors de séances d'information publiques, et prévoit un plan de communication après l'adoption.",
+    "La révision découle d'un audit interne de 2022 et du rapport Stratégie locale sur le bruit 2023, qui concluait que les règles étaient difficiles à comprendre et à appliquer."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.791Z",
+   "jetons": {
+    "entree": 8050,
+    "sortie": 696
+   }
+  },
+  {
+   "id": "1269448007",
+   "numero": "1269448007",
+   "resolution": "CA26 240445",
+   "date": "2026-11-10",
+   "unite": "Direction des travaux publics",
+   "objet": "Autoriser la première prolongation du contrat attribué à 9322-6132 Québec inc., pour une période er d'un an, soit du 1 janvier 2027 au 31 décembre 2027, pour des services d'entretien ménager du centre communautaire et culturel Sanaaq - Autoriser une dépense supplémentaire de 374 075,85 $, majorant la dépense totale à 986 331,47 $, taxes et contingences incluses (appel d'offres public 25-20901)",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=187",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie prolonge d'un an le contrat d'entretien ménager du centre communautaire et culturel Sanaaq, au 1200, rue du Sussex, avec l'entreprise 9322-6132 Québec inc.",
+    "La prolongation couvre du 1er janvier au 31 décembre 2027.",
+    "Elle ajoute 374 075,85 $ : 325 283,35 $ pour les services et 48 792,50 $ en contingences (15 %) pour des travaux imprévus.",
+    "Le coût total du contrat passe ainsi à 986 331,47 $, taxes incluses, depuis son octroi en 2025 pour 20 mois.",
+    "Le contractant fournit la main-d'œuvre, les produits et les équipements : ménage quotidien, deux grands ménages par année, lavage de vitres en hauteur et une banque de 1 200 heures pour événements spéciaux.",
+    "Les prix de 2027 sont indexés d'environ 2,84 % selon l'indice des prix à la consommation de la région de Montréal.",
+    "La Ville procédera à une évaluation du rendement de l'entreprise."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "374 075,85 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.791Z",
+   "jetons": {
+    "entree": 8011,
+    "sortie": 486
+   }
+  },
+  {
+   "id": "1262678009",
+   "numero": "1262678009",
+   "resolution": "CA26 240436",
+   "date": "2026-11-10",
+   "unite": "Direction des services administratifs",
+   "objet": "Période de questions du public - Prolongation",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=14",
+   "source": "sommaire",
+   "puces": [
+    "Il s'agit d'un dossier administratif de l'arrondissement Ville-Marie servant à encadrer la période de questions du public au conseil d'arrondissement et le regroupement d'articles; le document ne contient aucun montant, aucune obligation ni aucune mesure concrète."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.791Z",
+   "jetons": {
+    "entree": 2305,
+    "sortie": 188
+   }
+  },
+  {
+   "id": "1261920009",
+   "numero": "1261920009",
+   "resolution": "CA26 240451",
+   "date": "2026-11-10",
+   "unite": "Direction de la culture_des sports_des loisirs et du développement social",
+   "objet": "Autoriser l'arrondissement de Ville-Marie à participer à l'appel de projets de soutien financier pour l'aménagement et la réfection des jardins communautaires et collectifs publics du Service de l'Espace pour la vie, des grands parcs et du Mont-Royal",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=263",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie se fait autoriser à déposer une demande d'aide financière au programme de la Ville pour l'aménagement et la réfection des jardins communautaires et collectifs publics.",
+    "La demande vise la réfection du jardin communautaire Panet : retrait des bordures de bois vétustes et installation de bordures en acier galvanisé pour les 11 parcelles.",
+    "Les travaux prévoient aussi la remise en état des parcelles touchées et des ajustements pour la durabilité des aménagements.",
+    "Échéancier annoncé : plans et devis à l'hiver 2027, travaux au printemps 2027.",
+    "Ville-Marie compte 14 jardins communautaires et plus de 560 jardinets; Montréal en compte 96 jardins et plus de 8 500 jardinets.",
+    "Le montant demandé n'est pas indiqué dans le texte du sommaire; le formulaire de financement joint n'est pas rempli dans l'extrait."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.791Z",
+   "jetons": {
+    "entree": 7438,
+    "sortie": 426
+   }
+  },
+  {
+   "id": "1265497005",
+   "numero": "1265497005",
+   "resolution": "CA26 240483",
+   "date": "2026-11-10",
+   "unite": "Direction d'arrondissement",
+   "objet": "Adopter un règlement portant approbation du budget de fonctionnement de la Société de er développement commercial du Village et imposant une cotisation pour la période du 1 janvier au 31 décembre 2027- Avis de motion et dépôt Avis de motion est donné par la mairesse Soraya Martinez Ferrada annonçant l’adoption d’un règlement intitulé « Règlement portant approbation du budget de fonctionnement de la Société de développement er commercial du Village, pour la période du 1 janvier au 31 décembre 2027 et imposant une cotisation », et lequel est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=716",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie prépare un règlement qui approuve le budget 2027 de la Société de développement commercial (SDC) du Village et impose une cotisation à ses commerces membres.",
+    "Le budget de la SDC pour 2027 est fixé à 2 365 818 $, dont 772 500 $ proviendront des cotisations des membres.",
+    "La cotisation minimale passe de 400 $ à 425 $; la cotisation maximale reste à 45 000 $.",
+    "Le calcul change : la part liée à la valeur foncière passe de 50 % à 40 %, et celle liée à la superficie, de 50 % à 60 %. Les taux prévus sont 0,1240 % sur la base de cotisation et 0,288167 $ le pied carré (taux provisoires).",
+    "Le 10 novembre 2026, la mairesse Soraya Martinez Ferrada donne l'avis de motion et dépose le projet de règlement.",
+    "L'adoption est prévue le 8 décembre 2026, pour une entrée en vigueur le 1er janvier 2027; un avis public est prévu en décembre 2026.",
+    "Les membres de la SDC avaient adopté ce budget à l'unanimité lors de leur assemblée générale spéciale du 21 septembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "2 365 818 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.791Z",
+   "jetons": {
+    "entree": 8274,
+    "sortie": 532
+   }
+  },
+  {
+   "id": "1266164004",
+   "numero": "1266164004",
+   "resolution": "CA26 240455",
+   "date": "2026-11-10",
+   "unite": "Direction des travaux publics",
+   "objet": "Demander au conseil municipal de majorer la dotation de la Division de l'Aménagement des parcs et des actifs immobiliers, par l'entremise de la réserve du passif environnemental, pour un montant de 15 399 $, taxes nettes, pour le rapport de surveillance environnementale à la suite aux travaux de réhabilitation dans le cadre de l'exécution des travaux d'aménagement du parc François-Dollier-de-Casson, dans l'arrondissement de Ville-Marie",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=319",
+   "source": "sommaire",
+   "puces": [
+    "La Ville de Montréal verse 15 399 $ (taxes nettes) à l'arrondissement de Ville-Marie pour payer un rapport de surveillance environnementale au parc François-Dollier-de-Casson.",
+    "Le rapport porte sur les travaux de gestion des sols contaminés et de réhabilitation réalisés dans deux secteurs du parc, correspondant aux aires de jeux, en condition d'amiante à risque élevé.",
+    "Le parc est situé entre les rues Saint-Antoine et Saint-Louis, à l'est de la rue Bonsecours.",
+    "L'argent provient de la réserve du passif environnemental des sols contaminés, payée à 100 % par la ville-centre; le travail a été fait par Les Services EXP inc.",
+    "En libérant ce montant, des fonds du Programme de réfection et verdissement des parcs locaux redeviennent disponibles pour d'autres projets.",
+    "Le réaménagement du parc s'est fait à l'été-automne 2025 (sentiers, mobilier, végétation, éclairage), puis à l'été 2026 (jeux, surfaces de protection, clôture); d'autres travaux sont prévus en 2027 dans la portion nord-est.",
+    "Ville-Marie devra rendre compte chaque année de ses dépenses au Service de l'environnement, factures à l'appui; le montant final pourrait être moindre."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "15 399,00 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.791Z",
+   "jetons": {
+    "entree": 6951,
+    "sortie": 571
+   }
+  },
+  {
+   "id": "1269448006",
+   "numero": "1269448006",
+   "resolution": "CA26 240446",
+   "date": "2026-11-10",
+   "unite": "Direction des travaux publics",
+   "objet": "Approuver la convention avec Spectre de rue inc. dans le cadre du programme « TAPAJ » pour le projet de réinsertion sociale et professionnelle - déneigement hiver 2026-2027 dans l'arrondissement de Ville-Marie et accorder une contribution de 20 250 $",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf#page=199",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement de Ville-Marie verse 20 250 $ à Spectre de rue inc. pour le déneigement de résidences de personnes à mobilité réduite durant l'hiver 2026-2027.",
+    "Le service sera offert à 45 bénéficiaires, à raison de 450 $ chacun — 40 $ de plus que l'an dernier, en raison de la hausse du salaire minimum, du coût du matériel et des salaires de l'organisme.",
+    "Le déneigement se fera du 17 novembre 2026 au 30 avril 2027.",
+    "La Ville versera 14 175 $ (70 %) dès la signature de la convention et 6 075 $ (30 %) à la réception du bilan final.",
+    "Le travail est réalisé par des jeunes du programme TAPAJ, qui vise la réinsertion sociale et professionnelle de personnes en situation de grande précarité.",
+    "L'hiver précédent, 38 personnes avaient reçu le service et l'organisme avait dû constituer une liste d'attente.",
+    "Des inspecteurs de l'arrondissement feront le suivi auprès des bénéficiaires pendant la saison."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "20 250 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.792Z",
+   "jetons": {
+    "entree": 7859,
+    "sortie": 485
+   }
+  },
+  {
+   "id": "CA26 240473",
+   "numero": null,
+   "resolution": "CA26 240473",
+   "date": "2026-11-10",
+   "unite": null,
+   "objet": "Adopter un règlement modifiant le Règlement d'urbanisme (01-282) et le Règlement sur la démolition d'immeubles (CA-24-215) de l'arrondissement de Ville-Marie afin, notamment, d'ajuster les dispositions réglementaires en fonction de l'entrée en vigueur du Règlement relatif au zonage e incitatif (CA-24-419) et de modifier les dispositions relatives au zonage différencié - 2 projet de règlement",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_PV_ORDI_2026-11-10_18h30_FR.pdf#page=19",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement de Ville-Marie adopte le deuxième projet d'un règlement qui modifie son règlement d'urbanisme (01-282) et son règlement sur la démolition d'immeubles (CA-24-215).",
+    "Les modifications visent notamment à ajuster les règles en fonction de l'entrée en vigueur du Règlement relatif au zonage incitatif (CA-24-419) et à changer les dispositions sur le zonage différencié.",
+    "Il s'agit d'une étape du processus : un premier projet avait été adopté le 13 octobre 2026, suivi d'une consultation publique le 28 octobre 2026.",
+    "Le document ne détaille pas le contenu précis des changements apportés aux règles d'urbanisme ou de démolition."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.792Z",
+   "jetons": {
+    "entree": 2171,
+    "sortie": 352
+   }
+  },
+  {
+   "id": "1269838010",
+   "numero": "1269838010",
+   "resolution": "CA26 22 0229",
+   "date": "2026-11-09",
+   "unite": "Direction de la culture_des sports_des loisirs et du développement social",
+   "objet": "Édicter les ordonnances nécessaires dans le cadre d'événements publics - Séance ordinaire du 9 novembre 2026",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_ODJ_LPP_ORDI_2026-11-09_19h00_FR.pdf#page=83",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Sud-Ouest autorise la tenue de l'événement « Animation de Noël » au parc Mary-Griffin, organisé par MR-63.",
+    "L'activité aura lieu les 12, 13, 19 et 20 décembre 2026, de 12 h à 21 h, avec montage dès 7 h et démontage jusqu'à 23 h. En cas d'intempéries, elle est annulée.",
+    "Trois dérogations sont accordées sur le site : bruit d'appareils sonores à l'extérieur, vente de nourriture, de boissons (alcoolisées ou non) et d'articles promotionnels, et installation d'enseignes ou de bannières.",
+    "La vente permet à l'organisme d'autofinancer son événement, qui demeure gratuit et accessible à tous.",
+    "Les coûts des services de la Ville liés à l'événement sont assumés par les budgets de fonctionnement des services concernés.",
+    "Un avis public annonçant ces ordonnances sera publié sur le site Internet de l'arrondissement."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.787Z",
+   "jetons": {
+    "entree": 4573,
+    "sortie": 446
+   }
+  },
+  {
+   "id": "1267279002",
+   "numero": "1267279002",
+   "resolution": "CA26 22 0227",
+   "date": "2026-11-09",
+   "unite": "Direction des services administratifs",
+   "objet": "Donner un avis de motion et déposer un projet de Règlement modifiant le Règlement intérieur du conseil d'arrondissement du Sud-Ouest sur la délégation de pouvoirs aux fonctionnaires et employés (RCA14 22009) La conseillère Élise Tanguay donne avis de motion qu'il sera présenté, pour adoption à une séance ultérieure, un Règlement intérieur du conseil d'arrondissement du Sud-Ouest sur la délégation de pouvoirs aux fonctionnaires et employés (RCA14 22009).",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_ODJ_LPP_ORDI_2026-11-09_19h00_FR.pdf#page=71",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Sud-Ouest veut modifier son règlement de délégation de pouvoirs aux fonctionnaires et employés.",
+    "Le changement permettrait aux fonctionnaires d'accorder eux-mêmes une réduction, totale ou partielle, des frais d'occupation du domaine public aux organismes à but non lucratif, sans passer par le conseil.",
+    "Cette délégation vaudrait pour toute nouvelle demande dont le montant cumulatif ne dépasse pas 50 000 $.",
+    "Elle couvrirait aussi les hausses d'une réduction déjà approuvée par le conseil, tant que le cumul de ces hausses reste sous 50 000 $.",
+    "Les réductions visées sont liées aux permis de construction et de transformation d'immeubles gérés par des OBNL.",
+    "Étapes prévues : avis de motion et dépôt du projet le 9 novembre 2026, adoption le 7 décembre 2026, avis d'entrée en vigueur à la mi-décembre."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "50 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.788Z",
+   "jetons": {
+    "entree": 3650,
+    "sortie": 444
+   }
+  },
+  {
+   "id": "1267062007",
+   "numero": "1267062007",
+   "resolution": "CA26 22 0215",
+   "date": "2026-11-09",
+   "unite": "Direction des travaux publics",
+   "objet": "Attribuer un contrat à 9363-9888 Québec inc. pour des services de nettoyage de puisards, au montant de 566 113,91 $ - Appel d'offres public 26-21520 (lot 3) - 3 soumissionnaires",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_ODJ_LPP_ORDI_2026-11-09_19h00_FR.pdf#page=6",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Sud-Ouest confie à 9363-9888 Québec inc. (Sanivac) le nettoyage de ses puisards pour 566 113,91 $, taxes incluses.",
+    "Le contrat court du 1er janvier 2027 au 31 décembre 2029 et est payé entièrement par l'arrondissement.",
+    "Chaque année, l'entreprise doit nettoyer 1 900 puisards de rue de façon systématique, plus 100 puisards de rue, 40 puisards de ruelle et 10 chambres de vanne au besoin.",
+    "Elle doit aussi transporter et éliminer environ 300 tonnes de boues par année dans un centre autorisé.",
+    "Sanivac était la plus basse des trois soumissions reçues (660 569,32 $ et 759 541,18 $ pour les autres), soit 11 % sous l'estimation de la Ville.",
+    "L'appel d'offres regroupait plusieurs arrondissements; le Sud-Ouest correspond au lot 3.",
+    "Comme le contrat dépasse 500 000 $, le rendement de l'entreprise devra être évalué."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "566 113,91 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.788Z",
+   "jetons": {
+    "entree": 6652,
+    "sortie": 482
+   }
+  },
+  {
+   "id": "1269536002",
+   "numero": "1269536002",
+   "resolution": "CA26 22 0226",
+   "date": "2026-11-09",
+   "unite": "Direction de l'aménagement urbain et du patrimoine",
+   "objet": "Donner un avis de motion et déposer un projet de Règlement modifiant le Règlement sur la circulation et le stationnement à l'égard du territoire de l'arrondissement du Sud-Ouest (R.R.V.M., chapitre C-4.1) prévoyant un ajustement aux limites de charge des ponts sur différents tronçons La conseillère Catherine Houbart donne avis de motion qu'il sera présenté, pour adoption à une séance ultérieure, un Règlement modifiant le Règlement sur la circulation et le stationnement à l'égard du territoire de l'arrondissement du Sud-Ouest (R.R.V.M., chapitre C-4.1) prévoyant un ajustement aux limites de charge des ponts sur différents tronçons.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_ODJ_LPP_ORDI_2026-11-09_19h00_FR.pdf#page=66",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Sud-Ouest veut corriger les limites de poids inscrites à son règlement pour les ponts au-dessus du canal de Lachine, afin qu'elles correspondent à la signalisation sur place.",
+    "Pont de la rue Charlevoix : les limites passeraient de 28 tonnes (véhicule simple) et 50 tonnes (deux véhicules ou plus) à 22 tonnes (véhicule simple), 34 tonnes (deux véhicules) et 44 tonnes (trois véhicules).",
+    "Pont de la rue des Seigneurs : les limites passeraient à 26 tonnes (véhicule simple), 36 tonnes (deux véhicules) et 48 tonnes (trois véhicules).",
+    "Le pont de l'avenue de l'Église (pont Côte-Saint-Paul) serait retiré du règlement : il n'est plus ouvert à la circulation automobile et relève de Parcs Canada.",
+    "Quatre ouvrages situés dans Ville-Marie et Rivière-des-Prairies–Pointe-aux-Trembles seraient aussi retirés, car ils ne sont pas sur le territoire de l'arrondissement.",
+    "Étapes prévues : avis de motion en novembre 2026, adoption du règlement en décembre 2026, approbation par le ministère des Transports à l'hiver 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.788Z",
+   "jetons": {
+    "entree": 5167,
+    "sortie": 554
+   }
+  },
+  {
+   "id": "1264824007",
+   "numero": "1264824007",
+   "resolution": "CA26 22 0230",
+   "date": "2026-11-09",
+   "unite": "Direction de l'aménagement urbain et du patrimoine",
+   "objet": "Rendre une décision, en vertu du Règlement régissant la démolition d'immeubles de l'arrondissement du Sud-Ouest (RCA25 22010) envers une demande de révision de la décision du comité d'étude des demandes de démolition du 10 septembre 2026, relative à la demande de permis de démolition de l'immeuble situé au 1871, rue Galt",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_ODJ_LPP_ORDI_2026-11-09_19h00_FR.pdf#page=87",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'arrondissement du Sud-Ouest doit trancher une demande de révision visant la démolition autorisée de la maison du 1871, rue Galt (Côte-Saint-Paul).",
+    "Le 10 septembre 2026, le comité d'étude des demandes de démolition a autorisé la démolition avec conditions : démantèlement plutôt que démolition classique, garantie bancaire de 300 000 $ et autre de 5 000 $ pour la gestion des matériaux.",
+    "La garantie de 300 000 $ ne sera libérée qu'après la reconstruction fidèle du volume d'origine de 1883, sinon elle sera encaissée comme pénalité.",
+    "Les travaux devraient être terminés dans les 36 mois et les demandes de permis de construction déposées dans les 18 mois, sous peine d'annulation de la décision.",
+    "Le projet prévoit la reconstruction à l'identique de la maison et, à l'arrière, un bâtiment de 3 étages avec 12 logements, qui dépasse la hauteur permise (2 étages, 9 m).",
+    "Le POPIR - Comité Logement a déposé la demande de révision le 9 octobre 2026, invoquant le manque d'entretien du bâtiment, la perte de valeur patrimoniale et la protection des arbres du terrain.",
+    "Quatre expertises structurales concluent à la nécessité de démolir : environ 80 % de la charpente serait à remplacer, fondations précaires et problème d'humidité généralisé."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "300 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 7465,
+    "sortie": 610
+   }
+  },
+  {
+   "id": "1268062006",
+   "numero": "1268062006",
+   "resolution": "CA26 22 0224",
+   "date": "2026-11-09",
+   "unite": "Direction de l'aménagement urbain et du patrimoine",
+   "objet": "Donner un avis de motion et déposer un projet de Règlement portant approbation du budget de fonctionnement de la Société de développement commercial Les Quartiers du canal pour la er période du 1 janvier au 31 décembre 2027 et imposant une cotisation La conseillère Élise Tanguay donne avis de motion qu'il sera présenté, pour adoption à une séance ultérieure, un Règlement portant approbation du budget de fonctionnement de la Société de er développement commercial Les Quartiers du canal pour la période du 1 janvier au 31 décembre 2027 et imposant une cotisation.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_ODJ_LPP_ORDI_2026-11-09_19h00_FR.pdf#page=56",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Sud-Ouest amorce l'adoption d'un règlement qui approuve le budget 2027 de la Société de développement commercial (SDC) Les Quartiers du canal et impose une cotisation à ses membres.",
+    "Les commerces membres, situés dans Saint-Henri, Petite-Bourgogne et Griffintown, devront payer une cotisation obligatoire totalisant 611 900 $ (plus 60 000 $ de montants non perçus des années passées), taxes incluses.",
+    "Le budget total de la SDC pour 2027 s'élève à 1 114 686 $.",
+    "Il comprend aussi 50 000 $ de subvention de fonctionnement et 24 000 $ pour des événements de l'arrondissement, 302 193 $ de la Ville de Montréal, et une provision de -75 000 $ pour mauvaises créances.",
+    "Le Service des finances enverra un compte personnalisé à chaque membre pour percevoir sa cotisation.",
+    "Échéancier : avis de motion le 9 novembre 2026, adoption prévue le 7 décembre 2026, entrée en vigueur le 1er janvier 2027.",
+    "Les membres de la SDC avaient voté ce budget à l'unanimité à leur assemblée générale du 23 septembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "611 900 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 6142,
+    "sortie": 538
+   }
+  },
+  {
+   "id": "1269350016",
+   "numero": "1269350016",
+   "resolution": "CA26 22 0220",
+   "date": "2026-11-09",
+   "unite": "Direction des services administratifs",
+   "objet": "Approuver le calendrier des séances ordinaires du conseil d'arrondissement du Sud-Ouest pour l'année 2027",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_ODJ_LPP_ORDI_2026-11-09_19h00_FR.pdf#page=39",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Sud-Ouest fixe les dates de ses 10 séances ordinaires du conseil pour 2027.",
+    "Les séances ont lieu le mardi à 19 h : 9 février, 9 mars, 13 avril, 11 mai, 8 juin, 13 juillet, 7 septembre, 5 octobre, 9 novembre et 7 décembre.",
+    "Neuf séances se tiennent à la salle du conseil de la mairie d'arrondissement, au 815, rue Bel-Air.",
+    "Celle du 8 juin 2027 se déplace au Pavillon des aînés de Pointe-Saint-Charles, au 2401, rue Mullins.",
+    "Un avis sera publié sur le site Internet de l'arrondissement.",
+    "Aucun montant n'est rattaché à cette décision."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 4592,
+    "sortie": 371
+   }
+  },
+  {
+   "id": "1260063014",
+   "numero": "1260063014",
+   "resolution": "CA26 22 0231",
+   "date": "2026-11-09",
+   "unite": "Direction de l'aménagement urbain et du patrimoine",
+   "objet": "Refuser, en vertu du Règlement sur les dérogations mineures (RCA10 22015), une dérogation mineure visant l'aménagement d'une aire de stationnement en cour avant pour le bâtiment situé au 1073, rue Shearer (lot 1 853 461 du cadastre du Québec)",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_ODJ_LPP_ORDI_2026-11-09_19h00_FR.pdf#page=94",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Sud-Ouest refuse à un propriétaire du 1073, rue Shearer, à Pointe-Saint-Charles, le droit d'aménager un stationnement privé dans sa cour avant.",
+    "Le règlement d'urbanisme exige qu'un stationnement de trois cases ou moins soit accessible par une ruelle; or, ce terrain n'a aucun accès à une ruelle.",
+    "Pour aménager ce stationnement, il aurait fallu créer une nouvelle entrée charretière depuis la rue, ce qui aurait fait perdre au moins une case de stationnement public sur rue.",
+    "Le trottoir devant la propriété comprend un arbre de rue et un lampadaire, qui auraient pu être touchés par les travaux.",
+    "La Direction de l'aménagement juge que les motifs du demandeur relèvent de la commodité et non d'un préjudice sérieux, et que le projet va à l'encontre du Plan d'urbanisme et de mobilité 2050.",
+    "Le comité consultatif d'urbanisme avait déjà donné un avis défavorable le 6 octobre 2026.",
+    "Prochaines étapes : avis public, puis adoption de la résolution par le conseil d'arrondissement."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 5094,
+    "sortie": 516
+   }
+  },
+  {
+   "id": "1268062005",
+   "numero": "1268062005",
+   "resolution": "CA26 22 0225",
+   "date": "2026-11-09",
+   "unite": "Direction de l'aménagement urbain et du patrimoine",
+   "objet": "Donner un avis de motion et déposer un projet de Règlement portant approbation du budget de er fonctionnement de la SDC Monk pour la période du 1 janvier au 31 décembre 2027, et imposant une cotisation La conseillère Élise Tanguay donne avis de motion qu'il sera présenté, pour adoption à une séance ultérieure, un Règlement portant approbation du budget de fonctionnement de la SDC Monk pour la er période du 1 janvier au 31 décembre 2027, et imposant une cotisation.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_ODJ_LPP_ORDI_2026-11-09_19h00_FR.pdf#page=61",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Sud-Ouest amorce l'adoption d'un règlement qui approuve le budget 2027 de la Société de développement commercial (SDC) Monk et impose une cotisation obligatoire à ses membres.",
+    "Les commerces membres de la SDC, situés sur le boulevard Monk et ses rues transversales, devront payer une cotisation totalisant 278 625 $ pour 2027, soit 2 % de plus qu'en 2026.",
+    "Le budget total de la SDC atteint 471 895 $, en hausse de 3 % par rapport à 2026.",
+    "Ce budget comprend 50 000 $ de l'arrondissement, 170 770 $ de la Ville de Montréal, 2 500 $ de commandites et une provision de -40 000 $ pour créances douteuses.",
+    "Le Service des finances enverra un compte personnalisé à chaque membre indiquant le montant de sa cotisation.",
+    "Calendrier prévu : avis de motion le 9 novembre 2026, adoption du règlement le 7 décembre 2026, entrée en vigueur le 1er janvier 2027.",
+    "Les membres de la SDC avaient adopté ce budget à l'unanimité lors de leur assemblée générale du 23 septembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "278 625 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 5838,
+    "sortie": 525
+   }
+  },
+  {
+   "id": "1260063013",
+   "numero": "1260063013",
+   "resolution": "CA26 22 0234",
+   "date": "2026-11-09",
+   "unite": "Direction de l'aménagement urbain et du patrimoine",
+   "objet": "Nommer deux nouveaux membres et renouveler le mandat d'un membre au comité consultatif d'urbanisme pour une période de deux ans, à compter du 10 novembre 2026",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_ODJ_LPP_ORDI_2026-11-09_19h00_FR.pdf#page=108",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Sud-Ouest nomme Jean-Philippe Poulin et Nicolas Lavoie comme membres réguliers de son comité consultatif d'urbanisme (CCU).",
+    "Il renouvelle aussi le mandat de Nabil Codsi.",
+    "Les trois mandats durent deux ans, du 10 novembre 2026 au 9 novembre 2028.",
+    "Les deux nouveaux membres remplacent Michael Gertsenchtein et Nicolae Rogojina, après la démission de l'un et le non-renouvellement de l'autre.",
+    "Les candidats ont été retenus à la suite d'un appel de candidatures lancé à l'été 2026.",
+    "Le CCU formule des recommandations sur les projets d'urbanisme soumis au conseil d'arrondissement; ses membres forment aussi le comité qui décide des demandes de démolition.",
+    "Aucun aspect financier n'est associé au dossier."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 3635,
+    "sortie": 414
+   }
+  },
+  {
+   "id": "1266836001",
+   "numero": "1266836001",
+   "resolution": "CA26 22 0217",
+   "date": "2026-11-09",
+   "unite": "Direction des travaux publics",
+   "objet": "Autoriser le dépôt de projets pour une demande de financement au Programme de soutien aux arrondissements pour l'aménagement et la réfection des jardins communautaires et collectifs publics 2027 du Service de l'Espace pour la vie, des grands parcs et du Mont-Royal",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_ODJ_LPP_ORDI_2026-11-09_19h00_FR.pdf#page=16",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Sud-Ouest demande une subvention à la Ville pour aménager un nouveau jardin collectif, le Jardin de la Fermette, sur le Lot 5, dans le secteur des anciens ateliers du CN, au sud-est de Pointe-Saint-Charles.",
+    "La subvention demandée est de 200 000 $ (net de ristournes), le maximum permis pour l'aménagement d'un nouvel espace de jardinage.",
+    "Les travaux sont prévus d'avril à novembre 2027; le Collectif Fermette pourrait commencer à exploiter le site à la saison 2028.",
+    "La demande doit être déposée au plus tard le 22 novembre 2026, et les projets financés doivent être terminés vers la mi-décembre 2027.",
+    "L'arrondissement s'engage à planifier et réaliser le projet, à faire la reddition de comptes et à assumer une part des coûts.",
+    "Si la subvention est refusée, le projet ne pourra pas se faire sans revoir le budget de l'ensemble de la programmation des parcs.",
+    "Ce projet avait déjà été déposé pour 2026 sous le nom « Aménagement jardin de la Fermette », mais seul le projet du jardin Pointe-Verte avait été retenu."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "200 000,00 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 7444,
+    "sortie": 532
+   }
+  },
+  {
+   "id": "1260339009",
+   "numero": "1260339009",
+   "resolution": "CA26 22 0219",
+   "date": "2026-11-09",
+   "unite": "Bureau des élus du Sud-Ouest",
+   "objet": "Octroyer des contributions financières non récurrentes totalisant 14 500 $ à divers organismes œuvrant au sein de l'arrondissement",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_ODJ_LPP_ORDI_2026-11-09_19h00_FR.pdf#page=28",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Sud-Ouest verse 14 500 $ en contributions ponctuelles à des organismes de son territoire, en puisant dans ses surplus.",
+    "Vingt-cinq associations de locataires, comités de loisirs et résidences reçoivent chacune 150 $ pour organiser une fête de fin d'année.",
+    "Sept clubs d'âge d'or et groupes d'aînés (Saint-Jean de Bosco, Côte-Saint-Paul, Saint-Zotique, Pointe-Saint-Charles, Aînés actifs du Sud-Ouest, Familles calabraises) reçoivent 250 $ chacun pour leur célébration des fêtes.",
+    "Les Chevaliers de Colomb du Conseil de Côte Saint-Paul obtiennent 5 000 $ pour distribuer des paniers alimentaires à des familles du Sud-Ouest.",
+    "L'organisme MU reçoit 2 500 $ pour réaliser une murale en hommage à Gabrielle Roy au 3975, rue Saint-Ambroise.",
+    "Harlem du Nord reçoit 1 000 $ et la Maison de Soins Palliatifs du Sault-Saint-Louis 500 $ pour leurs activités.",
+    "Les dépenses sont assumées par l'arrondissement; la décision relève du conseil d'arrondissement."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "14 500 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 7541,
+    "sortie": 559
+   }
+  },
+  {
+   "id": "1269838009",
+   "numero": "1269838009",
+   "resolution": "CA26 22 0218",
+   "date": "2026-11-09",
+   "unite": "Direction de la culture_des sports_des loisirs et du développement social",
+   "objet": "Autoriser une affectation de surplus maximale de 120 500 $, taxes incluses, pour la réalisation d'animations hivernales et pour le projet de glisse au parc Ignace-Bourget pour la saison 2026- 2027",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_ODJ_LPP_ORDI_2026-11-09_19h00_FR.pdf#page=23",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Sud-Ouest réserve jusqu'à 120 500 $, taxes incluses, pour des activités hivernales et la glissade au parc Ignace-Bourget durant la saison 2026-2027.",
+    "L'enneigement et l'aménagement du site commencent vers la mi-décembre, selon la météo.",
+    "Le site fonctionne de la fin décembre 2026 jusqu'à la relâche scolaire 2027, avec de la surveillance les samedis et dimanches.",
+    "Une partie de l'argent pourrait servir à d'autres activités hivernales ailleurs dans l'arrondissement.",
+    "La dépense est payée entièrement par l'arrondissement, à même ses surplus.",
+    "Le projet est reconduit après la saison 2025-2026, qui avait reçu une affectation de 122 600 $."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "120 500 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 4947,
+    "sortie": 380
+   }
+  },
+  {
+   "id": "1264824006",
+   "numero": "1264824006",
+   "resolution": "CA26 22 0232",
+   "date": "2026-11-09",
+   "unite": "Direction de l'aménagement urbain et du patrimoine – 1264824006",
+   "objet": "Approuver les plans PIIA - Projet de transformation pour l'immeuble portant le numéro 4545, rue Notre-Dame Ouest",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_ODJ_LPP_ORDI_2026-11-09_19h00_FR.pdf#page=99",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Sud-Ouest approuve les plans de transformation du 4545, rue Notre-Dame Ouest, l'ancienne Caisse populaire de Saint-Zotique construite en 1966.",
+    "Le bâtiment a été acheté par l'entreprise Pascal le Boulanger, qui veut y aménager une boulangerie avec espace de restauration.",
+    "Le projet ajoute une salle de réception vitrée au rez-de-chaussée, en saillie à l'avant, pouvant accueillir jusqu'à 25 places assises.",
+    "La verrière aura de grandes fenêtres en bas et des panneaux métalliques à effet miroir en haut, avec deux portes sur les côtés.",
+    "L'immeuble est situé dans le noyau villageois de Saint-Henri, un secteur de valeur patrimoniale exceptionnelle, et est identifié comme témoin architectural significatif.",
+    "Le comité consultatif d'urbanisme a donné un avis favorable le 6 octobre 2026, à condition d'ajouter un panneau vitré du côté droit de la verrière; l'architecte a déposé des plans modifiés en conséquence."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 4838,
+    "sortie": 490
+   }
+  },
+  {
+   "id": "1265115002",
+   "numero": "1265115002",
+   "resolution": "CA26 22 0222",
+   "date": "2026-11-09",
+   "unite": "Direction des services administratifs",
+   "objet": "Donner un avis de motion et déposer un projet de Règlement sur la taxe relative aux services (exercice financier 2027) Le conseiller Jonathan Burnham donne avis de motion qu'il sera présenté, pour adoption à une séance ultérieure, un Règlement sur la taxe relative aux services (exercice financier 2027).",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_ODJ_LPP_ORDI_2026-11-09_19h00_FR.pdf#page=47",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Sud-Ouest annonce une taxe locale sur les services pour l'année 2027, qui touche les immeubles résidentiels et non résidentiels.",
+    "Le taux passera à 0,056 $ par 100 $ d'évaluation, une hausse de 0,005 $ par rapport à 2026.",
+    "Cette taxe doit rapporter 13 670 700 $ en 2027, croissance immobilière incluse.",
+    "L'arrondissement dit vouloir maintenir un niveau de services comparable et bonifier certaines activités selon ses priorités pour 2027.",
+    "Un avis de motion est donné en novembre 2026; l'adoption est prévue en décembre 2026 et l'entrée en vigueur en janvier 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "13 670 700 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 3449,
+    "sortie": 354
+   }
+  },
+  {
+   "id": "CA26 22 0213",
+   "numero": null,
+   "resolution": "CA26 22 0213",
+   "date": "2026-11-09",
+   "unite": "Direction des services administratifs",
+   "objet": "Approuver les procès-verbaux des séances du conseil d'arrondissement tenues le 13 octobre 2026, à 18 h et à 19 h",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_PV_ORDI_2026-11-09_19h00_FR.pdf#page=1",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement approuve les procès-verbaux de ses deux séances du 13 octobre 2026, tenues à 18 h et à 19 h.",
+    "Il s'agit d'une formalité d'approbation de comptes rendus; aucune mesure, dépense ou obligation nouvelle n'en découle."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 1692,
+    "sortie": 201
+   }
+  },
+  {
+   "id": "1260536001",
+   "numero": "1260536001",
+   "resolution": "CA26 22 0228",
+   "date": "2026-11-09",
+   "unite": "Direction de l'aménagement urbain et du patrimoine",
+   "objet": "Adopter en vertu du Règlement sur les projets particuliers de construction, de modification ou e d'occupation (RCA04 22003), une résolution autorisant l'ajout d'un 3 étage à l'immeuble résidentiel de 2 étages comprenant la création de 8 nouveaux logements, la division de 4 logements existants, ainsi que l'aménagement d'une aire de stationnement extérieure pour vélos totalisant 10 cases pour le bâtiment situé au 720, avenue Marin (lot 4 141 643 du cadastre du Québec)",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_ODJ_LPP_ORDI_2026-11-09_19h00_FR.pdf#page=75",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Sud-Ouest autorise l'ajout d'un 3e étage au 720, avenue Marin, un immeuble résidentiel de 2 étages situé entre les rues Saint-Jacques et Saint-Antoine Ouest.",
+    "Le projet crée 8 nouveaux logements (6 d'une chambre, 2 de deux chambres), faisant passer l'immeuble de 12 à 20 logements.",
+    "La superficie habitable de 4 logements existants sera réduite (de 0,3 % à 13 %) pour mettre les issues de secours aux normes.",
+    "Un stationnement extérieur pour vélos d'au moins 10 cases sera aménagé en cour latérale ouest, avec des supports muraux horizontaux le long de la façade; le nombre passe de 12 à 10 cases pour respecter une servitude de passage.",
+    "Le propriétaire devra aménager une terrasse commune sur le toit d'au moins 50 m², en contrepartie du nombre de logements supplémentaires.",
+    "Les travaux doivent commencer dans les 60 mois suivant l'entrée en vigueur de la résolution, sinon les autorisations deviennent nulles.",
+    "Le comité consultatif d'urbanisme a donné un avis favorable le 4 août 2026; la disposition sur l'usage est susceptible d'approbation référendaire."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 7412,
+    "sortie": 556
+   }
+  },
+  {
+   "id": "1269350013",
+   "numero": "1269350013",
+   "resolution": "CA26 22 0233",
+   "date": "2026-11-09",
+   "unite": "Direction des services administratifs",
+   "objet": "Désigner le maire suppléant de l'arrondissement pour une période de douze mois, débutant le 10 novembre 2026",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_ODJ_LPP_ORDI_2026-11-09_19h00_FR.pdf#page=104",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Sud-Ouest désigne le conseiller Nicolas Jolicoeur comme maire suppléant.",
+    "Son mandat dure douze mois, à partir du 10 novembre 2026.",
+    "Le maire suppléant exerce les pouvoirs du maire d'arrondissement quand celui-ci est absent du territoire ou empêché de remplir ses fonctions.",
+    "La désignation découle du règlement de régie interne du conseil d'arrondissement, qui prévoit un mandat de un à douze mois.",
+    "Aucun aspect financier n'est rattaché à la décision."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 3103,
+    "sortie": 295
+   }
+  },
+  {
+   "id": "1269350015",
+   "numero": "1269350015",
+   "resolution": "CA26 22 0216",
+   "date": "2026-11-09",
+   "unite": "Direction des services administratifs",
+   "objet": "Prendre acte du dépôt du rapport sur l'exercice des pouvoirs délégués aux fonctionnaires et employés pour le mois de septembre 2026",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_ODJ_LPP_ORDI_2026-11-09_19h00_FR.pdf#page=12",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'arrondissement du Sud-Ouest prend acte du rapport mensuel des décisions prises par les fonctionnaires et employés en vertu des pouvoirs qui leur sont délégués, pour septembre 2026.",
+    "Le dépôt inclut la liste des bons de commande de moins de 25 000 $, les factures sans bon de commande et les virements budgétaires de la période comptable de septembre 2026.",
+    "Il s'agit d'un dépôt administratif obligatoire, sans décision financière ni effet direct pour les résidents."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 3416,
+    "sortie": 280
+   }
+  },
+  {
+   "id": "CA26 22 0214",
+   "numero": null,
+   "resolution": "CA26 22 0214",
+   "date": "2026-11-09",
+   "unite": "Direction des services administratifs",
+   "objet": "Motion sur la Journée montréalaise de commémoration et d'action contre la violence faite aux femmes et aux filles, le 6 décembre",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_PV_ORDI_2026-11-09_19h00_FR.pdf#page=3",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement du Sud-Ouest adopte une motion soulignant le 6 décembre, Journée de commémoration et d'action contre la violence faite aux femmes et aux filles.",
+    "Il invite le personnel de l'arrondissement et la population à porter le ruban blanc, symbole de la non-violence.",
+    "Il invite à suivre la campagne du Conseil du statut de la femme et à dénoncer toutes les formes de violence envers les femmes et les filles.",
+    "Il demande de ne jamais banaliser la violence, qu'elle soit physique, verbale, sexuelle ou autre, et d'encourager ses proches à la dénoncer.",
+    "L'arrondissement s'engage à maintenir des conditions favorables à l'implantation de ressources d'aide aux femmes victimes de violence dans le Sud-Ouest.",
+    "La motion appelle aussi à la vigilance face à la violence en ligne, aux propos haineux, au harcèlement et à l'intimidation sur les plateformes numériques.",
+    "Les motifs rappellent que le 6 décembre 2026 marquera le 37e anniversaire de la tragédie de Polytechnique Montréal, où 14 jeunes femmes ont été assassinées en 1989."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 2562,
+    "sortie": 516
+   }
+  },
+  {
+   "id": "1269350014",
+   "numero": "1269350014",
+   "resolution": "CA26 22 0221",
+   "date": "2026-11-09",
+   "unite": "Direction des services administratifs",
+   "objet": "Donner un avis de motion et déposer un projet de Règlement sur les tarifs (exercice financier 2027) Le conseiller Nicolas Jolicoeur donne avis de motion qu'il sera présenté, pour adoption à une séance ultérieure, un Règlement sur les tarifs (exercice financier 2027).",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_ODJ_LPP_ORDI_2026-11-09_19h00_FR.pdf#page=43",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Sud-Ouest prépare ses nouveaux tarifs pour 2027 : avis de motion et dépôt du projet le 9 novembre 2026, adoption prévue le 7 décembre 2026.",
+    "Hausse moyenne de 2,5 % sur les tarifs en vigueur, en remplacement du règlement de tarifs de 2026.",
+    "Les tarifs de permis sont uniformisés pour que tous les citoyens paient les mêmes frais.",
+    "Les tarifs d'occupation du domaine public pour les cafés-terrasses baissent, afin d'encourager ce type d'occupation.",
+    "Nouveaux frais pour les inspections supplémentaires quand les non-conformités ne sont pas corrigées (article 14).",
+    "Changements aussi pour le déplacement ou l'enlèvement de lampadaires et pour la chaussée en enrobé bitumineux, dont le prix au mètre carré variera selon la surface totale.",
+    "Entrée en vigueur le 1er janvier 2027, sauf certaines sections du chapitre II qui prennent effet le 1er mai 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 3861,
+    "sortie": 569
+   }
+  },
+  {
+   "id": "1268062007",
+   "numero": "1268062007",
+   "resolution": "CA26 22 0223",
+   "date": "2026-11-09",
+   "unite": "Direction de l'aménagement urbain et du patrimoine",
+   "objet": "Donner un avis de motion et déposer un projet de Règlement portant approbation du budget de er fonctionnement de la SDC Pointe-Saint-Charles pour la période du 1 janvier au 31 décembre 2027 et imposant une cotisation La conseillère Élise Tanguay donne avis de motion qu'il sera présenté, pour adoption à une séance ultérieure, un Règlement portant approbation du budget de fonctionnement de la SDC Pointe-Saint- er Charles pour la période du 1 janvier au 31 décembre 2027 et imposant une cotisation.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_ODJ_LPP_ORDI_2026-11-09_19h00_FR.pdf#page=51",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Sud-Ouest amorce l'approbation du budget 2027 de la Société de développement commercial (SDC) Pointe-Saint-Charles et l'imposition d'une cotisation à ses membres.",
+    "Le budget total de la SDC pour 2027 s'élève à 557 295 $, dont 300 000 $ proviendront des cotisations obligatoires des commerces membres (plus 25 000 $ de cotisations non perçues des années antérieures).",
+    "Le budget inclut une subvention de 50 000 $ de l'arrondissement et une autre de 172 295 $ de la Ville de Montréal, ainsi que 10 000 $ de commandites et autres revenus.",
+    "Les membres de la SDC ont adopté ce budget à l'unanimité lors de leur assemblée générale du 22 septembre 2026.",
+    "Le Service des finances enverra un compte personnalisé à chaque commerce membre indiquant le montant de sa cotisation 2027.",
+    "Étapes prévues : avis de motion le 9 novembre 2026, adoption du règlement le 7 décembre 2026, entrée en vigueur le 1er janvier 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "557 295 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 5728,
+    "sortie": 492
+   }
+  },
   {
    "id": "1267157015",
    "numero": "1267157015",
@@ -9221,6 +11076,714 @@
    "jetons": {
     "entree": 3698,
     "sortie": 440
+   }
+  },
+  {
+   "id": "1267896015",
+   "numero": "1267896015",
+   "resolution": "CA26 25 0278",
+   "date": "2026-11-02",
+   "unite": "Direction du développement du territoire et des études techniques",
+   "objet": "Avis de motion et dépôt du projet du Règlement 2026-12 sur les subventions aux sociétés de développement commercial de l'arrondissement du Plateau-Mont-Royal pour l'année civile 2027 Avis de motion est donné par la mairesse de l’arrondissement, Madame Cathy Wong, qu’à une prochaine séance du conseil, sera adopté le Règlement 2026-12 sur les subventions aux sociétés de développement commercial de l’arrondissement du Plateau-Mont-Royal pour l'année civile 2027. Le projet de règlement est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=95",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Plateau-Mont-Royal prépare un règlement pour verser des subventions à ses quatre sociétés de développement commercial (SDC) en 2027.",
+    "L'enveloppe du volet « activités » passe de 350 000 $ en 2026 à 358 400 $ en 2027, une indexation de 2,4 %.",
+    "Répartition prévue : Saint-Laurent 134 933 $, Mont-Royal 119 872 $, Saint-Denis 74 386 $ et Laurier Ouest 29 209 $, calculée moitié selon le nombre de locaux commerciaux, moitié selon la longueur de l'artère.",
+    "Deux autres volets, piétonnisations et vitalité nocturne, sont financés par les services centraux de la Ville et gardent les mêmes montants qu'en 2026.",
+    "La définition des activités admissibles s'élargit : embellissement, propreté, verdissement, main-d'œuvre, achat local, économie circulaire, transition écologique, entre autres.",
+    "Le règlement ajoute une liste de dépenses admissibles et précise les exigences de reddition de comptes des SDC.",
+    "Avis de motion le 2 novembre 2026, adoption prévue le 7 décembre 2026, demandes de subvention reçues à partir du 8 décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "358 400 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.788Z",
+   "jetons": {
+    "entree": 6317,
+    "sortie": 545
+   }
+  },
+  {
+   "id": "1269226002",
+   "numero": "1269226002",
+   "resolution": "CA26 25 0272",
+   "date": "2026-11-02",
+   "unite": "Direction de la culture, des sports, des loisirs et du développement social",
+   "objet": "Acceptation, en vertu de l'article 85.1 de la Charte de la Ville de Montréal, métropole du Québec (RLRQ, c. C 11.4), de l'offre de services de l'Arrondissement de Villeray-Saint-Michel- Parc- Extension d'une équipe de travaux publics dédiée en soutien aux enjeux liés à l'itinérance aux autres arrondissements de la Ville de Montréal (Brigade sociale), et ce, pour la période du 3 novembre 2026 au 31 décembre 2028",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=62",
+   "source": "sommaire",
+   "puces": [
+    "Le Plateau-Mont-Royal accepte l'offre de l'arrondissement Villeray–Saint-Michel–Parc-Extension de prendre en charge le nettoyage aux abords des campements sur son territoire, du 3 novembre 2026 au 31 décembre 2028.",
+    "Cette « brigade sociale » compte 6 personnes et 4 véhicules, et travaille de jour, du mardi au vendredi.",
+    "L'équipe intervient à la demande du Plateau-Mont-Royal; les lieux de travail sont choisis conjointement par les deux arrondissements.",
+    "La Ville crée deux pôles de service pour couvrir les 19 arrondissements : un pôle Sud géré par Ville-Marie et un pôle Nord géré par Villeray–Saint-Michel–Parc-Extension.",
+    "Les services couverts : propreté près des campements, désencombrement et collaboration lors de relocalisations de campements.",
+    "L'équipe travaille avec le développement social, l'ÉMMIS, le SPVM et des organismes partenaires; son personnel reçoit une formation adaptée.",
+    "Le document indique que l'entente n'a aucun impact financier pour l'arrondissement du Plateau-Mont-Royal."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 6305,
+    "sortie": 514
+   }
+  },
+  {
+   "id": "CA26 25 0261",
+   "numero": null,
+   "resolution": "CA26 25 0261",
+   "date": "2026-11-02",
+   "unite": "Direction des services administratifs",
+   "objet": "Nomination d'une mairesse suppléante - Madame Marie Plourde",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=pv&doc=8606#page=1",
+   "source": "resolution",
+   "puces": [
+    "La conseillère de ville Marie Plourde est nommée mairesse suppléante.",
+    "Elle présidera la séance ordinaire du 2 novembre 2026.",
+    "La décision est motivée par l'absence de la mairesse Cathy Wong et de la mairesse suppléante Maeva Vilain."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 1700,
+    "sortie": 194
+   }
+  },
+  {
+   "id": "1263945016",
+   "numero": "1263945016",
+   "resolution": "CA26 25 0280",
+   "date": "2026-11-02",
+   "unite": "Direction des services administratifs",
+   "objet": "Adoption du Règlement sur la taxe relative aux services - Exercice financier 2027 (2026-06)",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=106",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Plateau-Mont-Royal hausse sa taxe locale de 11,5 % pour 2027.",
+    "Le taux passe de 0,0513 $ à 0,0556 $ par 100 $ d'évaluation, pour tous les immeubles imposables de l'arrondissement.",
+    "La hausse doit rapporter 1 676,9 K$ de revenus de plus qu'en 2026, en tenant compte de la hausse des valeurs foncières et de la croissance immobilière.",
+    "L'arrondissement invoque la hausse des coûts, la propreté, l'entretien des infrastructures, l'itinérance, le soutien aux personnes touchées par la pénurie de logements, l'appui aux commerçants et la sécurité aux abords des écoles.",
+    "Le règlement est adopté le 2 novembre 2026 et entre en vigueur le 1er janvier 2027.",
+    "Deux avis publics annonceront l'adoption puis l'entrée en vigueur du règlement."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "0,0556 $ par 100 $ d'évaluation",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 4229,
+    "sortie": 448
+   }
+  },
+  {
+   "id": "1260406009",
+   "numero": "1260406009",
+   "resolution": "CA26 25 0287",
+   "date": "2026-11-02",
+   "unite": "Direction de la culture, des sports, des loisirs et du développement social",
+   "objet": "Ordonnances relatives à la programmation d'événements publics 2026",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=150",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'arrondissement du Plateau-Mont-Royal approuve la programmation d'événements publics 2026 : un événement est entériné, avec ses sites et horaires détaillés dans un tableau joint au dossier.",
+    "L'occupation temporaire du domaine public (rues, parcs, places publiques) est autorisée pour cet événement.",
+    "Des ordonnances permettent le bruit d'appareils sonores diffusant à l'extérieur, la vente d'articles promotionnels, de nourriture et de boissons alcoolisées ou non, ainsi que la fermeture temporaire de boulevards et de voies de circulation.",
+    "Les coûts des services de la Ville sont payés à même les budgets de fonctionnement; les coûts et risques de l'événement sont assumés par le promoteur.",
+    "Chaque promoteur doit fournir une assurance responsabilité civile coassurant la Ville et, en cas de fermeture de rues, afficher dix jours à l'avance les rues touchées et les heures de fermeture.",
+    "L'arrondissement indique que les événements sur le domaine public sont gratuits et accessibles à tous."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.789Z",
+   "jetons": {
+    "entree": 5193,
+    "sortie": 477
+   }
+  },
+  {
+   "id": "1269508002",
+   "numero": "1269508002",
+   "resolution": "CA26 25 0282",
+   "date": "2026-11-02",
+   "unite": "Direction du développement du territoire et des études techniques",
+   "objet": "Adoption du premier projet de résolution, en vertu du Règlement sur les projets particuliers de construction, de modification ou d'occupation d'un immeuble (2003-08), afin d'autoriser les usages de bureau, de commerce de détail, de services personnels et domestiques ainsi que de soins personnels dans le local situé au rez-de-chaussée de l'immeuble situé au 4376, avenue Papineau",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=118",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Plateau-Mont-Royal veut permettre des usages de bureau, commerce de détail, services personnels et domestiques et soins personnels dans le local du rez-de-chaussée du 4376, avenue Papineau.",
+    "La réglementation actuelle n'y permet que des usages résidentiels, même si le local a toujours servi à des fins commerciales et a des droits acquis comme bureau.",
+    "Le propriétaire avait tenté de convertir le local en logement, mais un tribunal d'arbitrage a rendu une décision défavorable le 10 mai 2024 en raison de la convention de copropriété.",
+    "Deux conditions sont imposées : retirer l'auvent au-dessus de la porte en façade et régulariser ou retirer l'enseigne.",
+    "Aucuns travaux de transformation ne sont prévus; les activités se dérouleront à l'intérieur du local existant.",
+    "Une consultation publique est fixée au mardi 10 novembre 2026, à 18 h, au 201, avenue Laurier Est, salle Le Plateau; le projet peut faire l'objet d'une approbation référendaire.",
+    "L'autorisation deviendra nulle si elle n'est pas utilisée dans un délai de 60 mois."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 5973,
+    "sortie": 515
+   }
+  },
+  {
+   "id": "1269235002",
+   "numero": "1269235002",
+   "resolution": "CA26 25 0265",
+   "date": "2026-11-02",
+   "unite": "Direction de la culture, des sports, des loisirs et du développement social",
+   "objet": "Ratification du contrat de services de gré à gré conclu avec l'organisme Les YMCA du Québec et octroi du contrat de services de gré à gré à l'organisme Plein Milieu pour réaliser des interventions en cohabitation sociale au montant total de 621 504,23 $, toutes taxes applicables, dans le cadre du Programme d'appui aux arrondissements - Cohabitation sociale et campements (PAACC)- Approbation des conventions à cet effet",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=15",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Plateau-Mont-Royal accorde 621 504,23 $, toutes taxes applicables, à deux organismes pour des interventions en cohabitation sociale.",
+    "Les YMCA du Québec reçoivent 320 778,23 $ (du 27 septembre 2026 au 31 décembre 2027) pour intervenir dans les installations municipales : surtout la bibliothèque du Plateau-Mont-Royal, mais aussi le Centre de loisirs Saint-Denis, le chalet du parc Sir-Wilfrid-Laurier, l'Aréna des Patineuses, le Centre du Plateau, la Piscine Schubert et l'Aréna Mont-Royal.",
+    "Plein Milieu reçoit 300 726,00 $ (du 3 novembre 2026 au 31 décembre 2027) pour la médiation dans les espaces publics : place Gérald-Godin, Jardin du Monastère, place du Coteau-Saint-Louis, parc Berri-Saint-Joseph, intersection Mont-Royal / Saint-Denis et l'avenue du Mont-Royal durant la piétonnisation.",
+    "Les YMCA déploient deux agents à temps plein (35 h/semaine chacun) et un coordonnateur partagé avec un autre arrondissement (17,5 h/semaine), 7 jours sur 7.",
+    "Plein Milieu déploie deux intervenants à temps plein (35 h/semaine chacun) et un intervenant à 21 h/semaine, 7 jours sur 7.",
+    "L'argent vient du Programme d'appui aux arrondissements – Cohabitation sociale et campements de la Ville; l'arrondissement a obtenu 863 069 $ au total pour 2026-2027.",
+    "Les contrats sont conclus de gré à gré; celui des YMCA, déjà en cours, est ratifié après coup. Les versements se font sur présentation de factures."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "621 504,23 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 7352,
+    "sortie": 753
+   }
+  },
+  {
+   "id": "1269987004",
+   "numero": "1269987004",
+   "resolution": "CA26 25 0284",
+   "date": "2026-11-02",
+   "unite": "Direction du développement du territoire et des études techniques",
+   "objet": "Autoriser l'aménagement d'un logement dans un espace de coin pour l'immeuble situé au 1651, rue Marie-Anne Est, en vertu du Règlement sur les usages conditionnels de l'arrondissement du Plateau-Mont-Royal (2023-02)",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=133",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Plateau-Mont-Royal autorise la transformation d'un local commercial de coin en logement, au 1651, rue Marie-Anne Est.",
+    "Le règlement d'urbanisme exige normalement un commerce dans un espace de coin; cette autorisation permet d'y déroger.",
+    "Condition imposée : l'aménagement intérieur doit rendre le logement minimalement accessible, selon la section 3.8.4 du Code national du bâtiment 2015.",
+    "Motifs invoqués : le local est vacant et situé à environ 200 mètres de l'avenue Mont-Royal, où l'offre commerciale est déjà variée.",
+    "Le local est resté vide près de deux ans, puis a servi de bureaux aux Glaceurs, entreprise partie en juin.",
+    "L'accès au logement ne sera pas universellement accessible au départ, mais un plan prévoit l'ajout futur d'un accès latéral adapté.",
+    "Aucune rencontre de voisinage n'a été tenue; le comité consultatif d'urbanisme a donné un avis favorable le 29 septembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 5074,
+    "sortie": 472
+   }
+  },
+  {
+   "id": "1267896014",
+   "numero": "1267896014",
+   "resolution": "CA26 25 0277",
+   "date": "2026-11-02",
+   "unite": "Direction du développement du territoire et des études techniques",
+   "objet": "Avis de motion et dépôt du projet du Règlement 2026-11 portant approbation du budget de fonctionnement de la Société de développement commercial du boulevard Saint-Laurent, pour la période du 1er janvier au 31 décembre 2027 et imposant une cotisation Avis de motion est donné par la mairesse suppléante de l’arrondissement, Madame Marie Plourde, qu’à une prochaine séance du conseil, sera adopté le Règlement 2026-11 portant approbation du budget de fonctionnement de la Société de développement commercial du boulevard Saint-Laurent pour la période du 1er janvier au 31 décembre 2027 et imposant une cotisation. Le projet de règlement est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=89",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Plateau-Mont-Royal amorce l'adoption d'un règlement approuvant le budget 2027 de la Société de développement commercial (SDC) du boulevard Saint-Laurent.",
+    "La SDC a adopté le 29 septembre 2026 un budget de 1 202 771,46 $ pour l'année 2027.",
+    "De cette somme, 755 000 $ seront perçus en cotisations obligatoires auprès des commerçants membres de la SDC.",
+    "La cotisation se calcule à 65 % selon la valeur foncière et à 35 % selon la superficie; les étages paient 70 % du tarif.",
+    "Cotisation minimale : 400 $ au rez-de-chaussée et 300 $ aux étages; maximum de 25 800 $.",
+    "Les taux inscrits au projet de règlement sont provisoires; un addenda suivra une fois les taux définitifs calculés.",
+    "Prochaines étapes : adoption du règlement le 7 décembre 2026, facturation par le Service des finances en février 2027, perception en mars et juin."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "755 000,00 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 5685,
+    "sortie": 462
+   }
+  },
+  {
+   "id": "1260406008",
+   "numero": "1260406008",
+   "resolution": "CA26 25 0264",
+   "date": "2026-11-02",
+   "unite": "Direction de la culture, des sports, des loisirs et du développement social",
+   "objet": "Octroi d'une contribution financière de 10 000 $, toutes taxes applicables, à l'organisme L'Auguste Théâtre pour la tenue du festival Noël dans le parc 2026 sur le territoire du Plateau-Mont-Royal et approbation de la convention à cet effet",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=9",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Plateau-Mont-Royal verse 10 000 $ à l'organisme sans but lucratif L'Auguste Théâtre pour le festival Noël dans le parc 2026.",
+    "Le festival se tiendra sur trois sites : parc Lahaie, parc des Compagnons-de-Saint-Laurent et, nouveauté cette année, parc La Fontaine.",
+    "Vente de sapins tous les jours du 21 novembre au 25 décembre (9 h à 21 h) aux parcs Lahaie et des Compagnons-de-Saint-Laurent, avec animations les samedis et dimanches du 5 au 20 décembre.",
+    "Au parc La Fontaine : grande ouverture le 4 décembre, marché de Noël OFF, marche aux flambeaux, souper populaire et spectacles jusqu'au 25 décembre.",
+    "La contribution de l'arrondissement sert aux deux sites existants; le volet du parc La Fontaine est financé par la Ville centre.",
+    "L'arrondissement fournit aussi un soutien technique : occupation gratuite du domaine public, accès à l'électricité et prêt de matériel.",
+    "L'organisme doit remettre les sites en état et présenter sa reddition de comptes au plus tard le 5 février 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "10 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 6803,
+    "sortie": 537
+   }
+  },
+  {
+   "id": "1269239013",
+   "numero": "1269239013",
+   "resolution": "CA26 25 0281",
+   "date": "2026-11-02",
+   "unite": "Direction du développement du territoire et des études techniques",
+   "objet": "Adoption du premier projet de résolution, en vertu du Règlement sur les projets particuliers de construction, de modification ou d'occupation d'un immeuble (2003-08), afin d'autoriser la démolition partielle d'une dépendance afin de permettre la construction d'un hôtel de 5 étages pour l'immeuble situé au 4090-4114, boulevard Saint-Laurent",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=110",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Plateau-Mont-Royal franchit une première étape pour autoriser la construction d'un hôtel de 5 étages (21 m maximum) au 4090-4114, boulevard Saint-Laurent.",
+    "Le projet prévoit démolir partiellement l'entrepôt de la quincaillerie actuelle, soit une réduction de 280 m², pour créer un lot distinct.",
+    "L'hôtel compterait 34 chambres, dont 4 universellement accessibles, un café au rez-de-chaussée ouvert à tous, une terrasse sur le toit du 3e étage et une salle d'entraînement au sous-sol.",
+    "Le projet déroge à plusieurs règles d'urbanisme du secteur, où la hauteur permise est de 2 à 4 étages (16 m).",
+    "Les conditions imposées incluent un café-terrasse d'au plus 45 m², 40 % des cours végétalisées en pleine terre et une douche dans toutes les suites sans obstacle.",
+    "Une assemblée publique de consultation est fixée au mardi 10 novembre 2026, à 18 h, au 201, avenue Laurier Est.",
+    "Le projet contient des dispositions susceptibles d'approbation référendaire; l'autorisation devient nulle si elle n'est pas utilisée dans les 60 mois."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 7619,
+    "sortie": 546
+   }
+  },
+  {
+   "id": "1267896011",
+   "numero": "1267896011",
+   "resolution": "CA26 25 0274",
+   "date": "2026-11-02",
+   "unite": "Direction du développement du territoire et des études techniques",
+   "objet": "Avis de motion et dépôt du projet du Règlement 2026-08 portant approbation du budget de fonctionnement de la Société de développement commercial Carrefour du Plateau-Mont-Royal pour la période du 1er janvier au 31 décembre 2027 et imposant une cotisation Avis de motion est donné par la mairesse suppléante de l’arrondissement, Madame Marie Plourde, qu’à une prochaine séance du conseil, sera adopté le Règlement 2026-08 portant approbation du budget de fonctionnement de la Société de développement commercial Carrefour du Plateau-Mont-Royal pour la période du 1er janvier au 31 décembre 2027 et imposant une cotisation. Le projet de règlement est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=71",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Plateau-Mont-Royal annonce un futur règlement qui approuverait le budget 2027 de la Société de développement commercial (SDC) Carrefour du Plateau-Mont-Royal et imposerait une cotisation à ses commerçants membres.",
+    "La SDC a fixé son budget pour 2027 à 2 246 000 $ lors de son assemblée générale du 24 mars 2026, et demande à la Ville de percevoir 978 168 $ en cotisations auprès de ses membres.",
+    "La cotisation de chaque commerce est calculée à 25 % selon la valeur foncière du bâtiment et à 75 % selon la superficie du local.",
+    "Les commerces des rues transversales ou à l'est de la rue Fullum paient 55 % du taux régulier; ceux situés ailleurs qu'au rez-de-chaussée paient 30 %.",
+    "La cotisation minimale est de 400 $ au rez-de-chaussée et de 150 $ aux étages; le maximum est de 32 000 $ par établissement.",
+    "Les taux inscrits au projet de règlement sont provisoires; un addenda suivra avec les taux définitifs.",
+    "Calendrier prévu : adoption du règlement le 7 décembre 2026, facturation par le Service des finances en février 2027, perception en mars et juin."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "978 168,00 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 5922,
+    "sortie": 551
+   }
+  },
+  {
+   "id": "1267045004",
+   "numero": "1267045004",
+   "resolution": "CA26 25 0266",
+   "date": "2026-11-02",
+   "unite": "Direction des services administratifs",
+   "objet": "Résiliation du contrat de services professionnels octroyé à Groupe Carbonic inc. ainsi que les contrats incidents accordés à Parallèle 54 - Expert conseil inc. et à Acoustikalab dans le cadre du projet de remplacement des unités de ventilation de la Maison de la culture et Bibliothèque Mont- Royal Conformément aux clauses contractuelles de résiliation prévues à leurs contrats respectifs ;",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=23",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Plateau-Mont-Royal met fin au contrat de services professionnels de Groupe Carbonic inc. (273 822,22 $, octroyé en mars 2025) ainsi qu'aux contrats liés de Parallèle 54 - Expert conseil inc. et d'AcoustikaLab.",
+    "Ces contrats portaient sur le remplacement des unités de ventilation de la Maison de la culture et Bibliothèque Mont-Royal.",
+    "Les études ont révélé des contraintes de bruit, de structure, d'intégration architecturale et d'urbanisme : aucun équipement standard ne répondait aux exigences et aucune solution n'a atteint un niveau de faisabilité suffisant.",
+    "La visibilité des équipements depuis les rues Berry et Rivard et le caractère patrimonial du site limitaient les options.",
+    "La Ville paiera les honoraires pour les services rendus jusqu'à la résiliation; les montants finaux seront connus à la réception des dernières factures.",
+    "Les équipements existants étant désuets, l'arrondissement a loué des unités de climatisation temporaires pour une deuxième année (53 574,45 $, du 11 mai au 11 septembre 2026).",
+    "Les études déjà réalisées serviront à préparer une future stratégie d'intervention sur le bâtiment."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "273 822,22 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 5847,
+    "sortie": 555
+   }
+  },
+  {
+   "id": "1267896012",
+   "numero": "1267896012",
+   "resolution": "CA26 25 0275",
+   "date": "2026-11-02",
+   "unite": "Direction du développement du territoire et des études techniques",
+   "objet": "Avis de motion et dépôt du projet du Règlement 2026-09 portant approbation du budget de fonctionnement de la Société de développement commercial Pignons rue Saint-Denis pour la période du 1er janvier au 31 décembre 2027 et imposant une cotisation Avis de motion est donné par la mairesse suppléante de l’arrondissement, Madame Marie Plourde, qu’à une prochaine séance du conseil, sera adopté le Règlement 2026-09 portant approbation du budget de fonctionnement de la Société de développement commercial Pignons rue Saint-Denis pour la période du 1er janvier au 31 décembre 2027 et imposant une cotisation. Le projet de règlement est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=77",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Plateau-Mont-Royal amorce l'adoption d'un règlement qui approuve le budget 2027 de la Société de développement commercial (SDC) Pignons rue Saint-Denis.",
+    "La SDC a fixé son budget pour 2027 à 586 817 $ lors de son assemblée générale du 9 septembre 2026.",
+    "Elle demande à la Ville de percevoir 333 500 $ en cotisations auprès de ses membres, soit les commerces du secteur.",
+    "La cotisation est calculée à 100 % selon la superficie : minimum 750 $, maximum 8 200 $ au rez-de-chaussée et 1 500 $ aux étages.",
+    "Le Service des finances facturera les membres en janvier et percevra les sommes en mars et juin, puis les remettra en entier à la SDC.",
+    "Calendrier prévu : avis de motion le 2 novembre 2026, adoption du règlement le 7 décembre 2026, imposition des cotisations en février 2027.",
+    "L'arrondissement indique que le règlement n'a pas d'impact sur son cadre financier."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "333 500 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 5578,
+    "sortie": 474
+   }
+  },
+  {
+   "id": "1260562002",
+   "numero": "1260562002",
+   "resolution": "CA26 25 0269",
+   "date": "2026-11-02",
+   "unite": "Direction des services administratifs",
+   "objet": "Adoption du calendrier des séances ordinaires du conseil d'arrondissement du Plateau-Mont- Royal pour l'année 2027",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=44",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Plateau-Mont-Royal fixe les dates de ses 10 séances ordinaires du conseil pour 2027.",
+    "Les séances commencent à 18 h 30, sauf celle du 5 avril 2027, qui débute à 16 h.",
+    "Six séances ont lieu à la Maison de la culture du Plateau-Mont-Royal (465, avenue du Mont-Royal Est) : 1er février, 8 mars, 3 mai, 7 septembre, 4 octobre, 1er novembre et 6 décembre.",
+    "Les séances de juin et juillet se tiennent au Resto Robin des bois (3933, avenue du Parc-La-Fontaine); celle d'avril, à l'École secondaire Jeanne-Mance (4240, rue de Bordeaux).",
+    "Toutes les séances sont des lundis, sauf celle du mardi 7 septembre 2027.",
+    "Les séances extraordinaires auront lieu au bureau d'arrondissement (201, avenue Laurier Est) ou à distance.",
+    "Le calendrier sera annoncé par un avis public sur le site de l'arrondissement, ainsi que dans l'infolettre et la page Facebook du Plateau."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 4565,
+    "sortie": 505
+   }
+  },
+  {
+   "id": "1267566011",
+   "numero": "1267566011",
+   "resolution": "CA26 25 0273",
+   "date": "2026-11-02",
+   "unite": "Direction des services administratifs",
+   "objet": "Avis de motion et dépôt du projet du Règlement 2026-07 sur les tarifs de l'arrondissement du Plateau-Mont-Royal - Exercice financier 2027 Avis de motion est donné par la mairesse suppléante de l’arrondissement, Madame Marie Plourde, qu’à une prochaine séance du conseil, sera adopté le Règlement 2026-07 sur les tarifs de l'arrondissement du Plateau-Mont-Royal - Exercice financier 2027. Le projet de règlement est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=67",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Plateau-Mont-Royal prépare ses nouveaux tarifs pour 2027 : le projet de règlement est déposé le 2 novembre 2026, avec un avis de motion.",
+    "La plupart des tarifs augmenteraient de 5 %.",
+    "Les vignettes de stationnement et les tarifs des travaux publics augmenteraient plutôt de 3 %.",
+    "Les tarifs des cafés-terrasses resteraient gelés au niveau de 2026.",
+    "Pour l'Agence de mobilité durable, la hausse est étalée sur 3 ans, à 5 % par année.",
+    "Adoption prévue le 7 décembre 2026, entrée en vigueur le 1er janvier 2027, avec un avis public le 8 décembre.",
+    "Le document précise que ces tarifs servent à atteindre les objectifs de revenus du budget 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 3773,
+    "sortie": 393
+   }
+  },
+  {
+   "id": "1267943003",
+   "numero": "1267943003",
+   "resolution": "CA26 25 0271",
+   "date": "2026-11-02",
+   "unite": "Direction du développement du territoire et des études techniques",
+   "objet": "Offrir au conseil municipal, en vertu de l'article 85, alinéa 2 de la Charte de la Ville de Montréal, métropole du Québec (RLRQ, chapitre C-11.4), que l'arrondissement du Plateau Mont-Royal prenne en charge la conception, la coordination et la réalisation des interventions visant la reconstruction des réseaux d'aqueduc, le remplacement des entrées de service en plomb sur les portions publique et privée, en vertu du Règlement 20-030, sur certains tronçons de l'arrondissement du Plateau Mont-Royal dans le cadre de la mise en œuvre des programmations 2023-2032 de la Direction de la gestion des actifs (DGA) du Service de l'eau",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=54",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Plateau-Mont-Royal demande au conseil municipal la permission de gérer lui-même des travaux d'aqueduc et de remplacement des entrées d'eau en plomb, un pouvoir qui relève normalement du Service de l'eau.",
+    "Six tronçons sont visés : Mentana (Rachel à Napoléon), Gauthier (des Érables à Parthenais), Rivard (Saint-Joseph à Laurier), Henri-Julien (Mont-Royal à Villeneuve), Aylmer (Prince-Arthur Ouest à des Pins Ouest) et Marie-Anne (de l'Hôtel-de-Ville à Henri-Julien).",
+    "Les travaux touchent autant la partie publique que la partie privée des propriétés : entrées d'eau en plomb (ou en acier galvanisé en contact avec le plomb), aqueduc et égout.",
+    "Les propriétaires n'ont rien à payer : le Service de l'eau finance le remplacement des conduites et des entrées de service, et le Service des infrastructures du réseau routier paie les travaux de surface.",
+    "Échéancier annoncé : conception en cours, appel d'offres au début de 2027, travaux au printemps et à l'été 2027.",
+    "L'arrondissement devra faire approuver ses plans par le Service de l'eau et rendre compte de l'avancement et des dépenses sur demande."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 7598,
+    "sortie": 573
+   }
+  },
+  {
+   "id": "1269508001",
+   "numero": "1269508001",
+   "resolution": "CA26 25 0288",
+   "date": "2026-11-02",
+   "unite": "Direction du développement du territoire et des études techniques",
+   "objet": "Ordonnance afin de réduire les frais d'étude d'une demande d'un projet particulier à un tarif de 4 588 $ pour l'occupation d'un immeuble au 4664, rue Saint-Denis afin de permettre la consommation d'alcool, en usage complémentaire, dans certains espaces dont la salle de spectacle",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=155",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Plateau-Mont-Royal coupe de moitié les frais d'étude demandés au Théâtre du Rideau Vert, au 4664, rue Saint-Denis : 4 588 $ au lieu de 9 175 $.",
+    "Le théâtre veut déposer une demande de projet particulier (PPCMOI) pour permettre la consommation d'alcool dans la salle de spectacle, les loges et d'autres espaces accessibles au public.",
+    "Actuellement, le règlement d'urbanisme n'autorise un bar que dans un local distinct de la salle, occupant au plus 20 % de la superficie de spectacle.",
+    "L'arrondissement justifie le rabais par le statut d'organisme à but non lucratif du théâtre et par sa demande d'exemption des frais.",
+    "Le rabais s'applique seulement si la demande est déposée dans les 12 mois suivant l'adoption de la résolution.",
+    "L'ordonnance reste valide jusqu'au 31 décembre 2027, malgré l'adoption du nouveau règlement sur les tarifs de 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "4 588 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 4700,
+    "sortie": 469
+   }
+  },
+  {
+   "id": "1267566012",
+   "numero": "1267566012",
+   "resolution": "CA26 25 0289",
+   "date": "2026-11-02",
+   "unite": "Direction des services administratifs",
+   "objet": "Dépôt des rapports de délégation de pouvoirs aux fonctionnaires et employés pour la période du 1er au 30 septembre 2026 Conformément à l'article 477.2 de la Loi sur les cités et villes (chapitre C-19), le trésorier a déposé les certificats attestant l'existence des crédits suffisants aux fins mentionnées aux présentes. En vertu de l'article 130 de la Charte de la Ville de Montréal, métropole du Québec (chapitre C-11.4) et de l'article 477.2 de la Loi sur les cités et villes (chapitre C-19), il est requis de déposer au conseil d'arrondissement un rapport de toute décision prise relativement au pouvoir délégué, et ce à la première séance ordinaire tenue après l'expiration d'un délai de 25",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=159",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil de l'arrondissement du Plateau-Mont-Royal prend acte du dépôt du rapport des décisions prises par les fonctionnaires et employés en vertu des pouvoirs qui leur sont délégués, pour la période du 1er au 30 septembre 2026.",
+    "Il s'agit d'une formalité de reddition de comptes : aucun montant, aucun contrat ni aucune nouvelle obligation n'est décidé dans ce document."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 3332,
+    "sortie": 249
+   }
+  },
+  {
+   "id": "1263945017",
+   "numero": "1263945017",
+   "resolution": "CA26 25 0279",
+   "date": "2026-11-02",
+   "unite": "Direction des services administratifs",
+   "objet": "Avis de motion et dépôt du projet du Règlement 2026-13 autorisant un emprunt de 5 000 000 $ pour le financement des travaux relatifs aux bâtiments municipaux Avis de motion est donné par la mairesse de l’arrondissement, Madame Cathy Wong, qu’à une prochaine séance du conseil, sera adopté le Règlement 2026-13 autorisant un emprunt de 5 000 000 $ pour le financement des travaux relatifs aux bâtiments municipaux. Le projet de règlement est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=101",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Plateau-Mont-Royal prépare un emprunt de 5 000 000 $ pour financer des travaux sur ses bâtiments municipaux.",
+    "L'argent servira à la réfection et à la protection des bâtiments, dans le cadre du programme décennal d'immobilisations 2027-2036.",
+    "L'emprunt couvrira les deux premières années du programme non financées par des règlements déjà en vigueur.",
+    "Le remboursement de l'emprunt ne pourra pas dépasser 20 ans.",
+    "Étape du 2 novembre 2026 : avis de motion et dépôt du projet de règlement; adoption prévue le 7 décembre 2026.",
+    "Un registre sera tenu au plus tard le 21 janvier 2027, puis le règlement devra être approuvé par le ministère des Affaires municipales et de l'Habitation."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "5 000 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.790Z",
+   "jetons": {
+    "entree": 4116,
+    "sortie": 393
+   }
+  },
+  {
+   "id": "1260341009",
+   "numero": "1260341009",
+   "resolution": "CA26 25 0286",
+   "date": "2026-11-02",
+   "unite": "Direction du développement du territoire et des études techniques",
+   "objet": "Ordonnance interdisant la manœuvre de demi-tour depuis l'approche est, à l'intersection des rues Bernard Ouest et Hutchison",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=145",
+   "source": "sommaire",
+   "puces": [
+    "Le Plateau-Mont-Royal interdit les demi-tours depuis l'approche est de la rue Bernard Ouest, à l'intersection avec la rue Hutchison.",
+    "La mesure vise à protéger les piétons, nombreux à traverser cette intersection contrôlée par des arrêts aux quatre approches.",
+    "Ces demi-tours viennent surtout d'automobilistes qui contournent l'interdiction de virage à gauche à l'angle de l'avenue du Parc et de Bernard Ouest.",
+    "La signalisation sera installée d'ici la fin de 2026, avec un panonceau « nouvelle signalisation ».",
+    "Les travaux de signalisation sont exécutés par l'arrondissement d'Outremont, où le panneau doit être installé.",
+    "Une interdiction semblable existe déjà à l'approche ouest de Bernard Ouest et Jeanne-Mance.",
+    "Aucun changement n'est prévu à la géométrie de l'intersection."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.791Z",
+   "jetons": {
+    "entree": 4879,
+    "sortie": 426
+   }
+  },
+  {
+   "id": "1269556002",
+   "numero": "1269556002",
+   "resolution": "CA26 25 0270",
+   "date": "2026-11-02",
+   "unite": "Direction des travaux publics",
+   "objet": "Autorisation d'un virement de 230 000 $ provenant de la réserve neige afin d'assurer le financement nécessaire pour réaliser les opérations de déneigement requises d'ici la fin de l'exercice 2026",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=49",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Plateau-Mont-Royal pige 230 000 $ dans sa réserve neige pour financer le déneigement jusqu'au 31 décembre 2026.",
+    "La somme couvre l'achat de sel et d'abrasifs ainsi que les heures supplémentaires d'un possible chargement de neige d'ici la fin de l'année.",
+    "Le budget de 350 000 $ prévu pour le sel et les abrasifs était dépensé à 97,4 % au 16 octobre 2026, laissant seulement 9 212 $.",
+    "Les dépenses de sel et d'abrasifs sont passées de 324 952 $ en 2024 à 551 242 $ en 2025.",
+    "Le nombre d'opérations d'épandage a augmenté de 17 en 2023-2024 à 22 en 2025-2026; l'épisode de verglas d'avril a réduit la réserve de sel.",
+    "Les crédits libérés en fin d'année par la Division de la voirie serviront en priorité : si les 230 000 $ sont utilisés, un montant équivalent retournera à la réserve neige.",
+    "Sans ce virement, l'arrondissement prévoit un déficit lié aux opérations de déneigement."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "230 000,00 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.791Z",
+   "jetons": {
+    "entree": 4672,
+    "sortie": 511
+   }
+  },
+  {
+   "id": "CA26 25 0292",
+   "numero": null,
+   "resolution": "CA26 25 0292",
+   "date": "2026-11-02",
+   "unite": "Direction des services administratifs",
+   "objet": null,
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=pv&doc=8606#page=18",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement met fin à sa séance ordinaire du 2 novembre 2026, à 20 h 42."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.791Z",
+   "jetons": {
+    "entree": 1591,
+    "sortie": 136
+   }
+  },
+  {
+   "id": "1265636001",
+   "numero": "1265636001",
+   "resolution": "CA26 25 0267",
+   "date": "2026-11-02",
+   "unite": "Direction des services administratifs",
+   "objet": "Attribution d'un contrat à l'entreprise MGB Associés Inc. au montant de 314 392,24 $, taxes incluses, pour les travaux de restauration et de sécurisation d'une sortie de secours sur l'avenue Laurier au Centre du Plateau, pour une dépense totale de 392 990,30 $, taxes incluses - Appel d'offres public DSA54-26-11 (5 soumissionnaires)",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=28",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Plateau-Mont-Royal confie à MGB Associés inc. la restauration et la sécurisation d'une sortie de secours du Centre du Plateau, au 2275, boulevard Saint-Joseph Est, du côté de l'avenue Laurier.",
+    "Le contrat vaut 314 392,24 $, taxes incluses; avec 47 158,84 $ pour les imprévus et 31 439,22 $ de dépenses incidentes, la dépense totale atteint 392 990,30 $.",
+    "Cette sortie, fermée temporairement à cause de sa dégradation, sera démolie et reconstruite : palier, escalier, trottoir, portes, vitrages, mains courantes en acier inoxydable et réparations de béton.",
+    "Québec verse 180 048 $ par le Fonds de restauration des immeubles municipaux patrimoniaux; l'arrondissement paie les 212 942,30 $ restants.",
+    "MGB Associés inc. était la plus basse des 5 soumissions conformes, devançant la deuxième de 509,34 $.",
+    "La soumission dépasse de 57 % l'estimation des professionnels (250 000 $), un écart que ceux-ci jugent acceptable vu les conditions du marché et la disponibilité des sous-traitants.",
+    "Le bâtiment, construit en 1963, est reconnu comme bâtiment témoin d'intérêt patrimonial; ses escaliers extérieurs n'avaient jamais fait l'objet d'une réfection majeure."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "314 392,24 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.791Z",
+   "jetons": {
+    "entree": 7590,
+    "sortie": 616
+   }
+  },
+  {
+   "id": "1260341008",
+   "numero": "1260341008",
+   "resolution": "CA26 25 0285",
+   "date": "2026-11-02",
+   "unite": "Direction du développement du territoire et des études techniques",
+   "objet": "Ordonnance établissant l'implantation d'un panneau d'arrêt sur la rue de Mentana à l'intersection sud avec la rue Gilford",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=139",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Plateau-Mont-Royal ajoute un panneau d'arrêt sur la rue de Mentana, à l'approche nord de l'intersection sud avec la rue Gilford.",
+    "La décision fait suite à plusieurs requêtes de citoyens reçues au fil des ans pour cette intersection, fréquentée par des élèves des écoles du secteur.",
+    "Des saillies de trottoir et des plaques podotactiles avaient déjà été installées en 2022, mais les requêtes ont continué.",
+    "L'étude reconnaît que certains critères du ministère des Transports ne sont pas remplis, mais juge l'arrêt justifié pour la sécurité des piétons, cyclistes et enfants.",
+    "Des panneaux annonçant la nouvelle signalisation seront posés 30 jours avant l'implantation, puis 30 jours après sur toutes les approches.",
+    "Échéancier : adoption et pré-signal en novembre 2026, signalisation permanente en décembre 2026, marquage au sol au printemps 2027.",
+    "Les travaux seront faits par la Division de l'entretien de l'éclairage, de la signalisation et du marquage, qui facturera l'arrondissement."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.791Z",
+   "jetons": {
+    "entree": 5029,
+    "sortie": 503
+   }
+  },
+  {
+   "id": "1267896013",
+   "numero": "1267896013",
+   "resolution": "CA26 25 0276",
+   "date": "2026-11-02",
+   "unite": "Direction du développement du territoire et des études techniques",
+   "objet": "Avis de motion et dépôt du projet du Règlement 2026-10 portant approbation du budget de fonctionnement de la Société de développement commercial Laurier Ouest - Plateau-Mont-Royal pour la période du 1er janvier au 31 décembre 2027 et imposant une cotisation Avis de motion est donné par la mairesse suppléante de l’arrondissement, Madame Marie Plourde, qu’à une prochaine séance du conseil, sera adopté le Règlement 2026-10 portant approbation du budget de fonctionnement de la Société de développement commercial rue Laurier Ouest - Plateau-Mont-Royal pour la période du 1er janvier au 31 décembre 2027 et imposant une cotisation. Le projet de règlement est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706#page=83",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement du Plateau-Mont-Royal amorce l'adoption d'un règlement approuvant le budget 2027 de la Société de développement commercial (SDC) Laurier Ouest et imposant une cotisation à ses membres.",
+    "La SDC demande à la Ville de percevoir 160 000,00 $ auprès des commerçants ayant une place d'affaires dans l'arrondissement.",
+    "Le budget total de la SDC, qui chevauche le Plateau-Mont-Royal et Outremont, atteint 522 386 $ pour 2027; la part du Plateau est fixée à 316 855,00 $.",
+    "La cotisation se calcule à 100 % selon la superficie du commerce, avec un taux réduit pour les établissements aux étages et dans les rues transversales.",
+    "Au rez-de-chaussée, la cotisation va de 800 $ à 2 250 $; aux étages, de 700 $ à 1 275 $.",
+    "Calendrier : avis de motion le 2 novembre 2026, adoption prévue le 7 décembre 2026, facturation par le Service des finances en février 2027, perception en mars et juin.",
+    "Les sommes perçues sont entièrement remises à la SDC; le règlement n'a pas d'impact sur le budget de l'arrondissement."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "160 000,00 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-12T02:35:52.792Z",
+   "jetons": {
+    "entree": 5958,
+    "sortie": 536
    }
   },
   {

@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-10T00:11:51.928Z",
+ "generatedAt": "2026-12-12T02:25:57.622Z",
  "source": "https://ville.montreal.qc.ca/documents/Adi_Public/",
  "licence": "Documents publics de la Ville de Montréal — reproduction avec mention de la source, lecture gratuite (voir README).",
  "methode": "Sondage des noms de fichiers publiés : l'existence du document prouve la séance. Les séances extraordinaires, dont l'heure est imprévisible, ne sont pas couvertes. Le Plateau-Mont-Royal, qui publie par sa page et non sous Adi_Public, est lu depuis cette page : la date vient du document lui-même (voir lib/plateau.js).",
  "annee": 2026,
  "partiel": false,
- "nombre": 182,
- "requetes": 1987,
+ "nombre": 183,
+ "requetes": 1979,
  "parArrondissement": [
   {
    "arrondissement": "Ahuntsic-Cartierville",
    "seances": 9,
    "nouvelles": 0,
-   "requetes": 124
+   "requetes": 125
   },
   {
    "arrondissement": "Anjou",
@@ -66,13 +66,13 @@
    "arrondissement": "Pierrefonds-Roxboro",
    "seances": 11,
    "nouvelles": 0,
-   "requetes": 45
+   "requetes": 43
   },
   {
    "arrondissement": "Le Plateau-Mont-Royal",
-   "seances": 11,
-   "nouvelles": 0,
-   "requetes": 1
+   "seances": 12,
+   "nouvelles": 1,
+   "requetes": 4
   },
   {
    "arrondissement": "Rivière-des-Prairies–Pointe-aux-Trembles",
@@ -113,8 +113,8 @@
   {
    "arrondissement": "Ville-Marie",
    "seances": 10,
-   "nouvelles": 1,
-   "requetes": 92
+   "nouvelles": 0,
+   "requetes": 82
   },
   {
    "arrondissement": "Villeray–Saint-Michel–Parc-Extension",
@@ -1950,9 +1950,10 @@
    "variante": "ORDI",
    "source": "page « Ordres du jour et procès-verbaux » de l'arrondissement (visualiseur)",
    "documents": {
-    "ODJ": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706"
+    "ODJ": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706",
+    "PV": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=pv&doc=8606"
    },
-   "preuve": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17706"
+   "preuve": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=pv&doc=8606"
   },
   {
    "id": "CA_Rpp_2026-11-02_19h00",
@@ -2078,6 +2079,21 @@
    "variante": "ORDI",
    "source": "sondage des documents publiés",
    "preuve": "CA_Vma_ODJ_LPP_ORDI_2026-11-10_18h30_FR.pdf"
+  },
+  {
+   "id": "CA_Pmr_2026-11-19_13h30",
+   "instance": "CA_Pmr",
+   "arrondissement": "Le Plateau-Mont-Royal",
+   "nomInstance": "Conseil d'arrondissement du Plateau-Mont-Royal",
+   "date": "2026-11-19",
+   "heure": "13h30",
+   "variante": "EXTRA",
+   "source": "page « Ordres du jour et procès-verbaux » de l'arrondissement (visualiseur)",
+   "documents": {
+    "ODJ": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=odj&doc=17830",
+    "PV": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=pv&doc=8607"
+   },
+   "preuve": "https://ville.montreal.qc.ca/sel/adi-public/afficherpdf/fichier.pdf?typeDoc=pv&doc=8607"
   },
   {
    "id": "CA_Anj_2026-12-01_19h00",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T23:51:40.850Z",
+ "generatedAt": "2026-12-12T02:05:54.533Z",
  "cheminsLus": [
   "/documents/Adi_Public/",
   "/api/3/action/",
@@ -46,7 +46,7 @@
    "erreur": null,
    "toutInterdit": false,
    "reglesConcernantNosChemins": [],
-   "texte": "User-Agent: *\n\nDisallow: /en/search?*\nDisallow: /recherche?*\n\nDisallow: /*?*q=*\n\n# Disallow: /*?arrondissement=*\n\nDisallow: /*?*dc_*\nDisallow: /*?*sioc_*\nDisallow: /*?*mtl_*\n\n### Calendriers\n\n# prévenir le crawling dans les calendriers thématiques - on le fait déjà dans le calendrier global\nDisallow: /calendrier-culturel?*\nDisallow: /calendrier-expositions?*\nDisallow: /calendrier-loisirs-et-sports?*\nDisallow: /calendrier-participation-publique?*\nDisallow: /calendrier-vie-de-quartier?*\n\nDisallow: /en/arts-and-culture-calendar?*\nDisallow: /en/exhibitions-calendar?*\nDisallow: /en/sports-and-recreation-calendar?*\nDisallow: /en/public-participation-calendar?*\nDisallow: /en/neighbourhood-life-calendar?*\n\n### règles par \"section\" du site\n\n# Avis et alertes - ne pas indexer les alertes\n# = on bloque tout à partir d'une \"recherche\", incluant la pagination\nDisallow: /avis-et-alertes?*\nDisallow: /alertes/*\nDisallow: /en/notices-and-alerts?page=*\nDisallow: /en/alerts/*\n\n# Règlements (SN) ne pas indexer les règlements\n# = on bloque tout à partir d'une \"recherche\", incluant la pagination\nDisallow: /*reglements-municipaux/recherche*\n\n### règles diverses - en vrac\n\nDisallow: /*?fbclid*\n\n### Ajout du fichier sitemap.xml\n\n# En attente d'un fichier optimisé et mis à jour\n# Sera également renseigné dans la Google Search Console\n"
+   "texte": "User-Agent: *\n\nDisallow: /en/search?*\nDisallow: /recherche?*\n\nDisallow: /*?*q=*\n\n# Disallow: /*?arrondissement=*\n\nDisallow: /*?*dc_*\nDisallow: /*?*sioc_*\nDisallow: /*?*mtl_*\n\n### Calendriers\n\n# prévenir le crawling dans les calendriers thématiques - on le fait déjà dans le calendrier global\nDisallow: /calendrier-culturel?*\nDisallow: /calendrier-expositions?*\nDisallow: /calendrier-loisirs-et-sports?*\nDisallow: /calendrier-participation-publique?*\nDisallow: /calendrier-vie-de-quartier?*\n\nDisallow: /en/arts-and-culture-calendar?*\nDisallow: /en/exhibitions-calendar?*\nDisallow: /en/sports-and-recreation-calendar?*\nDisallow: /en/public-participation-calendar?*\nDisallow: /en/neighbourhood-life-calendar?*\n\n### règles par \"section\" du site\n\n# Avis et alertes - ne pas indexer les alertes\n# = on bloque tout à partir d'une \"recherche\", incluant la pagination\nDisallow: /avis-et-alertes?*\nDisallow: /alertes/*\nDisallow: /en/notices-and-alerts?page=*\nDisallow: /en/alerts/*\n\n# Règlements (SN) ne pas indexer les règlements\n# = on bloque tout pour reglements-municipaux\nDisallow: /reglements-municipaux/*\nDisallow: /en/reglements-municipaux/*\n\n### règles diverses - en vrac\n\nDisallow: /*?fbclid*\n\n### Ajout du fichier sitemap.xml\n\n# En attente d'un fichier optimisé et mis à jour\n# Sera également renseigné dans la Google Search Console\n"
   }
  ]
 }
