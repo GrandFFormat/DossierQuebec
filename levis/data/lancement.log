@@ -2,7 +2,7 @@
 > dossiervillelevis@0.1.0 refresh
 > node scripts/refresh.js
 
-Code : commit a765fa8 — Node v22.23.5
+Code : commit 19b5435 — Node v22.23.5
 
 === Syntaxe du JavaScript du site ===
 
@@ -22,23 +22,25 @@ https://www.donneesquebec.ca/robots.txt : règles sur nos chemins : disallow /re
 https://levis-website-resources.s3.bhs.io.cloud.ovh.net/robots.txt : HTTP 403 Forbidden sur https://levis-website-resources.s3.bhs.io.cloud.ovh.net/robots.txt
 
 === Calendrier des séances ===
-81 séance(s) en 2026 écrites dans data/seances.json.
+82 séance(s) en 2026 écrites dans data/seances.json.
   CAD     12 séances, 8 avec procès-verbal
-  CV      21 séances, 19 avec procès-verbal
-  CACCO   12 séances, 9 avec procès-verbal
+  CV      22 séances, 19 avec procès-verbal
+  CACCO   12 séances, 10 avec procès-verbal
   CACCE   12 séances, 11 avec procès-verbal
   CE      24 séances, 24 avec procès-verbal
 ⚠ 3 entrée(s) sans instance reconnue : Forum citoyen : contribuez à l’avenir de Lévis | Forum citoyen : contribuez à l’avenir de Lévis | Forum citoyen : contribuez à l’avenir de Lévis
 
 === Décisions de l'année ===
+CACCO_2026-11-18 : 5 pages, 11 résolutions, 0 liées à un sommaire, 0 vote(s) nominal(aux)
+⚠ CACCO_2026-11-18 : liste des présences non reconnue.
 
-2468 décisions écrites dans data/decisions.json — 0 séance(s) lue(s) cette fois, 8 en attente de procès-verbal.
-0 nouveauté(s) depuis la dernière exécution.
+2480 décisions écrites dans data/decisions.json — 1 séance(s) lue(s) cette fois, 7 en attente de procès-verbal.
+12 nouveauté(s) depuis la dernière exécution.
 
 Pastilles thématiques :
-    813  Urbanisme
-    635  Procédure
-    204  Administration
+    818  Urbanisme
+    641  Procédure
+    205  Administration
     155  Transport
     102  Finances
      84  Contrats
@@ -53,10 +55,10 @@ Pastilles thématiques :
      27  Développement économique
      21  Culture et patrimoine
      18  Immobilier
-    162  (classées par défaut — aucune règle n'a tranché)
+    163  (classées par défaut — aucune règle n'a tranché)
 
-=== Votes nominatifs (depuis 2026-10-11) ===
-Fenêtre depuis 2026-10-11 : 9 séance(s) relue(s), 17 vote(s) conservé(s) du fichier précédent.
+=== Votes nominatifs (depuis 2026-10-13) ===
+Fenêtre depuis 2026-10-13 : 9 séance(s) relue(s), 17 vote(s) conservé(s) du fichier précédent.
 
 20 votes nominaux écrits dans data/votes.json (9 procès-verbaux analysés).
 0 portent un avertissement d'extraction (à vérifier à la main).
@@ -73,11 +75,11 @@ Finances : taux 2026 (0.6361 $/100 $), dépenses réelles 2025 (360.3 M$).
 Votes par décision : 18 décisions, 18 noms.
 
 === Lexique, mesuré sur les procès-verbaux ===
-✖ 15 procès-verbal/aux de 2026 en cache (la dernière mesure en portait 55) — cache de texte incomplet : data/lexique.json de la veille est conservé.
+✖ 16 procès-verbal/aux de 2026 en cache (la dernière mesure en portait 55) — cache de texte incomplet : data/lexique.json de la veille est conservé.
 ⚠ « Lexique, mesuré sur les procès-verbaux » a échoué (code 1) — on garde les données précédentes, ça attendra.
 
 === Résumés en langage clair ===
-Sommaires depuis 2026-10-11 pas encore résumés (plafond : 120)…
+Sommaires depuis 2026-10-13 pas encore résumés (plafond : 120)…
 672 déjà résumés, 0 à faire.
 Rien à générer. (--force pour tout regénérer.)
 
@@ -87,14 +89,14 @@ Récapitulatifs des projets : rien de nouveau.
 === Projets pour « Mes dossiers » ===
 Projets publics : 4 projets · index 3.1 Ko · fichiers de projet 57 Ko au total.
 Décisions attendues : 39 dossiers en attente, dont 0 avec une date cible · 56.2 Ko.
-Dossiers de l'année : 1835 · 1363 Ko · organismes suggérés : 109.
-Décisions récentes : 266 dossiers depuis le 2026-10-10 · 230 Ko.
+Dossiers de l'année : 1846 · 1368 Ko · organismes suggérés : 109.
+Décisions récentes : 277 dossiers depuis le 2026-10-10 · 236 Ko.
 
 === Chiffres de la page Abonnement ===
-Travail public : 3174 documents, 615 résumés, 20 votes, 4 projets.
+Travail public : 3186 documents, 615 résumés, 20 votes, 4 projets.
 
 === En bref, séance par séance ===
-Séances : 19, appels : 0, rejets : 0, coût : 0.000 $ US
+Séances : 20, appels : 1, rejets : 0, coût : 0.003 $ US
 
 === Décisions récentes dans la page (Google) ===
 levis : 30 décisions écrites dans la page des décisions (inchangé).

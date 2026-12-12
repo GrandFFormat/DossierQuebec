@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T00:17:38.436Z",
+ "generatedAt": "2026-12-12T02:43:54.992Z",
  "modele": "claude-haiku-4-5",
  "genereParIA": true,
  "avertissement": "Phrase de résumé générée par IA à partir des décisions de la séance ; les points marquants sont choisis sans IA. Le procès-verbal officiel fait foi.",
@@ -94,6 +94,83 @@
    "motsEssais": 1,
    "genereLe": "2026-11-25T19:32:44.848Z",
    "motsThemes": [
+    null
+   ]
+  },
+  {
+   "id": "CACCO_2026-11-18",
+   "instance": "Conseil d'arrondissement des Chutes-de-la-Chaudière-Ouest",
+   "instanceEn": "Chutes-de-la-Chaudière-Ouest borough council",
+   "date": "2026-11-18",
+   "nDecisions": 6,
+   "pv": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/11_2026-11-18_CACCO-2026-0173-a-CACCO-2026-0183.pdf",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "urbanisme",
+     "n": 5
+    }
+   ],
+   "points": [
+    {
+     "id": "CACCO-2026-0176",
+     "numero": "CACCO-2026-0176",
+     "titre": "Rapport sur la consultation écrite",
+     "titreEn": null,
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "administration"
+    },
+    {
+     "id": "CACCO-2026-0177",
+     "numero": "CACCO-2026-0177",
+     "titre": "Demande de dérogation mineure — Hauteur et superficie d’occupation au sol d’un garage détaché — 764, route Marie-Victorin (secteur Saint-Nicolas) — lot 2 659 505 du cadastre du Québec",
+     "titreEn": null,
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "urbanisme"
+    },
+    {
+     "id": "CACCO-2026-0178",
+     "numero": "CACCO-2026-0178",
+     "titre": "Demande de dérogation mineure — Marges de recul avant, latérale et arrière pour une habitation unifamiliale isolée — 1008, chemin des Gélinottes (secteur Saint-Nicolas) — lot 1 963 450 du cadastre du Québec",
+     "titreEn": null,
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "urbanisme"
+    },
+    {
+     "id": "CACCO-2026-0179",
+     "numero": "CACCO-2026-0179",
+     "titre": "Usage conditionnel — Logement additionnel à l’étage de l’habitation unifamiliale isolée — 1195, chemin Dion (secteur Saint-Nicolas) — lot 2 245 216 du cadastre du Québec",
+     "titreEn": null,
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "urbanisme"
+    }
+   ],
+   "signature": "6:0",
+   "phrase": "Le conseil d'arrondissement a approuvé plusieurs demandes de dérogation mineure de zonage et d'usages conditionnels pour des habitations unifamiliales isolées dans les secteurs Saint-Nicolas, Saint-Étienne-de-Lauzon et Saint-Rédempteur, ainsi que des rénovations extérieures.",
+   "phraseEn": "The borough council approved several applications for minor zoning variances and conditional uses for single-family detached homes in the Saint-Nicolas, Saint-Étienne-de-Lauzon and Saint-Rédempteur sectors, as well as exterior renovations.",
+   "motsCles": [
+    "dérogation mineure de zonage",
+    "usages conditionnels",
+    "habitations unifamiliales"
+   ],
+   "motsClesEn": [
+    "minor zoning variances",
+    "conditional uses",
+    "exterior renovations"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-12T02:43:54.982Z",
+   "motsThemes": [
+    "urbanisme",
+    "environnement",
     null
    ]
   },
@@ -1634,10 +1711,6 @@
   {
    "instance": "Conseil de la Ville",
    "date": "2026-11-23"
-  },
-  {
-   "instance": "Conseil d'arrondissement des Chutes-de-la-Chaudière-Ouest",
-   "date": "2026-11-18"
   },
   {
    "instance": "Conseil d'arrondissement de Desjardins",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T00:17:31.907Z",
+ "generatedAt": "2026-12-12T02:43:43.931Z",
  "source": "https://levis.ca/fr/ville/conseil-municipal/seances-du-conseil-municipal/archives-des-seances-du-conseil-municipal",
  "licence": "Documents publics de la Ville de Lévis — reproduits avec mention de la source et lien vers le document officiel, lecture gratuite (voir README).",
  "parametres": {
@@ -13,11 +13,11 @@
   ]
  },
  "partiel": false,
- "totalDisponible": 2468,
- "nombre": 2468,
- "nouveauxDepuisDerniereExecution": 0,
- "seancesLues": 71,
- "seancesEnAttente": 8,
+ "totalDisponible": 2480,
+ "nombre": 2480,
+ "nouveauxDepuisDerniereExecution": 12,
+ "seancesLues": 72,
+ "seancesEnAttente": 7,
  "themes": {
   "procedure": {
    "libelle": "Procédure",
@@ -88,16 +88,16 @@
    "couleur": "#0D9488"
   }
  },
- "sansTheme": 162,
+ "sansTheme": 163,
  "facettes": {
   "type": [
    {
     "valeur": "Résolution",
-    "n": 1497
+    "n": 1503
    },
    {
     "valeur": "Procédure",
-    "n": 395
+    "n": 400
    },
    {
     "valeur": "Dépôt",
@@ -113,7 +113,7 @@
    },
    {
     "valeur": "Procès-verbal",
-    "n": 71
+    "n": 72
    },
    {
     "valeur": "Projet de règlement",
@@ -139,22 +139,22 @@
    },
    {
     "valeur": "Conseil d'arrondissement des Chutes-de-la-Chaudière-Ouest",
-    "n": 167
+    "n": 179
    }
   ],
   "unite": [],
   "theme": [
    {
     "valeur": "urbanisme",
-    "n": 813
+    "n": 818
    },
    {
     "valeur": "procedure",
-    "n": 635
+    "n": 641
    },
    {
     "valeur": "administration",
-    "n": 204
+    "n": 205
    },
    {
     "valeur": "transport",
@@ -334,11 +334,14 @@
    "titre": "Séance ordinaire du 18 novembre 2026",
    "page": "https://levis.ca/fr/ville/organisation-municipale/participation-citoyenne/calendrier-participation-citoyenne/seance-ordinaire-du-18-novembre-2026",
    "annulee": false,
-   "pv": null,
-   "pvModifieLe": null,
+   "pv": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/11_2026-11-18_CACCO-2026-0173-a-CACCO-2026-0183.pdf",
+   "pvModifieLe": "2026-12-10T09:41:55-05:00",
    "odj": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/2026-11-18_CACCO_Ordre_du_jour.pdf",
    "documents": [],
-   "etat": "procès-verbal non publié"
+   "etat": "lue",
+   "versionLecture": 10,
+   "nombreResolutions": 11,
+   "lueLe": "2026-12-12"
   },
   {
    "id": "CE_2026-11-17",
@@ -2809,6 +2812,300 @@
    "voteEnregistre": false,
    "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/Ordres-du-jour/2026/PROJET-PV-CV-2026-11-24-CV3852-a-CV3892.pdf#page=14",
    "nouveau": false,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CACCO_2026-11-18_PV",
+   "numero": null,
+   "objet": "Procès-verbal — Conseil d'arrondissement des Chutes-de-la-Chaudière-Ouest, séance ordinaire du 18 novembre 2026",
+   "date": "2026-11-18",
+   "annee": "2026",
+   "type": "Procès-verbal",
+   "instance": "Conseil d'arrondissement des Chutes-de-la-Chaudière-Ouest",
+   "instanceCode": "CACCO",
+   "seanceId": "CACCO_2026-11-18",
+   "variante": "ORDI",
+   "unite": null,
+   "dossier": null,
+   "sommaires": [],
+   "sommaireId": null,
+   "sommairePdf": null,
+   "resultat": null,
+   "voteEnregistre": false,
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/11_2026-11-18_CACCO-2026-0173-a-CACCO-2026-0183.pdf",
+   "nombreResolutions": 11,
+   "nombrePages": 5,
+   "nouveau": true,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CACCO-2026-0173",
+   "numero": "CACCO-2026-0173",
+   "objet": "Adoption de l’ordre du jour",
+   "date": "2026-11-18",
+   "annee": "2026",
+   "type": "Procédure",
+   "instance": "Conseil d'arrondissement des Chutes-de-la-Chaudière-Ouest",
+   "instanceCode": "CACCO",
+   "seanceId": "CACCO_2026-11-18",
+   "variante": "ORDI",
+   "unite": null,
+   "dossier": null,
+   "sommaires": [],
+   "sommaireId": null,
+   "sommairePdf": null,
+   "resultat": "Adoptée à l'unanimité",
+   "voteEnregistre": false,
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/11_2026-11-18_CACCO-2026-0173-a-CACCO-2026-0183.pdf#page=1",
+   "nouveau": true,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CACCO-2026-0174",
+   "numero": "CACCO-2026-0174",
+   "objet": "Période de questions du public",
+   "date": "2026-11-18",
+   "annee": "2026",
+   "type": "Procédure",
+   "instance": "Conseil d'arrondissement des Chutes-de-la-Chaudière-Ouest",
+   "instanceCode": "CACCO",
+   "seanceId": "CACCO_2026-11-18",
+   "variante": "ORDI",
+   "unite": null,
+   "dossier": null,
+   "sommaires": [],
+   "sommaireId": null,
+   "sommairePdf": null,
+   "resultat": null,
+   "voteEnregistre": false,
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/11_2026-11-18_CACCO-2026-0173-a-CACCO-2026-0183.pdf#page=1",
+   "nouveau": true,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CACCO-2026-0175",
+   "numero": "CACCO-2026-0175",
+   "objet": "Approbation du procès-verbal de la séance ordinaire du 21 octobre 2026",
+   "date": "2026-11-18",
+   "annee": "2026",
+   "type": "Procédure",
+   "instance": "Conseil d'arrondissement des Chutes-de-la-Chaudière-Ouest",
+   "instanceCode": "CACCO",
+   "seanceId": "CACCO_2026-11-18",
+   "variante": "ORDI",
+   "unite": null,
+   "dossier": null,
+   "sommaires": [],
+   "sommaireId": null,
+   "sommairePdf": null,
+   "resultat": "Adoptée à l'unanimité",
+   "voteEnregistre": false,
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/11_2026-11-18_CACCO-2026-0173-a-CACCO-2026-0183.pdf#page=1",
+   "nouveau": true,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CACCO-2026-0176",
+   "numero": "CACCO-2026-0176",
+   "objet": "Rapport sur la consultation écrite",
+   "date": "2026-11-18",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement des Chutes-de-la-Chaudière-Ouest",
+   "instanceCode": "CACCO",
+   "seanceId": "CACCO_2026-11-18",
+   "variante": "ORDI",
+   "unite": null,
+   "dossier": null,
+   "sommaires": [],
+   "sommaireId": null,
+   "sommairePdf": null,
+   "resultat": "Adoptée à l'unanimité",
+   "voteEnregistre": false,
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/11_2026-11-18_CACCO-2026-0173-a-CACCO-2026-0183.pdf#page=2",
+   "nouveau": true,
+   "theme": "administration",
+   "themeSource": "defaut"
+  },
+  {
+   "id": "CACCO-2026-0177",
+   "numero": "CACCO-2026-0177",
+   "objet": "Demande de dérogation mineure — Hauteur et superficie d’occupation au sol d’un garage détaché — 764, route Marie-Victorin (secteur Saint-Nicolas) — lot 2 659 505 du cadastre du Québec",
+   "date": "2026-11-18",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement des Chutes-de-la-Chaudière-Ouest",
+   "instanceCode": "CACCO",
+   "seanceId": "CACCO_2026-11-18",
+   "variante": "ORDI",
+   "unite": null,
+   "dossier": null,
+   "sommaires": [],
+   "sommaireId": null,
+   "sommairePdf": null,
+   "resultat": "Adoptée à l'unanimité",
+   "dispositif": [
+    "DE REFUSER la demande de dérogation mineure, laquelle aurait eu pour effet de rendre conforme, pour la construction d’un garage détaché : - la hauteur maximale à 6,3 mètres, au lieu de 5 mètres et sans excéder la hauteur de la résidence ; - la superficie d’occupation au sol maximale à 111,5 mètres carrés, au lieu de 75 mètres carrés, tel que prescrit par l’article 158 au tableau intitulé « Garage détaché » du Règlement RV-2011-11-23 sur le zonage et le lotissement (et ses amendements), selon les plans de L&M Design, révisés le 11 septembre 2026 et joints à la demande de dérogation mineure signée par le requérant le 17 septembre 2026 (pour l’objet de la dérogation mineure uniquement), pour les motifs suivants : - la demande présente un motif de convenance ou de commodité pour le requérant alors qu’il est possible de présenter un projet fonctionnel et conforme à la réglementation ; - l’application du règlement n’entraîne pas de préjudice sérieux pour le requérant ; - l’acceptation de la demande pourrait porter atteinte à la jouissance du droit de propriété des propriétaires voisins ; - l’existence d’un risque de précédent ; - l’absence de caractère mineur de la demande."
+   ],
+   "refus": "refus",
+   "voteEnregistre": false,
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/11_2026-11-18_CACCO-2026-0173-a-CACCO-2026-0183.pdf#page=2",
+   "nouveau": true,
+   "theme": "urbanisme",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CACCO-2026-0178",
+   "numero": "CACCO-2026-0178",
+   "objet": "Demande de dérogation mineure — Marges de recul avant, latérale et arrière pour une habitation unifamiliale isolée — 1008, chemin des Gélinottes (secteur Saint-Nicolas) — lot 1 963 450 du cadastre du Québec",
+   "date": "2026-11-18",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement des Chutes-de-la-Chaudière-Ouest",
+   "instanceCode": "CACCO",
+   "seanceId": "CACCO_2026-11-18",
+   "variante": "ORDI",
+   "unite": null,
+   "dossier": null,
+   "sommaires": [],
+   "sommaireId": null,
+   "sommairePdf": null,
+   "resultat": "Adoptée à l'unanimité",
+   "dispositif": [
+    "D’ACCORDER la demande de dérogation mineure visant à rendre conforme, pour une habitation unifamiliale isolée : - la marge de recul avant à 2,26 mètres au lieu de 7,5 mètres ; - la marge de recul latérale gauche à 1,4 mètre au lieu de 2,0 mètres ; - la marge de recul arrière à 3,48 mètres au lieu de 7,5 mètres, tel que prescrit par l’article 18, en référence à la grille des spécifications de la zone H0200 du Règlement RV-2011-11-23 sur le zonage et le lotissement (et ses amendements), selon le plan annexé au certificat de localisation de Frédéric Baril, arpenteur-géomètre, daté du 30 juillet 2026 et joint à la demande de dérogation mineure signée par le requérant le 8 octobre 2026 (pour l’objet de la dérogation mineure uniquement), pour les motifs suivants : - l’application du règlement aurait pour effet de causer un préjudice sérieux au requérant ; - l’acceptation de la demande ne porte pas atteinte à la jouissance du droit de propriété des propriétaires voisins ; - l’absence de risque de précédent ; - le caractère mineur de la demande."
+   ],
+   "voteEnregistre": false,
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/11_2026-11-18_CACCO-2026-0173-a-CACCO-2026-0183.pdf#page=3",
+   "nouveau": true,
+   "theme": "urbanisme",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CACCO-2026-0179",
+   "numero": "CACCO-2026-0179",
+   "objet": "Usage conditionnel — Logement additionnel à l’étage de l’habitation unifamiliale isolée — 1195, chemin Dion (secteur Saint-Nicolas) — lot 2 245 216 du cadastre du Québec",
+   "date": "2026-11-18",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement des Chutes-de-la-Chaudière-Ouest",
+   "instanceCode": "CACCO",
+   "seanceId": "CACCO_2026-11-18",
+   "variante": "ORDI",
+   "unite": null,
+   "dossier": null,
+   "sommaires": [],
+   "sommaireId": null,
+   "sommairePdf": null,
+   "resultat": "Adoptée à l'unanimité",
+   "dispositif": [
+    "D’ACCORDER la demande visant à permettre un logement additionnel à l’étage de l’habitation unifamiliale isolée, selon les plans et documents suivants : - la demande d’autorisation d’un usage conditionnel signée le 29 septembre 2026 (incluant les documents s’y rattachant)."
+   ],
+   "voteEnregistre": false,
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/11_2026-11-18_CACCO-2026-0173-a-CACCO-2026-0183.pdf#page=3",
+   "nouveau": true,
+   "theme": "urbanisme",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CACCO-2026-0180",
+   "numero": "CACCO-2026-0180",
+   "objet": "Usage conditionnel — Logement additionnel au rez-de-chaussée de l’habitation unifamiliale isolée — 3558, route des Rivières (secteur Saint-Étienne-de-Lauzon) — lot 2 848 329 du cadastre du Québec",
+   "date": "2026-11-18",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement des Chutes-de-la-Chaudière-Ouest",
+   "instanceCode": "CACCO",
+   "seanceId": "CACCO_2026-11-18",
+   "variante": "ORDI",
+   "unite": null,
+   "dossier": null,
+   "sommaires": [],
+   "sommaireId": null,
+   "sommairePdf": null,
+   "resultat": "Adoptée à l'unanimité",
+   "dispositif": [
+    "D’ACCORDER la demande visant à permettre un logement additionnel au rez-de-chaussée de l’habitation unifamiliale isolée, selon les plans et documents suivants : - la demande d’autorisation d’un usage conditionnel signée le 19 juin 2026 (incluant les documents s’y rattachant)."
+   ],
+   "voteEnregistre": false,
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/11_2026-11-18_CACCO-2026-0173-a-CACCO-2026-0183.pdf#page=4",
+   "nouveau": true,
+   "theme": "urbanisme",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CACCO-2026-0181",
+   "numero": "CACCO-2026-0181",
+   "objet": "PIIAP — Rénovations extérieures — 2405, route des Rivières (secteur Saint-Rédempteur)",
+   "date": "2026-11-18",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement des Chutes-de-la-Chaudière-Ouest",
+   "instanceCode": "CACCO",
+   "seanceId": "CACCO_2026-11-18",
+   "variante": "ORDI",
+   "unite": null,
+   "dossier": null,
+   "sommaires": [],
+   "sommaireId": null,
+   "sommairePdf": null,
+   "resultat": "Adoptée à l'unanimité",
+   "dispositif": [
+    "D’APPROUVER les travaux de rénovation en lien avec la demande de permis numéro 414266 modifiée par le courriel du 13 novembre 2026, incluant les documents annexés dont les plans de Camille Chartray, architecte, datés du 12 novembre 2026, document de 6 pages. Il est également précisé que les deux options de configuration de marquise sont approuvées, au choix du requérant."
+   ],
+   "voteEnregistre": false,
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/11_2026-11-18_CACCO-2026-0173-a-CACCO-2026-0183.pdf#page=4",
+   "nouveau": true,
+   "theme": "urbanisme",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CACCO-2026-0182",
+   "numero": "CACCO-2026-0182",
+   "objet": "Période d’intervention des membres du conseil",
+   "date": "2026-11-18",
+   "annee": "2026",
+   "type": "Procédure",
+   "instance": "Conseil d'arrondissement des Chutes-de-la-Chaudière-Ouest",
+   "instanceCode": "CACCO",
+   "seanceId": "CACCO_2026-11-18",
+   "variante": "ORDI",
+   "unite": null,
+   "dossier": null,
+   "sommaires": [],
+   "sommaireId": null,
+   "sommairePdf": null,
+   "resultat": null,
+   "voteEnregistre": false,
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/11_2026-11-18_CACCO-2026-0173-a-CACCO-2026-0183.pdf#page=5",
+   "nouveau": true,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CACCO-2026-0183",
+   "numero": "CACCO-2026-0183",
+   "objet": "Levée de la séance",
+   "date": "2026-11-18",
+   "annee": "2026",
+   "type": "Procédure",
+   "instance": "Conseil d'arrondissement des Chutes-de-la-Chaudière-Ouest",
+   "instanceCode": "CACCO",
+   "seanceId": "CACCO_2026-11-18",
+   "variante": "ORDI",
+   "unite": null,
+   "dossier": null,
+   "sommaires": [],
+   "sommaireId": null,
+   "sommairePdf": null,
+   "resultat": "Adoptée à l'unanimité",
+   "voteEnregistre": false,
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/11_2026-11-18_CACCO-2026-0173-a-CACCO-2026-0183.pdf#page=5",
+   "nouveau": true,
    "theme": "procedure",
    "themeSource": "objet"
   },
