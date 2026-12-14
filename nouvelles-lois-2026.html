@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Consentement (Loi 25) : par défaut, Google Analytics n'a PAS le droit de déposer de témoins.
+     La bannière (commun/consentement.js) passe analytics_storage à « granted » après « Accepter ». -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-87R1S6SR9Y"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-87R1S6SR9Y', { content_group: 'Assemblée' });
+</script>
+<script src="/commun/consentement.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+/* La langue, avant d'afficher quoi que ce soit — EXACTEMENT la décision de langueDeDepart
+   (commun/dq.js) : « ?lang=en » dans l'adresse, sinon le choix gardé dans dvq:langue (commun à
+   tout le site) ; en revenant par Précédent ou Suivant, le choix gardé passe avant l'adresse.
+   En anglais, la page reste cachée le temps que dq.js la traduise : 1,5 s au plus, même s'il
+   échoue. lang="en" n'est posé qu'au moment de traduire (dq.js) : si la traduction n'arrive pas,
+   la page française ne s'annonce pas en anglais.
+   Tout est dans une fonction : une variable globale ici entrerait en collision avec les
+   déclarations de dq.js et le ferait planter en entier. */
+(function(){
+  try{
+    var valide = function(l){ return l === 'en' || l === 'fr'; };
+    var gardee = null;
+    try{ gardee = localStorage.getItem('dvq:langue'); }catch(e){}
+    var q = new URLSearchParams(location.search).get('lang');
+    var nav = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+    var parHistorique = !!nav && nav.type === 'back_forward';
+    var choix = (parHistorique && valide(gardee)) ? gardee : (valide(q) ? q : gardee);
+    if(choix !== 'en') return;
+    var racine = document.documentElement;
+    racine.classList.add('dq-en');
+    setTimeout(function(){ racine.classList.add('dq-pret'); }, 1500);
+  }catch(e){}
+})();
+</script>
+<title>Nouvelles lois au Québec en 2026 — DossierQuébec</title>
+<meta name="description" content="Les nouvelles lois adoptées au Québec en 2026, mois par mois et en clair : ce qui change, ce qui est déjà en vigueur et la date de ce qui s'en vient.">
+<link rel="canonical" href="https://dossierquebec.ca/nouvelles-lois-2026">
+<!-- Plus de <link rel="alternate"> vers /feed.xml : le flux RSS est réservé aux abonné·e·s depuis le
+     21 oct. 2026 (api/feed.js), chacun avec son adresse personnelle dans Mon dossier. -->
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0E4FC1">
+
+<!-- Open Graph (aperçu au partage : Facebook, LinkedIn, iMessage…) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DossierQuébec">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:title" content="Nouvelles lois au Québec en 2026 — DossierQuébec">
+<meta property="og:description" content="Les nouvelles lois adoptées au Québec en 2026, mois par mois et en clair : ce qui change, ce qui est déjà en vigueur et la date de ce qui s'en vient.">
+<meta property="og:url" content="https://dossierquebec.ca/nouvelles-lois-2026">
+<meta property="og:image" content="https://dossierquebec.ca/dossierquebec-partage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DossierQuébec — veille citoyenne de l'Assemblée nationale du Québec">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nouvelles lois au Québec en 2026 — DossierQuébec">
+<meta name="twitter:description" content="Les nouvelles lois adoptées au Québec en 2026, mois par mois et en clair : ce qui change, ce qui est déjà en vigueur et la date de ce qui s'en vient.">
+<meta name="twitter:image" content="https://dossierquebec.ca/dossierquebec-partage.png">
+
+<link rel="icon" type="image/svg+xml" href="/commun/dq.svg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/commun/dq-48.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/commun/dq-512.png">
+<link rel="apple-touch-icon" href="/commun/dq-512.png">
+
+<!-- Données structurées (aide Google à comprendre le site) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://dossierquebec.ca/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Nouvelles lois 2026",
+      "item": "https://dossierquebec.ca/nouvelles-lois-2026"
+    }
+  ]
+}
+</script>
+<!-- Les DEUX préconnexions sont nécessaires et ce n'est pas un doublon :
+     googleapis.com sert la feuille CSS, gstatic.com sert les ~258 ko de
+     fichiers de police. Sans la seconde, le navigateur n'ouvre la connexion
+     vers gstatic qu'APRÈS avoir lu le CSS — un DNS + TLS en série, soit 100 à
+     300 ms perdus sur mobile à la première visite. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- ⚠️ « wght@400..900 » (deux points) demande la POLICE VARIABLE : un seul
+     fichier couvrant toutes les graisses, au lieu d'un fichier par graisse.
+     Mesuré : Archivo passe de 6 fichiers / 205 ko à 1 fichier / 34 ko, et
+     Archivo Narrow de 3 fichiers / 55 ko à 1 fichier / 18 ko — 260 ko et
+     9 requêtes ramenés à 52 ko et 2 requêtes, sans perdre aucune graisse.
+     Ne pas revenir à la liste « 400;500;600 » (points-virgules) : c'est la
+     syntaxe des fichiers statiques.
+     IBM Plex Mono a été retirée : utilisée nulle part. Aucun octet économisé
+     pour autant — un navigateur ne télécharge une police que si elle sert au
+     rendu, donc elle ne partait déjà pas. C'était du ménage, pas un gain. -->
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=Archivo+Narrow:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/commun/dq.css">
+</head>
+<body data-page="nouvelles-lois" data-donnees="stats">
+<a class="saut-contenu" href="#contenu" data-i18n="saut.contenu">Aller au contenu</a>
+
+<!-- Ticker brutaliste : bande noire défilante — contenu rempli avec les VRAIES
+     données par renderTicker() (appelé une fois les datasets chargés). -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="ticker-text" id="tickerA">● DossierQuébec — site citoyen indépendant · vraies données publiques&nbsp;&nbsp;&nbsp;</span>
+    <span class="ticker-text" id="tickerB">● DossierQuébec — site citoyen indépendant · vraies données publiques&nbsp;&nbsp;&nbsp;</span>
+  </div>
+</div>
+
+<div id="dq-topbar">
+<header class="top">
+  <div class="brand">
+    <div class="brand-text" role="button" tabindex="0" aria-label="Retour à l'aperçu" onclick="goToTab('apercu')">
+      <!-- Volontairement un div, et non un titre de niveau 1 : le nom du site se
+           répète sur chaque page, alors que le titre de niveau 1 doit annoncer
+           le sujet de LA page. C'est le titre de une de la vue active qui joue
+           ce rôle, et le générateur de pages de section s'en assure.
+           (Pas de balise écrite en toutes lettres dans ce commentaire : elle
+           fausserait les outils qui comptent les titres à l'expression
+           régulière.) -->
+      <div class="brand-title">Dossier<span class="brand-blue">Québec</span></div>
+      <p>Qui siège, qui légifère, qui vote quoi</p>
+    </div>
+    <!-- Feuille d'érable : passerelle vers le site fédéral DossierCanada.
+         Flippe jaune ↔ rouge toutes les 20 s (voir le script plus bas). -->
+    <a class="maple-flip" id="mapleFlip" role="button" tabindex="0"
+       title="Aller au site fédéral — DossierCanada"
+       aria-label="Aller au site fédéral — DossierCanada"
+       onclick="goToFederal(event)">
+      <svg viewBox="-2015 -2000 4030 4030" aria-hidden="true"><path fill="currentColor" d="m-90 2030 45-863a95 95 0 0 0-111-98l-859 151 116-320a65 65 0 0 0-20-73l-941-762 212-99a65 65 0 0 0 34-79l-186-572 542 115a65 65 0 0 0 73-38l105-247 423 454a65 65 0 0 0 111-57l-204-1052 327 189a65 65 0 0 0 91-27l332-652 332 652a65 65 0 0 0 91 27l327-189-204 1052a65 65 0 0 0 111 57l423-454 105 247a65 65 0 0 0 73 38l542-115-186 572a65 65 0 0 0 34 79l212 99-941 762a65 65 0 0 0-20 73l116 320-859-151a95 95 0 0 0-111 98l45 863z"/></svg>
+    </a>
+    <!-- Les volets municipaux (DossierVille) : un bouton « Villes » qui ouvre la liste.
+         Vrais liens <a href> : le clavier, le clic du milieu et « ouvrir dans un
+         nouvel onglet » fonctionnent sans une ligne de code. La barre oblique finale
+         est OBLIGATOIRE — sans elle, les chemins relatifs du volet (assets/, data/)
+         se résolvent depuis la racine du site. Plus de rel="nofollow" depuis le
+         21 sept. 2026 : les volets sont ouverts aux moteurs de recherche. Le chemin dit /quebec/ : c'est la
+         liste, sous « Villes », qui dit qu'il s'agit de la ville. -->
+    <details class="villes-menu" id="villesMenu">
+      <summary class="city-flip" title="Les volets municipaux" aria-label="Les volets municipaux">
+        <span data-i18n="nav.villes">Villes</span>
+      </summary>
+      <ul>
+        <li><a href="/quebec/">Québec <small>DossierVilleDeQuébec</small></a></li>
+        <li><a href="/montreal/">Montréal <small>DossierVilleDeMontréal</small></a></li>
+        <li><a href="/levis/">Lévis <small>DossierVilleDeLévis</small></a></li>
+        <li><a href="/laval/">Laval <small>DossierVilleDeLaval · en pause</small></a></li>
+        <li><a href="/longueuil/">Longueuil <small>DossierVilleDeLongueuil · en pause</small></a></li>
+        <!-- Longueuil et Laval : en pause depuis le 7 oct. 2026 (commun/navigation.js, VILLES_EN_PAUSE). Lévis au menu le 9 nov. 2026 (Martin). -->
+        <li class="villes-rtv"><a id="lienRtv" href="/represente-ta-ville" data-i18n="nav.rtv">+ Représentez votre ville</a></li>
+      </ul>
+    </details>
+  </div>
+  <!-- Nav DANS la ligne du header (maquette : logo | menu | contrôles sur
+       UNE seule rangée). Sur mobile, le nav devient le panneau plein écran
+       du hamburger (position:fixed), peu importe où il vit dans le DOM. -->
+  <nav class="tabs">
+    <div class="close-menu" id="closeMenuBtn"><span data-i18n="nav.close">Fermer</span> ✕</div>
+    <!-- De vrais liens, pas des <button> : un moteur de recherche ne suit pas un bouton, et
+         /ministres, /projets-de-loi, /votes et /lexique n'avaient aucun lien qu'il puisse suivre. -->
+    <a href="/" data-view="apercu"><span class="n">01</span><span data-i18n="nav.apercu">Aperçu</span></a>
+    <a href="/ministres" data-view="ministres"><span class="n">02</span><span data-i18n="nav.ministres">Ministres</span></a>
+    <a href="/projets-de-loi" data-view="projets"><span class="n">03</span><span data-i18n="nav.projets">Projets de loi</span></a>
+    <!-- Votes a quitté la barre le 30 oct. 2026 : les votes vivent dans les cartes des projets de
+         loi, et /votes reste lié du pied de page et de la page des projets. -->
+    <!-- « À la une » remplace Archives dans la barre le 25 nov. 2026 (Archives reste au pied de page). -->
+    <!-- « Loi + » : nom PROVISOIRE (Martin, 14 déc. 2026). L'adresse, elle, est définitive. -->
+    <a class="active" aria-current="page" href="/nouvelles-lois-2026" data-view="nouvelles-lois"><span class="n">04</span><span data-i18n="nav.nouvelleslois">Loi +</span></a>
+    <a href="/lexique" data-view="lexique"><span class="n">05</span><span data-i18n="nav.lexique">Lexique</span></a>
+    <a href="/mon-dossier" data-view="mondossier" class="nav-mondossier"><span class="n">★</span><span data-i18n="nav.mondossier">Mon dossier</span></a>
+  </nav>
+  <div class="header-ctrls">
+    <a class="lien-reddit" href="https://www.reddit.com/r/DossierCanada/" target="_blank" rel="noopener" aria-label="r/DossierCanada (Reddit)" title="r/DossierCanada"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#FF4500"/><g fill="#fff"><ellipse cx="12" cy="14" rx="7" ry="4.8"/><circle cx="5.4" cy="11.6" r="1.7"/><circle cx="18.6" cy="11.6" r="1.7"/><circle cx="17" cy="5.6" r="1.4"/></g><path d="M12 9.5l1-4.2 3.6.8" fill="none" stroke="#fff"/><circle cx="9.3" cy="13.3" r="1.2" fill="#FF4500"/><circle cx="14.7" cy="13.3" r="1.2" fill="#FF4500"/><path d="M9.2 16.2c1.6 1.1 4 1.1 5.6 0" fill="none" stroke="#FF4500" stroke-linecap="round"/></svg></a>
+    <a class="lien-benevoles" href="/benevoles" aria-label="Bénévoles / Volunteers" title="Bénévoles / Volunteers"><img class="paix-clair" src="/commun/paix-plein.svg" alt="" width="21" height="22"><img class="paix-sombre" src="/commun/paix-contour.svg" alt="" width="21" height="22"></a>
+    <div class="font-size-ctrl" id="fontSizeCtrl">
+      <button id="fontMinus" aria-label="Réduire le texte">A−</button>
+      <span id="fontPct">100%</span>
+      <button id="fontPlus" aria-label="Agrandir le texte">A+</button>
+    </div>
+    <!-- Aucun contenu textuel : l'icône est dessinée en CSS. Le nom accessible
+         vient donc entièrement de aria-label, que le JS tient à jour. -->
+    <button class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Passer au thème sombre" title="Passer au thème sombre"></button>
+    <button class="lang-toggle" id="langToggle">English</button>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+</div>
+
+<script>
+/* Bascule le bloc logo+menu en mode compact après un peu de défilement.
+   Hystérésis (80 vs 20) pour éviter le clignotement autour du seuil. */
+(function(){
+  var bar = document.getElementById('dq-topbar');
+  var compact = false;
+  function onScroll(){
+    var y = window.scrollY;
+    if(!compact && y > 80){ compact = true; bar.classList.add('compact'); }
+    else if(compact && y < 20){ compact = false; bar.classList.remove('compact'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+})();
+
+// Ouvre le site fédéral DossierCanada dans un nouvel onglet.
+function goToFederal(evt){
+  if(evt) evt.stopPropagation();
+  window.open('https://dossiercanada.ca/', '_blank', 'noopener');
+}
+// Feuille d'érable : flippe jaune ↔ rouge toutes les 20 secondes.
+(function(){
+  var leaf = document.getElementById('mapleFlip');
+  if(!leaf) return;
+  setInterval(function(){ leaf.classList.toggle('is-red'); }, 20000);
+})();
+
+// Menu « Villes » : compte les clics vers chaque volet municipal (événement
+// personnalisé Vercel Web Analytics — onglet « Events » du tableau de bord), et
+// referme le menu quand on clique ailleurs ou qu'on appuie sur Échap.
+(function(){
+  var menu = document.getElementById('villesMenu');
+  if(!menu) return;
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.va) window.va('event', { name: 'clic_icone_ville', data: { ville: a.getAttribute('href') } });
+    });
+  });
+  document.addEventListener('click', function(e){ if(menu.open && !menu.contains(e.target)) menu.open = false; });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && menu.open){ menu.open = false; menu.querySelector('summary').focus(); } });
+})();
+</script>
+
+<div class="app" id="contenu" tabindex="-1">
+
+  <!-- APERÇU -->
+  <section class="view active" id="view-nouvelles-lois">
+    <nav class="fil-ariane" aria-label="Fil d'Ariane"><a href="/" data-i18n="fil.accueil">Accueil</a><span class="sep" aria-hidden="true">›</span><span aria-current="page" data-i18n="fil.nouvelleslois">Nouvelles lois 2026</span></nav>
+    <div class="view-hero">
+      <h1 class="hero-h1 hero-h1-md">
+        <span class="hero-sujet" data-i18n="sujet.nouvelleslois">Les nouvelles lois du Québec en 2026</span>
+        <span data-i18n="nlhero.l1">Ce qui a changé</span>
+        <span class="hero-outline" data-i18n="nlhero.l2">en 2026.</span>
+      </h1>
+      <p class="view-hero-sub" data-i18n="nlhero.sub"><b>Chaque loi adoptée au Québec cette année, en quelques phrases.</b> Une loi sanctionnée n’est pas toujours en vigueur : chaque boîte dit ce qui s’applique déjà et ce qui reste à venir.</p>
+    </div>
+    <p class="nl-compte"><span class="nl-vert"><b>14</b> <span class="fr-txt">en vigueur</span><span class="en-txt" lang="en">in force</span></span><span class="nl-jaune"><b>12</b> <span class="fr-txt">en vigueur en partie</span><span class="en-txt" lang="en">partly in force</span></span></p>
+    <nav class="nl-mois" aria-label="Mois / Months"><a href="#decembre"><span class="fr-txt">Décembre</span><span class="en-txt" lang="en">December</span> <small>2</small></a><a href="#juin"><span class="fr-txt">Juin</span><span class="en-txt" lang="en">June</span> <small>15</small></a><a href="#avril"><span class="fr-txt">Avril</span><span class="en-txt" lang="en">April</span> <small>6</small></a><a href="#mars"><span class="fr-txt">Mars</span><span class="en-txt" lang="en">March</span> <small>1</small></a><a href="#fevrier"><span class="fr-txt">Février</span><span class="en-txt" lang="en">February</span> <small>2</small></a></nav>
+    <h2 class="nl-titre" id="decembre"><span class="fr-txt">Décembre 2026</span><span class="en-txt" lang="en">December 2026</span></h2>
+    <div class="nl-liste">
+      <article class="nl-carte nl-vert" id="pl-2-44-1">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur</span><span class="en-txt" lang="en">In force</span></span></p>
+        <h3><span class="fr-txt">Évictions : l’interdiction prolongée jusqu’en 2029</span><span class="en-txt" lang="en">Evictions: the ban extended to 2029</span></h3>
+        <p><span class="fr-txt">Un propriétaire ne peut pas évincer un locataire pour subdiviser le logement, l’agrandir substantiellement ou en changer l’usage. Cette interdiction est prolongée de deux ans. Le taux de logements vides publié en 2026 n’y mettra pas fin, même s’il atteint 3 %. Vote : 122 pour, 0 contre.</span><span class="en-txt" lang="en">A landlord may not evict a tenant to subdivide the dwelling, enlarge it substantially or change its use. This ban is extended by two years. The vacancy rate published in 2026 will not end it, even if it reaches 3%. Vote: 122 for, 0 against.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 11 décembre 2026</b></span><span class="en-txt" lang="en"><b>Since December 11, 2026</b></span></li></ul>
+        <p class="nl-note"><span class="fr-txt">Le texte final n’est pas encore publié. Ce résumé vient du projet présenté et de la page de l’Assemblée.</span><span class="en-txt" lang="en">The final text has not been published yet. This summary is based on the bill as introduced and the Assembly’s page.</span></p>
+        <p class="nl-liens"><a href="/projets-de-loi/2-44-1"><span class="fr-txt">Projet de loi n° 2</span><span class="en-txt" lang="en">Bill 2</span></a><span class="fr-txt"><a href="https://www.assnat.qc.ca/fr/travaux-parlementaires/projets-loi/projet-loi-2-44-1.html" target="_blank" rel="noopener">La page de l’Assemblée nationale</a></span><span class="en-txt" lang="en"><a href="https://www.assnat.qc.ca/en/travaux-parlementaires/projets-loi/projet-loi-2-44-1.html" target="_blank" rel="noopener">The National Assembly’s page</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 11 décembre 2026</span><span class="en-txt" lang="en">Assented to on December 11, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-vert" id="pl-3-44-1">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur</span><span class="en-txt" lang="en">In force</span></span></p>
+        <h3><span class="fr-txt">Les règles des partis à l’Assemblée nationale</span><span class="en-txt" lang="en">Party rules at the National Assembly</span></h3>
+        <p><span class="fr-txt">Les partis se sont entendus sur le fonctionnement de la 44e législature. Le chef et le leader du troisième groupe d’opposition reçoivent une indemnité additionnelle et ont leur propre cabinet.</span><span class="en-txt" lang="en">The parties agreed on how the 44th Legislature will work. The leader and the house leader of the Third Opposition Group receive an additional indemnity and have their own office.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 3 décembre 2026</b></span><span class="en-txt" lang="en"><b>Since December 3, 2026</b></span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/3-44-1"><span class="fr-txt">Projet de loi n° 3</span><span class="en-txt" lang="en">Bill 3</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C21F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C21A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 3 décembre 2026</span><span class="en-txt" lang="en">Assented to on December 3, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+    </div>
+    <h2 class="nl-titre" id="juin"><span class="fr-txt">Juin 2026</span><span class="en-txt" lang="en">June 2026</span></h2>
+    <div class="nl-liste">
+      <article class="nl-carte nl-vert" id="pl-24-43-2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur</span><span class="en-txt" lang="en">In force</span></span></p>
+        <h3><span class="fr-txt">Fausses publicités avec l’image d’une personne</span><span class="en-txt" lang="en">Fake ads using someone’s image</span></h3>
+        <p><span class="fr-txt">Il est interdit d’utiliser l’identité ou l’image d’une personne sans son consentement pour s’adresser à des consommateurs. L’Office de la protection du consommateur peut ordonner l’arrêt de ces pratiques.</span><span class="en-txt" lang="en">It is prohibited to use a person’s identity or image without their consent to address consumers. The Office de la protection du consommateur can order these practices to stop.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 12 juin 2026</b></span><span class="en-txt" lang="en"><b>Since June 12, 2026</b></span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/24-43-2"><span class="fr-txt">Projet de loi n° 24</span><span class="en-txt" lang="en">Bill 24</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C20F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C20A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 12 juin 2026</span><span class="en-txt" lang="en">Assented to on June 12, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-vert" id="pl-3-43-3">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur</span><span class="en-txt" lang="en">In force</span></span></p>
+        <h3><span class="fr-txt">127 circonscriptions électorales</span><span class="en-txt" lang="en">127 electoral divisions</span></h3>
+        <p><span class="fr-txt">Le Québec passe à 127 circonscriptions. Un comité doit revoir les critères de découpage et remettre son rapport au plus tard le 1er février 2028.</span><span class="en-txt" lang="en">Québec goes to 127 electoral divisions. A committee must review the criteria used to draw them and report by February 1, 2028.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 12 juin 2026</b> : la loi</span><span class="en-txt" lang="en"><b>Since June 12, 2026</b>: the Act</span></li><li class="nl-fait"><span class="fr-txt"><b>Depuis le 27 août 2026</b> : la nouvelle carte, à la dissolution</span><span class="en-txt" lang="en"><b>Since August 27, 2026</b>: the new map, upon dissolution</span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/3-43-3"><span class="fr-txt">Projet de loi n° 3</span><span class="en-txt" lang="en">Bill 3</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C15F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C15A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 12 juin 2026</span><span class="en-txt" lang="en">Assented to on June 12, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-vert" id="pl-17-43-2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur</span><span class="en-txt" lang="en">In force</span></span></p>
+        <h3><span class="fr-txt">Réservoirs souterrains : des projets pilotes permis</span><span class="en-txt" lang="en">Underground reservoirs: pilot projects allowed</span></h3>
+        <p><span class="fr-txt">Le gouvernement peut autoriser un projet pilote de recherche ou d’exploitation d’un réservoir souterrain, pour cinq ans au plus, avec deux ans de prolongation possibles. Les aires protégées sont exclues, sauf autorisation du ministre. Un premier projet, sur le stockage de dioxyde de carbone, a été autorisé dans la Gazette officielle du 19 août 2026.</span><span class="en-txt" lang="en">The government can authorize a pilot project to explore for or operate an underground reservoir, for up to five years, with a possible two-year extension. Protected areas are excluded unless the Minister authorizes it. A first project, on carbon dioxide storage, was authorized in the Gazette officielle of August 19, 2026.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 12 juin 2026</b></span><span class="en-txt" lang="en"><b>Since June 12, 2026</b></span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/17-43-2"><span class="fr-txt">Projet de loi n° 17</span><span class="en-txt" lang="en">Bill 17</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C17F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C17A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 12 juin 2026</span><span class="en-txt" lang="en">Assented to on June 12, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-vert" id="pl-10-43-2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur</span><span class="en-txt" lang="en">In force</span></span></p>
+        <h3><span class="fr-txt">Billets de spectacle et abonnements en ligne</span><span class="en-txt" lang="en">Event tickets and online subscriptions</span></h3>
+        <p><span class="fr-txt">Un billet ne peut pas être revendu plus cher que le prix officiel, sauf entente écrite avec le producteur. Un abonnement en ligne résiliable sans motif doit offrir un bouton de résiliation facile à trouver.</span><span class="en-txt" lang="en">A ticket cannot be resold above the official price without a written agreement with the producer. An online subscription that can be cancelled without cause must offer an easy-to-find cancellation button.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 12 juin 2026</b> : quelques articles</span><span class="en-txt" lang="en"><b>Since June 12, 2026</b>: a few sections</span></li><li class="nl-fait"><span class="fr-txt"><b>Depuis le 12 septembre 2026</b> : le reste de la loi</span><span class="en-txt" lang="en"><b>Since September 12, 2026</b>: the rest of the Act</span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/10-43-2"><span class="fr-txt">Projet de loi n° 10</span><span class="en-txt" lang="en">Bill 10</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C16F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C16A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 12 juin 2026</span><span class="en-txt" lang="en">Assented to on June 12, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-jaune" id="pl-22-43-2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt">Plus de pouvoirs pour les municipalités</span><span class="en-txt" lang="en">More powers for municipalities</span></h3>
+        <p><span class="fr-txt">Une municipalité peut demander au tribunal de devenir propriétaire de certains immeubles dont les taxes sont impayées depuis au moins trois ans et dont le propriétaire est introuvable. Elle peut aussi autoriser un projet d’au moins trois logements qui déroge à ses règles d’urbanisme.</span><span class="en-txt" lang="en">A municipality can ask the court to make it the owner of certain properties whose taxes have been unpaid for at least three years and whose owner cannot be found. It can also authorize a project of at least three dwellings that departs from its planning by-laws.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 12 juin 2026</b> : l’essentiel de la loi</span><span class="en-txt" lang="en"><b>Since June 12, 2026</b>: most of the Act</span></li><li class="nl-avenir"><span class="fr-txt"><b>Le 1er janvier 2027</b> : la fin de l’exemption de taxes de certains presbytères</span><span class="en-txt" lang="en"><b>On January 1, 2027</b>: the end of the tax exemption for certain rectories</span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/22-43-2"><span class="fr-txt">Projet de loi n° 22</span><span class="en-txt" lang="en">Bill 22</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C18F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C18A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 12 juin 2026</span><span class="en-txt" lang="en">Assented to on June 12, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-jaune" id="pl-23-43-2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt">Santé mentale : un nouveau critère pour intervenir</span><span class="en-txt" lang="en">Mental health: a new test for intervening</span></h3>
+        <p><span class="fr-txt">Le critère pour amener une personne à l’hôpital contre son gré passera de « danger grave et immédiat » à « situation où il existe un danger ». Une personne majeure qui vit avec un trouble mental pourra aussi indiquer d’avance les soins psychiatriques qu’elle accepte.</span><span class="en-txt" lang="en">The test for taking a person to hospital against their will will change from “grave and immediate danger” to “situation where there is a danger”. An adult living with a mental disorder will also be able to state in advance which psychiatric care they consent to.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 12 juin 2026</b> : un ajustement au règlement sur l’aide juridique</span><span class="en-txt" lang="en"><b>Since June 12, 2026</b>: an adjustment to the legal aid regulation</span></li><li class="nl-avenir"><span class="fr-txt"><b>Aucune date fixée</b> : le reste de la loi, quand le gouvernement le décidera</span><span class="en-txt" lang="en"><b>No date set</b>: the rest of the Act, when the government decides</span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/23-43-2"><span class="fr-txt">Projet de loi n° 23</span><span class="en-txt" lang="en">Bill 23</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C19F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C19A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 12 juin 2026</span><span class="en-txt" lang="en">Assented to on June 12, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-jaune" id="pl-9-43-3">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt">Boissons énergisantes : 16 ans et plus</span><span class="en-txt" lang="en">Energy drinks: 16 and over</span></h3>
+        <p><span class="fr-txt">Il est interdit de vendre ou de donner une boisson énergisante à une personne de moins de 16 ans. Un commerçant en faute risque une amende de 2 500 $ à 62 500 $.</span><span class="en-txt" lang="en">It is prohibited to sell or give an energy drink to a person under 16. A merchant who breaks the rule faces a fine of $2,500 to $62,500.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 11 décembre 2026</b> : l’interdiction de vente aux moins de 16 ans</span><span class="en-txt" lang="en"><b>Since December 11, 2026</b>: the ban on sales to people under 16</span></li><li class="nl-avenir"><span class="fr-txt"><b>Aucune date fixée</b> : l’interdiction de vendre en ligne ou par distributeur attend un règlement</span><span class="en-txt" lang="en"><b>No date set</b>: the ban on online and vending machine sales awaits a regulation</span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/9-43-3"><span class="fr-txt">Projet de loi n° 9</span><span class="en-txt" lang="en">Bill 9</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C11F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C11A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 11 juin 2026</span><span class="en-txt" lang="en">Assented to on June 11, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-jaune" id="pl-11-43-2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt">Moins de formalités pour les entreprises</span><span class="en-txt" lang="en">Less red tape for businesses</span></h3>
+        <p><span class="fr-txt">Le gouvernement peut modifier tout règlement pour alléger les formalités des entreprises. Une politique devra obliger certains ministères et organismes à proposer le retrait d’au moins deux formalités pour chaque nouvelle.</span><span class="en-txt" lang="en">The government can amend any regulation to reduce the burden on businesses. A policy will have to require certain departments and bodies to propose withdrawing at least two formalities for each new one.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 11 juin 2026</b> : l’essentiel de la loi</span><span class="en-txt" lang="en"><b>Since June 11, 2026</b>: most of the Act</span></li><li class="nl-fait"><span class="fr-txt"><b>Depuis le 11 décembre 2026</b> : d’autres articles</span><span class="en-txt" lang="en"><b>Since December 11, 2026</b>: other sections</span></li><li class="nl-avenir"><span class="fr-txt"><b>Le 1er janvier 2027</b> : d’autres articles</span><span class="en-txt" lang="en"><b>On January 1, 2027</b>: other sections</span></li><li class="nl-avenir"><span class="fr-txt"><b>Le 11 avril 2027</b> : d’autres articles</span><span class="en-txt" lang="en"><b>On April 11, 2027</b>: other sections</span></li><li class="nl-avenir"><span class="fr-txt"><b>Aucune date fixée</b> : quelques articles attendent un règlement ou une décision du gouvernement</span><span class="en-txt" lang="en"><b>No date set</b>: a few sections await a regulation or a government decision</span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/11-43-2"><span class="fr-txt">Projet de loi n° 11</span><span class="en-txt" lang="en">Bill 11</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C12F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C12A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 11 juin 2026</span><span class="en-txt" lang="en">Assented to on June 11, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-jaune" id="pl-4-43-3">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt">Violence entre partenaires intimes : le droit de savoir</span><span class="en-txt" lang="en">Intimate partner violence: the right to know</span></h3>
+        <p><span class="fr-txt">Une personne inquiète pourra demander des renseignements sur le risque que présente son partenaire intime, actuel ou ancien. La demande passera par la Sûreté du Québec, puis une personne désignée donnera la réponse de vive voix.</span><span class="en-txt" lang="en">A person who is worried will be able to ask for information about the risk their current or former intimate partner may pose. The request will go through the Sûreté du Québec, then a designated person will give the answer verbally.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 15 octobre 2026</b> : l’information donnée aux personnes victimes par les Services correctionnels</span><span class="en-txt" lang="en"><b>Since October 15, 2026</b>: information given to victims by Correctional Services</span></li><li class="nl-avenir"><span class="fr-txt"><b>Au plus tard le 11 décembre 2027</b> : le droit de demander des renseignements</span><span class="en-txt" lang="en"><b>No later than December 11, 2027</b>: the right to ask for information</span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/4-43-3"><span class="fr-txt">Projet de loi n° 4</span><span class="en-txt" lang="en">Bill 4</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C14F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C14A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 11 juin 2026</span><span class="en-txt" lang="en">Assented to on June 11, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-jaune" id="pl-12-43-2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt">Des services de garde en communauté</span><span class="en-txt" lang="en">Childcare in the community</span></h3>
+        <p><span class="fr-txt">Une personne reconnue pourra tenir un service de garde ailleurs que dans une résidence privée : jusqu’à 6 enfants seule, jusqu’à 9 avec une personne qui l’assiste.</span><span class="en-txt" lang="en">A recognized person will be able to run a childcare service somewhere other than a private residence: up to 6 children alone, up to 9 with an assistant.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 11 juin 2026</b> : la prolongation possible du projet pilote actuel</span><span class="en-txt" lang="en"><b>Since June 11, 2026</b>: the possible extension of the current pilot project</span></li><li class="nl-avenir"><span class="fr-txt"><b>Aucune date fixée</b> : le nouveau service de garde attend un règlement, puis un délai d’au moins six mois</span><span class="en-txt" lang="en"><b>No date set</b>: the new childcare service awaits a regulation, followed by at least six months</span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/12-43-2"><span class="fr-txt">Projet de loi n° 12</span><span class="en-txt" lang="en">Bill 12</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C13F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C13A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 11 juin 2026</span><span class="en-txt" lang="en">Assented to on June 11, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-vert" id="pl-204-43-2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur</span><span class="en-txt" lang="en">In force</span></span><span class="nl-prive"><span class="fr-txt">Un seul organisme ou lieu</span><span class="en-txt" lang="en">A single organization or place</span></span></p>
+        <h3><span class="fr-txt">Ville de Gatineau : un office de participation publique</span><span class="en-txt" lang="en">City of Gatineau: a public participation office</span></h3>
+        <p><span class="fr-txt">Gatineau obtient un Office de participation publique indépendant, qui tient des consultations comme celles sur le plan d’urbanisme.</span><span class="en-txt" lang="en">Gatineau gets an independent Office de participation publique, which holds consultations such as those on the planning program.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 11 juin 2026</b></span><span class="en-txt" lang="en"><b>Since June 11, 2026</b></span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/204-43-2"><span class="fr-txt">Projet de loi n° 204</span><span class="en-txt" lang="en">Bill 204</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026PL204F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026PL204A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 11 juin 2026</span><span class="en-txt" lang="en">Assented to on June 11, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-vert" id="pl-201-43-2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur</span><span class="en-txt" lang="en">In force</span></span><span class="nl-prive"><span class="fr-txt">Un seul organisme ou lieu</span><span class="en-txt" lang="en">A single organization or place</span></span></p>
+        <h3><span class="fr-txt">Monastère des Ursulines de Québec</span><span class="en-txt" lang="en">Monastère des Ursulines in Québec City</span></h3>
+        <p><span class="fr-txt">Le Monastère restera exempt de taxes après son don à la Fiducie du patrimoine culturel des Ursulines. Les parties restaurant, boutique et hébergement restent imposables.</span><span class="en-txt" lang="en">The Monastery will remain tax-exempt after it is donated to the Fiducie du patrimoine culturel des Ursulines. The restaurant, shop and lodging areas remain taxable.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 11 juin 2026</b> : la loi, avec une exemption qui commence au moment du don</span><span class="en-txt" lang="en"><b>Since June 11, 2026</b>: the Act, with an exemption that starts when the donation is made</span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/201-43-2"><span class="fr-txt">Projet de loi n° 201</span><span class="en-txt" lang="en">Bill 201</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026PL201F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026PL201A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 11 juin 2026</span><span class="en-txt" lang="en">Assented to on June 11, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-vert" id="pl-205-43-2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur</span><span class="en-txt" lang="en">In force</span></span><span class="nl-prive"><span class="fr-txt">Un seul organisme ou lieu</span><span class="en-txt" lang="en">A single organization or place</span></span></p>
+        <h3><span class="fr-txt">Un terrain de la Ville de Québec</span><span class="en-txt" lang="en">A lot owned by Québec City</span></h3>
+        <p><span class="fr-txt">La loi protège un échange de terrain conclu en 1965 entre Sainte-Foy et sa commission scolaire. Il manquait l’autorisation du ministre de l’Éducation.</span><span class="en-txt" lang="en">The Act protects a land exchange made in 1965 between Sainte-Foy and its school board. The Minister of Education’s authorization was missing.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 11 juin 2026</b></span><span class="en-txt" lang="en"><b>Since June 11, 2026</b></span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/205-43-2"><span class="fr-txt">Projet de loi n° 205</span><span class="en-txt" lang="en">Bill 205</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026PL205F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026PL205A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 11 juin 2026</span><span class="en-txt" lang="en">Assented to on June 11, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-vert" id="pl-200-43-2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur</span><span class="en-txt" lang="en">In force</span></span><span class="nl-prive"><span class="fr-txt">Un seul organisme ou lieu</span><span class="en-txt" lang="en">A single organization or place</span></span></p>
+        <h3><span class="fr-txt">Le Country Club de Montréal</span><span class="en-txt" lang="en">The Country Club of Montréal</span></h3>
+        <p><span class="fr-txt">La loi de 1968 qui encadrait le club de golf de Saint-Lambert est remplacée. Le club demeure sans but lucratif.</span><span class="en-txt" lang="en">The 1968 Act governing the Saint-Lambert golf club is replaced. The club remains non-profit.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 11 juin 2026</b></span><span class="en-txt" lang="en"><b>Since June 11, 2026</b></span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/200-43-2"><span class="fr-txt">Projet de loi n° 200</span><span class="en-txt" lang="en">Bill 200</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026PL200F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026PL200A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 11 juin 2026</span><span class="en-txt" lang="en">Assented to on June 11, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-vert" id="pl-7-43-3">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur</span><span class="en-txt" lang="en">In force</span></span></p>
+        <h3><span class="fr-txt">Les crédits du gouvernement pour 2026-2027</span><span class="en-txt" lang="en">Government appropriations for 2026–2027</span></h3>
+        <p><span class="fr-txt">Le gouvernement est autorisé à dépenser jusqu’à 81 686 460 965 $ de plus pour l’année 2026-2027. Ce montant s’ajoute aux 32,1 milliards votés en mars.</span><span class="en-txt" lang="en">The government is authorized to spend up to $81,686,460,965 more for the 2026–2027 fiscal year. This is on top of the $32.1 billion voted in March.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 4 juin 2026</b></span><span class="en-txt" lang="en"><b>Since June 4, 2026</b></span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/7-43-3"><span class="fr-txt">Projet de loi n° 7</span><span class="en-txt" lang="en">Bill 7</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C10F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C10A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 4 juin 2026</span><span class="en-txt" lang="en">Assented to on June 4, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+    </div>
+    <h2 class="nl-titre" id="avril"><span class="fr-txt">Avril 2026</span><span class="en-txt" lang="en">April 2026</span></h2>
+    <div class="nl-liste">
+      <article class="nl-carte nl-vert" id="pl-3-43-2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur</span><span class="en-txt" lang="en">In force</span></span></p>
+        <h3><span class="fr-txt">Syndicats : une cotisation en deux parts</span><span class="en-txt" lang="en">Unions: dues split in two</span></h3>
+        <p><span class="fr-txt">Sauf exceptions, les contestations de lois et certaines campagnes, comme celles à caractère politique partisan, doivent être payées par une cotisation facultative. Les salariés l’autorisent chaque année, par vote secret.</span><span class="en-txt" lang="en">With some exceptions, court challenges against laws and certain campaigns, such as those of a partisan political nature, must be paid for with optional dues. Employees authorize them every year, by secret ballot.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 2 avril 2026</b> : l’essentiel de la loi</span><span class="en-txt" lang="en"><b>Since April 2, 2026</b>: most of the Act</span></li><li class="nl-fait"><span class="fr-txt"><b>Depuis le 2 octobre 2026</b> : l’interdiction de payer ces activités avec la cotisation principale</span><span class="en-txt" lang="en"><b>Since October 2, 2026</b>: the ban on paying for these activities with principal dues</span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/3-43-2"><span class="fr-txt">Projet de loi n° 3</span><span class="en-txt" lang="en">Bill 3</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C4F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C4A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 2 avril 2026</span><span class="en-txt" lang="en">Assented to on April 2, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-vert" id="pl-18-43-2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur</span><span class="en-txt" lang="en">In force</span></span></p>
+        <h3><span class="fr-txt">Voter de l’extérieur du Québec : cinq ans au lieu de deux</span><span class="en-txt" lang="en">Voting from outside Québec: five years instead of two</span></h3>
+        <p><span class="fr-txt">Une personne temporairement absente du Québec peut voter par correspondance pendant cinq ans après son départ. Les étudiantes et étudiants le peuvent pendant toute leur absence.</span><span class="en-txt" lang="en">A person who is temporarily away from Québec can vote by mail for five years after leaving. Students can do so for the whole time they are away.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 2 avril 2026</b></span><span class="en-txt" lang="en"><b>Since April 2, 2026</b></span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/18-43-2"><span class="fr-txt">Projet de loi n° 18</span><span class="en-txt" lang="en">Bill 18</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C9F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C9A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 2 avril 2026</span><span class="en-txt" lang="en">Assented to on April 2, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-jaune" id="pl-9-43-2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt">Laïcité : de nouvelles règles</span><span class="en-txt" lang="en">Laicity: new rules</span></h3>
+        <p><span class="fr-txt">L’interdiction des signes religieux s’étend au personnel des CPE, des garderies subventionnées et des écoles privées subventionnées, avec un droit acquis pour certaines personnes déjà en poste. Une pratique religieuse collective dans une rue ou un parc exige l’autorisation de la municipalité.</span><span class="en-txt" lang="en">The ban on religious symbols extends to staff of childcare centres, subsidized day care centres and subsidized private schools, with acquired rights for some people already in their jobs. Collective religious practice in a street or a park requires the municipality’s authorization.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 2 avril 2026</b> : l’essentiel de la loi</span><span class="en-txt" lang="en"><b>Since April 2, 2026</b>: most of the Act</span></li><li class="nl-fait"><span class="fr-txt"><b>Depuis le 1er septembre 2026</b> : le visage découvert dans les services de garde, les cégeps et les universités</span><span class="en-txt" lang="en"><b>Since September 1, 2026</b>: uncovered faces in childcare services, CEGEPs and universities</span></li><li class="nl-fait"><span class="fr-txt"><b>Depuis le 1er septembre 2026</b> : l’interdiction, sauf exceptions, des pratiques religieuses dans les lieux des institutions publiques</span><span class="en-txt" lang="en"><b>Since September 1, 2026</b>: the ban, with exceptions, on religious practice on the premises of public institutions</span></li><li class="nl-avenir"><span class="fr-txt"><b>Le 2 avril 2029</b> : le ministre pourra retirer l’agrément d’une école privée dont l’enseignement est fondé sur des préceptes religieux</span><span class="en-txt" lang="en"><b>On April 2, 2029</b>: the Minister will be able to revoke the accreditation of a private school whose teaching is based on religious precepts</span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/9-43-2"><span class="fr-txt">Projet de loi n° 9</span><span class="en-txt" lang="en">Bill 9</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C6F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C6A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 2 avril 2026</span><span class="en-txt" lang="en">Assented to on April 2, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-jaune" id="pl-13-43-2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt">Manifestations et sécurité publique</span><span class="en-txt" lang="en">Demonstrations and public security</span></h3>
+        <p><span class="fr-txt">Il est interdit de manifester à moins de 50 mètres du terrain où habite un député ou un élu municipal. Il est aussi interdit, sauf exception, d’exposer en public les symboles d’un groupe inscrit sur la liste des entités à dessein criminel.</span><span class="en-txt" lang="en">It is prohibited to demonstrate within 50 metres of the grounds where an MNA or a municipal elected official lives. With some exceptions, it is also prohibited to display in public the symbols of a group on the list of entities with criminal intent.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 2 avril 2026</b> : l’essentiel de la loi</span><span class="en-txt" lang="en"><b>Since April 2, 2026</b>: most of the Act</span></li><li class="nl-avenir"><span class="fr-txt"><b>Le 1er janvier 2027</b> : le contrôle routier passe de la SAAQ au ministère de la Sécurité publique</span><span class="en-txt" lang="en"><b>On January 1, 2027</b>: highway control moves from the SAAQ to the Ministère de la Sécurité publique</span></li><li class="nl-avenir"><span class="fr-txt"><b>Aucune date fixée</b> : la divulgation publique de renseignements sur certains délinquants sexuels attend un règlement</span><span class="en-txt" lang="en"><b>No date set</b>: public disclosure of information on certain sex offenders awaits a regulation</span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/13-43-2"><span class="fr-txt">Projet de loi n° 13</span><span class="en-txt" lang="en">Bill 13</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C7F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C7A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 2 avril 2026</span><span class="en-txt" lang="en">Assented to on April 2, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-jaune" id="pl-15-43-2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt">Professions de la santé : des pratiques élargies</span><span class="en-txt" lang="en">Health professions: wider practices</span></h3>
+        <p><span class="fr-txt">Les sages-femmes peuvent prescrire une contraception dans plus de cas et suivre l’allaitement pendant toute sa durée. Les infirmières et infirmiers pourront prescrire des médicaments et des tests dans les cas fixés par règlement.</span><span class="en-txt" lang="en">Midwives can prescribe contraception in more cases and provide breastfeeding follow-up for as long as it lasts. Nurses will be able to prescribe medications and tests in the cases set by regulation.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 2 avril 2026</b> : l’essentiel de la loi, dont les sages-femmes</span><span class="en-txt" lang="en"><b>Since April 2, 2026</b>: most of the Act, including midwives</span></li><li class="nl-avenir"><span class="fr-txt"><b>Le 1er avril 2027</b> : la fin des sections de l’Ordre des agronomes et de l’Ordre des infirmières et infirmiers</span><span class="en-txt" lang="en"><b>On April 1, 2027</b>: the end of the sections of the Ordre des agronomes and the Ordre des infirmières et infirmiers</span></li><li class="nl-avenir"><span class="fr-txt"><b>Aucune date fixée</b> : la prescription par les infirmières et infirmiers attend un règlement</span><span class="en-txt" lang="en"><b>No date set</b>: prescribing by nurses awaits a regulation</span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/15-43-2"><span class="fr-txt">Projet de loi n° 15</span><span class="en-txt" lang="en">Bill 15</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C8F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C8A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 2 avril 2026</span><span class="en-txt" lang="en">Assented to on April 2, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-jaune" id="pl-7-43-2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt">Des organismes abolis ou fusionnés</span><span class="en-txt" lang="en">Public bodies abolished or merged</span></h3>
+        <p><span class="fr-txt">La Commission de la fonction publique et la Commission d’évaluation de l’enseignement collégial sont dissoutes. L’INESSS et l’Institut national de santé publique seront fusionnés. Le stage probatoire des nouveaux fonctionnaires passe de six à 18 mois.</span><span class="en-txt" lang="en">The Commission de la fonction publique and the Commission d’évaluation de l’enseignement collégial are dissolved. INESSS and the Institut national de santé publique will be merged. The probationary period for new public servants goes from six to 18 months.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 2 avril 2026</b> : le stage probatoire de 18 mois</span><span class="en-txt" lang="en"><b>Since April 2, 2026</b>: the 18-month probationary period</span></li><li class="nl-fait"><span class="fr-txt"><b>Depuis le 1er mai 2026</b> : l’assurance parentale passe à Retraite Québec</span><span class="en-txt" lang="en"><b>Since May 1, 2026</b>: parental insurance moves to Retraite Québec</span></li><li class="nl-fait"><span class="fr-txt"><b>Depuis le 30 juin 2026</b> : la fin de la Commission d’évaluation de l’enseignement collégial</span><span class="en-txt" lang="en"><b>Since June 30, 2026</b>: the end of the Commission d’évaluation de l’enseignement collégial</span></li><li class="nl-fait"><span class="fr-txt"><b>Depuis le 1er octobre 2026</b> : la fin de la Commission de la fonction publique</span><span class="en-txt" lang="en"><b>Since October 1, 2026</b>: the end of the Commission de la fonction publique</span></li><li class="nl-avenir"><span class="fr-txt"><b>Le 1er avril 2027</b> : la fusion de l’INESSS et de l’Institut national de santé publique</span><span class="en-txt" lang="en"><b>On April 1, 2027</b>: the merger of INESSS and the Institut national de santé publique</span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/7-43-2"><span class="fr-txt">Projet de loi n° 7</span><span class="en-txt" lang="en">Bill 7</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C5F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C5A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 2 avril 2026</span><span class="en-txt" lang="en">Assented to on April 2, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+    </div>
+    <h2 class="nl-titre" id="mars"><span class="fr-txt">Mars 2026</span><span class="en-txt" lang="en">March 2026</span></h2>
+    <div class="nl-liste">
+      <article class="nl-carte nl-vert" id="pl-26-43-2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur</span><span class="en-txt" lang="en">In force</span></span></p>
+        <h3><span class="fr-txt">Une première tranche de crédits pour 2026-2027</span><span class="en-txt" lang="en">A first block of appropriations for 2026–2027</span></h3>
+        <p><span class="fr-txt">Le gouvernement est autorisé à dépenser jusqu’à 32 120 000 735 $ pour commencer l’année 2026-2027. Le reste a été voté en juin.</span><span class="en-txt" lang="en">The government is authorized to spend up to $32,120,000,735 to start the 2026–2027 fiscal year. The rest was voted in June.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 20 mars 2026</b></span><span class="en-txt" lang="en"><b>Since March 20, 2026</b></span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/26-43-2"><span class="fr-txt">Projet de loi n° 26</span><span class="en-txt" lang="en">Bill 26</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C3F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C3A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 20 mars 2026</span><span class="en-txt" lang="en">Assented to on March 20, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+    </div>
+    <h2 class="nl-titre" id="fevrier"><span class="fr-txt">Février 2026</span><span class="en-txt" lang="en">February 2026</span></h2>
+    <div class="nl-liste">
+      <article class="nl-carte nl-jaune" id="pl-19-43-2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt">Accès aux médecins : la loi de 2025 est allégée</span><span class="en-txt" lang="en">Access to doctors: the 2025 law is scaled back</span></h3>
+        <p><span class="fr-txt">La loi retire au gouvernement le pouvoir, prévu dans la loi de 2025, de fixer par règlement la façon de payer les médecins. Ce sont les ententes qui en décident. Jusqu’à 180 000 personnes vulnérables désignées par le ministre peuvent être inscrites auprès d’un médecin de famille.</span><span class="en-txt" lang="en">The Act removes the government’s power, provided for in the 2025 law, to set by regulation how doctors are paid. Agreements decide instead. Up to 180,000 vulnerable people designated by the Minister can be registered with a family doctor.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 26 février 2026</b> : l’essentiel de la loi</span><span class="en-txt" lang="en"><b>Since February 26, 2026</b>: most of the Act</span></li><li class="nl-avenir"><span class="fr-txt"><b>Aucune date fixée</b> : trois articles attendent un décret ou un règlement</span><span class="en-txt" lang="en"><b>No date set</b>: three sections await an order or a regulation</span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/19-43-2"><span class="fr-txt">Projet de loi n° 19</span><span class="en-txt" lang="en">Bill 19</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C2F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C2A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 26 février 2026</span><span class="en-txt" lang="en">Assented to on February 26, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+      <article class="nl-carte nl-jaune" id="pl-111-43-1">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt">Coopératives : des règles modernisées</span><span class="en-txt" lang="en">Cooperatives: updated rules</span></h3>
+        <p><span class="fr-txt">Une coopérative ne peut pas vendre ses actifs sous leur valeur marchande hors du cours normal de ses affaires. Dans une coopérative d’habitation, un membre qui démissionne doit partir à la fin du bail. S’il reste moins de six mois au bail, il a six mois après sa démission.</span><span class="en-txt" lang="en">A cooperative cannot sell its assets below their market value outside the ordinary course of business. In a housing cooperative, a member who resigns must leave when the lease ends. If less than six months remain on the lease, they have six months after resigning.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt"><b>Depuis le 24 février 2026</b> : l’essentiel de la loi</span><span class="en-txt" lang="en"><b>Since February 24, 2026</b>: most of the Act</span></li><li class="nl-avenir"><span class="fr-txt"><b>Aucune date fixée</b> : les nouvelles règles de fusion attendent un décret</span><span class="en-txt" lang="en"><b>No date set</b>: the new merger rules await an order</span></li></ul>
+        <p class="nl-liens"><a href="/projets-de-loi/111-43-1"><span class="fr-txt">Projet de loi n° 111</span><span class="en-txt" lang="en">Bill 111</span></a><span class="fr-txt"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2026/2026C1F.PDF" target="_blank" rel="noopener">La loi officielle (PDF)</a></span><span class="en-txt" lang="en"><a href="https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C1A.PDF" target="_blank" rel="noopener">The official Act (PDF)</a></span></p>
+        <p class="nl-sanction"><span class="fr-txt">Sanctionnée le 24 février 2026</span><span class="en-txt" lang="en">Assented to on February 24, 2026</span></p>
+        <div class="bill-share-row nl-partage" data-partage-boite></div>
+      </article>
+    </div>
+    <p class="regles-suite"><span class="fr-txt">Sources : le texte sanctionné de chaque loi (Publications du Québec) et la Gazette officielle du Québec, lue jusqu’au numéro du 9 décembre 2026. Les résumés sont rédigés par une IA. Le texte officiel fait toujours foi.</span><span class="en-txt" lang="en">Sources: the assented text of each Act (Publications du Québec) and the Gazette officielle du Québec, read up to the December 9, 2026 issue. Summaries are written by an AI. The official text always prevails.</span></p>
+  </section>
+
+  <!-- MINISTRES & DÉPUTÉS -->
+  
+
+  <!-- PROJETS DE LOI -->
+  
+
+  <!-- VOTES -->
+  
+
+
+  <!-- ARCHIVES (Martin, 30 oct. 2026) : les législatures terminées, une carte chacune (projets de
+       loi, votes), puis les promesses de l'élection de 2026. Dessiné par commun/dq.js (renderArchives)
+       depuis data/archives/index.json : la 43e y entre seule à l'ouverture de la 44e. -->
+  
+
+  <!-- COMPTE & ABONNEMENT -->
+
+  <!-- LEXIQUE (fusion : personnes, lexique, apropos) -->
+  <!-- PROMESSES — vue sans onglet (comme view-bd). Accessible par /promesses,
+       par le bouton de la bande de dissolution et par le bloc du Lexique.
+       Contenu saisi à la main dans data/promises.json (voir la note du fichier). -->
+  
+
+  
+
+  <!-- PAGE CACHÉE — la BD « l'idée derrière le site ». Aucun onglet n'y mène :
+       accessible seulement par le « et moi » du bas de page (à côté de
+       « Construit avec Claude »). goToTab('bd') fonctionne sans bouton d'onglet. -->
+  <!-- /mon-dossier : l'espace de la personne connectée, côté ASSEMBLÉE seulement (Martin,
+       22 sept. 2026 : « mes dossiers provincial et les villes doivent être complètement séparés »).
+       Les villes y ont leur section (#villes) depuis le 30 sept. 2026 ; avant, /mes-dossiers. Tout le contenu
+       est rempli par commun/dq.js (renderMonDossier) : rien de personnel n'est dans le HTML. -->
+  <!-- LES RÈGLES (Martin, 5 oct. 2026 : « on pourrait quasiment faire une page de ça… à côté de
+       Facebook »). Les règles de sources du site, écrites une fois pour être montrées à quelqu'un :
+       tout ce que les encadrés de méthode disent page par page, réuni. Lien dans le pied de page. -->
+  
+
+  
+
+  <!-- LES BÉNÉVOLES (25 nov. 2026, copie de DossierNBrunswick) : ouverte par l'icône V de l'en-tête. -->
+  
+
+  <!-- LA PAGE 404 (Martin, 6 oct. 2026 : « faut une page drôle 404 », puis : avec le jaune et tout
+       le kit du site, « morte dans l'œuf », et pas de blanc sur noir). Vercel sert 404.html, avec le
+       code 404, pour toute adresse qui n'existe pas ; avant, c'était le message brut de l'hébergeur,
+       en anglais. Fabriquée comme les autres pages (scripts/build-section-pages.js, vue
+       « introuvable »), donc avec l'en-tête, le menu et le pied du site.
+       « Morte dans l'œuf » est le libellé des projets de loi jamais rendus plus loin que la
+       présentation. Le faux vote est ÉTIQUETÉ comme une blague : ce site n'invente jamais de donnée. -->
+  
+
+  <!-- L'ABONNEMENT FACULTATIF (retiré le 27 sept. 2026, remis le 21 oct. 2026). Le texte du site et
+       le suivi restent gratuits ; l'abonnement vend des outils en plus, aucun municipal. Chaque outil
+       porte son état : « Disponible » seulement s'il est réellement livré. La zone #abEtat (s'abonner,
+       gérer, annuler) est remplie par renderAbonnement (commun/dq.js) depuis /api/abonnement. -->
+  
+
+  
+
+  
+
+</div>
+
+<!-- Footer maquette : texte à gauche (avec « construit avec Claude » suivi du
+     lien caché « et moi » vers la BD), liens texte en majuscules à droite. -->
+<footer>
+  <nav class="footer-nav" aria-label="Plan du site">
+    <a href="/" data-i18n="nav.apercu">Aperçu</a>
+    <a href="/ministres" data-i18n="nav.ministres">Ministres</a>
+    <a href="/projets-de-loi" data-i18n="nav.projets">Projets de loi</a>
+    <a href="/nouvelles-lois-2026" data-i18n="fil.nouvelleslois">Nouvelles lois 2026</a>
+    <!-- Votes retiré du plan du site le 17 nov. 2026 -->
+    <a href="/promesses" data-i18n="fil.promesses">Promesses</a>
+    <a href="/archives" data-i18n="nav.archives">Archives</a>
+    <a href="/lexique" data-i18n="nav.lexique">Lexique</a>
+    <a href="/sources" data-i18n="fil.bd">Mission et mises à jour</a>
+    <a href="/mon-dossier" data-i18n="nav.mondossier">Mon dossier</a>
+    <span class="footer-nav-villes"><span data-i18n="footer.villes">Villes :</span>
+      <a href="/quebec/">Québec</a>
+      <a href="/montreal/">Montréal</a>
+      <a href="/levis/">Lévis</a>
+      <a href="/laval/">Laval</a>
+      <a href="/longueuil/">Longueuil</a>
+    </span>
+  </nav>
+  <div class="footer-inner">
+  <span class="footer-left-line"><span id="footerLeft">Site non officiel — données publiques ANQ &amp; Données Québec ·</span> <span id="footerRight">Une réalisation de</span> <a class="footer-etmoi" id="footerDafr" href="https://www.dafrsolution.com" target="_blank" rel="noopener">DAFR Solution</a></span>
+  <span class="footer-right-group">
+    <a class="footer-gh" href="/regles" data-i18n="footer.regles">Les règles</a>
+    <a class="footer-gh" href="/abonnement" data-i18n="footer.abonnement">Abonnement</a>
+    <a class="footer-gh footer-fb" href="https://www.facebook.com/dossierquebec" target="_blank" rel="noopener" aria-label="DossierQuébec sur Facebook" title="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.6 24V13.1h3.7l.55-4.3H13.6V6.1c0-1.24.35-2.09 2.13-2.09H18V.17A30 30 0 0 0 14.7 0C11.4 0 9.2 2 9.2 5.66v3.14H5.5v4.3h3.7V24z"/></svg></a>
+    <a class="footer-gh" href="/abonnement" data-i18n="footer.rss" title="Flux RSS : réservé aux abonné·e·s">Flux RSS</a>
+    <a class="footer-gh" href="https://github.com/GrandFFormat/DossierQuebec" target="_blank" rel="noopener" data-i18n="footer.source">Code source</a>
+  </span>
+  </div>
+</footer>
+
+<button id="backToTop" class="dq-remonter" aria-label="Remonter en haut" title="Remonter en haut" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/commun/apercu.js"></script>
+<script type="module" src="/commun/debats.js"></script>
+<script src="/commun/dq.js"></script>
+<!-- Vercel Web Analytics — sans cookie, sans donnée personnelle (donc pas de
+     bannière de consentement requise). Le script est servi automatiquement par
+     Vercel quand Web Analytics est activé dans le tableau de bord du projet. -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/commun/mesure.js"></script>
+</body>
+</html>

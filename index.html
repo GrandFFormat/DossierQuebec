@@ -200,7 +200,9 @@
     <!-- Votes a quitté la barre le 30 oct. 2026 : les votes vivent dans les cartes des projets de
          loi, et /votes reste lié du pied de page et de la page des projets. -->
     <!-- « À la une » remplace Archives dans la barre le 25 nov. 2026 (Archives reste au pied de page). -->
-    <a href="/lexique" data-view="lexique"><span class="n">04</span><span data-i18n="nav.lexique">Lexique</span></a>
+    <!-- « Loi + » : nom PROVISOIRE (Martin, 14 déc. 2026). L'adresse, elle, est définitive. -->
+    <a href="/nouvelles-lois-2026" data-view="nouvelles-lois"><span class="n">04</span><span data-i18n="nav.nouvelleslois">Loi +</span></a>
+    <a href="/lexique" data-view="lexique"><span class="n">05</span><span data-i18n="nav.lexique">Lexique</span></a>
     <a href="/mon-dossier" data-view="mondossier" class="nav-mondossier"><span class="n">★</span><span data-i18n="nav.mondossier">Mon dossier</span></a>
   </nav>
   <div class="header-ctrls">
@@ -337,6 +339,16 @@ function goToFederal(evt){
     </div>
     <div class="apercu-duo-d"><div id="debats" data-src="/data/site/debats.json" data-max="8" hidden></div></div>
     </div>
+
+    <!-- Les dernières lois entrées en vigueur (14 déc. 2026) : scripts/build-nouvelles-lois.js. -->
+    <div class="section-head" id="sec-nouvelles-lois">
+      <div>
+        <h2 data-i18n="nl.accueil.h">Ce qui change dans la loi</h2>
+        <div class="sub" data-i18n="nl.accueil.sub">Une loi votée ne s’applique pas toujours tout de suite</div>
+      </div>
+      <a class="ch-more" href="/nouvelles-lois-2026" data-i18n="nl.accueil.plus">Toutes les lois de 2026 →</a>
+    </div>
+    <div class="nl-accueil"><div><h3><span class="fr-txt">Viennent d’entrer en vigueur</span><span class="en-txt" lang="en">Just came into force</span></h3><ul><li><a href="/nouvelles-lois-2026#pl-2-44-1"><span class="nl-date"><span class="fr-txt">11 décembre 2026</span><span class="en-txt" lang="en">December 11, 2026</span></span><span><span class="fr-txt">Évictions : l’interdiction prolongée jusqu’en 2029</span><span class="en-txt" lang="en">Evictions: the ban extended to 2029</span></span></a></li><li><a href="/nouvelles-lois-2026#pl-9-43-3"><span class="nl-date"><span class="fr-txt">11 décembre 2026</span><span class="en-txt" lang="en">December 11, 2026</span></span><span><span class="fr-txt">Boissons énergisantes : 16 ans et plus</span><span class="en-txt" lang="en">Energy drinks: 16 and over</span></span><span class="nl-quoi"><span class="fr-txt">l’interdiction de vente aux moins de 16 ans</span><span class="en-txt" lang="en">the ban on sales to people under 16</span></span></a></li><li><a href="/nouvelles-lois-2026#pl-3-44-1"><span class="nl-date"><span class="fr-txt">3 décembre 2026</span><span class="en-txt" lang="en">December 3, 2026</span></span><span><span class="fr-txt">Les règles des partis à l’Assemblée nationale</span><span class="en-txt" lang="en">Party rules at the National Assembly</span></span></a></li><li><a href="/nouvelles-lois-2026#pl-4-43-3"><span class="nl-date"><span class="fr-txt">15 octobre 2026</span><span class="en-txt" lang="en">October 15, 2026</span></span><span><span class="fr-txt">Violence entre partenaires intimes : le droit de savoir</span><span class="en-txt" lang="en">Intimate partner violence: the right to know</span></span><span class="nl-quoi"><span class="fr-txt">l’information donnée aux personnes victimes par les Services correctionnels</span><span class="en-txt" lang="en">information given to victims by Correctional Services</span></span></a></li></ul></div><div><h3><span class="fr-txt">Bientôt en vigueur</span><span class="en-txt" lang="en">Coming into force soon</span></h3><ul><li><a href="/nouvelles-lois-2026#pl-22-43-2"><span class="nl-date"><span class="fr-txt">1er janvier 2027</span><span class="en-txt" lang="en">January 1, 2027</span></span><span><span class="fr-txt">Plus de pouvoirs pour les municipalités</span><span class="en-txt" lang="en">More powers for municipalities</span></span><span class="nl-quoi"><span class="fr-txt">la fin de l’exemption de taxes de certains presbytères</span><span class="en-txt" lang="en">the end of the tax exemption for certain rectories</span></span></a></li><li><a href="/nouvelles-lois-2026#pl-13-43-2"><span class="nl-date"><span class="fr-txt">1er janvier 2027</span><span class="en-txt" lang="en">January 1, 2027</span></span><span><span class="fr-txt">Manifestations et sécurité publique</span><span class="en-txt" lang="en">Demonstrations and public security</span></span><span class="nl-quoi"><span class="fr-txt">le contrôle routier passe de la SAAQ au ministère de la Sécurité publique</span><span class="en-txt" lang="en">highway control moves from the SAAQ to the Ministère de la Sécurité publique</span></span></a></li><li><a href="/nouvelles-lois-2026#pl-15-43-2"><span class="nl-date"><span class="fr-txt">1er avril 2027</span><span class="en-txt" lang="en">April 1, 2027</span></span><span><span class="fr-txt">Professions de la santé : des pratiques élargies</span><span class="en-txt" lang="en">Health professions: wider practices</span></span><span class="nl-quoi"><span class="fr-txt">la fin des sections de l’Ordre des agronomes et de l’Ordre des infirmières et infirmiers</span><span class="en-txt" lang="en">the end of the sections of the Ordre des agronomes and the Ordre des infirmières et infirmiers</span></span></a></li><li><a href="/nouvelles-lois-2026#pl-7-43-2"><span class="nl-date"><span class="fr-txt">1er avril 2027</span><span class="en-txt" lang="en">April 1, 2027</span></span><span><span class="fr-txt">Des organismes abolis ou fusionnés</span><span class="en-txt" lang="en">Public bodies abolished or merged</span></span><span class="nl-quoi"><span class="fr-txt">la fusion de l’INESSS et de l’Institut national de santé publique</span><span class="en-txt" lang="en">the merger of INESSS and the Institut national de santé publique</span></span></a></li></ul></div></div>
 
     <!-- À la place de « Par où commencer » (Martin, 21 sept. 2026) : le compte gratuit et Mon dossier.
          L'abonnement payant qu'elle vendait a été retiré le 27 sept. 2026. #promoCompte est rempli
@@ -478,6 +490,8 @@ function goToFederal(evt){
        tout ce que les encadrés de méthode disent page par page, réuni. Lien dans le pied de page. -->
   
 
+  
+
   <!-- LES BÉNÉVOLES (25 nov. 2026, copie de DossierNBrunswick) : ouverte par l'icône V de l'en-tête. -->
   
 
@@ -509,6 +523,7 @@ function goToFederal(evt){
     <a href="/" data-i18n="nav.apercu">Aperçu</a>
     <a href="/ministres" data-i18n="nav.ministres">Ministres</a>
     <a href="/projets-de-loi" data-i18n="nav.projets">Projets de loi</a>
+    <a href="/nouvelles-lois-2026" data-i18n="fil.nouvelleslois">Nouvelles lois 2026</a>
     <!-- Votes retiré du plan du site le 17 nov. 2026 -->
     <a href="/promesses" data-i18n="fil.promesses">Promesses</a>
     <a href="/archives" data-i18n="nav.archives">Archives</a>

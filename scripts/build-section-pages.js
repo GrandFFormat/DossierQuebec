@@ -17,6 +17,7 @@
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { slugMinistre } from './build-minister-pages.js';
+import { nouvellesLois } from './build-nouvelles-lois.js';
 
 const BASE = 'https://dossierquebec.ca';
 const SRC = 'gabarit.html';
@@ -194,6 +195,15 @@ const PAGES = [
     fil: 'Projets de loi', cle: 'fil.projets', frequence: 'daily', priorite: '0.9',
   },
   {
+    // Les lois sanctionnées de l'année (14 déc. 2026) : scripts/build-nouvelles-lois.js et
+    // data/nouvelles-lois.json. Onglet « Loi + », nom provisoire.
+    fichier: 'nouvelles-lois-2026.html', vue: 'nouvelles-lois', onglet: 'nouvelles-lois', url: '/nouvelles-lois-2026',
+    donnees: [],
+    title: 'Nouvelles lois au Québec en 2026 — DossierQuébec',
+    desc: "Les nouvelles lois adoptées au Québec en 2026, mois par mois et en clair : ce qui change, ce qui est déjà en vigueur et la date de ce qui s'en vient.",
+    fil: 'Nouvelles lois 2026', cle: 'fil.nouvelleslois', frequence: 'weekly', priorite: '0.8',
+  },
+  {
     // Plus d'onglet depuis le 30 oct. 2026 : les votes vivent dans les cartes des projets de loi.
     // La page reste en ligne et indexée, liée du pied de page et de /projets-de-loi.
     fichier: 'votes.html', vue: 'votes', onglet: null, url: '/votes',
@@ -367,7 +377,10 @@ function prerendus(valeurs) {
   // /sources ne garde que l'Assemblée, le compte et le site.
   journal = journal.filter((e) => !JOURNAL_VILLES.includes(e?.volet));
   const journalTrie = [...journal].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  const lois = nouvellesLois(bills);
   return {
+    nouvellesLois: lois.page,
+    nouvellesLoisAccueil: lois.accueil,
     apercuBills: bloc('apercuBills', 'Projets de loi récemment actifs', bills.slice(0, 8).map(projet),
       `Source officielle : ${ASSNAT}.`),
     // « Dernières motions » remplace « Quoi de neuf » à l'accueil (19 nov. 2026) : la même liste, écrite dans le HTML.

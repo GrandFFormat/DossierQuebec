@@ -431,6 +431,15 @@ const translations = {
     'fil.votes':"Votes",
     'fil.promesses':"Promises",
     'fil.lexique':"Glossary",
+    'fil.nouvelleslois':"New laws 2026",
+    'nav.nouvelleslois':"Law +",
+    'sujet.nouvelleslois':"Québec's new laws in 2026",
+    'nlhero.l1':"What changed",
+    'nlhero.l2':"in 2026.",
+    'nlhero.sub':"<b>Every Act passed in Québec this year, in a few sentences.</b> An Act that has received assent is not always in force: each box says what already applies and what is still to come.",
+    'nl.accueil.h':"What is changing in the law",
+    'nl.accueil.sub':"An Act that has passed does not always apply right away",
+    'nl.accueil.plus':"All the 2026 Acts →",
     'fil.bd':"Mission and updates",
     'nav.mondossier':"My file",
     'sujet.mondossier':"My file",
@@ -758,6 +767,7 @@ function traduireTextesFixes(){
   { const _e = document.getElementById('langToggle'); if(_e) _e.textContent = currentLang === 'fr' ? 'English' : 'Français'; }
   document.body.classList.toggle('lang-en', currentLang === 'en');
   document.documentElement.lang = currentLang === 'en' ? 'en' : 'fr';
+  poserPartageBoites();
   { const _e = document.getElementById('footerLeft'); if(_e) _e.textContent = t('footer.left'); }
   { const _e = document.getElementById('footerRight'); if(_e) _e.textContent = t('footer.right'); }
   { const _e = document.getElementById('footerDafr'); if(_e) _e.href = currentLang === 'en' ? 'https://www.dafrsolution.com/en' : 'https://www.dafrsolution.com'; }
@@ -4916,7 +4926,33 @@ function partagerBoite(platform, evt){
   if(!boite) return;
   const canon = document.querySelector('link[rel="canonical"]');
   const url = (canon ? canon.href : location.href.split('#')[0]) + paramLangue(true) + '#' + boite.id;
-  partagerLien(platform, boite.querySelector('h3').textContent.trim(), url, evt);
+  // Le titre peut porter les deux langues (.fr-txt / .en-txt) : on ne partage que celle à l'écran.
+  const h3 = boite.querySelector('h3');
+  const titre = h3.querySelector(currentLang === 'en' ? '.en-txt' : '.fr-txt') || h3;
+  partagerLien(platform, titre.textContent.trim(), url, evt);
+}
+
+// Les boutons de partage d'une boîte, posés ici et non dans le HTML : 26 boîtes sur
+// /nouvelles-lois-2026, à 3,6 ko de boutons chacune, doublaient le poids de la page.
+function poserPartageBoites(){
+  const zones = document.querySelectorAll('[data-partage-boite]');
+  if(!zones.length) return;
+  const isEn = currentLang === 'en';
+  const icones = [
+    ['x', 'X', '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93zm-1.29 19.5h2.04L6.49 3.24H4.3z"/></svg>'],
+    ['fb', 'Facebook', '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.6 24V13.1h3.7l.55-4.3H13.6V6.1c0-1.24.35-2.09 2.13-2.09H18V.17A30 30 0 0 0 14.7 0C11.4 0 9.2 2 9.2 5.66v3.14H5.5v4.3h3.7V24z"/></svg>'],
+    ['li', 'LinkedIn', '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5.34 7.43a2.47 2.47 0 1 1 0-4.94 2.47 2.47 0 0 1 0 4.94zM7.48 20.45H3.2V9h4.28zM20.45 20.45h-4.26v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H7.94V9h4.1v1.56h.06c.57-1.08 1.96-2.22 4.04-2.22 4.32 0 5.12 2.84 5.12 6.54z"/></svg>'],
+    ['reddit', 'Reddit', '<svg width="15" height="15" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="11.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="7.6" cy="11" r="1.1" fill="currentColor"/><circle cx="12.4" cy="11" r="1.1" fill="currentColor"/><path d="M7.4 13.7c1.5 1 3.7 1 5.2 0" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M10 5l1-3.3 3 .8" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="15.3" cy="2.8" r="1.3" fill="currentColor"/></svg>'],
+    ['threads', 'Threads', '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.2 11.2c-.4-3-2.3-4.4-5-4.4-2 0-3.5.9-4.3 2.3M16.8 11.3c-2.6-.6-7.3-.5-7.3 2.2 0 2.6 4.6 2.7 6 .3 1-1.6 1.1-4 .6-5.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M17 11.4c3.2 1.3 3.6 5 1.2 7.3-2.6 2.5-8.9 2.7-11.7-.9C4 14.7 4.2 7.6 7.3 4.6c2.6-2.6 8.3-2.8 11.2.3 1 1 1.6 2.2 1.9 3.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'],
+    ['bsky', 'Bluesky', '<svg width="15" height="14" viewBox="0 0 24 22" aria-hidden="true"><path fill="currentColor" d="M12 9.6C10.6 6.9 6.8 1.9 3.6 1.3 1.3.9 1 3 1 4.4c0 1.3.8 6.2 1.3 7.1 1 1.9 3.5 2.4 5.9 2-4 .8-5.6 3-3 5.4 3.6 3.3 5.6-.6 6.8-3.2.1.2 0 0 0 0 1.2 2.6 3.2 6.5 6.8 3.2 2.6-2.4 1-4.6-3-5.4 2.4.4 4.9-.1 5.9-2 .5-.9 1.3-5.8 1.3-7.1 0-1.4-.3-3.5-2.6-3.1-3.2.6-7 5.6-8.4 8.3z"/></svg>'],
+    ['copy', 'Copier le lien', '⧉'],
+  ];
+  zones.forEach(z => {
+    z.innerHTML = icones.map(([r, nom, svg]) => {
+      const dit = r === 'copy' ? (isEn ? 'Copy link' : 'Copier le lien') : (isEn ? 'Share on ' : 'Partager sur ') + nom;
+      return `<button type="button" class="bill-share-btn ic" onclick="partagerBoite('${r}', event)" aria-label="${dit}" title="${dit}"${r === 'copy' ? '' : ` data-reseau="${r}"`}>${svg}</button>`;
+    }).join('');
+  });
 }
 
 // Partage d'une page entière (25 nov. 2026) :
@@ -5505,8 +5541,8 @@ function toggleVoteCard(id, evt){
    sur une de ces adresses. */
 // /mon-dossier y est aussi : sans lui, la page se prenait pour l'accueil et portait son titre
 // anglais (arrivé avec l'anglais qui suit enfin la navigation, 24 sept. 2026).
-const VIEW_SLUGS = { apercu:'/', ministres:'/ministres', ministre:'/ministres', projets:'/projets-de-loi', votes:'/votes', archives:'/archives', ancien:'/archives', lexique:'/lexique', promesses:'/promesses', bd:'/sources', mondossier:'/mon-dossier', regles:'/regles', benevoles:'/benevoles', abonnement:'/abonnement', quiz:'/quiz' };
-const SLUG_VIEWS = { '':'apercu', 'ministres':'ministres', 'ministres/':'ministre', 'projets-de-loi':'projets', 'votes':'votes', 'archives':'archives', 'archives/':'ancien', 'deputes/':'ministre', 'lexique':'lexique', 'promesses':'promesses', 'sources':'bd', 'mon-dossier':'mondossier', 'regles':'regles', 'benevoles':'benevoles', 'abonnement':'abonnement', 'quiz':'quiz' };
+const VIEW_SLUGS = { apercu:'/', ministres:'/ministres', ministre:'/ministres', projets:'/projets-de-loi', votes:'/votes', archives:'/archives', ancien:'/archives', lexique:'/lexique', 'nouvelles-lois':'/nouvelles-lois-2026', promesses:'/promesses', bd:'/sources', mondossier:'/mon-dossier', regles:'/regles', benevoles:'/benevoles', abonnement:'/abonnement', quiz:'/quiz' };
+const SLUG_VIEWS = { '':'apercu', 'ministres':'ministres', 'ministres/':'ministre', 'projets-de-loi':'projets', 'votes':'votes', 'archives':'archives', 'archives/':'ancien', 'deputes/':'ministre', 'lexique':'lexique', 'nouvelles-lois-2026':'nouvelles-lois', 'promesses':'promesses', 'sources':'bd', 'mon-dossier':'mondossier', 'regles':'regles', 'benevoles':'benevoles', 'abonnement':'abonnement', 'quiz':'quiz' };
 // Titres ANGLAIS seulement : le français vient du <title> de la page (voir syncTitle).
 const PAGE_META = {
   bd:        { en:"Mission and site updates — DossierQuébec" },
@@ -5519,6 +5555,7 @@ const PAGE_META = {
   projets:   { en:"Quebec bills explained in plain language — DossierQuébec" },
   votes:     { en:"Recorded divisions at the National Assembly — DossierQuébec" },
   lexique:   { en:"National Assembly glossary in plain language — DossierQuébec" },
+  'nouvelles-lois': { en:"New laws in Québec in 2026 — DossierQuébec" },
   archives:  { en:"National Assembly archives — DossierQuébec" },
   quiz:      { en:"Quebec politics quiz — DossierQuébec" },
   promesses: { en:"2026 Quebec election promises — DossierQuébec" },

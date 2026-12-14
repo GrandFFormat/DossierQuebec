@@ -2932,3 +2932,38 @@ html[data-theme="dark"] .theme-toggle,
 html[data-theme="dark"] .theme-toggle:hover{
   background:var(--card); --icone:var(--yellow); --derriere:var(--card);
 }
+
+/* ---------- NOUVELLES LOIS (14 déc. 2026) : /nouvelles-lois-2026 et le bloc de l'accueil. ----------
+   HTML écrit par scripts/build-nouvelles-lois.js. Vert = en vigueur, jaune = en partie, gris = pas encore. */
+.nl-vert{--nl:#1E9E5A;} .nl-jaune{--nl:#F5B301;} .nl-gris{--nl:#8A8A84;}
+.nl-compte{display:flex; flex-wrap:wrap; gap:8px 22px; margin:22px 0 0; font-size:16px; color:var(--ink);}
+.nl-compte > span{border-left:10px solid var(--nl, var(--ink)); padding-left:9px;}
+.nl-mois{display:flex; flex-wrap:wrap; gap:8px; margin:20px 0 0;}
+.nl-mois a{display:inline-flex; align-items:center; gap:7px; min-height:44px; box-sizing:border-box; padding:6px 13px; border:2px solid var(--ink); background:var(--card); color:var(--ink); font-weight:800; text-decoration:none;}
+.nl-mois a small{color:var(--slate);}
+.nl-mois a:hover{background:#FFD24D; color:#131313;} .nl-mois a:hover small{color:#131313;}
+.view h2.nl-titre{margin:40px 0 16px; padding-bottom:8px; border-bottom:3px solid var(--ink); font-size:30px; scroll-margin-top:130px;}
+.nl-liste{display:grid; gap:18px; grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));}
+.nl-carte{display:flex; flex-direction:column; gap:10px; padding:16px 20px; border:3px solid var(--ink); border-top:10px solid var(--nl, var(--ink)); background:var(--card); box-shadow:var(--shadow); color:var(--ink); scroll-margin-top:130px;}
+.nl-carte:target{outline:4px solid #FFD24D; outline-offset:4px;}
+.nl-carte h3{margin:0; font-family:'Archivo',sans-serif; font-weight:900; font-size:21px; line-height:1.2;}
+.nl-carte p{margin:0; font-size:16px; line-height:1.5;}
+.nl-carte .nl-meta{display:flex; flex-wrap:wrap; gap:6px; font-size:13px; font-weight:800;}
+.nl-statut{padding:2px 8px; border:2px solid var(--nl, var(--ink));}
+.nl-prive{padding:2px 8px; border:2px solid var(--line-soft); color:var(--slate);}
+.nl-quand{list-style:none; margin:0; padding:10px 0 0; border-top:2px solid var(--line-soft); display:grid; gap:6px;}
+.nl-quand li{position:relative; margin:0; padding-left:22px; font-size:15px; line-height:1.45;}
+.nl-quand li::before{content:"○"; position:absolute; left:0; color:var(--slate); font-weight:900;}
+.nl-quand .nl-fait::before{content:"✓"; color:var(--ink);}
+.nl-carte .nl-note, .nl-carte .nl-sanction{font-size:13.5px; color:var(--slate);}
+.nl-carte .nl-liens{display:flex; flex-wrap:wrap; gap:6px 18px; margin-top:auto; font-size:15px;}
+.nl-liens a{color:var(--ink); font-weight:800; text-decoration:underline; text-underline-offset:3px;}
+.bill-share-row.nl-partage{justify-content:flex-start; margin:0; min-height:34px;}
+.nl-accueil{display:grid; gap:28px; grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); margin:0 0 34px;}
+.nl-accueil h3{margin:0 0 6px; font-family:'Archivo',sans-serif; font-weight:900; font-size:17px; color:var(--ink);}
+.nl-accueil ul{list-style:none; margin:0; padding:0; border-top:3px solid var(--ink);}
+.nl-accueil li{margin:0; border-bottom:2px solid var(--line-soft);}
+.nl-accueil a{display:grid; gap:2px; padding:10px 4px; color:var(--ink); font-weight:700; line-height:1.35; text-decoration:none;}
+.nl-accueil a:hover{background:#FFD24D; color:#131313;}
+.nl-quoi{font-size:14.5px; font-weight:500;}
+.nl-date{font-size:13.5px; color:var(--slate);} .nl-accueil a:hover .nl-date{color:#131313;}

@@ -58,6 +58,7 @@ export function construireLlms() {
     "## Assemblée nationale",
     '',
     `- [Projets de loi](${SITE}/projets-de-loi): les ${bills.length} projets de loi de la ${legislature}e législature, chacun résumé en langage clair, avec son étape réelle et le lien vers le texte officiel.`,
+    `- [Nouvelles lois de 2026](${SITE}/nouvelles-lois-2026): chaque loi sanctionnée dans l'année, ce qu'elle change et la date d'entrée en vigueur de chacune de ses parties.`,
     `- [Votes nominatifs](${SITE}/votes): ${votes.length} votes enregistrés, député·e par député·e, sans interprétation.`,
     `- [Ministres et député·e·s](${SITE}/ministres): ${ministres.length} ministres, les député·e·s, leur circonscription et leur présence aux votes.`,
     `- [Promesses électorales 2026](${SITE}/promesses): ${promesses.length} engagements cités mot pour mot (${partis}), chacun avec le lien vers le document du parti.`,
