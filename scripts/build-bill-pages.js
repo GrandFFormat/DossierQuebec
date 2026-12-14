@@ -115,7 +115,7 @@ export function construirePagesProjets() {
     const titreCourt = b.title.length > 60 ? `${b.title.slice(0, 57).replace(/\s+\S*$/, '')}…` : b.title;
     const titre = enrichi?.titre ? `${enrichi.titre} — DossierQuébec` : `PL ${b.num} — ${titreCourt} — DossierQuébec`;
     const base = resume || `${b.title}. Son étape à l'Assemblée nationale, expliquée en langage clair.`;
-    const desc = enrichi?.description || `PL ${b.num} :${base.length > 150 ? `${base.slice(0, 147).replace(/\s+\S*$/, '')}…` : base}`;
+    const desc = enrichi?.description || `PL ${b.num} : ${base.length > 150 ? `${base.slice(0, 147).replace(/\s+\S*$/, '')}…` : base}`;
     const ld = JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
