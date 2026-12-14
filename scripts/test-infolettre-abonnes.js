@@ -7,6 +7,7 @@
 
 import assert from 'node:assert/strict';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -20,7 +21,10 @@ process.env.PUBLIC_SITE_URL = 'https://site.simule';
 
 const racine = fileURLToPath(new URL('..', import.meta.url));
 const lire = (chemin) => JSON.parse(readFileSync(join(racine, chemin), 'utf8'));
-const donnees = { consultations: lire('api/consultations-data.json'), votes: lire('data/votes.json') };
+// Février 2026 est à la 43e : data/votes.json ne garde que la législature en cours. On lit la dernière
+// copie complète de la 43e dans git (commit c684138a).
+const votes43 = JSON.parse(execFileSync('git', ['show', 'c684138a:data/votes.json'], { cwd: racine, encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 }));
+const donnees = { consultations: lire('api/consultations-data.json'), votes: votes43 };
 
 const { calculerSection, enrober, sectionComplete, sectionApercu, choisirVersion, aUneSection } = await import('../api/_section-abonnes.js');
 
@@ -73,7 +77,10 @@ globalThis.fetch = async (url, opts = {}) => {
   requetes.push(url);
   const json = (corps) => ({ ok: true, status: 200, json: async () => corps, text: async () => JSON.stringify(corps) });
   if (url.startsWith('https://api.resend.com/')) { envoyes.push(...JSON.parse(opts.body)); return json({ data: [] }); }
-  if (url.startsWith('https://site.simule/')) return json(lire(url.slice('https://site.simule/'.length)));
+  if (url.startsWith('https://site.simule/')) {
+    const chemin = url.slice('https://site.simule/'.length);
+    return json(chemin === 'data/votes.json' ? votes43 : lire(chemin));
+  }
   const u = new URL(url);
   if (u.pathname === '/rest/v1/infolettre_numeros') return json(opts.method === 'PATCH' ? [] : numeros);
   if (u.pathname === '/rest/v1/infolettre_inscriptions') {

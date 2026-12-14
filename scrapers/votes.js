@@ -24,6 +24,7 @@
 // suivant qui n'existe pas.
 
 import { writeFileSync, readFileSync, existsSync } from 'node:fs';
+import { lireTitre } from './titre-vote.js';
 
 // LA LÉGISLATURE SUIT CELLE DES PROJETS DE LOI (1er déc. 2026, fin du 43 écrit en dur). scrapers/bills.js
 // passe avant ce robot dans scripts/refresh.js : le matin où data/bills.json reçoit le premier projet de la
@@ -41,6 +42,7 @@ const LEGISLATURE = (() => {
 const SESSIONS = [1];
 const MAX_VOTES_PER_SESSION = 2000; // garde-fou, bien au-delà de ce qu'on attend
 const REQUEST_DELAY_MS = 350;
+const JOURS_DE_RELECTURE = 21; // l'Assemblée complète ses titres après coup
 const USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 const OUT_PATH = 'data/votes.json';
 
@@ -109,9 +111,7 @@ async function fetchVote(legislature, session, num) {
   const voteHeaderText = voteHeaderMatch ? voteHeaderMatch[1].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim() : '';
   const date = parseFrenchDate(voteHeaderText);
 
-  const [, stage, rest] = fullTitle.match(/^([^–]+)–\s*(.*)$/) || [null, null, fullTitle];
-  const billMatch = fullTitle.match(/Projet de loi n[°o]\s*(\d+)/i);
-  const billNum = billMatch ? Number(billMatch[1]) : null;
+  const { stage, subject, billNum } = lireTitre(fullTitle);
 
   const pour = extractNameList(html, 'ctl00_ColCentre_ContenuColonneGauche_pnlPour', 'ctl00_ColCentre_ContenuColonneGauche_pnlContre');
   const contre = extractNameList(html, 'ctl00_ColCentre_ContenuColonneGauche_pnlContre', 'ctl00_ColCentre_ContenuColonneGauche_pnlAbstentions');
@@ -141,8 +141,8 @@ async function fetchVote(legislature, session, num) {
     url,
     date,
     title: fullTitle,
-    stage: stage ? stage.trim() : null,
-    subject: rest ? rest.trim() : fullTitle,
+    stage,
+    subject,
     billNum,
     pour,
     contre,
@@ -151,8 +151,9 @@ async function fetchVote(legislature, session, num) {
   };
 }
 
-// Votes déjà en base : ils sont IMMUABLES (un résultat de scrutin ne change pas)
-// et numérotés séquentiellement par session. On reprend donc juste APRÈS le plus
+// Votes déjà en base : le résultat d'un scrutin ne change pas, mais l'Assemblée complète parfois le
+// TITRE dans les jours suivants. Les votes des 21 derniers jours sont donc relus (main), les autres non.
+// Ils sont numérotés séquentiellement par session. On reprend donc juste APRÈS le plus
 // haut numéro déjà connu, au lieu de re-télécharger les ~735 votes à chaque run.
 // Un rafraîchissement quotidien ne récupère ainsi que les nouveaux votes
 // (quelques secondes au lieu de 10-15 min et 700+ requêtes à assnat).
@@ -171,6 +172,27 @@ async function main() {
   const votes = loadExistingVotes();
   let errors = 0;
   let added = 0;
+
+  // La relecture des votes récents. Une page illisible ce matin garde la version d'hier.
+  const limite = new Date(Date.now() - JOURS_DE_RELECTURE * 24 * 3600 * 1000).toISOString().slice(0, 10);
+  let corriges = 0;
+  for (let i = 0; i < votes.length; i++) {
+    const avant = votes[i];
+    Object.assign(avant, lireTitre(avant.title));
+    if (avant.date && avant.date < limite) continue;
+    try {
+      const relu = await fetchVote(avant.legislature, avant.session, avant.num);
+      const voix = (v) => v.pour.length + v.contre.length + v.abstentions.length;
+      if (relu?.date && voix(relu) >= voix(avant)) {
+        if (relu.title !== avant.title) corriges++;
+        votes[i] = relu;
+      }
+    } catch (err) {
+      console.error(`  ⚠ relecture ${avant.legislature}-${avant.session}-${avant.num} : ${err.message}`);
+    }
+    await sleep(REQUEST_DELAY_MS);
+  }
+  if (corriges) console.log(`${corriges} titre(s) complété(s) par l'Assemblée depuis la dernière lecture.`);
 
   const maxBySession = new Map();
   for (const v of votes) {

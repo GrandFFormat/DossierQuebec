@@ -24,7 +24,8 @@ const lire = (chemin) => JSON.parse(readFileSync(join(racine, chemin), 'utf8'));
 // Les votes de février 2026 sont ceux de la 43e : depuis le 1er déc. 2026, data/votes.json ne garde que la 44e
 // (scrapers/votes.js). On lit donc la dernière copie complète de la 43e dans git (commit c684138a).
 const votes43 = JSON.parse(execFileSync('git', ['show', 'c684138a:data/votes.json'], { cwd: racine, encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 }));
-const donnees = { bills: lire('data/bills.json'), votes: votes43, consultations: lire('api/consultations-data.json') };
+const bills43 = JSON.parse(execFileSync('git', ['show', 'c684138a:data/bills.json'], { cwd: racine, encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 }));
+const donnees = { bills: bills43, votes: votes43, consultations: lire('api/consultations-data.json') };
 
 const { fabriquerNumero, publier, moisPrecedent } = await import('./infolettre-assemblee.js');
 
@@ -111,7 +112,7 @@ r = await appel({ action: 'inscrire' }, { method: 'POST', body: { email: 'lecteu
 assert.equal(r.code, 200);
 assert.equal(inscriptions.length, 1, 'la sorte « conseil » est refusée pour l’Assemblée');
 assert.equal(inscriptions[0].statut, 'en_attente');
-assert.ok(courriels.at(-1).subject.includes("L'infolettre de l'Assemblée nationale"));
+assert.ok(courriels.at(-1).subject.includes("L'infolettre DossierQuébec"));
 const lien = new URL(/href="([^"]*action=confirmer[^"]*)"/.exec(courriels.at(-1).html)[1].replace(/&amp;/g, '&'));
 assert.ok(idsSignes('confirmer', lien.searchParams.get('ids'), lien.searchParams.get('s')));
 

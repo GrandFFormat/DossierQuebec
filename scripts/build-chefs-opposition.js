@@ -11,6 +11,9 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync, readdirSync
 import { slugProjet } from './build-bill-pages.js';
 import { slugMinistre, esc, norm, lire, dateFr, dateEn, ICONES_RESEAUX, nomReseau, citeSource, deux, PARTIS, classeurPresence } from './build-minister-pages.js';
 
+// La législature des votes comptés dans les présences : celle de data/votes.json, jamais écrite en dur.
+const LEG_VOTES = JSON.parse(readFileSync('data/votes.json', 'utf-8')).legislature;
+
 const SITE = 'https://dossierquebec.ca';
 const DOSSIER = 'deputes';
 const NOMS_PARTIS = { PLQ: 'Parti libéral du Québec', PCQ: 'Parti conservateur du Québec', QS: 'Québec solidaire' };
@@ -116,7 +119,7 @@ export function construirePagesChefs() {
         : `<p>${deux('Aucun projet de loi parrainé dans les données du site pour l’instant.', 'No bill sponsored in the site’s data so far.')}</p>`}
 
       <h2>${deux('Présence aux votes', 'Vote attendance')}</h2>
-      ${att ? `<p>${deux(`<b class="presence-pastille ${classePresence(att.rate)}">${att.rate} %</b> des votes nominaux depuis le ${dateFr(att.depuis)} : ${att.participated} sur ${att.total}, soit ${att.total - att.participated} votes manqués (43e législature).`, `<b class="presence-pastille ${classePresence(att.rate)}">${att.rate}%</b> of recorded divisions since ${dateEn(att.depuis)}: ${att.participated} of ${att.total}, i.e. ${att.total - att.participated} votes missed (43rd Legislature).`)}</p><p class="pr-meta">${deux('Un vote manqué peut être une mission officielle, une maladie ou un conflit d’horaire : le registre n’en donne pas la raison.', 'A missed vote can be an official mission, an illness or a scheduling conflict: the register does not give the reason.')}</p>`
+      ${att ? `<p>${deux(`<b class="presence-pastille ${classePresence(att.rate)}">${att.rate} %</b> des votes nominaux depuis le ${dateFr(att.depuis)} : ${att.participated} sur ${att.total}, soit ${att.total - att.participated} votes manqués (${LEG_VOTES}e législature).`, `<b class="presence-pastille ${classePresence(att.rate)}">${att.rate}%</b> of recorded divisions since ${dateEn(att.depuis)}: ${att.participated} of ${att.total}, i.e. ${att.total - att.participated} votes missed (${LEG_VOTES}${LEG_VOTES % 10 === 3 ? "rd" : "th"} Legislature).`)}</p><p class="pr-meta">${deux('Un vote manqué peut être une mission officielle, une maladie ou un conflit d’horaire : le registre n’en donne pas la raison.', 'A missed vote can be an official mission, an illness or a scheduling conflict: the register does not give the reason.')}</p>`
         : `<p><b class="presence-pastille presence-avenir">${deux('À venir', 'Coming')}</b> ${deux('Aucun vote nominal encore à la 44e législature, qui siège depuis le 1er décembre 2026.', 'No recorded division yet in the 44th Legislature, which has been sitting since December 1, 2026.')}</p>`}
 
       <h2>${deux('Historique', 'History')}</h2>
