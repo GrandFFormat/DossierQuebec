@@ -2956,8 +2956,11 @@ html[data-theme="dark"] .theme-toggle:hover{
 .nl-quand li::before{content:"○"; position:absolute; left:0; color:var(--slate); font-weight:900;}
 .nl-quand .nl-fait::before{content:"✓"; color:var(--ink);}
 .nl-carte .nl-note, .nl-carte .nl-sanction{font-size:13.5px; color:var(--slate);}
-.nl-carte .nl-liens{display:flex; flex-wrap:wrap; gap:6px 18px; margin-top:auto; font-size:15px;}
+.nl-carte .nl-liens{display:flex; flex-wrap:wrap; align-items:center; gap:6px 18px; margin-top:auto; font-size:15px;}
 .nl-liens a{color:var(--ink); font-weight:800; text-decoration:underline; text-underline-offset:3px;}
+/* Notre fiche d'abord : bouton jaune. Le PDF officiel reste un lien simple. */
+.nl-liens a.nl-fiche{display:inline-flex; align-items:center; min-height:44px; box-sizing:border-box; padding:6px 14px; border:2px solid var(--ink); background:#FFD24D; color:#131313; text-decoration:none;}
+.nl-liens a.nl-fiche:hover{background:#131313; color:#FFD24D;}
 .bill-share-row.nl-partage{justify-content:flex-start; margin:0; min-height:34px;}
 .nl-accueil{display:grid; gap:28px; grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); margin:0 0 34px;}
 .nl-accueil h3{margin:0 0 6px; font-family:'Archivo',sans-serif; font-weight:900; font-size:17px; color:var(--ink);}

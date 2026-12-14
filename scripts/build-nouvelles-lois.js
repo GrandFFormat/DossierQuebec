@@ -58,7 +58,7 @@ function carte(l, jour) {
         <p>${deux(h(l.fr.texte), h(l.en.texte))}</p>
         <ul class="nl-quand">${l.etapes.map((e) => quand(e, jour)).join('')}</ul>${l.texteAttendu ? `
         <p class="nl-note">${deux('Le texte final n’est pas encore publié. Ce résumé vient du projet présenté et de la page de l’Assemblée.', 'The final text has not been published yet. This summary is based on the bill as introduced and the Assembly’s page.')}</p>` : ''}
-        <p class="nl-liens"><a href="/projets-de-loi/${l.slug}">${deux(`Projet de loi n° ${num(l)}`, `Bill ${num(l)}`)}</a>${texte}</p>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/${l.slug}">${deux(`Projet de loi n° ${num(l)} →`, `Bill ${num(l)} →`)}</a>${texte}</p>
         <p class="nl-sanction">${deux(`Sanctionnée le ${date(l.sanction, 'fr')}`, `Assented to on ${date(l.sanction, 'en')}`)}</p>
         <div class="bill-share-row nl-partage" data-partage-boite></div>
       </article>`;
