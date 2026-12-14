@@ -4193,7 +4193,7 @@ function billCard(b, ctx){
             <div class="open-label">${isEn ? 'What it does, plainly' : 'Ce que ça fait, en clair'}</div>
             ${b.omnibus ? `<p class="omnibus-avis">${isEn ? `<strong>Omnibus bill:</strong> it changes ${b.nbLois || 'several'} laws and regulations, and its title names only part of them. The summary below covers them all, law by law.` : `<strong>Projet omnibus :</strong> il modifie ${b.nbLois || 'plusieurs'} lois et règlements, et son titre n’en nomme qu’une partie. Le résumé ci-dessous les couvre toutes, loi par loi.`}</p>` : ''}
             <div class="bill-summary-body"></div>
-            <p class="src-note">${b.summaryAiGenerated ? (isEn ? '⚙ AI-generated summary of the bill as introduced — may not reflect amendments made since.' : '⚙ Résumé généré par IA à partir du texte tel que présenté — peut ne pas refléter les amendements adoptés depuis.') : srcNote}</p>
+            <p class="src-note">${b.loiSanctionneeUrl ? (isEn ? `⚙ AI-generated summary of the act as assented to. <a href="${b.loiSanctionneeUrl.en}" target="_blank" rel="noopener">Official text (PDF)</a>` : `⚙ Résumé généré par IA à partir du texte sanctionné de la loi. <a href="${b.loiSanctionneeUrl.fr}" target="_blank" rel="noopener">Texte officiel (PDF)</a>`) : b.summaryAiGenerated ? (isEn ? '⚙ AI-generated summary of the bill as introduced — may not reflect amendments made since.' : '⚙ Résumé généré par IA à partir du texte tel que présenté — peut ne pas refléter les amendements adoptés depuis.') : srcNote}</p>
           </div>
           <div class="bill-open-side">
             <div class="open-label side">${lastActivityLabel}</div>
