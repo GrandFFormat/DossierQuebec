@@ -88,7 +88,9 @@ function extractPresentationPdfUrl($) {
   if (presentationHeading.length === 0) return null;
 
   const list = presentationHeading.nextAll('ul.ListeLien').first();
-  const pdfLink = list.find('a').filter((_, el) => $(el).text().includes('PDF')).first();
+  // Projet d'intérêt privé : le premier PDF est le rapport de la direction de la législation, pas le projet
+  // de loi (14 déc. 2026 : six résumés disaient « impossible de résumer » à cause de lui).
+  const pdfLink = list.find('a').filter((_, el) => $(el).text().includes('PDF') && !/^\s*Le rapport d/.test($(el).text())).first();
   if (pdfLink.length === 0) return null;
 
   const href = pdfLink.attr('href');

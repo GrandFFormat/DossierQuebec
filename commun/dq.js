@@ -4888,17 +4888,35 @@ function shareBill(billId, platform, evt){
   if(!b) return;
   const title = isEn ? (b.titleEn || b.title) : b.title;
   // L'adresse de la page du projet (scripts/build-bill-pages.js) : c'est elle que Google indexe.
-  const url = (b.legislature && b.introSession ? `https://dossierquebec.ca/projets-de-loi/${b.num}-${b.legislature}-${b.introSession}` : `https://dossierquebec.ca/projets-de-loi?pl=${encodeURIComponent(b.num)}`) + paramLangue(false);
+  const url = (b.legislature && b.introSession ? `https://dossierquebec.ca/projets-de-loi/${b.num}-${b.legislature}-${b.introSession}` : `https://dossierquebec.ca/projets-de-loi?pl=${encodeURIComponent(b.num)}`) + paramLangue(Boolean(b.legislature && b.introSession));
   const text = isEn
     ? `Bill no. ${b.num} — ${title}`
     : `Projet de loi n° ${b.num} — ${title}`;
-  if(platform === 'x'){
-    window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(text) + '&url=' + encodeURIComponent(url), '_blank', 'noopener,width=600,height=520');
-  } else if(platform === 'fb'){
-    window.open('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url), '_blank', 'noopener,width=600,height=520');
-  } else { // copier
-    copierLien(text + ' ' + url, evt, isEn);
-  }
+  partagerLien(platform, text, url, evt);
+}
+
+// Ouvre le réseau demandé avec ce texte et cette adresse, ou copie les deux (14 déc. 2026). Commun aux
+// fiches, aux pages et aux boîtes : avant, LinkedIn, Reddit, Threads et Bluesky ne faisaient que copier
+// le lien sur les fiches des projets de loi.
+function partagerLien(platform, text, url, evt){
+  const isEn = currentLang === 'en';
+  const ouvrir = (u, w, h) => window.open(u, '_blank', `noopener,width=${w || 600},height=${h || 560}`);
+  if(platform === 'x') ouvrir('https://twitter.com/intent/tweet?text=' + encodeURIComponent(text) + '&url=' + encodeURIComponent(url));
+  else if(platform === 'fb') ouvrir('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url));
+  else if(platform === 'li') ouvrir('https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(url));
+  else if(platform === 'reddit') ouvrir('https://www.reddit.com/submit?url=' + encodeURIComponent(url) + '&title=' + encodeURIComponent(text), 760, 640);
+  else if(platform === 'threads') ouvrir('https://www.threads.net/intent/post?text=' + encodeURIComponent(text + ' ' + url), 600, 640);
+  else if(platform === 'bsky') ouvrir('https://bsky.app/intent/compose?text=' + encodeURIComponent(text + ' ' + url), 600, 640);
+  else copierLien(text + ' ' + url, evt, isEn);
+}
+
+// Partage d'UNE boîte d'une page (« Ce qui a changé ») : son titre et l'adresse qui mène à elle (#id).
+function partagerBoite(platform, evt){
+  const boite = evt.target.closest('article[id]');
+  if(!boite) return;
+  const canon = document.querySelector('link[rel="canonical"]');
+  const url = (canon ? canon.href : location.href.split('#')[0]) + paramLangue(true) + '#' + boite.id;
+  partagerLien(platform, boite.querySelector('h3').textContent.trim(), url, evt);
 }
 
 // Partage d'une page entière (25 nov. 2026) :
@@ -4909,14 +4927,7 @@ function partagerPage(platform, evt){
   const canon = document.querySelector('link[rel="canonical"]');
   const url = (canon ? canon.href : location.href.split('#')[0]) + paramLangue(true);
   const text = document.title.replace(/\s+—\s+DossierQuébec$/, '');
-  const ouvrir = (u, w, h) => window.open(u, '_blank', `noopener,width=${w || 600},height=${h || 560}`);
-  if(platform === 'x') ouvrir('https://twitter.com/intent/tweet?text=' + encodeURIComponent(text) + '&url=' + encodeURIComponent(url));
-  else if(platform === 'fb') ouvrir('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url));
-  else if(platform === 'li') ouvrir('https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(url));
-  else if(platform === 'reddit') ouvrir('https://www.reddit.com/submit?url=' + encodeURIComponent(url) + '&title=' + encodeURIComponent(text), 760, 640);
-  else if(platform === 'threads') ouvrir('https://www.threads.net/intent/post?text=' + encodeURIComponent(text + ' ' + url), 600, 640);
-  else if(platform === 'bsky') ouvrir('https://bsky.app/intent/compose?text=' + encodeURIComponent(text + ' ' + url), 600, 640);
-  else copierLien(text + ' ' + url, evt, isEn);
+  partagerLien(platform, text, url, evt);
 }
 
 // Lien profond : /projets-de-loi?pl=NUM → ouvre directement ce projet.
