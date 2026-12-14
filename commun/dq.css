@@ -2933,7 +2933,7 @@ html[data-theme="dark"] .theme-toggle:hover{
   background:var(--card); --icone:var(--yellow); --derriere:var(--card);
 }
 
-/* ---------- NOUVELLES LOIS (14 déc. 2026) : /nouvelles-lois-2026 et le bloc de l'accueil. ----------
+/* ---------- NOUVELLES LOIS (14 déc. 2026) : /nouvelles-lois et le bloc de l'accueil. ----------
    HTML écrit par scripts/build-nouvelles-lois.js. Vert = en vigueur, jaune = en partie, gris = pas encore. */
 .nl-vert{--nl:#1E9E5A;} .nl-jaune{--nl:#F5B301;} .nl-gris{--nl:#8A8A84;}
 .nl-compte{display:flex; flex-wrap:wrap; gap:8px 22px; margin:22px 0 0; font-size:16px; color:var(--ink);}

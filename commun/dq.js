@@ -431,15 +431,15 @@ const translations = {
     'fil.votes':"Votes",
     'fil.promesses':"Promises",
     'fil.lexique':"Glossary",
-    'fil.nouvelleslois':"New laws 2026",
+    'fil.nouvelleslois':"New laws",
     'nav.nouvelleslois':"Law +",
-    'sujet.nouvelleslois':"Québec's new laws in 2026",
+    'sujet.nouvelleslois':"Québec's new laws",
     'nlhero.l1':"What changed",
-    'nlhero.l2':"in 2026.",
-    'nlhero.sub':"<b>Every Act passed in Québec this year, in a few sentences.</b> An Act that has received assent is not always in force: each box says what already applies and what is still to come.",
+    'nlhero.l2':"month by month.",
+    'nlhero.sub':"<b>Every Act passed in Québec since January 2026, in a few sentences.</b> An Act that has received assent is not always in force: each box says what already applies and what is still to come.",
     'nl.accueil.h':"What is changing in the law",
     'nl.accueil.sub':"An Act that has passed does not always apply right away",
-    'nl.accueil.plus':"All the 2026 Acts →",
+    'nl.accueil.plus':"All the new laws →",
     'fil.bd':"Mission and updates",
     'nav.mondossier':"My file",
     'sujet.mondossier':"My file",
@@ -4933,7 +4933,7 @@ function partagerBoite(platform, evt){
 }
 
 // Les boutons de partage d'une boîte, posés ici et non dans le HTML : 26 boîtes sur
-// /nouvelles-lois-2026, à 3,6 ko de boutons chacune, doublaient le poids de la page.
+// /nouvelles-lois, à 3,6 ko de boutons chacune, doublaient le poids de la page.
 function poserPartageBoites(){
   const zones = document.querySelectorAll('[data-partage-boite]');
   if(!zones.length) return;
@@ -5541,8 +5541,8 @@ function toggleVoteCard(id, evt){
    sur une de ces adresses. */
 // /mon-dossier y est aussi : sans lui, la page se prenait pour l'accueil et portait son titre
 // anglais (arrivé avec l'anglais qui suit enfin la navigation, 24 sept. 2026).
-const VIEW_SLUGS = { apercu:'/', ministres:'/ministres', ministre:'/ministres', projets:'/projets-de-loi', votes:'/votes', archives:'/archives', ancien:'/archives', lexique:'/lexique', 'nouvelles-lois':'/nouvelles-lois-2026', promesses:'/promesses', bd:'/sources', mondossier:'/mon-dossier', regles:'/regles', benevoles:'/benevoles', abonnement:'/abonnement', quiz:'/quiz' };
-const SLUG_VIEWS = { '':'apercu', 'ministres':'ministres', 'ministres/':'ministre', 'projets-de-loi':'projets', 'votes':'votes', 'archives':'archives', 'archives/':'ancien', 'deputes/':'ministre', 'lexique':'lexique', 'nouvelles-lois-2026':'nouvelles-lois', 'promesses':'promesses', 'sources':'bd', 'mon-dossier':'mondossier', 'regles':'regles', 'benevoles':'benevoles', 'abonnement':'abonnement', 'quiz':'quiz' };
+const VIEW_SLUGS = { apercu:'/', ministres:'/ministres', ministre:'/ministres', projets:'/projets-de-loi', votes:'/votes', archives:'/archives', ancien:'/archives', lexique:'/lexique', 'nouvelles-lois':'/nouvelles-lois', promesses:'/promesses', bd:'/sources', mondossier:'/mon-dossier', regles:'/regles', benevoles:'/benevoles', abonnement:'/abonnement', quiz:'/quiz' };
+const SLUG_VIEWS = { '':'apercu', 'ministres':'ministres', 'ministres/':'ministre', 'projets-de-loi':'projets', 'votes':'votes', 'archives':'archives', 'archives/':'ancien', 'deputes/':'ministre', 'lexique':'lexique', 'nouvelles-lois':'nouvelles-lois', 'promesses':'promesses', 'sources':'bd', 'mon-dossier':'mondossier', 'regles':'regles', 'benevoles':'benevoles', 'abonnement':'abonnement', 'quiz':'quiz' };
 // Titres ANGLAIS seulement : le français vient du <title> de la page (voir syncTitle).
 const PAGE_META = {
   bd:        { en:"Mission and site updates — DossierQuébec" },
@@ -5555,7 +5555,7 @@ const PAGE_META = {
   projets:   { en:"Quebec bills explained in plain language — DossierQuébec" },
   votes:     { en:"Recorded divisions at the National Assembly — DossierQuébec" },
   lexique:   { en:"National Assembly glossary in plain language — DossierQuébec" },
-  'nouvelles-lois': { en:"New laws in Québec in 2026 — DossierQuébec" },
+  'nouvelles-lois': { en:"New laws in Québec, month by month — DossierQuébec" },
   archives:  { en:"National Assembly archives — DossierQuébec" },
   quiz:      { en:"Quebec politics quiz — DossierQuébec" },
   promesses: { en:"2026 Quebec election promises — DossierQuébec" },

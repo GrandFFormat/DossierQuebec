@@ -195,13 +195,13 @@ const PAGES = [
     fil: 'Projets de loi', cle: 'fil.projets', frequence: 'daily', priorite: '0.9',
   },
   {
-    // Les lois sanctionnées de l'année (14 déc. 2026) : scripts/build-nouvelles-lois.js et
+    // Les lois sanctionnées depuis janvier 2026, mois par mois, sur une seule page qui s'allonge (14 déc. 2026) : scripts/build-nouvelles-lois.js et
     // data/nouvelles-lois.json. Onglet « Loi + », nom provisoire.
-    fichier: 'nouvelles-lois-2026.html', vue: 'nouvelles-lois', onglet: 'nouvelles-lois', url: '/nouvelles-lois-2026',
+    fichier: 'nouvelles-lois.html', vue: 'nouvelles-lois', onglet: 'nouvelles-lois', url: '/nouvelles-lois',
     donnees: [],
-    title: 'Nouvelles lois au Québec en 2026 — DossierQuébec',
-    desc: "Les nouvelles lois adoptées au Québec en 2026, mois par mois et en clair : ce qui change, ce qui est déjà en vigueur et la date de ce qui s'en vient.",
-    fil: 'Nouvelles lois 2026', cle: 'fil.nouvelleslois', frequence: 'weekly', priorite: '0.8',
+    title: 'Nouvelles lois au Québec, mois par mois — DossierQuébec',
+    desc: "Les nouvelles lois adoptées au Québec depuis janvier 2026, mois par mois : ce qui change, ce qui est déjà en vigueur et la date de ce qui s'en vient.",
+    fil: 'Nouvelles lois', cle: 'fil.nouvelleslois', frequence: 'weekly', priorite: '0.8',
   },
   {
     // Plus d'onglet depuis le 30 oct. 2026 : les votes vivent dans les cartes des projets de loi.
