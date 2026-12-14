@@ -3419,6 +3419,20 @@ function renderNews(){
    Copie de DossierOntario (19 nov. 2026) : 5 motions, puis « 5 de plus ». Texte du registre des
    votes, tel quel (en français seulement). Adoptée / rejetée se lit du décompte : plus de pour que
    de contre. À égalité, on n'écrit rien (la présidence tranche, le registre ne le dit pas ici). */
+// Les motions de grief (débats sur le discours d'ouverture ou du budget) arrivent par dizaines le même
+// jour : elles ne font qu'une entrée, à déplier (Martin, 14 déc. 2026). Même règle que motionsGroupees()
+// dans scripts/build-section-pages.js.
+const RE_GRIEF = /^motion pour formuler un grief de\s+/i;
+function grouperGriefs(liste){
+  const sortie = [], groupes = new Map();
+  for(const m of liste){
+    if(!RE_GRIEF.test(m.subject || '')){ sortie.push(m); continue; }
+    const cle = m.date + '|' + String(m.stage || '').replace(/[’']/g, "'").toLowerCase();
+    if(!groupes.has(cle)){ const g = { date: m.date, stage: m.stage, griefs: [] }; groupes.set(cle, g); sortie.push(g); }
+    groupes.get(cle).griefs.push(m);
+  }
+  return sortie.map((g) => g.griefs && g.griefs.length === 1 ? g.griefs[0] : g);
+}
 let motionsShown = 5;
 function renderMotions(){
   const zone = document.getElementById('motionsList');
@@ -3426,7 +3440,25 @@ function renderMotions(){
   const isEn = currentLang === 'en';
   const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const date = (d) => new Date(d + 'T12:00:00').toLocaleDateString(isEn ? 'en-CA' : 'fr-CA', { day: 'numeric', month: 'long', year: 'numeric' });
+  const groupe = (g) => {
+    const n = g.griefs.length;
+    const oui = g.griefs.filter((m) => m.totals.pour > m.totals.contre).length;
+    const non = g.griefs.filter((m) => m.totals.pour < m.totals.contre).length;
+    const un = (m) => {
+      const p = m.totals.pour, c = m.totals.contre;
+      const res = p > c ? (isEn ? 'Carried' : 'Adoptée') : p < c ? (isEn ? 'Lost' : 'Rejetée') : '';
+      return `<li>${esc(m.subject.replace(RE_GRIEF, ''))} <span class="motion-meta">· ${res ? res + ', ' : ''}${isEn ? `${p} for, ${c} against` : `${p} pour, ${c} contre`} · <a href="${esc(m.url)}" target="_blank" rel="noopener">${isEn ? 'Official record ↗' : 'Registre officiel ↗'}</a></span></li>`;
+    };
+    return `<li class="motion-ligne">
+      ${g.stage ? `<span class="motion-etape">${esc(g.stage)}</span>` : ''}
+      <p class="motion-texte">${isEn ? `${n} grievance motions (motions pour formuler un grief)` : `${n} motions pour formuler un grief`}</p>
+      <p class="motion-meta">${isEn ? `${oui} carried, ${non} lost` : `${oui} adoptée${oui > 1 ? 's' : ''}, ${non} rejetée${non > 1 ? 's' : ''}`} · ${date(g.date)}</p>
+      <details class="motion-griefs" data-jour="${esc(g.date)}"${ouverts.has(g.date) ? ' open' : ''}><summary>${isEn ? `See the ${n} motions` : `Voir les ${n} motions`}</summary><ul>${g.griefs.map(un).join('')}</ul></details></li>`;
+  };
+  const ouverts = new Set([...zone.querySelectorAll('.motion-griefs[open]')].map((d) => d.dataset.jour));
+  const entrees = grouperGriefs(motions);
   const ligne = (m) => {
+    if(m.griefs) return groupe(m);
     const t = m.totals || {}, p = t.pour ?? 0, c = t.contre ?? 0, ab = t.abstentions ?? 0;
     const res = p > c ? (isEn ? 'Carried' : 'Adoptée') : p < c ? (isEn ? 'Lost' : 'Rejetée') : '';
     return `<li class="motion-ligne">
@@ -3436,14 +3468,14 @@ function renderMotions(){
         ${isEn ? `${p} for, ${c} against${ab ? `, ${ab} abstaining` : ''}` : `${p} pour, ${c} contre${ab ? `, ${ab} abstention${ab > 1 ? 's' : ''}` : ''}`} · ${date(m.date)}
         · <a href="${esc(m.url)}" target="_blank" rel="noopener">${isEn ? 'Official record ↗' : 'Registre officiel ↗'}</a></p></li>`;
   };
-  const avis43 = motions[0] && motions[0].id && !String(motions[0].id).startsWith('44')
+  const avis43 = motions[0] && /registre-des-votes\/43-/.test(motions[0].url || '')
     ? `<div class="info-box" style="margin-bottom:14px;">${isEn
         ? 'These are the last motions of the 43rd legislature. The first ones of the new legislature will follow its opening on December 1, 2026.'
         : 'Voici les dernières motions de la 43<sup>e</sup> législature. Les premières de la nouvelle législature suivront sa rentrée, le 1<sup>er</sup> décembre 2026.'}</div>`
     : '';
   zone.innerHTML = avis43 + (isEn ? '<p class="motion-langue">Motion texts are published in French only.</p>' : '') +
-    `<ul class="motions-liste">${motions.slice(0, motionsShown).map(ligne).join('')}</ul>` +
-    (motionsShown < motions.length ? `<button class="bill-more motions-plus" data-mesure="dq-motions-plus" style="margin-top:14px; border:none; cursor:pointer;" onclick="motionsShown += 5; renderMotions();">${isEn ? '5 more ↓' : '5 de plus ↓'}</button>` : '');
+    `<ul class="motions-liste">${entrees.slice(0, motionsShown).map(ligne).join('')}</ul>` +
+    (motionsShown < entrees.length ? `<button class="bill-more motions-plus" data-mesure="dq-motions-plus" style="margin-top:14px; border:none; cursor:pointer;" onclick="motionsShown += 5; renderMotions();">${isEn ? '5 more ↓' : '5 de plus ↓'}</button>` : '');
 }
 
 function loadMoreNews(){

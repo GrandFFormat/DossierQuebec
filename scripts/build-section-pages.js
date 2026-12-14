@@ -137,10 +137,8 @@ function extraireDonnees() {
     // motions : les 40 dernières motions mises aux voix, pour « Dernières motions » de l'accueil
     // (Martin, 19 nov. 2026, copié de DossierOntario). Un vote sans projet de loi dont l'étape ou
     // le sujet parle d'une motion. Le texte est celui du registre des votes, tel quel (français).
-    motions: valeurs.votes
-      .filter((v) => !v.billId && /motion/i.test(`${v.stage ?? ''} ${v.subject ?? ''}`))
-      .sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '') || String(b.id).localeCompare(String(a.id), undefined, { numeric: true }))
-      .slice(0, 40)
+    // Un groupe de motions de grief compte pour une seule des 40 : sinon il chasserait les autres.
+    motions: motionsGroupees(valeurs.votes).slice(0, 40).flat()
       .map((v) => ({ id: v.id, date: v.date, stage: v.stage, subject: v.subject, url: v.url, totals: v.totals })),
     challengeBills: valeurs.bills.map((b) => ({
       id: b.id, num: b.num, title: b.title, titleEn: b.titleEn,
@@ -352,6 +350,19 @@ const SANS_JS = '<noscript> Les filtres, la recherche et le détail de chaque fi
 const bloc = (jeu, etiquette, items, note, filtres = false) =>
   `<div class="prerendu" data-prerendu="${jeu}">\n      <ul aria-label="${esc(etiquette)}">\n${items.map((i) => `        <li>${i}</li>`).join('\n')}\n      </ul>\n      <p class="pr-note">${note}${filtres ? SANS_JS : ''}</p>\n    </div>`;
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+// Les dernières motions, en groupes : les motions de grief d'un même débat, le même jour, forment un
+// seul groupe ; toute autre motion est seule dans le sien. Même règle que grouperGriefs() dans commun/dq.js.
+const RE_GRIEF = /^motion pour formuler un grief de\s+/i;
+function motionsGroupees(votes) {
+  const groupes = new Map();
+  votes.filter((v) => !v.billId && /motion/i.test(`${v.stage ?? ''} ${v.subject ?? ''}`))
+    .sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '') || String(b.id).localeCompare(String(a.id), undefined, { numeric: true }))
+    .forEach((v) => {
+      const cle = RE_GRIEF.test(v.subject ?? '') ? `${v.date}|${String(v.stage ?? '').replace(/[’']/g, "'").toLowerCase()}` : v.id;
+      groupes.set(cle, [...(groupes.get(cle) ?? []), v]);
+    });
+  return [...groupes.values()];
+}
 const dateFr = (iso) => { const [a, m, j] = String(iso).split('-').map(Number); return a && m && j ? `${j === 1 ? '1er' : j} ${MOIS[m - 1]} ${a}` : ht(iso); };
 const projet = (b) => `<b>Projet de loi n° ${ht(b.num)}</b> — ${ht(b.title)}${b.note ? ` <span class="pr-meta">· ${ht(b.note)}</span>` : ''}`;
 // Même normalisation que norm() dans commun/dq.js : c'est elle qui sépare les ministres du reste
@@ -385,9 +396,10 @@ function prerendus(valeurs) {
       `Source officielle : ${ASSNAT}.`),
     // « Dernières motions » remplace « Quoi de neuf » à l'accueil (19 nov. 2026) : la même liste, écrite dans le HTML.
     motionsList: bloc('motions', 'Dernières motions à l’Assemblée nationale',
-      valeurs.votes.filter((v) => !v.billId && /motion/i.test(`${v.stage ?? ''} ${v.subject ?? ''}`))
-        .sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '')).slice(0, 8)
-        .map((v) => `<span class="pr-meta">${ht(dateFr(v.date))} —</span> ${ht(v.subject)} <span class="pr-meta">(${v.totals?.pour ?? 0} pour, ${v.totals?.contre ?? 0} contre)</span>`),
+      motionsGroupees(valeurs.votes).slice(0, 8)
+        .map(([v, ...autres]) => autres.length
+          ? `<span class="pr-meta">${ht(dateFr(v.date))} —</span> ${autres.length + 1} motions pour formuler un grief <span class="pr-meta">(${ht(v.stage)})</span>`
+          : `<span class="pr-meta">${ht(dateFr(v.date))} —</span> ${ht(v.subject)} <span class="pr-meta">(${v.totals?.pour ?? 0} pour, ${v.totals?.contre ?? 0} contre)</span>`),
       `Source officielle : le registre des votes, ${ASSNAT}.`),
     ministresGrid: bloc('ministers', 'Conseil des ministres',
       valeurs.ministers.map((m) => `<b><a href="/ministres/${slugMinistre(m.name)}">${ht(m.name)}</a></b> — ${ht(m.role)} <span class="pr-meta">(${ht(m.party)})</span>`),
