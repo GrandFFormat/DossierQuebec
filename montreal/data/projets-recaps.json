@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T02:29:15.897Z",
+ "generatedAt": "2026-12-14T00:52:42.579Z",
  "modele": "claude-opus-5",
  "genereParIA": true,
  "avertissement": "Récapitulatifs rédigés automatiquement à partir de l'objet, du dispositif et des motifs des résolutions de chaque sujet, lus dans les procès-verbaux, puis vérifiés automatiquement (numéros et nombres contre les dossiers cités, contre-lecture). Ce qui ne passe pas est retiré. En cas d'écart, les documents officiels font foi.",
@@ -432,16 +432,16 @@
   },
   "eau-egouts": {
    "titre": "Eau potable, aqueduc et égouts",
-   "signature": "2baad40e2f2e38b5",
-   "genereLe": "2026-12-12T02:29:00.213Z",
+   "signature": "0c0a766d3c22a019",
+   "genereLe": "2026-12-14T00:52:10.061Z",
    "modele": "claude-opus-5",
    "dossiers": 116,
-   "enBref": "La Ville finance et lance des travaux sur ses réseaux d'eau : réhabilitation de conduites secondaires, remplacement d'entrées de service en plomb, reconstruction de conduites principales sous plusieurs rues. Elle poursuit aussi le chantier de désinfection de la station d'épuration Jean-R.-Marcotte et signe les contrats d'exploitation et d'entretien de cette station. Plusieurs règlements d'emprunt et une demande de subvention au gouvernement du Québec accompagnent ces travaux.",
+   "enBref": "La Ville accorde des contrats pour réhabiliter ou reconstruire des conduites d'eau et d'égout dans les rues, et remplacer des entrées de service en plomb. Elle finance aussi la suite du projet de désinfection de la station d'épuration Jean-R.-Marcotte et signe plusieurs contrats d'entretien et d'exploitation de cette station. En parallèle, elle adopte des règlements d'emprunt et demande de l'aide financière à Québec pour ses réseaux d'eau.",
    "etapes": [
     {
      "periode": "Janvier 2026",
-     "titre": "Emprunt haussé pour la désinfection des eaux usées",
-     "texte": "Le conseil d'agglomération fait passer de 197 000 000 $ à 381 000 000 $ l'emprunt pour l'unité de désinfection de la station d'épuration Jean-R.-Marcotte. L'argent sert à finir l'unité d'ozonation et à bâtir l'usine de production d'oxygène.",
+     "titre": "Emprunt augmenté pour la désinfection des eaux usées",
+     "texte": "Le conseil municipal et le conseil d'agglomération font passer de 197 000 000 $ à 381 000 000 $ l'emprunt qui finance l'unité de désinfection de la station d'épuration Jean-R.-Marcotte. L'argent sert à terminer l'unité d'ozonation, à installer des réservoirs d'oxygène liquide et à bâtir l'usine de production d'oxygène.",
      "numeros": [
       "CM26 0058",
       "CG26 0075"
@@ -449,8 +449,8 @@
     },
     {
      "periode": "Février à avril 2026",
-     "titre": "Contrats de chemisage et entrées en plomb",
-     "texte": "La Ville accorde une série de contrats pour réhabiliter des conduites d'eau secondaires sans tranchée, refaire la chaussée et remplacer des branchements d'eau en plomb, dans plusieurs arrondissements. Le contrat pour Côte-des-Neiges–Notre-Dame-de-Grâce totalise 13 624 871,64 $, taxes incluses [CM26 0443].",
+     "titre": "Chemisage de conduites d'eau secondaires",
+     "texte": "La Ville confie à FER-PAL Construction et à Services d'infrastructures Vortex la réhabilitation de conduites d'eau secondaires sans tranchée, avec réfection de chaussée et de trottoirs, dans des rues de plusieurs arrondissements. Ces contrats prévoient aussi le remplacement de branchements d'eau en plomb, du côté public comme du côté privé.",
      "numeros": [
       "CM26 0189",
       "CM26 0342",
@@ -463,44 +463,57 @@
     {
      "periode": "Février à novembre 2026",
      "titre": "Travaux pris en charge par les arrondissements",
-     "texte": "Des arrondissements offrent au conseil municipal de concevoir et de réaliser eux-mêmes des travaux d'aqueduc, d'égout et de voirie, incluant le remplacement des entrées en plomb sur les terrains privés. Plusieurs attribuent ensuite leurs contrats de chantier.",
+     "texte": "Des arrondissements offrent au conseil municipal de concevoir et réaliser eux-mêmes des travaux d'aqueduc et d'égout sur leur territoire, dont le remplacement des entrées de service en plomb situées sur les terrains privés. Lachine, Rosemont–La Petite-Patrie, Le Sud-Ouest, Ahuntsic-Cartierville, Le Plateau-Mont-Royal et Saint-Laurent se prévalent de ce mécanisme.",
      "numeros": [
       "CA26 19 0014",
-      "CA26 22 0034",
       "CA26 26 0011",
-      "CA26 19 0080",
-      "CA26 09 0138",
-      "CA26 25 0271"
+      "CA26 22 0034",
+      "CA26 09 0077",
+      "CA26 25 0271",
+      "CA26 08 0424"
+     ]
+    },
+    {
+     "periode": "Mars à juin 2026",
+     "titre": "Reconstruction de conduites sous les rues",
+     "texte": "La Ville accorde des contrats pour reconstruire des conduites d'eau et d'égout et réaménager la surface, notamment dans l'axe de la rue Guy et dans la rue De Champlain. Elle ajoute aussi 12 144 522,14 $ de contingences au contrat de réhabilitation de la conduite d'eau de la rue de la Cathédrale, jusqu'au réservoir McTavish (CG26 0336).",
+     "numeros": [
+      "CM26 0428",
+      "CG26 0245",
+      "CG26 0332",
+      "CG26 0336",
+      "CG26 0153",
+      "CM26 0463"
      ]
     }
    ],
    "aSurveiller": [
     {
-     "texte": "Adoption prévue le 16 novembre 2026 du règlement modifiant les règles sur les branchements d'aqueduc et d'égout et la gestion des eaux pluviales.",
+     "texte": "16 novembre 2026 : adoption annoncée du règlement modifiant les règles sur les branchements d'aqueduc et d'égout et la gestion des eaux pluviales (20-030).",
      "numeros": [
       "CM26 1117"
      ]
     },
     {
-     "texte": "Avis de motion le 19 novembre 2026 et adoption le 17 décembre 2026 pour l'emprunt de 520 000 $ lié aux conduites du projet Sainte-Catherine Est–Village.",
+     "texte": "17 décembre 2026 : adoption annoncée du règlement d'emprunt de 520 000 $ pour les conduites du projet Sainte-Catherine Est–Village.",
      "numeros": [
       "CE26 1576"
      ]
     },
     {
-     "texte": "Fin des travaux de la rue de la Cathédrale repoussée de décembre 2026 à mars 2027.",
+     "texte": "Mars 2027 : nouvelle date de fin des travaux sur la conduite d'eau de la rue de la Cathédrale, jusqu'au réservoir McTavish.",
      "numeros": [
       "CG26 0336"
      ]
     },
     {
-     "texte": "Chantier de la rue Guy prévu jusqu'en décembre 2027.",
+     "texte": "27 août 2027 : mise en service prévue des nouveaux systèmes d'alimentation sans coupure à l'usine d'eau potable Atwater.",
      "numeros": [
-      "CG26 0245"
+      "CE26 1597"
      ]
     },
     {
-     "texte": "Mise en service de l'usine d'ozone prévue en 2029; les contrats des lots 4, 5 et 6 doivent se terminer au dernier trimestre de 2028.",
+     "texte": "2029 : mise en service prévue de l'usine d'ozone de la station d'épuration Jean-R.-Marcotte.",
      "numeros": [
       "CG26 0075"
      ]
@@ -513,16 +526,20 @@
     "retiresMecanique": [],
     "retiresContreLecture": [
      {
-      "element": "etapes[2]",
-      "raison": "La période annoncée « Mars à septembre 2026 » n'est pas appuyée par les dossiers cités : le plus ancien (CG26 0245) remonte au 15 avril 2026 (CE) / 23 avril 2026 (CG), et aucun des six dossiers cités (CG26 0245, CG26 0332, CG26 0336, CG26 0273, CG26 0418, CG26 0562) ne comporte de résolution en mars 2026."
+      "element": "etapes[4]",
+      "raison": "Le texte présente CG26 0480 comme un des « mandats de surveillance et d'ingénierie qui accompagnent » le contrat de construction de l'unité de production d'oxygène (CG26 0479). Or CG26 0480 porte sur les services professionnels pour la phase II du poste électrique 315 kV, décrite dans le dossier comme nécessaire pour alimenter la future usine de traitement et de valorisation des boues et délester le poste d'Hydro-Québec du Bout-de-l'Île : ce n'est pas un mandat lié à l'unité d'oxygène. Seul CG26 0481 vise la surveillance des travaux de cette unité."
      },
      {
       "element": "etapes[4]",
-      "raison": "Le texte énumère parmi les contrats d'entretien courant l'« entretien ménager », mais aucun des dossiers cités (CG26 0479, CG26 0481, CG26 0480, CG26 0450, CG26 0419, CG26 0414) ne porte sur l'entretien ménager : ce contrat relève de CG26 0438 (Axia Services), qui n'est pas cité. Fait attribué aux mauvais dossiers."
+      "raison": "« La Ville renouvelle des contrats liés au fonctionnement de la station : ... travaux mécaniques sur les dégrilleurs » déforme CG26 0543, qui n'est pas un renouvellement mais l'autorisation d'une dépense additionnelle (contingences de 831 127,09 $ et variation de quantités de 166 225,42 $) à l'intérieur du contrat déjà accordé à Mécanique CNC (2002) inc. (CG23 0651), échéant le 23 novembre 2026."
      },
      {
       "element": "etapes[5]",
-      "raison": "Le dossier CM26 1117 est listé dans un élément intitulé « Règlements d'emprunt et subventions » alors qu'il s'agit d'un avis de motion sur le Règlement modifiant le Règlement 20-030 (branchements et gestion des eaux pluviales) : ni un emprunt, ni une subvention, et il n'est évoqué nulle part dans le texte de l'élément."
+      "raison": "Le texte affirme que la Ville « adopte ou dépose des règlements d'emprunt pour ... le secteur Namur–De la Savane », mais aucun des dossiers cités (CG26 0273, CG26 0562, CG26 0533, CM26 1026, CG26 0621, CG26 0614) ne porte sur ce secteur. Le règlement d'emprunt de 12 000 000 $ pour Namur–De la Savane relève de CM26 0671 et CG26 0391, qui ne sont pas cités dans cet élément."
+     },
+     {
+      "element": "etapes[5]",
+      "raison": "La période annoncée (« Juin à novembre 2026 ») ne correspond pas aux dossiers cités : CG26 0273 a été adopté le 19 mai 2026 (hors de la période annoncée) et le dossier le plus récent cité date du 22 octobre 2026, aucun ne datant de novembre."
      }
     ]
    }
@@ -865,16 +882,16 @@
   },
   "parcs": {
    "titre": "Parcs et espaces verts",
-   "signature": "7c371c25da3c0179",
-   "genereLe": "2026-12-12T02:29:15.897Z",
+   "signature": "9fc880d4eab815b5",
+   "genereLe": "2026-12-14T00:51:52.159Z",
    "modele": "claude-opus-5",
    "dossiers": 41,
-   "enBref": "Cette année, la Ville finance la conception et les travaux de réaménagement de parcs dans plusieurs arrondissements : aires de jeux, jeux d'eau, parcs canins, terrains sportifs, sentiers et plantations. Elle agit aussi dans le Grand parc de l'Ouest : réfection de murs patrimoniaux, reconstruction d'un ponceau, abattage d'arbres, déneigement et entretien des bâtiments. Elle dépose par ailleurs la candidature du secteur du Cap-Saint-Jacques pour une désignation internationale liée au ciel nocturne.",
+   "enBref": "La Ville finance la conception et les travaux de réaménagement de parcs dans plusieurs arrondissements : aires de jeux, jeux d'eau, terrains sportifs, parcs à chiens, sentiers et plantations. Elle ajuste aussi des contrats déjà accordés pour des chantiers en cours et paie des études et des travaux de décontamination de sols. Dans le Grand parc de l'Ouest, elle fait réparer des ouvrages, confie l'entretien à des entreprises et dépose la candidature du secteur du Cap-Saint-Jacques à une désignation internationale sur le ciel nocturne.",
    "etapes": [
     {
      "periode": "Janvier à mars 2026",
-     "titre": "Conception, concours et ententes",
-     "texte": "La Ville confie à l'équipe lauréate d'un concours d'architecture la conception de la bibliothèque Caroline-Dawson et du réaménagement du parc Le Prévost, pour une dépense totale de 10 559 257,81 $, taxes incluses (CM26 0082). Elle paie aussi des études de sol avant les travaux au parc Monseigneur-J.-A.-Richard à Verdun, signe une entente avec Hydro-Québec pour la phase 4 du parc d'Argenson et lance un concours d'art public pour le parc des Eaux-Cachées.",
+     "titre": "Études, concours et conception de parcs",
+     "texte": "La Ville confie à une équipe lauréate d'un concours d'architecture la conception de la bibliothèque Caroline-Dawson et du réaménagement du parc Le Prévost, pour une dépense totale de 10 559 257,81 $, taxes incluses. Elle finance aussi des études de sols au parc Monseigneur-J.-A.-Richard à Verdun, une entente avec Hydro-Québec pour la phase 4 du parc d'Argenson et un concours d'art public au parc des Eaux-Cachées.",
      "numeros": [
       "CM26 0082",
       "CM26 0093",
@@ -885,35 +902,21 @@
     {
      "periode": "Avril à juin 2026",
      "titre": "Grand parc de l'Ouest : travaux et protection",
-     "texte": "La Ville ajoute 162 897,98 $, taxes incluses, au contrat de réfection des murs patrimoniaux du chemin de Senneville et accorde un contrat pour reconstruire un ponceau sous ce chemin, au pôle agricole du Bois-de-la-Roche. Elle dépose la candidature du secteur du Cap-Saint-Jacques pour la désignation Urban Night Sky Place et inscrit le secteur de l'Anse-à-l'Orme au répertoire des milieux naturels protégés.",
+     "texte": "La Ville ajoute 162 897,98 $ au contrat de réfection de murs patrimoniaux du chemin de Senneville et accorde un contrat pour reconstruire un ponceau sous ce chemin, au pôle agricole du Bois-de-la-Roche. Elle dépose la candidature du secteur du Cap-Saint-Jacques à la désignation Urban Night Sky Place et inscrit le secteur de l'Anse-à-l'Orme au répertoire des milieux naturels protégés.",
      "numeros": [
-      "CG26 0246",
       "CM26 0429",
+      "CG26 0246",
       "CG26 0250",
       "CG26 0299",
       "CE26 0981"
-     ]
-    },
-    {
-     "periode": "Mai à novembre 2026",
-     "titre": "Ajustements de contrats en cours",
-     "texte": "Plusieurs conseils déplacent des sommes entre budgets ou ajoutent de l'argent à des contrats déjà accordés : surveillance des travaux du parc du Bassin-à-Bois, travaux aux parcs des Hirondelles, du Sault-au-Récollet et Villeray, services professionnels pour le parc Percy-Walters et pour le pavillon du parc Irma-LeVasseur.",
-     "numeros": [
-      "CM26 0557",
-      "CA26 09 0109",
-      "CA26 09 0139",
-      "CA26 14 0208",
-      "CA26 240364",
-      "CE26 1613"
      ]
     }
    ],
    "aSurveiller": [
     {
-     "texte": "Dépôt du plan de gestion de l'éclairage du secteur du Cap-Saint-Jacques en février 2027, réponse de DarkSky International attendue en avril 2027 et mise en conformité du site en avril 2032.",
+     "texte": "Réponse de DarkSky International sur la désignation du secteur du Cap-Saint-Jacques attendue en avril 2027, et mise en conformité complète de l'éclairage du site en avril 2032.",
      "numeros": [
-      "CG26 0250",
-      "CM26 0433"
+      "CG26 0250"
      ]
     },
     {
@@ -923,25 +926,19 @@
      ]
     },
     {
-     "texte": "Suite des travaux du parc Percy-Walters au printemps 2027.",
-     "numeros": [
-      "CA26 240242"
-     ]
-    },
-    {
-     "texte": "Fin des travaux du parc J.O.R.-Leduc en juin 2028.",
-     "numeros": [
-      "CA26 20 0291"
-     ]
-    },
-    {
-     "texte": "Installation de l'œuvre d'art public du parc des Eaux-Cachées en 2028, le lauréat devant être choisi en octobre 2026 et le contrat accordé en décembre 2026.",
+     "texte": "Installation de l'œuvre d'art public au parc des Eaux-Cachées prévue en 2028.",
      "numeros": [
       "CE26 0446"
      ]
     },
     {
-     "texte": "Contrat de déneigement du Grand parc de l'Ouest valable jusqu'au 30 avril 2028 et contrat d'entretien ménager du secteur Cap-Saint-Jacques jusqu'au 31 octobre 2030.",
+     "texte": "Fin des travaux du parc J.O.R.-Leduc annoncée pour juin 2028.",
+     "numeros": [
+      "CA26 20 0291"
+     ]
+    },
+    {
+     "texte": "Contrat de déneigement du Grand parc de l'Ouest en vigueur jusqu'au 30 avril 2028; entretien ménager du secteur Cap-Saint-Jacques jusqu'au 31 octobre 2030, avec prolongation possible jusqu'au 31 octobre 2031.",
      "numeros": [
       "CG26 0524",
       "CG26 0553"
@@ -952,19 +949,32 @@
    "source": "Rédigé automatiquement à partir des 41 dossiers du sujet : leur sommaire décisionnel quand le conseil l'annexe à son ordre du jour, et le texte décidé et les motifs lus dans les procès-verbaux. Puis vérifié automatiquement : ce qui ne se vérifiait pas a été retiré. Les documents officiels font foi.",
    "verification": {
     "version": 2,
-    "retiresMecanique": [],
-    "retiresContreLecture": [
+    "retiresMecanique": [
      {
       "element": "etapes[1]",
-      "raison": "Le texte affirme que « les conseils accordent des contrats » pour, entre autres, le parc sportif du pôle Gadbois (CE26 0347). Or CE26 0347 est une résolution du comité exécutif dont le dispositif est « de recommander au conseil municipal » d'accorder le contrat à St-Denis Thompson inc.; aucun dossier de la liste ne montre que le conseil municipal a accordé ce contrat. L'octroi est donc présenté comme fait alors qu'il n'est que recommandé."
-     },
+      "raison": "nombre absent des dossiers cités : 150000"
+     }
+    ],
+    "retiresContreLecture": [
      {
-      "element": "etapes[5]",
-      "raison": "« Elle confie aussi les travaux d'aménagement du nouveau parc Jenkins, à Lachine, pour une dépense totale de 4 182 081,75 $ » s'appuie sur CE26 1611, dont le dispositif est « de recommander au conseil municipal » d'accorder le contrat à Charex inc. Le contrat n'est pas accordé dans les dossiers cités; le montant, exact, est celui d'une recommandation, pas d'une attribution."
+      "element": "etapes[3]",
+      "raison": "Le texte range le parc Denise-Morelle parmi les « travaux » bonifiés, alors que le dossier cité (CA26 25 0186) porte sur une dépense supplémentaire de 8 710,37 $ à Provencher ROY + Associés architectes pour des services professionnels (plans, devis, surveillance) — aucun ajustement du contrat de travaux n'y figure."
      },
      {
       "element": "etapes[4]",
-      "raison": "« La Ville verse aussi de l'argent de la réserve du passif environnemental [...] pour un rapport de surveillance au parc François-Dollier-de-Casson » déforme CA26 240455 : l'arrondissement de Ville-Marie ne fait que « demander au conseil municipal de majorer la dotation » de 15 399 $, taxes nettes. Aucun versement ni décision du conseil municipal n'est consigné dans les dossiers."
+      "raison": "La période annoncée « Juillet à octobre 2026 » ne couvre pas CM26 0704, dont la résolution du conseil municipal est datée du 15 juin 2026 (et la résolution d'arrondissement du 4 mai 2026). Le retrait du domaine public de l'ancienne rue Eadie est donc rattaché à une période inexacte."
+     },
+     {
+      "element": "etapes[5]",
+      "raison": "La période annoncée « Septembre à novembre 2026 » ne couvre pas CM26 0887, adopté au conseil municipal le 24 août 2026 (dossier courant du 7 juillet au 24 août 2026)."
+     },
+     {
+      "element": "etapes[5]",
+      "raison": "Le texte affirme que la Ville « finance la décontamination et la surveillance environnementale aux parcs George-Vernot et François-Dollier-de-Casson ». Pour François-Dollier-de-Casson (CA26 240455), le montant de 15 399 $ couvre uniquement le rapport de surveillance environnementale à la suite de travaux de réhabilitation déjà réalisés, pas la décontamination."
+     },
+     {
+      "element": "etapes[5]",
+      "raison": "« Elle ... finance » présente CA26 240455 comme une décision acquise, alors que la résolution de l'arrondissement de Ville-Marie ne fait que demander au conseil municipal de majorer la dotation; aucun dossier cité ne montre cette majoration accordée."
      }
     ]
    }
@@ -1156,16 +1166,16 @@
   },
   "itinerance": {
    "titre": "Itinérance et hébergement d'urgence",
-   "signature": "740163e2804847b3",
-   "genereLe": "2026-12-12T02:28:41.773Z",
+   "signature": "6d5f56d1be06c5ad",
+   "genereLe": "2026-12-14T00:52:42.579Z",
    "modele": "claude-opus-5",
    "dossiers": 41,
-   "enBref": "La Ville prête des bâtiments à des organismes pour ouvrir des haltes-chaleur, finance des projets communautaires liés à l'itinérance et paie des services d'accompagnement vers l'hébergement et le logement. Elle organise aussi des équipes de travaux publics partagées entre arrondissements pour la propreté aux abords des campements. Elle s'est dotée d'un cadre pour recevoir des dons privés destinés à ces initiatives.",
+   "enBref": "Cette année, la Ville prête des bâtiments municipaux à des organismes pour y ouvrir des haltes-chaleur, et finance des organismes qui travaillent auprès des personnes en situation d'itinérance. Elle confie aussi à des arrondissements des équipes de travaux publics qui nettoient les abords des campements, et elle accorde des contrats pour l'accompagnement vers l'hébergement et le logement. Elle s'est dotée d'un cadre pour recevoir des dons privés destinés à ces initiatives.",
    "etapes": [
     {
      "periode": "Janvier à février 2026",
      "titre": "Bâtiments prêtés pour des haltes-chaleur",
-     "texte": "La Ville prête gratuitement trois bâtiments à des organismes pour l'hiver : l'église du 5600, 12e Avenue au Centre des Femmes de convictions de Montréal, l'ancien monastère du 12050, boulevard Gouin Est à Projets Autochtones du Québec, et l'ancien Bain St-Denis au 7075, rue Saint-Hubert à L'Amour en Action SYL DAN. Les trois prêts se terminent le 30 avril 2026.",
+     "texte": "La Ville prête gratuitement trois bâtiments à des organismes pour l'hiver : l'église du 5600, 12e Avenue dans Rosemont–La Petite-Patrie au Centre des Femmes de convictions de Montréal, l'ancien monastère des Recluses Missionnaires au 12050, boulevard Gouin Est à Projets Autochtones du Québec, et le Bain St-Denis au 7075, rue Saint-Hubert à L'Amour en Action SYL DAN. Les prêts se terminent le 30 avril 2026.",
      "numeros": [
       "CM26 0041",
       "CG26 0057",
@@ -1177,33 +1187,56 @@
     },
     {
      "periode": "Février à juin 2026",
-     "titre": "Les arrondissements financent leurs propres services",
-     "texte": "Verdun verse 12 950 $ à la Société de développement social pour garder deux intervenants dans ses installations municipales. Ahuntsic-Cartierville porte à 126 615,07 $ son contrat avec Les services de cohabitation sociale COHAB inc. pour une halte-chaleur, et Rosemont–La Petite-Patrie vire 250 000 $ pour les travaux d'aménagement de la halte-chaleur du Bain Saint-Denis.",
+     "titre": "Décisions des arrondissements sur les haltes et l'intervention",
+     "texte": "Ahuntsic-Cartierville porte à 126 615,07 $, taxes incluses, le contrat accordé à Les services de cohabitation sociale COHAB inc. pour l'exploitation d'une halte-chaleur. Verdun verse 12 950 $ à la Société de développement social pour des intervenants de milieu du 5 janvier au 6 février 2026, et Rosemont–La Petite-Patrie vire 250 000 $ pour les travaux d'aménagement de la halte-chaleur du Bain Saint-Denis.",
      "numeros": [
-      "CA26 210012",
       "CA26 09 0005",
+      "CA26 210012",
       "CA26 26 0103"
      ]
     },
     {
      "periode": "Mars 2026",
-     "titre": "Financement d'organismes jusqu'en 2028",
-     "texte": "La Ville accorde 5 407 736 $ à quinze organismes et ajoute 3 942 461 $ à dix organismes déjà financés, pour des projets qui se terminent le 31 décembre 2028, dans le cadre du Programme itinérance et milieux inclusifs. Les projets portent sur l'inclusion, la cohabitation dans l'espace public et la sensibilisation.",
+     "titre": "Financement d'organismes communautaires",
+     "texte": "La Ville accorde 5 407 736 $ à quinze organismes et ajoute 3 942 461 $ à dix organismes déjà financés, pour des projets qui se terminent le 31 décembre 2028, dans le cadre du Programme itinérance et milieux inclusifs. Les projets portent sur l'inclusion des personnes en situation d'itinérance, la cohabitation dans l'espace public et la sensibilisation.",
      "numeros": [
       "CM26 0284",
       "CG26 0179"
      ]
     },
     {
-     "periode": "Octobre à novembre 2026",
-     "titre": "Navettes, campements et deuxième équipe",
-     "texte": "La Ville ajoute 860 692 $ aux trois services de navette de Projets Autochtones du Québec, de Mission Old Brewery et de L'Amour en action Syl Dan, et accorde 3 025 000 $ à sept organismes pour le Programme d'interventions spécialisées en campement. Villeray–Saint-Michel–Parc-Extension offre à son tour une équipe de travaux publics aux autres arrondissements, et Montréal-Nord accorde 100 980 $ à RAP Jeunesse pour un agent de liaison en itinérance.",
+     "periode": "Mars à novembre 2026",
+     "titre": "Équipes de propreté près des campements",
+     "texte": "Ville-Marie offre aux autres arrondissements une équipe de travaux publics pour les interventions de propreté liées à l'itinérance, pour douze mois à partir du printemps 2026; plusieurs arrondissements acceptent l'offre. En novembre, Villeray–Saint-Michel–Parc-Extension met sur pied une deuxième équipe, le pôle Nord, acceptée à son tour par des arrondissements pour la période du 3 novembre 2026 au 31 décembre 2028.",
      "numeros": [
-      "CG26 0597",
-      "CG26 0611",
+      "CA26 240086",
+      "CA26 22 0053",
+      "CA26 27 0082",
       "CA26 14 0259",
       "CA26 25 0272",
-      "CA26 210217",
+      "CA26 210217"
+     ]
+    },
+    {
+     "periode": "Mai à septembre 2026",
+     "titre": "Dons privés, déclaration et recours en appel",
+     "texte": "Le conseil adopte un mécanisme pour recevoir des dons privés destinés au logement, à l'hébergement et à la cohabitation sociale; les donateurs ne choisissent pas le projet financé. Le conseil municipal adopte aussi une déclaration de soutien aux personnes en situation d'itinérance, et le comité exécutif autorise le dépôt d'un appel du jugement du 8 juin 2026 sur les campements sous le viaduc Van Horne.",
+     "numeros": [
+      "CM26 0503",
+      "CM26 0670",
+      "CG26 0387",
+      "CE26 1310"
+     ]
+    },
+    {
+     "periode": "Août à novembre 2026",
+     "titre": "Contrats d'accompagnement, navettes et campements",
+     "texte": "La Ville accorde 149 520 $, taxes incluses, à Mission Old Brewery pour accompagner vers l'hébergement et le logement les personnes du secteur des campements de la rue Notre-Dame, et 90 000 $ au RAPSIM pour les éditions 2026 à 2028 de la Nuit des sans-abri. Elle ajoute 860 692 $ à trois services de navette, accorde sept contrats totalisant 3 025 000 $, taxes incluses, pour le Programme d'interventions spécialisées en campement, et Montréal-Nord accorde 100 980 $ à RAP Jeunesse pour un agent de liaison en itinérance.",
+     "numeros": [
+      "CG26 0472",
+      "CG26 0423",
+      "CG26 0597",
+      "CG26 0611",
       "CA26 10 327"
      ]
     }
@@ -1216,15 +1249,9 @@
      ]
     },
     {
-     "texte": "Les projets financés par le Programme itinérance et milieux inclusifs se terminent le 31 décembre 2028.",
+     "texte": "Le contrat de l'agent de liaison et d'intervention sociale en itinérance à Montréal-Nord court jusqu'en décembre 2027.",
      "numeros": [
-      "CG26 0179"
-     ]
-    },
-    {
-     "texte": "L'offre d'équipe de travaux publics de Villeray–Saint-Michel–Parc-Extension court jusqu'au 31 décembre 2028.",
-     "numeros": [
-      "CA26 14 0259"
+      "CA26 10 327"
      ]
     },
     {
@@ -1234,7 +1261,13 @@
      ]
     },
     {
-     "texte": "Selon le dossier, le jugement sur le fond concernant les campements sous le viaduc Van Horne est attendu en 2027.",
+     "texte": "L'offre de services de l'équipe du pôle Nord couvre la période du 3 novembre 2026 au 31 décembre 2028.",
+     "numeros": [
+      "CA26 14 0259"
+     ]
+    },
+    {
+     "texte": "Selon le dossier d'appel, le jugement sur le fond du litige sur les campements du viaduc Van Horne est attendu en 2027.",
      "numeros": [
       "CE26 1310"
      ]
@@ -1245,46 +1278,21 @@
    "verification": {
     "version": 2,
     "retiresMecanique": [],
-    "retiresContreLecture": [
-     {
-      "element": "etapes[3]",
-      "raison": "Le texte nomme huit arrondissements acceptant l'offre de Ville-Marie, mais trois d'entre eux ne correspondent à aucun dossier cité : Rosemont–La Petite-Patrie (CA26 26 0054), Rivière-des-Prairies–Pointe-aux-Trembles (CA26 30 05 0112) et Ahuntsic-Cartierville (CA26 09 0147) ne figurent pas dans la liste des numéros. Les six dossiers cités ne couvrent que Ville-Marie, Le Plateau-Mont-Royal, Villeray–Saint-Michel–Parc-Extension, Mercier–Hochelaga-Maisonneuve, Le Sud-Ouest et Lachine."
-     },
-     {
-      "element": "etapes[3]",
-      "raison": "La période « Mars à mai 2026 » ne couvre pas toutes les acceptations affirmées : celle d'Ahuntsic-Cartierville est datée du 8 juin 2026 (CA26 09 0147) et celle de Rivière-des-Prairies–Pointe-aux-Trembles porte sur la période du 15 mai 2026 au 15 mai 2027 (CA26 30 05 0112), avec un financement par la Stratégie Centre-Ville et non par le montant de 931 328 $ mentionné."
-     },
-     {
-      "element": "etapes[4]",
-      "raison": "« Le comité exécutif autorise un appel du jugement » déforme CE26 1310 : la résolution autorise le dépôt à la Cour d'appel d'une requête pour permission d'en appeler (et d'une déclaration d'appel). L'appel n'est pas acquis, il reste soumis à l'autorisation de la Cour."
-     }
-    ]
+    "retiresContreLecture": []
    }
   },
   "deneigement": {
    "titre": "Déneigement",
-   "signature": "b715ed86bf0d2ca3",
-   "genereLe": "2026-12-12T02:28:52.162Z",
+   "signature": "b15121c65227b2ba",
+   "genereLe": "2026-12-14T00:52:32.966Z",
    "modele": "claude-opus-5",
    "dossiers": 49,
-   "enBref": "La Ville et ses arrondissements ont confié à des entreprises privées une grande partie du déblaiement, du chargement, du transport de la neige, de l'épandage d'abrasifs et du remorquage. Plusieurs contrats existants ont été prolongés pour l'hiver 2026-2027, et de nouveaux contrats de déneigement clé en main ont été attribués pour quatre ou cinq saisons. Des arrondissements ont aussi puisé dans leurs surplus et dans la réserve neige pour payer des dépassements, et ont resserré les règles visant les entrepreneurs qui déneigent les terrains privés.",
+   "enBref": null,
    "etapes": [
     {
      "periode": "Février à mars 2026",
-     "titre": "Nettoyage des rues et trottoirs après l'hiver",
-     "texte": "Des arrondissements ont loué des balais aspirateurs, des camions-citernes, des lave-trottoirs et un mini balai avec opérateurs pour retirer les abrasifs au printemps. Mercier–Hochelaga-Maisonneuve a autorisé une dépense de 574 920,99 $, taxes incluses, pour la location de quatre balais aspirateurs et de trois camions-citernes en 2026 et 2027 [CA26 27 0008].",
-     "numeros": [
-      "CA26 27 0008",
-      "CA26 22 0006",
-      "CA26 27 0034",
-      "CA26 09 0032",
-      "CA26 09 0035"
-     ]
-    },
-    {
-     "periode": "Février à mars 2026",
-     "titre": "Déneigement des places publiques du centre-ville",
-     "texte": "Ville-Marie a confié l'entretien, la propreté et le déneigement de places publiques à des entreprises : le Square Viger et la Place des Montréalaises [CA26 240009], six places dont le square Dorchester et le square Victoria [CA26 240063]. L'arrondissement a aussi prolongé d'un an le déneigement du Quartier des Spectacles [CA26 24 0067].",
+     "titre": "Déneigement de places publiques du centre-ville",
+     "texte": "Ville-Marie a confié à des entreprises l'entretien, la propreté et le déneigement du Square Viger et de la Place des Montréalaises, ainsi que du square Dorchester, de la place du Canada, de l'îlot Bonaventure, du square Victoria, de la place du Sable-Gris et du square Chaboillez. L'arrondissement a aussi prolongé d'un an le déneigement du Quartier des Spectacles.",
      "numeros": [
       "CA26 240009",
       "CA26 240063",
@@ -1292,49 +1300,37 @@
      ]
     },
     {
-     "periode": "Mars à mai 2026",
-     "titre": "Factures de l'hiver et prolongations de contrats",
-     "texte": "Montréal-Nord a entériné une dépense additionnelle pour la location d'une niveleuse, et Saint-Léonard a affecté 200 000 $ de surplus au déneigement de 2026, après 39 opérations d'épandage d'abrasifs depuis le 15 novembre 2025 [CA26 13 0121]. Le conseil municipal a prolongé de 12 mois des contrats de déneigement clé en main dans Anjou, Montréal-Nord et Pierrefonds-Roxboro ainsi que des contrats de remorquage. Verdun a offert de fournir lui-même le personnel de son lieu d'élimination de la neige.",
-     "numeros": [
-      "CA26 10 086",
-      "CA26 13 0121",
-      "CM26 0548",
-      "CM26 0559",
-      "CA26 240129",
-      "CA26 210043"
-     ]
-    },
-    {
-     "periode": "Août à octobre 2026",
-     "titre": "Contrats de déneigement clé en main et de transport",
-     "texte": "Le conseil municipal a accordé huit contrats de déneigement clé en main pour Côte-des-Neiges–Notre-Dame-de-Grâce, Lachine, Outremont et le Sud-Ouest, pour 110 132 014,61 $, taxes incluses, sur quatre saisons [CM26 0883], et un contrat de cinq saisons pour le Plateau-Mont-Royal [CM26 1013]. Il a aussi accordé des contrats de transport de la neige dans plusieurs arrondissements et de remorquage à Montréal-Nord et au Plateau-Mont-Royal.",
+     "periode": "Août et septembre 2026",
+     "titre": "Nouveaux contrats de déneigement clé en main",
+     "texte": "Le conseil municipal a accordé des contrats de déneigement clé en main pour Côte-des-Neiges–Notre-Dame-de-Grâce, Lachine, Outremont et le Sud-Ouest, pour quatre saisons hivernales et une dépense totale de 110 132 014,61 $, taxes incluses [CM26 0883], puis pour le Plateau-Mont-Royal, sur cinq saisons [CM26 1013]. Il a aussi accordé un contrat de remorquage dans Montréal-Nord, pendant que des arrondissements louaient des appareils avec opérateurs.",
      "numeros": [
       "CM26 0883",
       "CM26 1013",
-      "CM26 1097",
       "CM26 0878",
-      "CM26 1086",
-      "CM26 1087"
+      "CA26 08 0333",
+      "CA26 09 0225",
+      "CA26 12163"
      ]
     }
    ],
    "aSurveiller": [
     {
-     "texte": "Les contrats de déneigement clé en main de Côte-des-Neiges–Notre-Dame-de-Grâce, Lachine, Outremont et du Sud-Ouest se terminent le 15 avril 2030; chaque saison va du 1er novembre au 15 avril.",
+     "texte": "Les services de remorquage liés au déneigement du Plateau-Mont-Royal sont rendus du 15 novembre 2026 au 31 mars 2027.",
      "numeros": [
-      "CM26 0883"
+      "CM26 1086"
      ]
     },
     {
-     "texte": "Le contrat de déneigement clé en main du Plateau-Mont-Royal se termine le 15 avril 2031.",
+     "texte": "Le déneigement des résidences de personnes à mobilité réduite dans Ville-Marie se fait du 17 novembre 2026 au 30 avril 2027.",
      "numeros": [
+      "CA26 240446"
+     ]
+    },
+    {
+     "texte": "Les contrats de déneigement clé en main de Côte-des-Neiges–Notre-Dame-de-Grâce, Lachine, Outremont et du Sud-Ouest se terminent le 15 avril 2030; celui du Plateau-Mont-Royal, le 15 avril 2031.",
+     "numeros": [
+      "CM26 0883",
       "CM26 1013"
-     ]
-    },
-    {
-     "texte": "Le déneigement des chemins et stationnements du Grand parc de l'Ouest court du 1er novembre 2026 au 30 avril 2028, sans prolongation possible.",
-     "numeros": [
-      "CG26 0524"
      ]
     }
    ],
@@ -1345,24 +1341,28 @@
     "retiresMecanique": [],
     "retiresContreLecture": [
      {
-      "element": "etapes[3]",
-      "raison": "« Anjou a augmenté le montant des infractions » : le dossier CA26 12136 (règlement RCA 34-4) parle uniquement de « modifier le montant des infractions ». Aucun texte ne dit que les montants ont été haussés — c'est une inférence tirée des considérants sur la prolifération du déneigement illégal."
+      "element": "enBref",
+      "raison": "« Des arrondissements ont aussi modifié leurs règlements visant les entrepreneurs qui déneigent des terrains privés » : le pluriel n'est pas appuyé. Seul Anjou a modifié un règlement visant explicitement les entrepreneurs en déneigement de terrains privés (CA26 12136). Le règlement modifié par Ahuntsic-Cartierville (CA26 09 0214, « Règlement sur le déneigement et l'enlèvement de la neige ») n'est décrit nulle part comme visant les terrains privés, et Saint-Léonard n'a fait qu'un avis de motion et un dépôt de projet de règlement (CA26 13 0188), sans adoption."
      },
      {
       "element": "etapes[3]",
-      "raison": "« pour les entrepreneurs qui déneigent des terrains sans permis » : le règlement modifié (RCA 34) vise le déneigement des terrains par des entrepreneurs en général; les dossiers ne précisent pas que les infractions modifiées portent spécifiquement sur l'absence de permis."
+      "raison": "Le titre « Règles pour les déneigeurs de terrains privés » range sous cette étiquette la modification réglementaire d'Ahuntsic-Cartierville (CA26 09 0214), dont le dossier ne précise pas l'objet et ne mentionne pas les terrains privés. Le texte présente aussi l'ensemble comme des règles en vigueur, alors que le dossier de Saint-Léonard n'est qu'un avis de motion avec dépôt de projet."
+     },
+     {
+      "element": "etapes[0]",
+      "raison": "« pour retirer les abrasifs épandus l'hiver » est présenté comme la finalité de tous les contrats cités, alors que seul CA26 27 0008 mentionne le retrait des abrasifs (et aussi le ramassage des feuilles et des passages estivaux). CA26 22 0006 et CA26 09 0035 parlent de nettoyage printanier des trottoirs sans mention d'abrasifs, et CA26 09 0032 porte sur un mini balai pour les pistes cyclables de moins de 1,8 m, ce qui n'entre ni dans « rues » ni dans « trottoirs » du titre."
+     },
+     {
+      "element": "etapes[2]",
+      "raison": "« une niveleuse louée l'hiver précédent » déforme CA26 10 086 : la dépense additionnelle, entérinée le 13 avril 2026, vise la location pour la période de novembre 2025 au 30 avril 2026, soit la saison hivernale alors en cours, et non un hiver antérieur."
      },
      {
       "element": "etapes[5]",
-      "raison": "« épandeurs avec opérateurs » : le seul dossier d'épandeurs de l'année (CA26 240443, Ville-Marie) porte explicitement sur des « locations d'épandeurs sans opérateurs ». Le récapitulatif inverse l'information. De plus, ce dossier ne figure pas dans les numéros cités."
+      "raison": "« Des arrondissements ont loué des niveleuses et des tracteurs-chargeurs » : parmi les dossiers cités, seul CA26 10 294 (Montréal-Nord) porte sur des locations d'arrondissement, et il ne vise que cinq niveleuses. Aucun dossier cité dans cet élément ne documente la location de tracteurs-chargeurs par un arrondissement."
      },
      {
       "element": "etapes[5]",
-      "raison": "Le texte attribue des locations à Anjou, LaSalle, Verdun et Ville-Marie, mais aucun des dossiers correspondants (CA26 12214, CA26 12215, CA26 12163, CA26 20 0361, CA26 210211, CA26 240443) n'est cité dans « numeros » : les faits ne sont rattachés à aucun dossier référencé par l'élément."
-     },
-     {
-      "element": "etapes[5]",
-      "raison": "Le parc Frédéric-Back et les écocentres sont mentionnés sans que les dossiers correspondants (CG26 0521 / CM26 0942, CE26 1526) soient cités; de plus, il s'agit dans les deux cas de prolongations de contrats existants et non du fait d'avoir « retenu des entreprises »."
+      "raison": "« Ville-Marie a versé 20 250 $ à un organisme » : CA26 240446 approuve une convention et accorde une contribution de 20 250 $, versée en deux tranches (14 175 $ à la signature, 6 075 $ à la réception du bilan final). Le versement complet n'est pas un fait accompli."
      }
     ]
    }
@@ -1455,31 +1455,69 @@
   },
   "pietonnisation": {
    "titre": "Piétonnisation et places publiques",
-   "signature": "d455a746f7d693fb",
-   "genereLe": "2026-12-12T02:28:41.231Z",
+   "signature": "39e5fc1f81c8629a",
+   "genereLe": "2026-12-14T00:51:35.091Z",
    "modele": "claude-opus-5",
    "dossiers": 27,
-   "enBref": "Cette année, la Ville encadre et finance des rues piétonnes temporaires dans plusieurs arrondissements, surtout sur des artères commerciales. Elle adopte les règles de subvention aux sociétés de développement commercial, verse l'argent, puis édicte les ordonnances qui ferment les rues, autorisent les terrasses, la vente et la musique. Elle agit aussi sur des places publiques : règlement d'un litige, changement de statut d'un terrain, nom officiel et prolongation d'un bail.",
+   "enBref": null,
    "etapes": [
     {
      "periode": "Février 2026",
      "titre": "Règles de subvention et règlement d'un litige",
-     "texte": "Ville-Marie adopte le règlement qui permet de subventionner ses sociétés de développement commercial pour piétonniser des rues, avec un plafond de 425 $ le mètre linéaire. Rosemont–La Petite-Patrie règle hors cour pour 41 686,46 $ une poursuite liée aux travaux de la place publique au coin des rues Beaubien Est et Boyer.",
+     "texte": "Ville-Marie adopte un règlement qui permet de subventionner ses sociétés de développement commercial pour piétonniser des rues, jusqu'à 425 $ le mètre linéaire [CA26 240037]. Rosemont–La Petite-Patrie règle hors cour pour 41 686,46 $ une poursuite liée aux travaux de la place publique du coin des rues Beaubien Est et Boyer [CA26 26 0010].",
      "numeros": [
       "CA26 240037",
       "CA26 26 0010"
      ]
     },
     {
-     "periode": "Mars 2026",
-     "titre": "Argent versé à six arrondissements",
-     "texte": "Le comité exécutif autorise des virements de 2 694 500 $ à six arrondissements pour des rues piétonnes sur des artères commerciales à l'été 2026. Chaque projet doit fermer la rue à la circulation pendant au moins huit semaines consécutives et l'arrondissement et ses partenaires paient au moins 33 % du coût.",
+     "periode": "Mars à mai 2026",
+     "titre": "Argent versé aux arrondissements et aux SDC",
+     "texte": "Le comité exécutif vire 2 694 500 $ à six arrondissements pour des rues piétonnes sur des artères commerciales [CE26 0465]. Les arrondissements versent ensuite des contributions aux sociétés de développement commercial : 102 045 $ pour la rue Villeray [CA26 14 0078], 375 500 $ pour la rue Sainte-Catherine Est [CA26 240134], 67 500 $ pour l'avenue Lacombe [CA26 170108], et Outremont affecte 105 000 $ à l'avenue Bernard [CA26 16 0061].",
      "numeros": [
-      "CE26 0465"
+      "CE26 0465",
+      "CA26 14 0078",
+      "CA26 240134",
+      "CA26 170108",
+      "CA26 16 0061"
+     ]
+    },
+    {
+     "periode": "Avril à septembre 2026",
+     "titre": "Ajustements pendant la saison",
+     "texte": "Ville-Marie change les dates de trois piétonnisations [CA26 240155]. Le Plateau-Mont-Royal accorde un contrat de 287 724,94 $ à SOCIOCYCLE pour transporter sur demande les personnes à mobilité réduite et les personnes aînées sur l'avenue du Mont-Royal [CA26 25 0115], interdit les instruments amplifiés sur les rues piétonnes [CA26 25 0168] et revoit la séquence de réouverture de l'avenue [CA26 25 227]. Mercier–Hochelaga-Maisonneuve retire 113 places de stationnement payantes sur la rue Ontario Est [CA26 27 0119].",
+     "numeros": [
+      "CA26 240155",
+      "CA26 25 0115",
+      "CA26 25 0168",
+      "CA26 25 227",
+      "CA26 27 0119"
+     ]
+    },
+    {
+     "periode": "Juin à août 2026",
+     "titre": "Animation et statut des places publiques",
+     "texte": "La Ville verse 40 000 $ pour animer la rue piétonne Notre-Dame Ouest du 10 au 19 juillet 2026 pendant la Coupe du monde FIFA [CE26 0991]. Le conseil municipal nomme « place Chez-Marguerite » la place publique du coin de la rue Charleroi et de l'avenue L'Archevêque, dans Montréal-Nord [CM26 0913], et fait passer un terrain de 899 mètres carrés de la rue Sherbrooke Est au statut de parc local [CM26 0888].",
+     "numeros": [
+      "CE26 0991",
+      "CM26 0913",
+      "CM26 0888"
      ]
     }
    ],
    "aSurveiller": [
+    {
+     "texte": "Adoption du règlement de subvention aux SDC de Ville-Marie pour les piétonnisations 2027 prévue le 8 décembre 2026; les demandes des SDC doivent être déposées au plus tard le 5 février 2027.",
+     "numeros": [
+      "CA26 240484"
+     ]
+    },
+    {
+     "texte": "La rue Balmoral reste fermée aux voitures entre le boulevard De Maisonneuve et la rue Mayor jusqu'au 10 mai 2027.",
+     "numeros": [
+      "CA26 240461"
+     ]
+    },
     {
      "texte": "L'ordonnance sur l'ambiance sonore des rues piétonnes du Quartier des spectacles court jusqu'au 2 septembre 2027.",
      "numeros": [
@@ -1487,13 +1525,7 @@
      ]
     },
     {
-     "texte": "Le contrat de transport sur demande sur l'avenue du Mont-Royal couvre jusqu'au 31 décembre 2027, l'édition 2027 ayant lieu si la piétonnisation est reconduite.",
-     "numeros": [
-      "CA26 25 0115"
-     ]
-    },
-    {
-     "texte": "La contribution pour la piétonnisation de l'avenue Lacombe court jusqu'au 31 décembre 2028, avec des montants qui baissent chaque année.",
+     "texte": "La contribution à la SDC Côte-des-Neiges pour l'avenue Lacombe couvre la période allant jusqu'au 31 décembre 2028 : 22 500 $ en 2027 et 20 000 $ en 2028.",
      "numeros": [
       "CA26 170108"
      ]
@@ -1506,28 +1538,20 @@
     "retiresMecanique": [],
     "retiresContreLecture": [
      {
-      "element": "etapes[2]",
-      "raison": "La mention « Outremont (avenue Bernard, du 19 mai au 24 septembre) » n'est appuyée par aucun des dossiers cités. L'ordonnance de fermeture de l'avenue Bernard est la résolution CA26 16 0082 (9 avril 2026), qui ne figure pas dans la liste « numeros » de cette étape. Le fait est donc rattaché aux mauvais dossiers."
-     },
-     {
-      "element": "etapes[2]",
-      "raison": "L'énoncé « ferment des rues aux voitures et autorisent les cafés-terrasses, la vente et le bruit d'appareils sonores » est étendu à CA26 170088 (avenues Royal et Madison), qui n'autorise que l'occupation du domaine public pour du mobilier de détente et des équipements d'embellissement — ni cafés-terrasses, ni vente, ni bruit."
-     },
-     {
-      "element": "etapes[3]",
-      "raison": "La phrase d'introduction (« Les arrondissements versent de l'argent aux sociétés de développement commercial ») englobe les « 105 000 $ affectés par Outremont » (CA26 16 0061), qui ne sont pas une contribution à une SDC mais une affectation interne financée par le budget de fonctionnement de l'arrondissement et le fonds de revenus reportés pour parcs et terrains de jeux."
-     },
-     {
-      "element": "etapes[4]",
-      "raison": "Le dossier CA26 170135 (piétonnisation et promotion commerciale de l'avenue de Monkland, 20 au 23 août 2026) est cité alors qu'aucun énoncé du texte ne s'y rapporte; le lecteur attribuerait à ce dossier des faits du Plateau-Mont-Royal, de Mercier–Hochelaga-Maisonneuve ou de Ville-Marie."
-     },
-     {
       "element": "etapes[5]",
-      "raison": "« La Ville prolonge de 10 ans son bail sur une partie de la Place des Festivals » présente la prolongation comme acquise. CE26 1627 est une recommandation du comité exécutif au conseil municipal; aucune décision du conseil municipal n'apparaît dans les dossiers."
+      "raison": "« Le comité exécutif prolonge de 10 ans l'entente sur un terrain de la Place des Festivals [CE26 1627] » déforme le dossier : la résolution CE26 1627 recommande au conseil municipal d'approuver le projet d'acte amendant l'emphytéose et autorise le greffier à signer sous conditions. Le comité exécutif ne prolonge pas lui-même l'entente."
      },
      {
       "element": "aSurveiller[3]",
-      "raison": "« Le bail prolongé … va du 1er février 2028 au 31 janvier 2038 » tient la prolongation pour faite, alors que CE26 1627 n'est qu'une recommandation au conseil municipal, conditionnelle de surcroît à l'accord de principe écrit de la Société québécoise des infrastructures."
+      "raison": "« L'entente sur le terrain de la Place des Festivals est prolongée du 1er février 2028 au 31 janvier 2038 » est affirmé comme un fait acquis, alors que CE26 1627 n'est qu'une recommandation au conseil municipal, la signature de l'acte étant subordonnée à l'accord de principe préalable de la Société québécoise des infrastructures confirmé par courriel."
+     },
+     {
+      "element": "etapes[2]",
+      "raison": "La phrase affirme que les ordonnances listées « ferment les rues à l'auto, autorisent les cafés-terrasses, la vente et le bruit d'appareils sonores », puis inclut CA26 170088 (avenues Royal et Madison). Ce dossier ne prévoit ni vente, ni cafés-terrasses, ni bruit d'appareils sonores : il autorise l'installation de mobilier de détente et d'équipements d'embellissement. L'énumération attribue donc à ce dossier des autorisations qu'il ne contient pas."
+     },
+     {
+      "element": "enBref",
+      "raison": "« La Ville a aussi changé le statut de terrains » emploie le pluriel, alors qu'un seul dossier (CM26 0888) porte sur un changement de statut d'un terrain (de rue/place publique à parc local)."
      }
     ]
    }
