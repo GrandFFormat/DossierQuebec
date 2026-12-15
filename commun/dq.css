@@ -3050,7 +3050,10 @@ html[data-theme="dark"] .th-famille{--th:#ff9e92;}
 html[data-theme="dark"] .th-commerce{--th:#aeadf5;}
 
 /* L'étiquette de sujet, à droite du numéro. */
-.nl-etude-sujet{float:right; font-size:10.5px; letter-spacing:.05em; color:var(--th);
+/* Le numéro et le sujet sur une rangée, sans flottement : en float, une étiquette de
+   deux lignes laissait le titre s'enrouler autour et sa première ligne tombait à 69 px. */
+.nl-etude-num{display:flex; align-items:flex-start; justify-content:space-between; gap:10px;}
+.nl-etude-sujet{flex:0 1 auto; font-size:10.5px; letter-spacing:.05em; color:var(--th);
   max-width:58%; text-align:right; line-height:1.3;}
 .nl-etude-note2{margin-top:-6px;}
 @media (max-width:600px){ .nl-etude-liste{grid-template-columns:1fr;} }
