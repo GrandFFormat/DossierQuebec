@@ -64,6 +64,78 @@ function carte(l, jour) {
       </article>`;
 }
 
+
+// LES SUJETS. Les groupes sont les nôtres, faits à la main en lisant le titre de chaque
+// projet sur la table : chacun est rangé d'après LA LOI QU'IL CRÉE OU MODIFIE, pas d'après
+// ce qu'on devine de son intention. L'Assemblée ne publie aucun classement par sujet, alors
+// la page dit que celui-ci vient de nous. Un numéro absent des listes sort sans sujet et
+// garde le gris : on n'invente pas un groupe pour le remplir.
+const SUJETS = {
+  argent: { nums: [1, 4, 190, 192], fr: "Argent public et démocratie", en: "Public money and democracy" },
+  sante: { nums: [5, 191], fr: "Santé et travail", en: "Health and work" },
+  logement: { nums: [193], fr: "Logement et bâtiment", en: "Housing and buildings" },
+};
+function sujet(num) {
+  const n = Number(num);
+  for (const [cle, v] of Object.entries(SUJETS)) if (v.nums.includes(n)) return { cle, ...v };
+  return null;
+}
+
+// Les résumés en langage clair vivent à part, dans data/bills-resumes-{fr,en}.json, indexés
+// par id de projet, et sont déjà du HTML de liste fabriqué par nous. On les reprend tels
+// quels. Pas de résumé = rien ne sort. Les deux langues passent par des <div> : un <ul>
+// dans un <span> n'est pas du HTML valide.
+const deuxBloc = (fr, en) => `<div class="fr-txt" lang="fr">${fr}</div><div class="en-txt" lang="en">${en}</div>`;
+const RESUMES = (f) => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch { return {}; } };
+const RES_FR = RESUMES('data/bills-resumes-fr.json'), RES_EN = RESUMES('data/bills-resumes-en.json');
+function puces(id) {
+  const a = String(RES_FR[id] || '').trim(), b = String(RES_EN[id] || '').trim();
+  if (!a && !b) return '';
+  return deuxBloc(a, b);
+}
+
+// CE QUI EST SUR LA TABLE — un dépliant FERMÉ, posé juste au-dessus du premier mois (Martin,
+// 15 déc. 2026, après le Manitoba). Un projet déposé mais pas encore adopté n'a pas de mois
+// de sanction : il ne peut pas vivre dans la liste par mois. Il vit au-dessus, en boîte à
+// contour POINTILLÉ — le gris plein, plus bas, veut déjà dire « pas encore en vigueur », et
+// deux gris identiques pour deux choses différentes sur la même page serait un piège.
+// Fermé par défaut : la page sert d'abord à montrer ce qui a changé. Le bloc disparaît tout
+// seul quand rien n'est sur la table.
+function aLEtude(bills) {
+  const liste = (bills || [])
+    .filter((b) => b.status === 'encours')
+    .sort((a, b) => String(a.num).localeCompare(String(b.num), 'en', { numeric: true }));
+  if (!liste.length) return '';
+  const n = liste.length;
+  return `    <details class="nl-etude">
+      <summary class="nl-etude-h">${deux(`${n} projets sur la table — rien n'a encore changé`, `${n} bills on the table — nothing has changed yet`)}</summary>
+      <p class="nl-etude-note">${deux(
+        "Déposés à l'Assemblée, pas encore adoptés. Les lois qui suivent, elles, sont sanctionnées.",
+        'Introduced in the Assembly, not yet passed. The laws below have received Royal Assent.')}</p>
+      <p class="nl-etude-note nl-etude-note2">${deux(
+        'Les couleurs regroupent les projets par sujet, selon la loi que chacun crée ou modifie. Ce classement est le nôtre, pas celui de l’Assemblée.',
+        'The colours group the bills by subject, based on the act each one creates or amends. This grouping is ours, not the Assembly’s.')}</p>
+      <div class="nl-etude-liste">
+${liste.map((b) => {
+      const fiche = `/projets-de-loi/${b.num}-${b.legislature}-${b.introSession}`;
+      const su = sujet(b.num);
+      return `        <details class="nl-etude-carte${su ? ` th-${su.cle}` : ''}" name="nl-etude-projet">
+          <summary>
+            <span class="nl-etude-num">${deux(`Projet de loi ${h(b.num)}`, `Bill ${h(b.num)}`)}${
+              su ? `<span class="nl-etude-sujet">${deux(h(su.fr), h(su.en))}</span>` : ''}</span>
+            <span class="nl-etude-nom">${deux(h(b.title), h(b.titleEn || b.title))}</span>
+          </summary>
+          <div class="nl-etude-corps">
+            ${puces(b.id)}
+            <p class="nl-etude-lien"><a href="${fiche}">${deux('Voir la fiche complète →', 'See the full page →')}</a></p>
+          </div>
+        </details>`;
+    }).join('\n')}
+      </div>
+    </details>
+`;
+}
+
 // Rend les deux morceaux de HTML posés par les repères <!--PRERENDU:nouvellesLois--> et
 // <!--PRERENDU:nouvellesLoisAccueil--> de gabarit.html. Pas d'attribut data-prerendu : commun/dq.js
 // effacerait le contenu au démarrage, alors qu'ici c'est la page elle-même.
@@ -87,7 +159,7 @@ export function nouvellesLois(bills) {
   for (const l of triees) compte[statut(l, jour)]++;
   const page = `<p class="nl-compte">${Object.entries(compte).filter(([, n]) => n).map(([s, n]) => `<span class="nl-${s}"><b>${n}</b> ${deux(STATUTS[s][0].toLowerCase(), STATUTS[s][1].toLowerCase())}</span>`).join('')}</p>
     <nav class="nl-mois" aria-label="Mois / Months">${mois.map((m) => `<a href="#${ancre(m)}">${deux(`${maj(nom(m, 'fr'))} ${m.slice(0, 4)}`, `${nom(m, 'en')} ${m.slice(0, 4)}`)} <small>${triees.filter((l) => l.sanction.startsWith(m)).length}</small></a>`).join('')}</nav>
-${mois.map((m) => `    <h2 class="nl-titre" id="${ancre(m)}">${deux(`${maj(nom(m, 'fr'))} ${m.slice(0, 4)}`, `${nom(m, 'en')} ${m.slice(0, 4)}`)}</h2>
+${aLEtude(bills)}${mois.map((m) => `    <h2 class="nl-titre" id="${ancre(m)}">${deux(`${maj(nom(m, 'fr'))} ${m.slice(0, 4)}`, `${nom(m, 'en')} ${m.slice(0, 4)}`)}</h2>
     <div class="nl-liste">
 ${triees.filter((l) => l.sanction.startsWith(m)).map((l) => carte(l, jour)).join('\n')}
     </div>`).join('\n')}
