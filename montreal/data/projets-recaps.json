@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T00:52:42.579Z",
+ "generatedAt": "2026-12-16T04:27:23.931Z",
  "modele": "claude-opus-5",
  "genereParIA": true,
  "avertissement": "Récapitulatifs rédigés automatiquement à partir de l'objet, du dispositif et des motifs des résolutions de chaque sujet, lus dans les procès-verbaux, puis vérifiés automatiquement (numéros et nombres contre les dossiers cités, contre-lecture). Ce qui ne passe pas est retiré. En cas d'écart, les documents officiels font foi.",
@@ -1071,40 +1071,63 @@
   },
   "transport-collectif": {
    "titre": "Transport collectif",
-   "signature": "14e5271245a4b346",
-   "genereLe": "2026-12-05T18:07:40.431Z",
+   "signature": "738e03345eb53bb1",
+   "genereLe": "2026-12-16T04:27:23.931Z",
    "modele": "claude-opus-5",
-   "dossiers": 51,
-   "enBref": "Cette année, la Ville encadre surtout le financement de la Société de transport de Montréal (STM) : elle approuve son budget 2026, son programme d'immobilisations 2026-2035 et plusieurs règlements d'emprunt. Elle vend ou prête aussi des terrains à la STM pour des édicules, des postes de ventilation et un poste de redressement. Elle signe enfin des ententes de travaux liées au prolongement de la ligne bleue, aux arrêts d'autobus et aux abribus.",
+   "dossiers": 52,
+   "enBref": "Cette année, la Ville approuve le budget et les règlements d'emprunt de la Société de transport de Montréal (STM), puis lui vend, lui loue ou lui prête des terrains et des bâtiments. Elle confie à la STM des travaux liés au prolongement de la ligne bleue et retient des firmes pour réaménager le corridor de cette ligne. Des conseils d'arrondissement encadrent les arrêts d'autobus et adoptent des motions sur le développement du réseau.",
    "etapes": [
     {
-     "periode": "Mars à novembre 2026",
-     "titre": "Prolongement de la ligne bleue",
-     "texte": "La Ville confie à la STM la réalisation de ses travaux municipaux aux futures stations Pie-IX et Viau, pour 3 808 451,29 $ taxes incluses. Elle retient Artelia Canada inc. et Stantec Experts-conseils ltée pour le réaménagement du corridor, et Anjou consent à vendre à la STM un terrain de 4 922 m² pour 3 000 000 $ afin d'y construire l'édicule Est de la station Anjou.",
+     "periode": "Janvier à août 2026",
+     "titre": "Budget, emprunts et carburant de la STM",
+     "texte": "L'agglomération approuve le budget 2026 de la STM, équilibré à 1 804 314 410 $, et son programme d'immobilisations 2026-2035 [CG26 0022], puis des règlements d'emprunt pour les voies réservées aux bus, la réfection des infrastructures du métro et des bâtiments de surface, et la prolongation de la vie des voitures MR-73 [CG26 0500, CG26 0501, CG26 0504, CG26 0506]. Elle conclut aussi une entente de fourniture de diesel issue d'un appel d'offres de la STM [CG26 0064].",
      "numeros": [
-      "CG26 0175",
-      "CM26 0280",
-      "CG26 0564",
-      "CA26 12241"
-     ]
-    },
-    {
-     "periode": "Juin et août 2026",
-     "titre": "Règlements d'emprunt de la STM",
-     "texte": "Les conseils approuvent plusieurs règlements d'emprunt de la STM et les modifications correspondantes au programme des immobilisations 2026-2035 : réfection des infrastructures du métro et de surface, mesures préférentielles pour bus, cybersécurité, prolongation de la durée de vie des voitures MR-73 et analyse de leur remplacement.",
-     "numeros": [
-      "CG26 0393",
+      "CG26 0022",
+      "CG26 0064",
       "CG26 0500",
       "CG26 0501",
-      "CG26 0503",
       "CG26 0504",
       "CG26 0506"
      ]
     },
     {
+     "periode": "Janvier à juin 2026",
+     "titre": "Terrains loués et chantiers encadrés",
+     "texte": "La Ville loue à la STM un terrain de 2 787 mètres carrés pour le stationnement de ses employés dans Ahuntsic-Cartierville [CM26 0078] et s'entend avec elle pour construire un pavillon au parc Irma-LeVasseur, adossé à un poste de ventilation du métro [CM26 0198]. Des arrondissements modifient les postes d'attente d'autobus [CA26 09 0020], encadrent l'accès à un terrain de la STM sur le boulevard Décarie [CA26 170103] et autorisent des travaux jour et nuit dans le tunnel de la ligne verte, du 10 juin au 31 juillet 2026 [CA26 240269].",
+     "numeros": [
+      "CM26 0078",
+      "CM26 0198",
+      "CA26 09 0020",
+      "CA26 170103",
+      "CA26 240269"
+     ]
+    },
+    {
+     "periode": "Mars à septembre 2026",
+     "titre": "Travaux et firmes pour la ligne bleue",
+     "texte": "La Ville confie à la STM la réalisation de ses travaux municipaux aux futures stations Pie-IX et Viau, sur la rue Jean-Talon Est, et autorise une dépense de 3 808 451,29 $ [CG26 0175, CM26 0280]. Elle retient ensuite Artelia Canada inc. et Stantec Experts-conseils ltée pour les services professionnels liés au réaménagement du corridor de la ligne bleue, de Jean-Talon Est jusqu'à Anjou [CG26 0564, CM26 0985].",
+     "numeros": [
+      "CM26 0280",
+      "CG26 0175",
+      "CM26 0985",
+      "CG26 0564"
+     ]
+    },
+    {
+     "periode": "Juin à novembre 2026",
+     "titre": "Terrains vendus à la STM",
+     "texte": "La Ville vend à la STM un terrain de 364,3 mètres carrés pour agrandir l'édicule de la station Place-Saint-Henri, au prix de 495 150 $ [CG26 0348], et des terrains à Verdun pour la réfection du poste de ventilation Rielle [CG26 0349]. Elle promet aussi de lui vendre une portion de la rue Jean-Brillant pour un poste de redressement [CG26 0375] et consent à lui vendre un terrain de 4 922 mètres carrés à Anjou, pour l'édicule Est de la future station Anjou, au prix de 3 000 000 $ [CA26 12241].",
+     "numeros": [
+      "CG26 0348",
+      "CG26 0349",
+      "CG26 0375",
+      "CA26 12241"
+     ]
+    },
+    {
      "periode": "Août à octobre 2026",
-     "titre": "Motions des conseils sur le réseau",
-     "texte": "Le conseil municipal demande au gouvernement du Québec d'étudier les conditions pour conserver à Montréal le tunnelier utilisé pour la ligne bleue. Rivière-des-Prairies–Pointe-aux-Trembles et LaSalle réclament des projets structurants dans l'Est et dans le Grand Sud-Ouest, et Anjou demande à la STM de mettre fin à l'étude d'une voie réservée sur la rue Beaubien et l'avenue du Val-d'Anjou.",
+     "titre": "Motions sur le réseau de transport",
+     "texte": "Le conseil municipal demande au gouvernement du Québec d'étudier la conservation du tunnelier « Lisette » et de l'expertise du bureau de projet du prolongement de la ligne bleue [CM26 0920]. Rivière-des-Prairies–Pointe-aux-Trembles et LaSalle réclament des projets structurants dans l'Est et dans le Grand Sud-Ouest [CA26 30 09 0219, CA26 20 0328], et Anjou demande à la STM d'arrêter l'étude d'une voie réservée sur la rue Beaubien [CA26 12235].",
      "numeros": [
       "CM26 0920",
       "CA26 30 09 0219",
@@ -1115,51 +1138,49 @@
    ],
    "aSurveiller": [
     {
-     "texte": "Les ententes avec Artelia Canada inc. et Stantec Experts-conseils ltée pour le corridor de la ligne bleue courent d'octobre 2026 à octobre 2032.",
+     "texte": "Ouverture des cinq nouvelles stations de la ligne bleue, de Saint-Michel à Anjou, indiquée pour 2031; octroi des contrats en août et en octobre 2026 et travaux de la Ville intégrés en 2028-2029.",
      "numeros": [
-      "CG26 0564"
+      "CG26 0175"
      ]
     },
     {
-     "texte": "Les travaux d'abribus du corridor Henri-Bourassa s'échelonnent jusqu'en juillet 2027.",
-     "numeros": [
-      "CE26 1623"
-     ]
-    },
-    {
-     "texte": "Les travaux au poste de ventilation Rielle, à Verdun, doivent se poursuivre jusqu'en décembre 2027.",
+     "texte": "Travaux de réfection et d'agrandissement du poste de ventilation Rielle, à Verdun, jusqu'en décembre 2027.",
      "numeros": [
       "CG26 0349"
      ]
     },
     {
-     "texte": "La rue Wilderton sera fermée au maximum deux semaines pendant les vacances estivales de 2027, pour la reconstruction du pont-tunnel au-dessus du REM.",
+     "texte": "Travaux d'abribus sur le corridor Henri-Bourassa jusqu'en juillet 2027.",
+     "numeros": [
+      "CE26 1623"
+     ]
+    },
+    {
+     "texte": "Fermeture complète de la rue Wilderton, pour un maximum de deux semaines, pendant les vacances estivales de 2027, pour la reconstruction du pont-tunnel au-dessus du REM.",
      "numeros": [
       "CG26 0379"
+     ]
+    },
+    {
+     "texte": "Travaux de prolongation de la durée de vie des voitures de métro MR-73 de 2027 à 2031.",
+     "numeros": [
+      "CG26 0504"
      ]
     }
    ],
    "utilisable": true,
-   "source": "Rédigé automatiquement à partir des 51 dossiers du sujet : leur sommaire décisionnel quand le conseil l'annexe à son ordre du jour, et le texte décidé et les motifs lus dans les procès-verbaux. Puis vérifié automatiquement : ce qui ne se vérifiait pas a été retiré. Les documents officiels font foi.",
+   "source": "Rédigé automatiquement à partir des 52 dossiers du sujet : leur sommaire décisionnel quand le conseil l'annexe à son ordre du jour, et le texte décidé et les motifs lus dans les procès-verbaux. Puis vérifié automatiquement : ce qui ne se vérifiait pas a été retiré. Les documents officiels font foi.",
    "verification": {
     "version": 2,
     "retiresMecanique": [],
     "retiresContreLecture": [
      {
-      "element": "etapes[1]",
-      "raison": "La période annoncée (« Janvier à novembre 2026 ») ne correspond pas aux dossiers cités : le plus récent est CE26 1303 (prêt du bâtiment de la rue Stinson), du 2 septembre 2026. Aucun dossier de cet élément ne va jusqu'en novembre."
+      "element": "etapes[5]",
+      "raison": "Le texte affirme que la Ville « confie à la STM les travaux d'abribus du corridor de mobilité durable Henri-Bourassa [CE26 1623] » comme d'une décision prise. Or CE26 1623 est une résolution du comité exécutif du 4 novembre 2026 qui se borne à « recommander au conseil d'agglomération » d'approuver l'entente et d'autoriser la dépense de 244 117 $; aucune décision du conseil d'agglomération ne figure au dossier. L'étape présente donc comme conclu un geste qui n'en est qu'au stade de la recommandation."
      },
      {
-      "element": "etapes[1]",
-      "raison": "« La Ville vend ... un terrain rue Jean-Brillant pour 115 000 $ » : CG26 0375 approuve une promesse bilatérale par laquelle la Ville s'engage à vendre, la vente restant conditionnelle aux autorisations du CIUSSS du Centre-Sud et du ministère des Transports et de la Mobilité durable. Présenter la transaction comme conclue déforme le dossier."
-     },
-     {
-      "element": "etapes[0]",
-      "raison": "« Les conseils approuvent le budget 2026 et le programme d'immobilisations 2026-2035 » est en contradiction avec le texte décisionnel de CG26 0022, qui porte sur le dépôt du budget « qui sera approuvé à une assemblée ultérieure ». L'approbation par le conseil d'agglomération n'est pas établie par ce dossier."
-     },
-     {
-      "element": "etapes[2]",
-      "raison": "Le dossier CG26 0526 est cité alors qu'aucune affirmation du texte ne s'y rapporte (il porte sur une dépense additionnelle de 250 000 $ en budget d'incidences pour le projet intégré Berri-UQAM). Le lecteur risque d'attribuer à ce dossier l'autorisation de travaux 24 h sur 24 dans le tunnel, qui relève de CA26 240269."
+      "element": "etapes[5]",
+      "raison": "Le numéro « CA26 27 0266 » est listé dans les numéros de l'étape alors qu'aucune phrase du texte ne s'y rapporte. Ce dossier porte sur trois zones de stationnement interdit « excepté STM » et le retrait de deux parcomètres (rues de Rouen, Ontario Est et Sainte-Catherine Est, Mercier–Hochelaga-Maisonneuve), un contenu absent du récapitulatif : le lecteur qui consulte cette référence n'y trouvera rien de ce qui est affirmé."
      }
     ]
    }

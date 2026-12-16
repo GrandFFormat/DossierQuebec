@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T00:58:48.256Z",
+ "generatedAt": "2026-12-16T04:35:51.468Z",
  "modele": "claude-haiku-4-5",
  "genereParIA": true,
  "avertissement": "Phrase de résumé générée par IA à partir des décisions de la séance ; les points marquants sont choisis sans IA. Le procès-verbal officiel fait foi.",
@@ -37,12 +37,9 @@
     }
    ],
    "signature": "3:2",
-   "phrase": "Aucune décision concrète n'a été prise à cette séance du conseil d'arrondissement du Plateau-Mont-Royal.",
-   "phraseEn": "No substantive decisions were made at this session of the Plateau-Mont-Royal borough council.",
-   "motsCles": [],
-   "motsClesEn": [],
-   "motsEssais": 1,
-   "genereLe": "2026-12-14T00:57:29.199Z",
+   "rejets": 1,
+   "phrase": null,
+   "phraseEn": null,
    "motsThemes": []
   },
   {
@@ -1067,6 +1064,199 @@
    "motsThemes": [
     "transport",
     "finances"
+   ]
+  },
+  {
+   "id": "CA_Las_2026-11-02_19h00",
+   "instance": "Conseil d'arrondissement de LaSalle",
+   "instanceEn": "LaSalle borough council",
+   "date": "2026-11-02",
+   "nDecisions": 38,
+   "pv": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "urbanisme",
+     "n": 11
+    },
+    {
+     "theme": "honneurs",
+     "n": 6
+    },
+    {
+     "theme": "contrats",
+     "n": 3
+    },
+    {
+     "theme": "culture",
+     "n": 2
+    },
+    {
+     "theme": "subventions",
+     "n": 2
+    },
+    {
+     "theme": "finances",
+     "n": 2
+    }
+   ],
+   "points": [
+    {
+     "id": "CA26 20 0414",
+     "numero": "CA26 20 0414",
+     "titre": "Avis de motion - Règlement LAS-0174 imposant une taxe relative aux services pour l'exercice financier 2027 AVIS DE MOTION est donné par madame Laura Palestini, conseillère de la Ville, de l'adoption à une séance subséquente du conseil d'arrondissement du Règlement LAS-0174 imposant une taxe relative aux services pour l’exercice financier 2027.",
+     "titreEn": "Notice of motion - By-law LAS-0174 imposing a tax relating to services for the 2027 fiscal year NOTICE OF MOTION is given by Ms. Laura Palestini, city councillor, of the adoption at a subsequent meeting of the borough council of By-law LAS-0174 imposing a tax relating to services for the 2027 fiscal year.",
+     "montant": "9 188 700 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CA26 20 0415",
+     "numero": "CA26 20 0415",
+     "titre": "Dépôt et présentation - Projet de Règlement LAS-0174 imposant une taxe relative aux services pour l'exercice financier 2027",
+     "titreEn": "Filing and presentation - Draft By-law LAS-0174 imposing a tax relating to services for the 2027 fiscal year",
+     "montant": "9 188 700 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CA26 20 0399",
+     "numero": "CA26 20 0399",
+     "titre": "Prolongation du contrat de gestion des installations aquatiques au Groupe Sodem inc. pour l'année 2027 - Appel d'offres public no. 23-19918",
+     "titreEn": "Extension of the contract for the management of aquatic facilities with Groupe Sodem inc. for the year 2027 - Public call for tenders no. 23-19918",
+     "montant": "1 230 215,49 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "contrats"
+    },
+    {
+     "id": "CA26 20 0401",
+     "numero": "CA26 20 0401",
+     "titre": "Résiliation - Contrat octroyé au Groupe Artea inc. pour les services de décorations lumineuses pour les artères principales et les bâtiments de l'arrondissement - Appel d'offres public 22-19535",
+     "titreEn": "Termination - Contract granted to Groupe Artea inc. for lighted decoration services for the main thoroughfares and buildings of the borough - Public call for tenders 22-19535",
+     "montant": "145 097,22 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "contrats"
+    }
+   ],
+   "signature": "38:33",
+   "phrase": "Le conseil a prolongé le contrat de gestion des installations aquatiques au Groupe Sodem inc. pour 1 230 215,49 $ en 2027, approuvé le Plan d'action culturel 2026-2030 et franchi une première étape pour régulariser l'agrandissement du Cégep André-Laurendeau.",
+   "phraseEn": "The council extended the contract for aquatic facilities management with Groupe Sodem inc. for 1 230 215,49 $ in 2027, approved the 2026-2030 Cultural Action Plan and took a first step to regularize the expansion of Cégep André-Laurendeau.",
+   "motsCles": [
+    "installations aquatiques",
+    "Plan d'action culturel",
+    "agrandissement du Cégep"
+   ],
+   "motsClesEn": [
+    "aquatic facilities",
+    "Cultural Action Plan"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-16T04:34:47.306Z",
+   "motsThemes": [
+    "contrats",
+    "culture",
+    "urbanisme"
+   ]
+  },
+  {
+   "id": "CA_Mhm_2026-11-02_18h30",
+   "instance": "Conseil d'arrondissement de Mercier–Hochelaga-Maisonneuve",
+   "instanceEn": "Mercier–Hochelaga-Maisonneuve borough council",
+   "date": "2026-11-02",
+   "nDecisions": 23,
+   "pv": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "urbanisme",
+     "n": 9
+    },
+    {
+     "theme": "transport",
+     "n": 4
+    },
+    {
+     "theme": "finances",
+     "n": 2
+    },
+    {
+     "theme": "economie",
+     "n": 1
+    },
+    {
+     "theme": "contrats",
+     "n": 1
+    },
+    {
+     "theme": "rh",
+     "n": 1
+    }
+   ],
+   "points": [
+    {
+     "id": "CA26 27 0271",
+     "numero": "CA26 27 0271",
+     "titre": "Adopter le second projet de résolution du projet particulier PP27-0372 en vue de permettre la démolition de deux bâtiments commerciaux situés au 3155, boulevard de l'Assomption et au 5455, rue Chauveau, ainsi que la construction d'un bâtiment mixte (résidentiel-commercial).",
+     "titreEn": "Adopt the second draft resolution of the special project PP27-0372 in order to allow the demolition of two commercial buildings located at 3155, boulevard de l'Assomption and at 5455, rue Chauveau, as well as the construction of a mixed-use building (residential-commercial).",
+     "montant": "1 220 700 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "urbanisme"
+    },
+    {
+     "id": "CA26 27 0267",
+     "numero": "CA26 27 0267",
+     "titre": "Adopter la résolution autorisant le projet particulier PP27-0349 en vue de permettre la démolition de deux bâtiments mixtes (résidentiel-commercial) situés aux 6285-6293, et aux 6305-6313, rue Sherbrooke Est, ainsi que la construction d'un bâtiment mixte (résidentiel-commercial) sur les lots 2 282 659, 2 282 660, 2 282 663 et 2 282 664.",
+     "titreEn": "Adopt the resolution authorizing the special project PP27-0349 in order to allow the demolition of two mixed-use buildings (residential-commercial) located at 6285-6293, and at 6305-6313, rue Sherbrooke Est, as well as the construction of a mixed-use building (residential-commercial) on lots 2 282 659, 2 282 660, 2 282 663 and 2 282 664.",
+     "montant": "800 700 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "urbanisme"
+    },
+    {
+     "id": "CA26 27 0262",
+     "numero": "CA26 27 0262",
+     "titre": "Avis de motion et dépôt du projet de Règlement permettant d'approuver le budget de fonctionnement de la Société de développement commercial Hochelaga-Maisonneuve, pour la er période du 1 janvier au 31 décembre 2027et imposant une cotisation (RCA26-27005). AVIS DE MOTION ET DÉPÔT D’UN PROJET DE RÈGLEMENT Avis de motion est donné par Chantal Gagnon qu’il sera présenté pour adoption à une séance subséquente du conseil d’arrondissement le Règlement portant approbation du budget de fonctionnement er de la Société de développement commercial Hochelaga-Maisonneuve, pour la période du 1 janvier au 31 décembre 2027 et imposant une cotisation (RCA26-27005), lequel est déposé avec le dossier",
+     "titreEn": "Notice of motion and tabling of the draft By-law to approve the operating budget of the Société de développement commercial Hochelaga-Maisonneuve, for the period from January 1 to December 31, 2027, and imposing an assessment (RCA26-27005). NOTICE OF MOTION AND TABLING OF A DRAFT BY-LAW Notice of motion is given by Chantal Gagnon that the By-law approving the operating budget of the Société de développement commercial Hochelaga-Maisonneuve, for the period from January 1 to December 31, 2027, and imposing an assessment (RCA26-27005) will be presented for adoption at a subsequent meeting of the borough council, which is tabled with the decision summary",
+     "montant": "525 000 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "transport"
+    },
+    {
+     "id": "CA26 27 0264",
+     "numero": "CA26 27 0264",
+     "titre": "Adopter le Règlement modifiant le Règlement relatif à la circulation des camions et des véhicules- outils (RCA12-27016) (RCA12-27016-3) afin de réviser le réseau de camionnage sur le territoire de l'arrondissement de Mercier–Hochelaga-Maisonneuve.",
+     "titreEn": "Adopt the By-law amending the By-law concerning the circulation of trucks and tool vehicles (RCA12-27016) (RCA12-27016-3) in order to revise the trucking network in the territory of the borough of Mercier–Hochelaga-Maisonneuve.",
+     "montant": "1800 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "transport"
+    }
+   ],
+   "signature": "23:20",
+   "phrase": "Le conseil a approuvé une contribution de 15 000 $ à l'Association des commerçants de Tétreaultville pour un événement hivernal et renouvelle pour 2027 son entente avec l'Association du Centre Pierre-Charbonneau pour 281 229,48 $. Il a aussi autorisé plusieurs projets immobiliers incluant la démolition de bâtiments et la construction de nouveaux logements.",
+   "phraseEn": "The council approved a contribution of 15 000 $ to the Tétreaultville Merchants Association for a winter event and renewed its 2027 agreement with the Pierre-Charbonneau Centre Association for 281 229,48 $. It also authorized several real estate projects including the demolition of buildings and construction of new housing.",
+   "motsCles": [
+    "événement hivernal",
+    "Centre Pierre-Charbonneau",
+    "projets immobiliers"
+   ],
+   "motsClesEn": [
+    "winter event",
+    "Pierre-Charbonneau Centre",
+    "real estate projects"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-16T04:34:51.748Z",
+   "motsThemes": [
+    "economie",
+    "contrats",
+    null
    ]
   },
   {
@@ -5569,91 +5759,90 @@
  ],
  "ordresDuJour": [
   {
-   "id": "CM_2026-12-14_13h00",
+   "id": "CM_2026-12-16_09h30",
    "version": 6,
    "instance": "Conseil municipal",
    "instanceEn": "City council",
-   "date": "2026-12-14",
-   "odj": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_ODJ_LPP_ORDI_2026-12-14_13h00_FR.pdf",
-   "nPoints": 460,
+   "date": "2026-12-16",
+   "odj": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_ODJ_LPP_EXTRA_2026-12-16_09h30_FR.pdf",
+   "nPoints": 47,
    "themes": [
     {
+     "theme": "finances",
+     "n": 22
+    },
+    {
      "theme": "transport",
-     "n": 69
-    },
-    {
-     "theme": "contrats",
-     "n": 58
-    },
-    {
-     "theme": "environnement",
-     "n": 43
-    },
-    {
-     "theme": "culture",
-     "n": 43
+     "n": 7
     },
     {
      "theme": "social",
-     "n": 34
+     "n": 6
     },
     {
-     "theme": "urbanisme",
-     "n": 30
+     "theme": "loisirs",
+     "n": 3
+    },
+    {
+     "theme": "travaux",
+     "n": 2
+    },
+    {
+     "theme": "economie",
+     "n": 1
     }
    ],
    "points": [
     {
-     "article": "42.02",
-     "titre": "Adoption - Règlement autorisant un emprunt de 313 000 000 $ afin de financer les travaux de construction et de renouvellement du réseau principal d'aqueduc Adopté à l'unanimité.",
-     "montant": "313 000 000 $",
-     "theme": "environnement",
-     "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_ODJ_LPP_ORDI_2026-12-14_13h00_FR.pdf#page=275",
-     "titreEn": "Adoption - Regulation authorizing a loan of 313 000 000 $ to finance the construction and renewal of the main water system network"
+     "article": "42.06",
+     "titre": "Adoption - Règlement autorisant un emprunt de 7 607 000 $ afin de financer les travaux prévus au programme de réfection routière",
+     "montant": "7 607 000 $",
+     "theme": "travaux",
+     "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_ODJ_LPP_EXTRA_2026-12-16_09h30_FR.pdf#page=6",
+     "titreEn": "Adoption - Bylaw authorizing a loan of 7 607 000 $ to finance work planned for the road resurfacing program"
     },
     {
-     "article": "30.08",
-     "titre": "Autoriser l'utilisation partielle des sommes de 245 512 000,84 $ accumulées à la réserve financière de paiement au comptant destinée à financer des dépenses en immobilisations de compétences d'agglomération Adopté à l'unanimité. 11/14",
-     "montant": "245 512 000,84 $",
-     "theme": "finances",
-     "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_ODJ_LPP_ORDI_2026-12-14_13h00_FR.pdf#page=273",
-     "titreEn": "Authorization to use partial funds of 245 512 000,84 $ accumulated in the financial reserve for cash payment intended to finance expenditures on capital assets of agglomeration jurisdictions"
+     "article": "42.07",
+     "titre": "Adoption - Règlement autorisant un emprunt de 5 363 000 $ afin de financer les travaux prévus au programme d'aménagement et réaménagement des parcs et espaces verts",
+     "montant": "5 363 000 $",
+     "theme": "loisirs",
+     "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_ODJ_LPP_EXTRA_2026-12-16_09h30_FR.pdf#page=6",
+     "titreEn": "Adoption - Bylaw authorizing a loan of 5 363 000 $ to finance work planned for the development and redevelopment program of parks and green spaces"
     },
     {
      "article": "42.01",
-     "titre": "Adoption - Règlement modifiant le Règlement autorisant un emprunt de 73 200 000 $ afin de financer les services professionnels et des travaux d'aménagement urbain, de réaménagement des intersections et de remplacement des infrastructures souterraines prévus dans le cadre du projet Sainte-Catherine Est – Village (24-019) afin d'augmenter le montant de l'emprunt à 148 080 000 $",
-     "montant": "73 200 000 $",
-     "theme": "social",
-     "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_ODJ_LPP_ORDI_2026-12-14_13h00_FR.pdf#page=14",
-     "titreEn": "Adoption - Regulation amending the Regulation authorizing a loan of 73 200 000 $ to finance professional services and urban development works, intersection redesign and underground infrastructure replacement provided for in the Sainte-Catherine East – Village project (24-019) to increase the loan amount to 148 080 000 $"
+     "titre": "Adoption - Règlement sur les taxes (exercice financier 2027)",
+     "montant": null,
+     "theme": "finances",
+     "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_ODJ_LPP_EXTRA_2026-12-16_09h30_FR.pdf#page=5",
+     "titreEn": "Adoption - Bylaw on taxes (fiscal year 2027)"
     },
     {
-     "article": "42.03",
-     "titre": "Adoption - Règlement autorisant un emprunt de 11 940 000 $ afin de financer la réalisation du Plan de la forêt urbaine dans les parcs relevant de la compétence du conseil d'agglomération Adopté à l'unanimité. 13/14",
-     "montant": "11 940 000 $",
-     "theme": "loisirs",
-     "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_ODJ_LPP_ORDI_2026-12-14_13h00_FR.pdf#page=275",
-     "titreEn": "Adoption - Regulation authorizing a loan of 11 940 000 $ to finance the implementation of the Urban Forest Plan in parks under the jurisdiction of the agglomeration council"
+     "article": "42.02",
+     "titre": "Adoption - Règlement concernant la taxe foncière sur les parcs de stationnement (exercice financier 2027)",
+     "montant": null,
+     "theme": "transport",
+     "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_ODJ_LPP_EXTRA_2026-12-16_09h30_FR.pdf#page=5",
+     "titreEn": "Adoption - Bylaw concerning property tax on parking lots (fiscal year 2027)"
     }
    ],
-   "phrase": "À l'ordre du jour : un contrat de mobilier urbain pour 157 331,79 $, une entente-cadre pour feux de circulation pour 2 311 700,78 $ et des travaux d'eau potable pour 21 960 834,54 $.",
-   "phraseEn": "On the agenda: a street furniture contract for 157 331,79 $, a framework agreement for traffic signals for 2 311 700,78 $ and drinking water works for 21 960 834,54 $.",
+   "phrase": "À l'ordre du jour : la réfection routière pour 7 607 000 $, l'aménagement des parcs et espaces verts pour 5 363 000 $, et les règlements fiscaux 2027.",
+   "phraseEn": "On the agenda: road resurfacing for 7 607 000 $, development and redevelopment of parks and green spaces for 5 363 000 $, and 2027 tax regulations.",
    "motsCles": [
-    "mobilier urbain",
-    "feux de circulation",
-    "travaux d'eau potable"
+    "réfection routière",
+    "aménagement des parcs et espaces verts",
+    "règlements fiscaux"
    ],
    "motsClesEn": [
-    "street furniture",
-    "traffic signals",
-    "drinking water works"
+    "road resurfacing",
+    "tax regulations"
    ],
    "motsEssais": 1,
-   "genereLe": "2026-12-14T00:58:42.851Z",
+   "genereLe": "2026-12-16T04:35:51.460Z",
    "motsThemes": [
-    "contrats",
-    "transport",
-    "transport"
+    "travaux",
+    "loisirs",
+    null
    ]
   },
   {
@@ -7135,6 +7324,14 @@
  "enAttente": [
   {
    "instance": "Conseil municipal",
+   "date": "2026-12-16"
+  },
+  {
+   "instance": "Conseil municipal",
+   "date": "2026-12-15"
+  },
+  {
+   "instance": "Conseil municipal",
    "date": "2026-12-14"
   },
   {
@@ -7252,14 +7449,6 @@
   {
    "instance": "Conseil d'arrondissement de Outremont",
    "date": "2026-11-03"
-  },
-  {
-   "instance": "Conseil d'arrondissement de LaSalle",
-   "date": "2026-11-02"
-  },
-  {
-   "instance": "Conseil d'arrondissement de Mercier–Hochelaga-Maisonneuve",
-   "date": "2026-11-02"
   },
   {
    "instance": "Conseil d'arrondissement de Rosemont–La Petite-Patrie",
