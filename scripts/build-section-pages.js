@@ -391,7 +391,6 @@ function prerendus(valeurs) {
   const lois = nouvellesLois(bills);
   return {
     nouvellesLois: lois.page,
-    nouvellesLoisAccueil: lois.accueil,
     apercuBills: bloc('apercuBills', 'Projets de loi récemment actifs', bills.slice(0, 8).map(projet),
       `Source officielle : ${ASSNAT}.`),
     // « Dernières motions » remplace « Quoi de neuf » à l'accueil (19 nov. 2026) : la même liste, écrite dans le HTML.
