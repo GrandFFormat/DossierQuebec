@@ -2,7 +2,7 @@
 > dossiervillelevis@0.1.0 refresh
 > node scripts/refresh.js
 
-Code : commit 71879bd — Node v22.23.5
+Code : commit 1f96f7a — Node v22.23.5
 
 === Syntaxe du JavaScript du site ===
 
@@ -16,81 +16,56 @@ data/decisions.json porte l'année courante (2026) — rien à archiver.
 === Consultations publiques ===
 Consultations : 0 à venir.
 
-=== Membres du conseil ===
-16 membres écrits dans data/elus.json :
-  maire        Steven Blaney                                                                Prospérité Lévis — Équipe Steven Blaney
-  district  1  Anthony Dufour             Saint-Étienne      Chutes-de-la-Chaudière-Ouest   Repensons Lévis — Équipe Serge Bonin
-  district  2  Isabelle Lefebvre          Saint-Nicolas      Chutes-de-la-Chaudière-Ouest   Repensons Lévis — Équipe Serge Bonin
-  district  3  Audrey Bédard              Villieu            Chutes-de-la-Chaudière-Ouest   Repensons Lévis — Équipe Serge Bonin
-  district  4  Benoit Forget-Chiasson     Saint-Rédempteur   Chutes-de-la-Chaudière-Ouest   Lévis Force 10 — Équipe Isabelle Demers
-  district  5  Daniel Saindon             Charny             Chutes-de-la-Chaudière-Est     Prospérité Lévis — Équipe Steven Blaney
-  district  6  Karine Lavertu             Breakeyville       Chutes-de-la-Chaudière-Est     Lévis Force 10 — Équipe Isabelle Demers
-  district  7  Alain Quirion              Saint-Jean         Chutes-de-la-Chaudière-Est     Prospérité Lévis — Équipe Steven Blaney
-  district  8  Erik Bilodeau              Taniata            Chutes-de-la-Chaudière-Est     Prospérité Lévis — Équipe Steven Blaney
-  district  9  Anick Tremblay             Saint-Romuald      Chutes-de-la-Chaudière-Est     Prospérité Lévis — Équipe Steven Blaney
-  district 10  Anne-Marie Tremblay        Notre-Dame         Desjardins                     Prospérité Lévis — Équipe Steven Blaney
-  district 11  Jean Demers                Saint-David        Desjardins                     Prospérité Lévis — Équipe Steven Blaney
-  district 12  Jean Leblond               Christ-Roi         Desjardins                     Prospérité Lévis — Équipe Steven Blaney
-  district 13  Olivier Biron              Bienville          Desjardins                     Prospérité Lévis — Équipe Steven Blaney
-  district 14  Mélanie Sicotte            Lauzon             Desjardins                     Prospérité Lévis — Équipe Steven Blaney
-  district 15  Éric Nadeau                Pintendre          Desjardins                     Repensons Lévis — Équipe Serge Bonin
-Partis : {"Prospérité Lévis — Équipe Steven Blaney":10,"Repensons Lévis — Équipe Serge Bonin":4,"Lévis Force 10 — Équipe Isabelle Demers":2}
-
-=== Districts électoraux ===
-Source : https://www.donneesquebec.ca/recherche/dataset/e53425f2-e4cc-4eec-b978-0b862c7a0c56/resource/ee12484f-cc90-4340-9edc-8e17de3e1422/download/districts-electoraux.json (mise à jour du 2022-07-21)
-15 districts écrits dans data/districts.json
-Contours : 12098 points -> 1158 (498 ko -> 35 ko)
-  ⚠ Contours du jeu ouvert mis à jour le 2022-07-21, antérieurs au Règlement RV-2024-34-65 et aux ajustements annoncés par la Ville : carte indicative.
-
 === robots.txt des sites lus ===
 https://levis.ca/robots.txt : rien qui concerne nos chemins
 https://www.donneesquebec.ca/robots.txt : règles sur nos chemins : disallow /recherche/dataset/*?, disallow /recherche/dataset/rate/, disallow /recherche/dataset/*/history, disallow /recherche/api/
 https://levis-website-resources.s3.bhs.io.cloud.ovh.net/robots.txt : HTTP 403 Forbidden sur https://levis-website-resources.s3.bhs.io.cloud.ovh.net/robots.txt
 
 === Calendrier des séances ===
-82 séance(s) en 2026 écrites dans data/seances.json.
+83 séance(s) en 2026 écrites dans data/seances.json.
   CAD     12 séances, 8 avec procès-verbal
   CV      22 séances, 19 avec procès-verbal
   CACCO   12 séances, 10 avec procès-verbal
   CACCE   12 séances, 11 avec procès-verbal
-  CE      24 séances, 24 avec procès-verbal
+  CE      25 séances, 25 avec procès-verbal
 ⚠ 3 entrée(s) sans instance reconnue : Forum citoyen : contribuez à l’avenir de Lévis | Forum citoyen : contribuez à l’avenir de Lévis | Forum citoyen : contribuez à l’avenir de Lévis
 
 === Décisions de l'année ===
+CE_2026-12-01 : 22 pages, 53 résolutions, 46 liées à un sommaire, 0 vote(s) nominal(aux)
 
-2480 décisions écrites dans data/decisions.json — 0 séance(s) lue(s) cette fois, 7 en attente de procès-verbal.
-0 nouveauté(s) depuis la dernière exécution.
+2534 décisions écrites dans data/decisions.json — 1 séance(s) lue(s) cette fois, 10 en attente de procès-verbal.
+54 nouveauté(s) depuis la dernière exécution.
 
 Pastilles thématiques :
-    818  Urbanisme
-    641  Procédure
-    205  Administration
-    155  Transport
-    102  Finances
-     84  Contrats
-     80  Subventions
-     76  Environnement
+    825  Urbanisme
+    649  Procédure
+    213  Administration
+    157  Transport
+    108  Finances
+     92  Contrats
+     83  Subventions
+     77  Environnement
      57  Motions et hommages
+     44  Travaux et infrastructures
      44  Loisirs et communauté
-     42  Travaux et infrastructures
-     38  Logement et social
+     43  Logement et social
      38  Sécurité publique
-     34  Ressources humaines
+     35  Ressources humaines
      27  Développement économique
-     21  Culture et patrimoine
-     18  Immobilier
-    163  (classées par défaut — aucune règle n'a tranché)
+     22  Culture et patrimoine
+     20  Immobilier
+    170  (classées par défaut — aucune règle n'a tranché)
 
-=== Votes nominatifs (depuis 2026-10-15) ===
-Fenêtre depuis 2026-10-15 : 7 séance(s) relue(s), 18 vote(s) conservé(s) du fichier précédent.
+=== Votes nominatifs (depuis 2026-10-17) ===
+Fenêtre depuis 2026-10-17 : 8 séance(s) relue(s), 18 vote(s) conservé(s) du fichier précédent.
 
-20 votes nominaux écrits dans data/votes.json (7 procès-verbaux analysés).
+20 votes nominaux écrits dans data/votes.json (8 procès-verbaux analysés).
 0 portent un avertissement d'extraction (à vérifier à la main).
 
 === Contrats octroyés (SEAO) ===
-Contrats : aucun nouveau fichier SEAO (411 octrois connus).
+Contrats : lecture de hebdo_20261207_20261213.json… 13 octroi(s).
 Contrats : 0 reliés à une décision du conseil (0 décisions).
-Contrats : 411 octrois écrits dans data/contrats.json et data/contrats-page.json.
+Contrats : 420 octrois écrits dans data/contrats.json et data/contrats-page.json.
 
 === Budget et taxes (MAMH) ===
 Finances : taux 2026 (0.6361 $/100 $), dépenses réelles 2025 (360.3 M$).
@@ -99,36 +74,60 @@ Finances : taux 2026 (0.6361 $/100 $), dépenses réelles 2025 (360.3 M$).
 Votes par décision : 18 décisions, 18 noms.
 
 === Lexique, mesuré sur les procès-verbaux ===
-✖ 16 procès-verbal/aux de 2026 en cache (la dernière mesure en portait 55) — cache de texte incomplet : data/lexique.json de la veille est conservé.
+✖ 17 procès-verbal/aux de 2026 en cache (la dernière mesure en portait 55) — cache de texte incomplet : data/lexique.json de la veille est conservé.
 ⚠ « Lexique, mesuré sur les procès-verbaux » a échoué (code 1) — on garde les données précédentes, ça attendra.
 
 === Résumés en langage clair ===
-Sommaires depuis 2026-10-15 pas encore résumés (plafond : 120)…
-672 déjà résumés, 0 à faire.
-Rien à générer. (--force pour tout regénérer.)
+Sommaires depuis 2026-10-17 pas encore résumés (plafond : 120)…
+672 déjà résumés, 36 à faire.
+
+--- Estimation ---
+Documents à résumer  : 36
+Modèle               : claude-opus-5
+Ratio mesuré         : 1.68 caractères/jeton (sur 12 documents)
+Jetons d'entrée      : ~195 073
+Jetons de sortie     : ~11 520
+Coût estimé          : ~1.26 $ US
+                       (moitié moins avec --batch, résultats en moins d'une heure)
+
+Génération…
+  … 4/36
+  … 8/36
+  … 12/36
+  … 16/36
+  … 20/36
+  … 24/36
+  … 28/36
+  … 32/36
+  … 36/36
+
+36 résumés générés, 708 au total dans data/resumes.json
+Coût réel : 1.44 $ US
 
 === Récapitulatifs des projets ===
-Récapitulatifs des projets : rien de nouveau.
+Récapitulatifs des projets : stations-epuration (12 dossiers)
+  stations-epuration           6 étape(s), 4 à surveiller · retirés : 0 mécanique, 0 contre-lecture
+  coût ≈ 0.28 $ US
 
 === Projets pour « Mes dossiers » ===
-Projets publics : 4 projets · index 3.1 Ko · fichiers de projet 57 Ko au total.
-Décisions attendues : 39 dossiers en attente, dont 0 avec une date cible · 56.2 Ko.
-Dossiers de l'année : 1846 · 1368 Ko · organismes suggérés : 109.
-Décisions récentes : 277 dossiers depuis le 2026-10-10 · 236 Ko.
+Projets publics : 4 projets · index 3.1 Ko · fichiers de projet 60 Ko au total.
+Décisions attendues : 52 dossiers en attente, dont 0 avec une date cible · 74.9 Ko.
+Dossiers de l'année : 1893 · 1423 Ko · organismes suggérés : 115.
+Décisions récentes : 264 dossiers depuis le 2026-10-17 · 253 Ko.
 
 === Chiffres de la page Abonnement ===
-Travail public : 3186 documents, 615 résumés, 20 votes, 4 projets.
+Travail public : 3280 documents, 650 résumés, 20 votes, 4 projets.
 
 === En bref, séance par séance ===
-Séances : 20, appels : 0, rejets : 0, coût : 0.000 $ US
+Séances : 21, appels : 1, rejets : 0, coût : 0.007 $ US
 
 === Décisions récentes dans la page (Google) ===
-levis : 30 décisions écrites dans la page des décisions (inchangé).
+levis : 30 décisions écrites dans la page des décisions.
 
 === Courriels de Lévis publiés ===
 --mois=2026-11 → Déjà publié : 2026-11. Rien à faire.
 
 === Bilan ===
-  étapes         : 22
+  étapes         : 20
   échecs         : aucun
   avertissements : Lexique, mesuré sur les procès-verbaux

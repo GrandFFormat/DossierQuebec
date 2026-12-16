@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T07:00:34.910Z",
+ "generatedAt": "2026-12-16T04:31:29.956Z",
  "modele": "claude-opus-5",
  "genereParIA": true,
  "avertissement": "Résumés produits automatiquement à partir du texte du sommaire décisionnel, sans jugement de valeur et sans ajout extérieur au document. En cas d'écart, le PDF officiel fait foi.",
@@ -7,20 +7,983 @@
   "annee": "2026",
   "max": 40,
   "batch": false,
-  "depuis": "2026-10-05",
+  "depuis": "2026-10-17",
   "plafond": 120
  },
- "nombre": 672,
- "genereCetteFois": 8,
+ "nombre": 708,
+ "genereCetteFois": 36,
  "echecs": [],
  "sansTexte": [],
  "cout": {
   "devise": "USD",
-  "montant": 0.2267,
-  "jetonsEntree": 27085,
-  "jetonsSortie": 3651
+  "montant": 1.4417,
+  "jetonsEntree": 197826,
+  "jetonsSortie": 18104
  },
  "resumes": [
+  {
+   "id": "APGI-APP-2026-119",
+   "numero": "APGI-APP-2026-119",
+   "resolution": "CE3588",
+   "date": "2026-12-01",
+   "unite": "Approvisionnement et gestion immobilière",
+   "objet": "Attribution du contrat pour la fourniture de services d’agentes ou d’agents de sécurité à l’hôtel de ville et pour les séances du conseil de la Ville",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/APGI-APP-2026-119.pdf",
+   "puces": [
+    "La Ville confie à Trudel Sécurité inc. (Québec) la surveillance de l'hôtel de ville et des séances du conseil, pour 239 971,08 $ avant taxes sur trois ans.",
+    "Le contrat débute le 1er janvier 2027 et peut être renouvelé deux fois, un an à la fois.",
+    "Avec les taxes nettes, la dépense totalise 251 939,64 $, soit environ 83 979,88 $ par année.",
+    "Quatre entreprises ont soumissionné; celle de KM Sécurité inc. a été jugée non admissible. Trudel a obtenu le meilleur pointage (75,34), même si son prix n'était pas le plus bas.",
+    "Les taux horaires des agents suivront le décret sur les agents de sécurité; les autres coûts resteront fixes jusqu'au 31 décembre 2027, puis seront ajustés chaque année selon l'IPC de la région de Québec.",
+    "Une banque d'heures annuelle est offerte en option, sans obligation pour la Ville, et n'est pas incluse dans le prix."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "239 971,08 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:30:32.484Z",
+   "jetons": {
+    "entree": 4296,
+    "sortie": 466
+   }
+  },
+  {
+   "id": "FIN-2026-062",
+   "numero": "FIN-2026-062",
+   "resolution": "CE3590",
+   "date": "2026-12-01",
+   "unite": "Finances et trésorerie",
+   "objet": "Dépôt des listes de virements de fonds pour la période du 1 au 31 octobre 2026 et des crédits additionnels pour la même période",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/FIN-2026-062.pdf",
+   "puces": [
+    "Le trésorier dépose au comité exécutif les listes des virements de fonds et des crédits additionnels traités entre le 1er et le 31 octobre 2026.",
+    "Ces listes ont déjà été présentées à la commission des finances et de l'administration le 16 novembre 2026, et seront aussi déposées à une prochaine séance du conseil de la Ville.",
+    "Le comité exécutif est appelé à en prendre acte à titre d'information et de reddition de comptes : aucune nouvelle dépense n'est autorisée par ce dépôt."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:30:30.091Z",
+   "jetons": {
+    "entree": 7931,
+    "sortie": 277
+   }
+  },
+  {
+   "id": "GRE-2026-059",
+   "numero": "GRE-2026-059",
+   "resolution": "CE3592",
+   "date": "2026-12-01",
+   "unite": "Greffe",
+   "objet": "Aide financière au bénéfice d’organismes de la communauté",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/GRE-2026-059-R-1.pdf",
+   "puces": [
+    "La Ville verse 9 300 $ en aides financières à des organismes communautaires de Lévis, à même le Fonds de soutien à l'action bénévole.",
+    "Onze aides sont accordées à dix organismes, pour des montants de 150 $ à 1 150 $ chacun.",
+    "Le Service d'entraide de St-Rédempteur reçoit 1 000 $ pour deux activités distinctes (22 novembre et 12 décembre 2026).",
+    "Les plus gros montants (1 150 $) vont à la Maison de la Famille Chutes Chaudière et à Personnes handicapées en action de la Rive-Sud.",
+    "Les secteurs touchés incluent Breakeyville, Saint-Rédempteur, Saint-Jean-Chrysostome et Lauzon.",
+    "La plupart des sommes financent des activités-bénéfice prévues entre juin 2026 et septembre 2027.",
+    "Le comité exécutif doit approuver la dépense, déjà prévue au budget de fonctionnement 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "9 300 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:30:31.926Z",
+   "jetons": {
+    "entree": 3078,
+    "sortie": 442
+   }
+  },
+  {
+   "id": "DEV-2026-061",
+   "numero": "DEV-2026-061",
+   "resolution": "CE3593",
+   "date": "2026-12-01",
+   "unite": "Développement économique et de la promotion",
+   "objet": "Aide financière à Épicerie tanganyika inc.",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/DEV-2026-061.pdf",
+   "puces": [
+    "La Ville verse une aide financière d'au plus 20 000 $ à l'Épicerie Tanganyika inc., située au 6-327 rue Saint-Joseph, à Lévis.",
+    "L'argent servira surtout à aménager une aire de boucherie pour élargir l'offre de produits du commerce.",
+    "L'aide vient du Programme de revitalisation des quartiers anciens, adopté en juillet 2026, qui vise les artères commerciales du Vieux-Charny, du Vieux-Lauzon, du Vieux-Lévis, du Vieux-Saint-Romuald et du village de Saint-Nicolas.",
+    "Ce programme peut couvrir jusqu'à 100 % des frais d'occupation et d'adaptation d'un local commercial la première année, jusqu'à 20 000 $.",
+    "La somme est versée en deux temps : 10 000 $ en 2026 et 10 000 $ en 2027, à même un fonds déjà budgété.",
+    "Une entente écrite doit être signée entre la Ville et l'entreprise; le directeur du développement économique est mandaté pour la signer.",
+    "Le dossier est présenté au comité exécutif le 1er décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "20 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:30:32.111Z",
+   "jetons": {
+    "entree": 4063,
+    "sortie": 501
+   }
+  },
+  {
+   "id": "DEV-2026-064",
+   "numero": "DEV-2026-064",
+   "resolution": "CE3594",
+   "date": "2026-12-01",
+   "unite": "Développement économique et de la promotion",
+   "objet": "Demande d’aide financière au volet 2 du Programme d’appui aux projets de développement économique auprès du ministère de l’Économie, de l’Innovation et de l’Énergie",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/DEV-2026-064.pdf",
+   "puces": [
+    "La Ville de Lévis demande 195 376 $ au ministère de l'Économie, de l'Innovation et de l'Énergie pour soutenir les entreprises locales de la filière navale et de la défense.",
+    "Le projet coûte 333 252 $ au total; Lévis paierait 137 876 $ à même le budget de la Direction du développement économique, déjà prévu pour 2027 et 2028.",
+    "Les activités se dérouleraient du 1er mars 2027 au 31 mars 2028 : rencontres avec les entreprises, répertoire de fournisseurs, séances d'information et missions économiques (dont DEFSEC Atlantic et le Rendez-vous de Naval Québec).",
+    "Cibles annoncées : au moins 20 entreprises documentées, 20 entreprises orientées vers une ressource existante et quatre communications envoyées à au moins 50 entreprises.",
+    "Un poste temporaire d'ingénieur-conseiller de 12 mois serait créé pour analyser la circulation, le camionnage et les accès autour du chantier Davie, situé dans le secteur résidentiel du Vieux-Lauzon.",
+    "Aucune aide n'est confirmée à ce jour; la demande serait déposée en décembre 2026 et le rapport final remis au plus tard le 31 mars 2028.",
+    "La démarche exclut les travaux d'infrastructure et ne crée aucune nouvelle structure administrative."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "195 376 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:30:39.473Z",
+   "jetons": {
+    "entree": 7305,
+    "sortie": 581
+   }
+  },
+  {
+   "id": "ENV-2026-023",
+   "numero": "ENV-2026-023",
+   "resolution": "CE3595",
+   "date": "2026-12-01",
+   "unite": "Environnement",
+   "objet": "Demande d’aide financière dans le cadre du Programme de leadership local pour l’adaptation climatique de la Fédération canadienne des municipalités",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/ENV-2026-023.pdf",
+   "puces": [
+    "La Ville de Lévis demande une aide financière à la Fédération canadienne des municipalités pour un projet sur la résilience climatique.",
+    "Le projet vise à revoir la gouvernance du Plan climat, former les élus et le personnel, mobiliser les partenaires et les populations vulnérables, et suivre les mesures d'adaptation.",
+    "La Ville doit déposer sa demande au plus tard le 17 décembre 2026 sur le portail de la FCM.",
+    "L'aide pourrait couvrir jusqu'à 80 % des coûts admissibles, pour un maximum de 105 000 $.",
+    "Le 20 % restant, les coûts non admissibles et tout dépassement seront payés à même le budget de fonctionnement de la Ville.",
+    "Deux autres MRC de Chaudière-Appalaches déposent aussi un projet au même programme pour travailler sur des enjeux communs.",
+    "Si la FCM approuve le projet, un nouveau sommaire sera présenté au conseil de la Ville."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "105 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:30:37.614Z",
+   "jetons": {
+    "entree": 6890,
+    "sortie": 439
+   }
+  },
+  {
+   "id": "GEN-2026-001",
+   "numero": "GEN-2026-001",
+   "resolution": "CE3597",
+   "date": "2026-12-01",
+   "unite": "Génie",
+   "objet": "Financement de la dépense relative à la réalisation d’études d’avant-projet, de plans et de devis et de travaux",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/GEN-2026-001.pdf",
+   "puces": [
+    "La Ville demande 10 630 000 $ pour lancer 19 projets inscrits au plan d'investissement 2027 : études, plans et devis, puis travaux.",
+    "Le coût total des projets est évalué à 10 805 000 $, dont 175 000 $ déjà disponibles pour le mur de soutènement du chemin des Pluviers.",
+    "Bâtiments visés : piscine Pierre-Létourneau du Centre culturel (1 830 000 $), caserne no 1 (1 985 000 $), caserne no 2 (1 720 000 $), écurie et entrepôt de la Maison Homestead (560 000 $).",
+    "Démolitions prévues aux 5956 et 5976, rue Saint-Laurent, au 2160, chemin du Fleuve et au 34, rue du Mémorial, plus 145 000 $ pour d'autres démolitions en 2027.",
+    "Murs de soutènement à refaire ou reconstruire rue Édouard-Lagueux et chemin des Pluviers, avec 100 000 $ pour un inventaire des structures.",
+    "1 000 000 $ au total pour mettre aux normes les installations pétrolières des usines d'eau potable, de la station d'eaux usées, du centre de service et d'autres bâtiments.",
+    "840 000 $ sont prévus pour l'étude et les travaux d'un terrain synthétique au Stade Georges-Maranda; décision attendue au comité exécutif du 1er décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "10 630 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:30:39.343Z",
+   "jetons": {
+    "entree": 7693,
+    "sortie": 596
+   }
+  },
+  {
+   "id": "GEN-2026-002",
+   "numero": "GEN-2026-002",
+   "resolution": "CE3598",
+   "date": "2026-12-01",
+   "unite": "Génie",
+   "objet": "Financement de la dépense relative à la réalisation d’études d’avant-projet, de plans et de devis et de travaux",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/GEN-2026-002.pdf",
+   "puces": [
+    "La Ville demande d'autoriser 42 765 500 $ de financement pour lancer des études, des plans et devis et des travaux prévus au plan d'immobilisations 2027-2031.",
+    "L'argent vient de trois règlements d'emprunt : jusqu'à 8 235 000 $, 935 000 $ et 33 595 500 $.",
+    "Le coût total des 23 projets visés atteint 51 883 500 $, dont 9 118 000 $ sont déjà financés.",
+    "Les dépenses s'étalent sur 21 918 500 $ en 2027, 24 155 000 $ en 2028 et 5 810 000 $ en 2029.",
+    "Les travaux touchent entre autres les rues Saint-Ferdinand, du Christ-Roi, Roch-Émile-Olivier, Monseigneur-Lagueux (Pintendre), Notre-Dame, Papineau, Saint-Eustache (Saint-Romuald) et Plante.",
+    "Autres projets visés : piste cyclable de l'Éco parc de la Chaudière à Sainte-Hélène-de-Breakeyville, étangs aérés de Saint-Étienne-de-Lauzon, réservoir Saint-Omer, ponceau d'accès aux étangs de Saint-Jean-Chrysostome et ajout de nouveaux trottoirs.",
+    "Le comité exécutif doit se prononcer le 1er décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "42 765 500 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:30:38.936Z",
+   "jetons": {
+    "entree": 8175,
+    "sortie": 582
+   }
+  },
+  {
+   "id": "GEN-2026-003",
+   "numero": "GEN-2026-003",
+   "resolution": "CE3599",
+   "date": "2026-12-01",
+   "unite": "Génie",
+   "objet": "Financement de la dépense relative à la réalisation d’études d’avant-projet, de plans et de devis et de travaux",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/GEN-2026-003.pdf",
+   "puces": [
+    "La Ville autorise 101 011 000 $ de financement pour lancer des études, des plans et devis et des travaux sur 12 projets d'eau et d'égout inscrits au plan d'investissement 2027-2031.",
+    "Les dépenses totales prévues atteignent 128 775 000 $, réparties sur 2027 (38 145 000 $), 2028 (64 330 000 $) et 2029 (26 300 000 $).",
+    "Le plus gros projet : augmenter la capacité des étangs Desjardins (58 180 000 $ à obtenir). Sans ces travaux, aucun nouveau développement ne sera permis dans le pôle Desjardins.",
+    "L'usine de traitement des eaux usées de Saint-Nicolas sera agrandie et modernisée (20 000 000 $) pour soutenir le développement de Charny, Saint-Nicolas et Saint-Rédempteur.",
+    "L'usine d'eau potable de Charny, en service depuis 1966, fait l'objet de trois projets de remise aux normes (électricité, mécanique de bâtiment, mécanique de procédé).",
+    "Autres secteurs touchés : Saint-Romuald (égout sur le boulevard Guillaume-Couture et rue Aurèle-Dorval), Pintendre (conduite d'aqueduc sur la route du Président-Kennedy), réservoir Saint-Omer.",
+    "Deux projets coûtent plus cher que prévu au plan d'investissement, après une mise à jour des coûts; la Ville devra compenser ailleurs pour garder son budget équilibré."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "101 011 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:30:47.454Z",
+   "jetons": {
+    "entree": 7791,
+    "sortie": 633
+   }
+  },
+  {
+   "id": "GEN-2026-005",
+   "numero": "GEN-2026-005",
+   "resolution": "CE3600",
+   "date": "2026-12-01",
+   "unite": "Génie",
+   "objet": "Financement de la dépense relative à la réalisation du projet de réfection de pavage, de bordures et de trottoirs",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/GEN-2026-005.pdf",
+   "puces": [
+    "La Ville veut financer 23 685 000 $ pour la réfection de pavage, de bordures et de trottoirs prévue en 2027.",
+    "L'argent servira à payer des études préliminaires, des plans et devis, le suivi environnemental et de laboratoire, puis les travaux eux-mêmes.",
+    "Une tranche maximale de 23 285 000 $ viendrait d'un règlement d'emprunt.",
+    "Une tranche maximale de 400 000 $ viendrait du fonds réservé à la réfection et à l'entretien de certaines voies publiques.",
+    "Le projet figure au plan d'investissement 2027-2031 adopté en octobre.",
+    "Le comité exécutif doit se prononcer le 1er décembre 2026 et le conseil de la Ville le 15 décembre 2026.",
+    "Le document ne précise pas quelles rues ou quels secteurs seront refaits."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "23 685 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:30:45.235Z",
+   "jetons": {
+    "entree": 3308,
+    "sortie": 492
+   }
+  },
+  {
+   "id": "GEN-RPI-2026-010",
+   "numero": "GEN-RPI-2026-010",
+   "resolution": "CE3601",
+   "date": "2026-12-01",
+   "unite": "Génie",
+   "objet": "Financement de la dépense relative à la réfection de deux émissaires pluviaux sur la rue de la Corniche (secteur Saint-Nicolas)",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/GEN-RPI-2026-010.pdf",
+   "puces": [
+    "La Ville ajoute 450 000 $ pour refaire deux émissaires pluviaux sur la rue de la Corniche, dans le secteur Saint-Nicolas.",
+    "Le budget prévu au départ était de 450 000 $; le coût total des travaux en 2026 est maintenant évalué à 900 000 $.",
+    "Harca Excavation inc. a déposé la plus basse soumission conforme, à 671 328,73 $ (taxes nettes incluses), soit environ 30 % de plus que l'estimation du consultant Tetra Tech (518 207,80 $).",
+    "Les travaux se font entre les propriétés des 274 et 276 et des 246 et 248, rue de la Corniche, où les accès au chantier sont très limités.",
+    "Selon la Direction du génie, l'état avancé de dégradation des ouvrages pose des risques pour la sécurité publique, la stabilité des terrains et les propriétés voisines; le report des travaux n'est pas recommandé.",
+    "L'argent additionnel vient du règlement d'emprunt RV-2024-34-36; la décision est prévue au comité exécutif du 1er décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "450 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:30:45.690Z",
+   "jetons": {
+    "entree": 3623,
+    "sortie": 484
+   }
+  },
+  {
+   "id": "URBA-SAT-2026-113",
+   "numero": "URBA-SAT-2026-113",
+   "resolution": "CE3602",
+   "date": "2026-12-01",
+   "unite": "Urbanisme",
+   "objet": "Abrogation de la résolution CE3355 « Demande d’autorisation 455539 de la Commission de protection du territoire agricole du Québec pour le lotissement et l’aliénation du lot 2 849 291 du cadastre du Québec (chemin Sainte-Anne, secteur Saint-Étienne-de-Lauzon) » et demande d’autorisation 456790 de la Commission de protection du territoire agricole du Québec pour le lotissement et l’aliénation du lot 2 849 291 du cadastre du Québec (chemin Sainte-Anne, secteur Saint-Étienne-de-Lauzon)",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/URBA-SAT-2026-113.pdf",
+   "puces": [
+    "Deux voisins, copropriétaires d'un terrain de 7,99 hectares sur le chemin Sainte-Anne (secteur Saint-Étienne-de-Lauzon), veulent couper un lot en deux pour que chacun devienne seul propriétaire de la partie qui touche à sa propriété.",
+    "Comme le terrain est en zone agricole, la Commission de protection du territoire agricole du Québec (CPTAQ) doit autoriser l'opération; la Ville n'a qu'un avis à donner.",
+    "Le comité exécutif annule son avis du 8 septembre 2026 (résolution CE3355), parce que la demande initiale a été fermée par la Commission et remplacée par une nouvelle demande identique.",
+    "La Ville recommande de donner un avis favorable à la nouvelle demande, comme l'avait recommandé à l'unanimité son comité consultatif agricole le 20 août 2026.",
+    "Motifs invoqués : le sol est de classe 4 avec plusieurs limitations, la parcelle est en friche et ne sert pas à la production, et la superficie retirée est de 0,07682 hectare sur environ 6,5 hectares.",
+    "La Ville a 60 jours pour transmettre son avis à la CPTAQ, qui rendra ensuite sa décision.",
+    "Aucun impact financier n'est prévu."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:30:46.144Z",
+   "jetons": {
+    "entree": 5116,
+    "sortie": 548
+   }
+  },
+  {
+   "id": "URBA-SAT-2026-118",
+   "numero": "URBA-SAT-2026-118",
+   "resolution": "CE3603",
+   "date": "2026-12-01",
+   "unite": "Urbanisme",
+   "objet": "Demande d’autorisation 456681 de la Commission de protection du territoire agricole du Québec pour le lotissement et l’aliénation d’une partie du lot 2 295 857 (chemin Bélair Ouest, secteur Saint-Jean-Chrysostome)",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/URBA-SAT-2026-118.pdf",
+   "puces": [
+    "La Ville appuie la vente d'une parcelle de 5,15 hectares située en bordure du chemin Bélair Ouest, dans le secteur Saint-Jean-Chrysostome.",
+    "L'acheteur est propriétaire du terrain voisin, qui n'a pas d'accès à un chemin public; l'achat lui donnerait cet accès.",
+    "Après la vente, la propriété de l'acheteur passerait de 22,8 à 27,95 hectares et celle du vendeur, de 116,42 à 111,27 hectares.",
+    "La parcelle servirait désormais à une entreprise d'exploitation forestière plutôt qu'à un centre de formation de conduite d'engins de chantier.",
+    "Le comité consultatif agricole a recommandé l'avis favorable à l'unanimité le 17 novembre 2026.",
+    "La décision finale revient à la Commission de protection du territoire agricole du Québec; la Ville a 60 jours pour lui transmettre son avis.",
+    "Aucun impact financier n'est prévu pour la Ville."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:30:53.369Z",
+   "jetons": {
+    "entree": 4649,
+    "sortie": 446
+   }
+  },
+  {
+   "id": "URBA-SAT-2026-121",
+   "numero": "URBA-SAT-2026-121",
+   "resolution": "CE3604",
+   "date": "2026-12-01",
+   "unite": "Urbanisme",
+   "objet": "Demande d’autorisation 456817 de la Commission de protection du territoire agricole du Québec pour le lotissement et l’aliénation d’une partie du lot 6 319 529 du cadastre du Québec (rue de Fontainebleau, secteur Saint-Étienne-de-Lauzon)",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/URBA-SAT-2026-121.pdf",
+   "puces": [
+    "Un propriétaire de terrain agricole du secteur Saint-Étienne-de-Lauzon veut vendre 121,2 mètres carrés de son lot de la rue de Fontainebleau au voisin du 532, rue de Fontainebleau, pour agrandir sa cour arrière.",
+    "Comme le terrain est en zone agricole, la Commission de protection du territoire agricole du Québec (CPTAQ) doit autoriser la vente, et la Ville doit donner son avis.",
+    "La Ville recommande un avis défavorable : elle juge que des terrains résidentiels sont disponibles ailleurs, hors zone agricole.",
+    "Les motifs invoqués incluent la perte de sol exploitable, l'extension d'un usage résidentiel en zone agricole et le risque que d'autres voisins fassent la même demande.",
+    "Le comité consultatif agricole a recommandé à l'unanimité le refus le 17 novembre 2026.",
+    "La Ville a 60 jours pour transmettre son avis à la CPTAQ, qui rendra la décision finale malgré l'avis municipal.",
+    "Aucun impact financier pour la Ville."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:30:53.459Z",
+   "jetons": {
+    "entree": 4752,
+    "sortie": 480
+   }
+  },
+  {
+   "id": "URBA-SAT-2026-124",
+   "numero": "URBA-SAT-2026-124",
+   "resolution": "CE3605",
+   "date": "2026-12-01",
+   "unite": "Urbanisme",
+   "objet": "Demande d’autorisation 456966 de la Commission de protection du territoire agricole du Québec pour une utilisation à des fins autres que l’agriculture, soit l’implantation d’un bâtiment accessoire aux sentiers de ski de fond sur le lot 2 383 232 du cadastre du Québec (rue Donat-Hallé, secteur Sainte-Hélène-de-Breakeyville)",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/URBA-SAT-2026-124.pdf",
+   "puces": [
+    "La Ville de Lévis veut construire un garage pour remiser la machinerie qui entretient les sentiers du Club de ski de fond de Breakeyville, rue Donat-Hallé, dans le secteur Sainte-Hélène-de-Breakeyville.",
+    "Le projet comprend aussi un accès et une aire de stationnement, sur un terrain situé en zone agricole (lot 2 383 232).",
+    "Comme le terrain est en zone agricole, c'est la Commission de protection du territoire agricole du Québec (CPTAQ) qui tranchera; la Ville n'envoie qu'un avis.",
+    "La Direction de l'urbanisme et le comité consultatif agricole recommandent un avis favorable; le comité exécutif doit se prononcer.",
+    "Arguments retenus : le site est une surlargeur de rue, son potentiel agricole est faible (classe 4) et le projet respecte la réglementation d'urbanisme.",
+    "La Ville a 60 jours pour transmettre son avis à la CPTAQ.",
+    "Le document indique qu'il n'y a aucun impact financier."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:30:53.107Z",
+   "jetons": {
+    "entree": 4852,
+    "sortie": 463
+   }
+  },
+  {
+   "id": "APGI-GI-2026-050",
+   "numero": "APGI-GI-2026-050",
+   "resolution": "CE3607",
+   "date": "2026-12-01",
+   "unite": "Approvisionnement et gestion immobilière",
+   "objet": "Option d'achat du lot 4 703 686 du cadastre du Québec (situé à proximité de la rue Saint-Laurent, secteur Lévis) en faveur de Syndicat de copropriété les rives du St-Laurent II et de Syndicat de copropriété les rives du St-Laurent III, confirmation relative à l’utilisation de ce lot et affectation du fruit de la vente",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/APGI-GI-2026-050.pdf",
+   "puces": [
+    "La Ville offre aux syndicats de copropriété Les Rives du St-Laurent II et III une option d'achat sur le lot 4 703 686, un terrain enclavé près de la rue Saint-Laurent, dans le secteur Lévis, utilisé comme stationnement.",
+    "Prix de vente fixé à 244 700 $ plus taxes : un premier versement de 40 783 $ à la signature, puis cinq versements annuels de 40 783 $, avec intérêts au taux de base payé par la Ville à ses créanciers majoré de 2 % (5,70 % au 6 octobre 2026).",
+    "Les syndicats ont jusqu'au 1er décembre 2027 pour exercer l'option par avis écrit; l'acte de vente devra ensuite être signé dans les six mois.",
+    "L'acheteur prend le terrain sans garantie légale, dans l'état où il se trouve, et assume tous les travaux de drainage, de réasphaltage, d'entretien et de réfection du stationnement, ainsi que tous les frais notariés, d'arpentage et de publication.",
+    "Une hypothèque de 1er rang en faveur de la Ville garantira le solde; les deux syndicats seront solidairement responsables.",
+    "Le lot est en location à des fins de stationnement depuis 2007, avec un bail courant jusqu'au 31 décembre 2033; il cessera d'être affecté à l'utilité publique si l'option est exercée.",
+    "Le produit net de la vente irait à la réserve financière pour l'amélioration des environnements et espaces de travail du personnel de la Ville."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "244 700 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:30:55.326Z",
+   "jetons": {
+    "entree": 5921,
+    "sortie": 634
+   }
+  },
+  {
+   "id": "APGI-GI-2026-057",
+   "numero": "APGI-GI-2026-057",
+   "resolution": "CE3608",
+   "date": "2026-12-01",
+   "unite": "Approvisionnement et gestion immobilière",
+   "objet": "Mainlevée de l’hypothèque universelle sur les lots 2 223 121 et autres du cadastre du Québec (rue Saint-Laurent, secteur Lévis)",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/APGI-GI-2026-057.pdf",
+   "puces": [
+    "La Ville lève l'hypothèque qu'elle détenait sur huit lots de la rue Saint-Laurent, dans le secteur Lévis.",
+    "Cette hypothèque garantissait un cautionnement de la Ville pour un emprunt de 340 000 $ contracté par Parc Nautique Lévy (1984) inc. auprès de la Caisse populaire Desjardins de Lévis.",
+    "L'emprunt est entièrement remboursé, la charge inscrite au registre foncier depuis 2004 n'a donc plus sa raison d'être.",
+    "Le maire et la greffière sont autorisés à signer les documents nécessaires à la radiation au Registre foncier du Québec.",
+    "Les frais sont à la charge de Parc Nautique Lévy; aucun impact financier ni financement requis pour la Ville.",
+    "Passage au comité exécutif le 1er décembre 2026, puis au conseil de ville le 15 décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "340 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:31:02.679Z",
+   "jetons": {
+    "entree": 3558,
+    "sortie": 537
+   }
+  },
+  {
+   "id": "INC-2026-013",
+   "numero": "INC-2026-013",
+   "resolution": "CE3609",
+   "date": "2026-12-01",
+   "unite": "Service de la sécurité incendie",
+   "objet": "Financement de la dépense relative à la mise à niveau d’équipement d’intervention, au remplacement d’équipement de protection individuelle, à la bonification du matériel d’hébergement d’urgence, à l’aménagement d’infrastructures de formation et à l’aménagement d’un centre technique d’entretien des équipements de sécurité incendie",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/INC-2026-013.pdf",
+   "puces": [
+    "La Ville prévoit 630 000 $ en 2027 pour cinq projets du Service de la sécurité incendie.",
+    "280 000 $ viendront d'un emprunt au fonds de roulement : 150 000 $ pour remplacer et moderniser les équipements d'intervention, 80 000 $ pour les équipements de protection des pompiers et 50 000 $ pour du matériel d'hébergement d'urgence.",
+    "Ce montant de 280 000 $ sera remboursé en cinq versements égaux à partir de 2028.",
+    "350 000 $ proviendront d'un règlement d'emprunt : 200 000 $ pour aménager des infrastructures de formation et d'entraînement des pompiers, 150 000 $ pour un centre technique d'entretien des équipements.",
+    "Le centre technique sera aménagé dans le bâtiment administratif du 2090, 3e Rue; la Ville y fera les inspections et entretiens de ses équipements, ce qui réduirait ses coûts de 100 000 $ par année.",
+    "Le financement de la partie fonds de roulement dépend de l'adoption du budget 2027 et de la disponibilité des sommes.",
+    "La décision doit être prise au comité exécutif du 1er décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "630 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:31:01.138Z",
+   "jetons": {
+    "entree": 3861,
+    "sortie": 517
+   }
+  },
+  {
+   "id": "POL-2026-006",
+   "numero": "POL-2026-006",
+   "resolution": "CE3610",
+   "date": "2026-12-01",
+   "unite": "Service de police",
+   "objet": "Financement de la dépense relative au poste de commandement mobile",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/POL-2026-006.pdf",
+   "puces": [
+    "La Ville autorise un financement d'au plus 439 915 $ pour acheter un poste de commandement mobile pour le Service de police de Lévis.",
+    "Il s'agit d'un véhicule spécialisé servant à coordonner les événements majeurs et les situations d'exception sur le terrain.",
+    "Le Service de police n'a pas d'équipement de ce type : il emprunte actuellement un véhicule et une remorque au Service de sécurité incendie, jugés désuets et inadaptés.",
+    "L'équipement servirait notamment aux scènes de crime, aux périmètres de sécurité, aux disparitions, aux événements festifs, aux urgences climatiques et à la gestion de la circulation.",
+    "Les appels d'offres doivent commencer au début de 2027, et la dépense est prévue pour cette même année.",
+    "La somme est payée à même un règlement d'emprunt, et le projet figure déjà au plan d'investissement de la Ville.",
+    "La décision devait être prise au comité exécutif du 1er décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "439 915 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:31:00.696Z",
+   "jetons": {
+    "entree": 2994,
+    "sortie": 443
+   }
+  },
+  {
+   "id": "APGI-APP-2026-100",
+   "numero": "APGI-APP-2026-100",
+   "resolution": "CE3611",
+   "date": "2026-12-01",
+   "unite": "Approvisionnement et gestion immobilière",
+   "objet": "Contrat concernant le soutien étendu des systèmes d’exploitation des serveurs et de licences de produits exclusifs à intervenir avec Microsoft corp. et désignation de représentantes et représentants",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/APGI-APP-2026-100.pdf",
+   "puces": [
+    "La Ville renouvelle de gré à gré son contrat avec Microsoft pour le soutien de ses serveurs et des licences de logiciels Microsoft.",
+    "Le renouvellement dure trois ans, du 1er mars 2027 au début de 2030, et pourra être reconduit par blocs de trois ans.",
+    "La dépense estimée est de 400 000 $ avant taxes, soit 419 950 $ taxes nettes, répartis en environ 139 983 $ par année de 2027 à 2029.",
+    "Microsoft détient les droits exclusifs sur ces produits : aucune autre entreprise n'a manifesté d'intérêt après l'avis publié le 19 novembre 2026.",
+    "Les prix unitaires sont fixés pour les trois ans, sauf le soutien étendu, dont le prix sera dévoilé à chaque achat annuel; les nouveaux achats se font aux prix courants, qui peuvent augmenter le 1er juillet ou si le taux de change varie beaucoup.",
+    "Avant tout nouvel achat, le service des technologies de l'information devra justifier ses besoins auprès du Service de l'approvisionnement.",
+    "Trois gestionnaires de la Ville sont autorisés à signer les documents du contrat."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "400 000,00 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:31:02.126Z",
+   "jetons": {
+    "entree": 4859,
+    "sortie": 522
+   }
+  },
+  {
+   "id": "APGI-APP-2026-116",
+   "numero": "APGI-APP-2026-116",
+   "resolution": "CE3612",
+   "date": "2026-12-01",
+   "unite": "Approvisionnement et gestion immobilière",
+   "objet": "Contrat de gré à gré concernant la fourniture de services infonuagiques Microsoft azure, par l’entremise du Secrétariat du Conseil du trésor, à intervenir avec Microsoft Canada inc. et désignation de représentantes et représentants",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/APGI-APP-2026-116.pdf",
+   "puces": [
+    "La Ville signe un contrat de gré à gré avec Microsoft Canada inc. pour des services infonuagiques Microsoft Azure, par l'entremise du Secrétariat du Conseil du trésor.",
+    "Le contrat dure trois ans, du 1er janvier 2027 au 31 décembre 2029, et remplace l'entente actuelle qui se termine le 31 décembre 2026.",
+    "La dépense autorisée atteint un maximum de 3 693 000 $, plus 73 860 $ de frais de courtage payés au Secrétariat du Conseil du trésor, soit 3 766 860 $ avant taxes.",
+    "Il s'agit d'un plafond budgétaire : la Ville paie selon sa consommation réelle, et non un montant fixe garanti.",
+    "La Ville prévoit fermer une de ses trois salles de serveurs désuètes et soutenir le projet GIDE, le stockage d'enregistrements vidéo, des initiatives en intelligence artificielle et la surveillance de son centre de sécurité.",
+    "Le document estime des économies et évitements de coûts de 1,68 million de dollars sur les trois ans.",
+    "Trois gestionnaires (direction générale adjointe - Services à la communauté et intelligence d'affaires, approvisionnement et gestion immobilière, technologies de l'information) sont autorisés à signer les documents du contrat."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "3 766 860, 00 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:31:09.450Z",
+   "jetons": {
+    "entree": 5682,
+    "sortie": 569
+   }
+  },
+  {
+   "id": "APGI-APP-2026-117",
+   "numero": "APGI-APP-2026-117",
+   "resolution": "CE3613",
+   "date": "2026-12-01",
+   "unite": "Approvisionnement et gestion immobilière",
+   "objet": "Option de renouvellement du contrat concernant l’entretien et le soutien des applications et de la base de données pour les opérations de communications d’urgence et de répartition du centre d’urgence 9-1-1 et désignation de représentantes et représentants",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/APGI-APP-2026-117.pdf",
+   "puces": [
+    "La Ville renouvelle pour un an le contrat d'Emergensys Solutions inc. pour l'entretien et le soutien des applications et de la base de données du centre d'urgence 9-1-1 de Lévis.",
+    "Le renouvellement couvre du 1er janvier au 31 décembre 2027, pour une dépense estimée à 383 731,89 $ avant taxes (402 870,52 $ avec taxes nettes).",
+    "Il s'agit de la première de quatre options de renouvellement prévues au contrat initial de 359 699,45 $ avant taxes attribué en mars 2026.",
+    "Le montant du renouvellement est revu légèrement à la baisse par rapport à l'estimation faite en 2026, en raison d'une planification différente des projets.",
+    "Les modalités du contrat sont modifiées pour préciser les règles d'utilisation de l'intelligence artificielle et allonger le délai de transmission des documents de renouvellement par l'entreprise.",
+    "Les directeurs du Service de police et des Technologies de l'information sont autorisés à signer les documents requis.",
+    "La décision doit être prise à la séance du comité exécutif du 1er décembre 2026 pour éviter une interruption du service."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "383 731,89 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:31:08.731Z",
+   "jetons": {
+    "entree": 4211,
+    "sortie": 506
+   }
+  },
+  {
+   "id": "APGI-APP-2026-120",
+   "numero": "APGI-APP-2026-120",
+   "resolution": "CE3614",
+   "date": "2026-12-01",
+   "unite": "Approvisionnement et gestion immobilière",
+   "objet": "Attribution du contrat concernant la fourniture du service d’entretien ménager au Complexe aquatique multifonctionnel",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/APGI-APP-2026-120.pdf",
+   "puces": [
+    "La Ville confie l'entretien ménager du Complexe aquatique multifonctionnel (CAM) à Services d'entretien Clarinet inc., une entreprise établie rue Rioux à Lévis.",
+    "Le contrat vaut 792 500 $ avant taxes et couvre trois ans, avec un début des services en décembre 2026.",
+    "Dix entreprises ont soumissionné; Clarinet a obtenu le meilleur pointage (91,77), même si d'autres offraient des prix plus bas.",
+    "Les prix restent fixes jusqu'au 31 décembre 2027, puis sont ajustés chaque 1er janvier selon l'IPC (85 %) et le prix du diesel (15 %).",
+    "La Ville avait estimé le contrat à 823 369,62 $ avant taxes.",
+    "Coût total avec taxes nettes de 832 025,94 $, réparti de 2026 à 2029, payé à même le budget de fonctionnement.",
+    "Le comité exécutif doit se prononcer à sa séance du 1er décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "792 500,00 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:31:09.904Z",
+   "jetons": {
+    "entree": 4175,
+    "sortie": 581
+   }
+  },
+  {
+   "id": "DEI-2026-015",
+   "numero": "DEI-2026-015",
+   "resolution": "CE3615",
+   "date": "2026-12-01",
+   "unite": "Entretien des infrastructures",
+   "objet": "Financement de la dépense relative à la mise aux normes et aux travaux correctifs de centres de services",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/DEI-2026-015.pdf",
+   "puces": [
+    "La Ville ajoute 405 000 $ pour terminer la mise aux normes et les travaux correctifs de ses centres de services d'entretien des infrastructures.",
+    "Les travaux réaménagent la cour du centre de services du 470, 2e avenue, avec des branchements électriques pour chaque véhicule et équipement.",
+    "Objectif : transférer les opérations de déneigement vers ce centre pour la saison 2026-2027 et les suivantes.",
+    "Le projet coûte 2 223 500 $ en 2026, dont 1 819 000 $ sont déjà dépensés ou engagés.",
+    "L'argent vient du fonds de roulement, remboursé en 10 versements égaux à partir de 2027.",
+    "Si la dépense finale est moindre, le dernier versement sera réduit d'autant.",
+    "Le comité exécutif doit se prononcer à sa séance du 1er décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "405 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:31:07.690Z",
+   "jetons": {
+    "entree": 4533,
+    "sortie": 400
+   }
+  },
+  {
+   "id": "DEI-2026-016",
+   "numero": "DEI-2026-016",
+   "resolution": "CE3616",
+   "date": "2026-12-01",
+   "unite": "Entretien des infrastructures",
+   "objet": "Demande de crédit additionnel correspondant au montant reçu de l’assureur (unité 25-045)",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/DEI-2026-016.pdf",
+   "puces": [
+    "Un véhicule de la Direction de l'entretien des infrastructures (unité #25-045) a été déclaré perte totale après un accident survenu le 21 juin 2026.",
+    "L'assureur verse 49 626,24 $ à la Ville, soit la valeur du véhicule.",
+    "La Ville récupère cette somme pour payer une partie du remplacement du véhicule.",
+    "Aucun financement supplémentaire n'est demandé pour l'instant.",
+    "Une autre réclamation suivra plus tard pour les équipements et l'installation propres au véhicule de police, une fois le véhicule de remplacement livré.",
+    "La décision doit être prise par le comité exécutif du 1er décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "49 626,24 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:31:14.187Z",
+   "jetons": {
+    "entree": 2759,
+    "sortie": 333
+   }
+  },
+  {
+   "id": "DEI-2026-017",
+   "numero": "DEI-2026-017",
+   "resolution": "CE3617",
+   "date": "2026-12-01",
+   "unite": "Entretien des infrastructures",
+   "objet": "Demande de crédit additionnel correspondant au montant perçu de la vente par encan d’équipements et de véhicules et désignation de représentantes et représentants",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/DEI-2026-017.pdf",
+   "puces": [
+    "La Ville veut vendre à l'encan des véhicules et des équipements devenus inutiles, soit remplacés par du matériel neuf, soit trop détériorés.",
+    "Les petits équipements désuets (tondeuses, scies à chaîne, pneus, etc.) seront vendus par la Direction de la disposition des biens du Centre d'acquisitions gouvernementales du Québec.",
+    "Les véhicules et équipements pourront être vendus par ce même organisme ou par la compagnie Ritchie Bros.",
+    "L'argent récolté sera réinvesti en 2027 dans l'achat de véhicules et d'équipements ou dans des dépenses en immobilisations.",
+    "Le coordonnateur des équipements motorisés ou le chef de service des travaux publics pourra signer les documents liés à ces ventes.",
+    "Les montants ne sont pas connus : ils dépendront des résultats des ventes.",
+    "Le dossier doit passer au comité exécutif le 1er décembre 2026 et au conseil de la Ville le 15 décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:31:14.999Z",
+   "jetons": {
+    "entree": 3226,
+    "sortie": 448
+   }
+  },
+  {
+   "id": "DVC-ART-2026-017",
+   "numero": "DVC-ART-2026-017",
+   "resolution": "CE3618",
+   "date": "2026-12-01",
+   "unite": "Vie communautaire",
+   "objet": "Acquisition d’œuvres d’art pour l’année 2026",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/DVC-ART-2026-017.pdf",
+   "puces": [
+    "La Ville de Lévis achète des œuvres d'art en 2026, pour un total de 8 434,95 $ (taxes nettes) pris à même le budget de la Direction de la vie communautaire.",
+    "Un comité de trois experts (Julie Doyon, Lise Marsan, André Bécot) a évalué les dossiers reçus et recommande les acquisitions; le comité exécutif est appelé à accepter ces recommandations.",
+    "Les œuvres retenues proviennent notamment d'artistes de Lévis et de la région : Paul Béliveau, Owen Munisamy, Isabelle Plante, Marie-Annie Pelletier, Luc Robitaille, Alexanne Chaperon, France Bernier, Audrey Lacroix et Viviane Gruais.",
+    "Les prix par œuvre vont de 180 $ (Alexanne Chaperon) à 1 826,50 $ (Owen Munisamy); un achat inclut 1 257,70 $ d'encadrement pour deux photographies de France Bernier.",
+    "Le comité exécutif doit décider le 1er décembre 2026 et les artistes doivent recevoir la confirmation de l'achat le 15 décembre 2026.",
+    "Sans acceptation, il faudrait reformer un comité d'experts et refaire l'évaluation, ce qui compromettrait les acquisitions de 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "8 434,95 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:31:16.692Z",
+   "jetons": {
+    "entree": 7681,
+    "sortie": 557
+   }
+  },
+  {
+   "id": "DVC-BIB-2026-007",
+   "numero": "DVC-BIB-2026-007",
+   "resolution": "CE3619",
+   "date": "2026-12-01",
+   "unite": "Vie communautaire",
+   "objet": "Adoption de la politique documentaire des bibliothèques",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/DVC-BIB-2026-007.pdf",
+   "puces": [
+    "La Ville de Lévis adopte une nouvelle politique documentaire pour ses bibliothèques, qui couvrira la période 2027-2032 et remplacera celle adoptée en 2017 et mise à jour en 2022.",
+    "La politique fixe les règles de sélection, d'achat, d'évaluation et de retrait (élagage) des documents des bibliothèques, ainsi que le traitement des plaintes et demandes de retrait.",
+    "Elle tient compte de nouveaux enjeux : ressources numériques, intelligence artificielle, accessibilité, inclusion et diversité des collections.",
+    "Avoir une politique à jour est exigé par le ministère de la Culture et des Communications pour recevoir son aide au développement des collections, qui représente près de 392 000 $ par année pour Lévis.",
+    "Le réseau compte 10 points de service répartis dans les trois arrondissements, plus un service mobile, le BiblioCube.",
+    "Le dossier doit passer au comité exécutif du 1er décembre 2026 et au conseil de la Ville du 15 décembre 2026.",
+    "Le sommaire indique que la décision n'a pas d'impact financier."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "392 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:31:16.121Z",
+   "jetons": {
+    "entree": 6415,
+    "sortie": 488
+   }
+  },
+  {
+   "id": "DVC-SPO-2026-014",
+   "numero": "DVC-SPO-2026-014",
+   "resolution": "CE3620",
+   "date": "2026-12-01",
+   "unite": "Vie communautaire",
+   "objet": "Aide financière à des organismes de la communauté",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/DVC-SPO-2026-014.pdf",
+   "puces": [
+    "Le comité exécutif verse 143 293,07 $ en aides financières à des organismes sportifs et de plein air reconnus de Lévis pour 2026.",
+    "Les sommes sont payables en novembre 2026, et la Ville souhaite que les versements se fassent au cours du mois de décembre 2026.",
+    "Parmi les montants : 13 750 $ à l'Association de soccer Chaudière-Ouest, 10 250 $ au Club de gymnastique Gymnamic, 9 000 $ au Club de gymnastique Lévis, 7 600 $ à l'Association de baseball Lévis-Centre.",
+    "D'autres organismes reçoivent des sommes plus petites, comme 6 646 $ à l'Association de baseball Chaudière-Ouest, 6 595 $ au Club de biathlon La Poursuite et 1 000 $ au Centre d'arts martiaux Gasshokan.",
+    "Le Centre de plein air de Lévis reçoit 3 750 $, un premier montant lié aux nouveaux critères du programme de soutien du Service des sports et du plein air.",
+    "Certaines aides baissent par rapport à 2025 (ringuette, judo, boxe, arts martiaux), d'autres augmentent (gymnastique, biathlon, patinage artistique).",
+    "L'argent vient du budget de fonctionnement; aucun financement supplémentaire n'est requis."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "143 293,07 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:31:22.837Z",
+   "jetons": {
+    "entree": 8094,
+    "sortie": 572
+   }
+  },
+  {
+   "id": "DEV-2026-055",
+   "numero": "DEV-2026-055",
+   "resolution": "CE3621",
+   "date": "2026-12-01",
+   "unite": "Développement économique et de la promotion",
+   "objet": "Avis de motion du Règlement RV3651 fixant pour l’année 2027 le montant maximal des dépenses prévues pour l’acquisition d’immeubles à des fins industrielles, para-industrielles ou de recherche et décrétant l’acquisition de lots à ces fins et dépôt du projet de règlement",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/DEV-2026-055.pdf",
+   "puces": [
+    "La Ville plafonne à 4 000 000 $ ses dépenses de 2027 pour acheter des immeubles à des fins industrielles, para-industrielles ou de recherche, hors règlement d'emprunt.",
+    "Ces achats seront payés à même la réserve financière pour le développement du territoire, le fonds général ou l'excédent de fonctionnement accumulé non affecté.",
+    "Le conseil décrète l'achat de gré à gré du lot 6 533 175 du cadastre du Québec, dont l'acte notarié est prévu en 2027.",
+    "Ce lot fait suite à une promesse de vente acceptée par le comité exécutif le 3 novembre 2026.",
+    "Comme le montant ne dépasse pas 1 % du budget de la Ville, le règlement n'a pas à être approuvé par les personnes habiles à voter.",
+    "Étapes prévues : avis de motion et dépôt du projet au conseil du 15 décembre 2026, adoption au conseil du 26 janvier 2027.",
+    "Les terrains industriels achetés doivent servir au développement et être mis à la disposition de futurs promoteurs."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "4 000 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:31:22.326Z",
+   "jetons": {
+    "entree": 4269,
+    "sortie": 480
+   }
+  },
+  {
+   "id": "DG-2026-067",
+   "numero": "DG-2026-067",
+   "resolution": "CE3623",
+   "date": "2026-12-01",
+   "unite": "Direction générale",
+   "objet": "Avis de motion du Règlement RV3652 modifiant le Règlement RV3635 reconduisant le Règlement RV-2024-34-93 à caractère provisoire afin d’interdire certaines interventions susceptibles de créer des besoins excédant la capacité de la station de traitement des eaux usées de Desjardins (ajout d’une exception pour des travaux suffisamment avancés, nouveau permis ou certificat d’autorisation) et dépôt du projet de règlement",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/DG-2026-067.pdf",
+   "puces": [
+    "La Ville veut permettre à des gens qui ont un chantier déjà commencé de le terminer, malgré le moratoire lié à la capacité des stations de traitement des eaux usées de Desjardins et de Saint-Nicolas.",
+    "Pour en profiter, il faut avoir détenu un permis de construction ou un certificat d'autorisation encore valide le 29 novembre 2024.",
+    "Au moins 50 % des travaux de structure du bâtiment (fondations, murs porteurs, planchers) doivent être faits à la fin de la période prolongée. La finition et les recouvrements ne comptent pas.",
+    "Il faut aussi déposer une nouvelle demande de permis conforme et payer les frais, au plus tard 60 jours après l'entrée en vigueur du règlement (ou à la fin de la période prolongée si c'est plus tard).",
+    "Les travaux doivent être les mêmes et servir aux mêmes usages que ceux du permis d'origine.",
+    "Deux règlements distincts sont visés : un pour le secteur de la station Desjardins, l'autre pour celui de Saint-Nicolas.",
+    "Une assemblée publique de consultation aura lieu; la greffière en fixera la date, l'heure et le lieu."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:31:23.091Z",
+   "jetons": {
+    "entree": 7404,
+    "sortie": 510
+   }
+  },
+  {
+   "id": "FIN-2026-060",
+   "numero": "FIN-2026-060",
+   "resolution": "CE3627",
+   "date": "2026-12-01",
+   "unite": "Finances et trésorerie",
+   "objet": "Avis de motion du Règlement RV3655 décrétant un emprunt pour financer les dépenses relatives à la fourniture de services professionnels et techniques et dépôt du projet de règlement",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/FIN-2026-060.pdf",
+   "puces": [
+    "La Ville amorce un emprunt d'au plus 4 126 500 $, sur un terme de 3 ans, pour payer des services professionnels et techniques liés à des projets de 2027 et 2028.",
+    "Le montant couvre 3 930 000 $ de projets et 196 500 $ de frais de financement, remboursés à même les revenus généraux de la Ville.",
+    "La plus grosse part va à la planification de la phase II des mesures de mobilité sur le boulevard Guillaume-Couture (1 809 739 $ avant taxes).",
+    "D'autres sommes servent à l'inspection du réseau aqueduc-égout-voirie (380 998 $), au bilan et plan directeur du pavage (166 687 $) et à l'inspection des ponts et ouvrages d'art (95 249 $).",
+    "Des mises à jour de plans directeurs d'égout touchent les arrondissements Chutes-de-la-Chaudière-Est et Ouest, et une étude de circulation vise les secteurs Saint-Romuald et Desjardins.",
+    "Une étude diagnostique portera sur un tronçon d'un mur de soutènement du Parcours des Anses (190 499 $).",
+    "Le règlement devra être approuvé par les personnes habiles à voter, via un registre, puis par le ministère des Affaires municipales et de l'Habitation."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "4 126 500 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:31:23.583Z",
+   "jetons": {
+    "entree": 6838,
+    "sortie": 551
+   }
+  },
+  {
+   "id": "TMD-2026-041",
+   "numero": "TMD-2026-041",
+   "resolution": "CE3629",
+   "date": "2026-12-01",
+   "unite": "Transports et mobilité durable",
+   "objet": "Approbation du Règlement d’emprunt numéro 199 décrétant une dépense et un emprunt de 11 400 000 $ pour l’acquisition de six (6) autobus électriques 12 mètres de la Société de transport de Lévis",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/TMD-2026-041.pdf",
+   "puces": [
+    "La Ville est appelée à approuver un emprunt de 11 400 000 $ de la Société de transport de Lévis (STLévis) pour acheter six autobus électriques de 12 mètres.",
+    "Les six autobus doivent être livrés en 2028, ce qui porterait à 48 le total d'autobus électriques achetés dans le cadre de l'achat regroupé des sociétés de transport du Québec.",
+    "Le gouvernement doit subventionner ces autobus à hauteur de 95 % via le programme PAGITC; la confirmation du ministère reste à venir.",
+    "L'emprunt se fera par émission d'obligations sur 10 ans; environ 228 000 $ serviront aux frais d'émission, frais légaux et escompte.",
+    "Chaque autobus comptera une place pour une personne en fauteuil roulant.",
+    "Aucun ajout de bornes de recharge n'est requis au centre d'opération de la rue Saint-Omer; seuls les déplacements d'autobus dans le stationnement seront réorganisés.",
+    "Le dossier passe au comité exécutif le 8 décembre 2026, au conseil de la Ville le 15 décembre 2026, puis au ministère des Affaires municipales et de l'Habitation."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "11 400 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:31:29.955Z",
+   "jetons": {
+    "entree": 7760,
+    "sortie": 516
+   }
+  },
+  {
+   "id": "APGI-APP-2026-121",
+   "numero": "APGI-APP-2026-121",
+   "resolution": "CE3630",
+   "date": "2026-12-01",
+   "unite": "Approvisionnement et gestion immobilière",
+   "objet": "Contrat de gré à gré relatif aux licences, à l’entretien, au soutien et à l’ajout de fonctionnalités de plusieurs logiciels et progiciels à intervenir avec PG solutions inc. et désignation de représentantes et représentants",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/APGI-APP-2026-121.pdf",
+   "puces": [
+    "La Ville de Lévis signe un nouveau contrat avec PG Solutions inc. (Rimouski) pour les licences, l'entretien et le soutien de plusieurs logiciels utilisés par la Ville.",
+    "Le contrat couvre trois ans, du 1er janvier 2027 au 31 décembre 2029, avec deux options de prolongation d'un an (2030 et 2031) qui devront être autorisées séparément.",
+    "La dépense estimée pour les trois premières années est de 1 384 877,75 $ avant taxes, dont 448 050,00 $ pour 2027.",
+    "Le prix augmente chaque année selon l'indice des prix à la consommation de la région de Québec plus 1 %, avec une hausse minimale de 3 % par année.",
+    "Le contrat est donné sans appel d'offres, PG Solutions détenant les droits exclusifs sur ces logiciels.",
+    "Les logiciels servent notamment au Service du greffe, aux affaires juridiques et à la vie communautaire.",
+    "Tout ajout de logiciel ou de fonctionnalité devra d'abord être justifié et validé par la Direction de l'approvisionnement; les frais du logiciel « Juris Concept » ne sont pas inclus pour l'instant."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "1 384 877,75 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:31:29.310Z",
+   "jetons": {
+    "entree": 7511,
+    "sortie": 525
+   }
+  },
+  {
+   "id": "DG-2026-066",
+   "numero": "DG-2026-066",
+   "resolution": "CE3631",
+   "date": "2026-12-01",
+   "unite": "Direction générale",
+   "objet": "Dépôt d’un projet à la Commission permanente de coopération franco- québécoise dans le cadre de l’appel à projets au Fonds franco-québécois pour coopération décentralisée pour la biennie 2027-2028 et demande de crédit additionnel",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/DG-2026-066.pdf",
+   "puces": [
+    "Lévis dépose avec la Ville de Caen, en France, un projet commun au Fonds franco-québécois pour la coopération décentralisée pour 2027-2028.",
+    "Le projet coûte 30 000 $ : 15 000 $ viendraient du Fonds et 15 000 $ de la Ville, pris dans le budget de fonctionnement de la Direction générale.",
+    "Le projet prévoit une mission d'une délégation de Caen à Lévis et une mission d'une délégation de Lévis à Caen.",
+    "Ces missions serviraient à comparer les pratiques municipales et à rencontrer d'autres villes québécoises et françaises.",
+    "La démarche doit mener à une nouvelle entente de coopération Lévis-Caen et à une feuille de route avec priorités, responsabilités, actions et échéances.",
+    "La convention de coopération signée en 2021 avec Caen vient à échéance en 2026.",
+    "Si le projet est accepté, le maire et la greffière pourront signer la convention de subvention, et la Ville affectera jusqu'à 15 000 $ de crédits additionnels à la réception de l'aide."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "30 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:31:28.738Z",
+   "jetons": {
+    "entree": 4794,
+    "sortie": 477
+   }
+  },
+  {
+   "id": "URBA-SAT-2026-125",
+   "numero": "URBA-SAT-2026-125",
+   "resolution": "CE3636",
+   "date": "2026-12-01",
+   "unite": "Urbanisme",
+   "objet": "Adoption du Projet de résolution visant à autoriser un projet d’habitation multifamiliale sur le lot 6 141 148 du cadastre du Québec (immeuble situé au 5620, rue J.-B. Michaud, secteur Lévis)",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/URBA-SAT-2026-125.pdf",
+   "puces": [
+    "La Ville propose d'autoriser la fin du projet d'habitation Le Proxi, au 5620, rue J.-B. Michaud, dans le secteur Desjardins : un bâtiment de 21 étages et d'un maximum de 217 logements.",
+    "Il s'agit des phases 3 et 4 du projet, dont le permis délivré en 2021 est arrivé à échéance.",
+    "Depuis août 2025, le zonage limite la hauteur à 18 étages dans cette zone (M2582); l'autorisation permettrait de déroger à cette limite et d'aller à 21 étages.",
+    "Le projet serait aussi soustrait à l'approbation des plans d'implantation et d'architecture, à condition que les travaux suivent les plans déposés en 2021.",
+    "Une assemblée publique de consultation aura lieu dans l'arrondissement de Desjardins; la décision ne peut pas faire l'objet d'un référendum.",
+    "Le règlement provisoire lié à la capacité de la station de traitement des eaux usées de Desjardins devra être modifié pour permettre la fin du projet.",
+    "Si le projet de résolution n'est pas adopté, le bâtiment ne pourrait pas être terminé avec 21 étages."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-16T04:31:29.574Z",
+   "jetons": {
+    "entree": 7759,
+    "sortie": 508
+   }
+  },
   {
    "id": "TMD-2026-042",
    "numero": "TMD-2026-042",

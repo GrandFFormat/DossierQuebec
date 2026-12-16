@@ -1,21 +1,21 @@
 {
- "generatedAt": "2026-12-04T07:01:56.992Z",
+ "generatedAt": "2026-12-16T04:32:53.004Z",
  "modele": "claude-opus-5",
  "genereParIA": true,
  "avertissement": "Récapitulatifs rédigés automatiquement à partir de l'objet, du résumé et des résolutions des dossiers de chaque projet, puis vérifiés automatiquement (numéros et nombres contre les dossiers cités, contre-lecture). Ce qui ne passe pas est retiré. En cas d'écart, les documents officiels font foi.",
  "recaps": {
   "stations-epuration": {
    "titre": "Stations d'épuration de Saint-Nicolas et de Desjardins",
-   "signature": "a93316730268292d",
-   "genereLe": "2026-12-04T07:01:27.772Z",
+   "signature": "973f13c6f8d8ebd7",
+   "genereLe": "2026-12-16T04:32:53.004Z",
    "modele": "claude-opus-5",
-   "dossiers": 11,
-   "enBref": "Les stations de traitement des eaux usées de Saint-Nicolas et de Desjardins ne peuvent plus recevoir d'eaux usées supplémentaires. Cette année, la Ville a maintenu et reconduit les règlements provisoires qui limitent la construction dans les secteurs desservis, tout en y ajoutant une exception. Elle a aussi embauché des firmes d'ingénierie pour agrandir les deux stations et demandé une aide financière au gouvernement du Québec.",
+   "dossiers": 12,
+   "enBref": "Les stations de traitement des eaux usées de Saint-Nicolas et de Desjardins n'ont plus de capacité disponible. Cette année, la Ville a maintenu et ajusté les règlements provisoires qui limitent les nouveaux projets dans les secteurs desservis, embauché des firmes d'ingénierie pour préparer l'agrandissement des deux stations et lancé des travaux à Saint-Nicolas. Elle a aussi demandé au gouvernement du Québec de financer une partie de ces travaux.",
    "etapes": [
     {
      "periode": "Février et mars 2026",
      "titre": "Une exception aux règlements provisoires",
-     "texte": "La Ville a ajouté une exception aux deux règlements qui interdisent les projets augmentant les eaux usées : un propriétaire peut construire, agrandir ou changer un usage s'il démolit d'autres bâtiments sur les mêmes terrains, sans rejeter plus d'eaux usées et sans ajouter de logements. Une assemblée publique de consultation a eu lieu le 19 mars 2026 et aucun commentaire n'a été exprimé.",
+     "texte": "La Ville a ajouté une exception aux règlements qui interdisent les projets augmentant les eaux usées : un propriétaire peut construire, agrandir ou changer un usage s'il démolit d'autres bâtiments sur les mêmes terrains, sans ajouter de logements ni rejeter plus d'eaux usées. Une assemblée publique de consultation s'est tenue le 19 mars 2026 et aucun commentaire n'a été exprimé.",
      "numeros": [
       "CV3209",
       "CV3282"
@@ -23,16 +23,16 @@
     },
     {
      "periode": "Mars 2026",
-     "titre": "Réfection d'équipements à Saint-Nicolas",
-     "texte": "La Ville a confié à Groupe Pro-B inc. la réfection des dégrilleurs et des dessableurs de la station de Saint-Nicolas, au prix de 2 022 888,00 $ avant taxes. Les travaux devaient commencer le 24 mars 2026.",
+     "titre": "Travaux à la station de Saint-Nicolas",
+     "texte": "La Ville a confié à Groupe Pro-B inc. la réfection des dégrilleurs et des dessableurs de la station de Saint-Nicolas, pour 2 022 888,00 $ avant taxes. Les travaux devaient commencer le 24 mars 2026.",
      "numeros": [
       "CE2882"
      ]
     },
     {
      "periode": "Juin et juillet 2026",
-     "titre": "Ingénierie pour agrandir les deux stations",
-     "texte": "La Ville a retenu Tetra Tech QI inc. pour les plans d'augmentation de capacité de la station Desjardins, au prix de 1 993 500,00 $ avant taxes. Elle a ensuite retenu WSP Canada inc. pour la station de Saint-Nicolas, au prix de 2 470 208,26 $ avant taxes.",
+     "titre": "Ingénieurs engagés pour les deux stations",
+     "texte": "La Ville a confié à Tetra Tech QI inc. les services d'ingénierie pour augmenter la capacité de la station Desjardins, et à WSP Canada inc. ceux de la station de Saint-Nicolas. Les services pour Desjardins devaient commencer en juillet 2026 et ceux pour Saint-Nicolas en août 2026.",
      "numeros": [
       "CE3186",
       "CE3293"
@@ -41,7 +41,7 @@
     {
      "periode": "Août et septembre 2026",
      "titre": "Demandes d'aide financière à Québec",
-     "texte": "La Ville a demandé une aide du programme FIERH pour agrandir les deux stations, pour remplacer la conduite de refoulement du poste de pompage SN-G à Saint-Nicolas et pour augmenter la capacité de quatre postes de pompage à Saint-Romuald. Le programme peut couvrir jusqu'à 40 % des dépenses admissibles et l'appel de propositions se terminait le 18 septembre.",
+     "texte": "La Ville a demandé au gouvernement du Québec, dans le programme FIERH, une aide pour agrandir les deux stations, remplacer la conduite de refoulement du poste de pompage SN-G et augmenter la capacité de quatre postes de pompage du secteur Saint-Romuald. L'appel de propositions se terminait le 18 septembre.",
      "numeros": [
       "CV3616",
       "CV3617",
@@ -51,30 +51,43 @@
     },
     {
      "periode": "Octobre et novembre 2026",
-     "titre": "Interdictions reconduites pour deux ans",
-     "texte": "La Ville a reconduit pour deux ans l'interdiction d'ajouter des logements, de prolonger le réseau d'égout sanitaire et de faire des travaux qui augmenteraient les eaux usées envoyées aux deux stations. Les exceptions pour le logement social ou abordable et pour le remplacement de capacité après démolition demeurent; l'assemblée publique du 9 novembre 2026 n'a donné lieu à aucun commentaire.",
+     "titre": "Règlements provisoires reconduits deux ans",
+     "texte": "La Ville a reconduit pour deux ans l'interdiction d'ajouter des logements, de prolonger le réseau d'égout sanitaire et de faire des travaux qui augmenteraient les eaux usées envoyées aux deux stations. Les exceptions pour le logement social ou abordable et pour la substitution de capacité demeurent; l'assemblée publique du 9 novembre 2026 n'a donné lieu à aucun commentaire.",
      "numeros": [
       "CV3792",
       "CV3886"
+     ]
+    },
+    {
+     "periode": "Décembre 2026",
+     "titre": "Projet d'exception pour chantiers commencés",
+     "texte": "La Ville propose de laisser terminer les chantiers déjà entamés, à condition d'avoir détenu un permis valide le 29 novembre 2024 et d'avoir réalisé au moins 50 % des travaux de structure. Une nouvelle demande de permis conforme serait exigée dans les 60 jours suivant l'entrée en vigueur du règlement.",
+     "numeros": [
+      "CE3626"
      ]
     }
    ],
    "aSurveiller": [
     {
-     "texte": "Pour la station de Saint-Nicolas, les plans et devis sont prévus de mai 2026 à janvier 2028 et les travaux de janvier 2028 à février 2030.",
+     "texte": "L'exception pour les chantiers déjà avancés n'est pas adoptée. Une assemblée publique de consultation aura lieu, puis le conseil de la Ville devra se prononcer.",
+     "numeros": [
+      "CE3626"
+     ]
+    },
+    {
+     "texte": "Pour la station de Saint-Nicolas, la demande d'aide déposée à Québec prévoit des plans et devis de mai 2026 à janvier 2028, et des travaux de janvier 2028 à février 2030.",
      "numeros": [
       "CV3616"
      ]
     },
     {
-     "texte": "Pour la station Desjardins, les plans et devis sont prévus de mars 2026 à juin 2027 et les travaux de juillet 2027 à septembre 2029. Les services d'ingénierie doivent se poursuivre jusqu'en septembre 2029.",
+     "texte": "Pour la station Desjardins, la demande d'aide prévoit des plans et devis de mars 2026 à juin 2027, et des travaux de juillet 2027 à septembre 2029.",
      "numeros": [
-      "CV3617",
-      "CE3186"
+      "CV3617"
      ]
     },
     {
-     "texte": "La Ville indique que l'achèvement des travaux à ses installations est prévu pour la fin de 2029; l'interdiction reconduite court sur deux ans.",
+     "texte": "Les règlements provisoires sont reconduits pour deux ans; la Ville indique que l'achèvement des travaux à ses installations est prévu pour la fin de 2029.",
      "numeros": [
       "CV3792",
       "CV3886"
@@ -85,12 +98,7 @@
    "verification": {
     "version": 1,
     "retiresMecanique": [],
-    "retiresContreLecture": [
-     {
-      "element": "aSurveiller[2]",
-      "raison": "L'élément fusionne deux calendriers distincts et déforme celui de la conduite du poste SN-G : le dossier CV3656 annonce les plans et devis en 2027 et les travaux en 2028 seulement, tandis que les travaux en 2028-2029 ne concernent que les quatre postes de pompage de Saint-Romuald (CV3657). La formulation attribue aux deux projets des travaux « en 2028 et 2029 »."
-     }
-    ]
+    "retiresContreLecture": []
    }
   },
   "logement": {
