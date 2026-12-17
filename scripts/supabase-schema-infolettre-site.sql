@@ -4,7 +4,7 @@
 -- wfgcqftgtmptfutrbujz. Toutes leurs tables portent un préfixe de site (ab_, mb_, nl_...),
 -- SAUF infolettre_inscriptions et infolettre_numeros. Et les 8 sites emploient tous la même
 -- valeur ville = 'assemblee' pour leur infolettre d'assemblée.
--- Résultat : une seule case ('assemblee', 'mensuel', '', '2026-12', 'fr') pour les 8 sites,
+-- Résultat : une seule case ('assemblee', 'mensuel', '', '2026-12', 'fr') pour les 8 sites
 -- et un seul panier d'abonné·e·s. La porte d'inscription de dossieralberta.ca répond depuis
 -- le 3 décembre et celle de dossiernewfoundland.ca depuis le 17 : les personnes inscrites
 -- là sont tombées dans la liste de DossierQuébec, qui leur envoie son infolettre du Québec.
@@ -14,16 +14,35 @@
 -- commun/apercu.js, les 29 occurrences de 'assemblee' par site) n'est pas touché : seules
 -- les requêtes serveur de api/_infolettre.js et api/infolettre.js ajoutent le site.
 --
+-- ATTENTION, LE PIÈGE (vérifié le 17 déc. 2026). Le code en ligne enregistre par upsert
+-- avec on_conflict=email,ville,type,arrondissement,langue (les 5 api/infolettre.js) et
+-- on_conflict=ville,type,arrondissement,mois,langue (les 4 scripts de DQ : Montréal,
+-- Québec, Lévis, assemblée). PostgreSQL exige un index unique qui porte EXACTEMENT ces
+-- colonnes. Au moment où l'ancien index unique disparaît, ces upserts rendent une erreur
+-- 42P10 et PostgREST répond 400 : les formulaires d'inscription de DossierQuébec, de
+-- l'Alberta et de Terre-Neuve cessent d'accepter une adresse. Les robots
+-- de DQ n'enregistrent plus leurs numéros de ville. Il faut donc déployer le code AVANT de
+-- laisser tomber les anciennes clés, pas après.
+--
 -- ORDRE À SUIVRE
---   1. Passer le bloc 0 (lecture seule) et LIRE le résultat avant tout le reste.
---   2. Passer les blocs 1 à 4.
---   3. Déployer les sites avec leurs requêtes modifiées, AVANT de rallumer un cron.
--- Les crons de DossierNewfoundland sont désactivés dans Vercel depuis le 17 déc.
+--   1. Bloc 0 (lecture seule), puis bloc 1.                      ← FAIT le 17 déc. 2026
+--   2. Bloc 3a : les nouvelles clés, à côté des anciennes.
+--   3. Déployer avec `site` dans les charges, dans les filtres et dans les on_conflict :
+--      les 5 api/infolettre.js (inscription), les 5 api/_infolettre.js (envoi) et les
+--      4 scripts de DQ qui publient les numéros de ville.
+--   4. Blocs 3b et 4 : seulement là, laisser tomber les anciennes clés.
+--   5. Rallumer les crons. Ceux de DossierNewfoundland sont désactivés dans Vercel
+--      depuis le 17 déc.
+--
+-- Entre l'étape 2 et l'étape 4, l'ancien index unique vit encore : une même adresse ne
+-- peut pas s'inscrire sur deux sites. C'est tolérable si la fenêtre reste courte.
 
 
 -- ───────────────────────────────────────────────────────────────────────────
 -- BLOC 0 — LECTURE SEULE. Ne modifie rien. À lire avant de continuer.
 -- ───────────────────────────────────────────────────────────────────────────
+-- PASSÉ le 17 déc. 2026. 68 inscriptions, 99 numéros, tous en 'fr'. Aucun numéro
+-- d'assemblée n'existe. 3 inscriptions 'assemblee' confirmées, dont 1 depuis le 3 déc.
 
 -- Qui est inscrit et depuis quand. Les lignes confirmées APRÈS le 3 décembre 2026
 -- peuvent venir de dossieralberta.ca ou de dossiernewfoundland.ca : rien dans la table
@@ -45,14 +64,24 @@ select ville, type, arrondissement, langue, mois, titre,
   from public.infolettre_numeros
  order by mois desc, ville;
 
+-- Les clés en place, celles dont dépendent les on_conflict du code.
+select indexname, indexdef
+  from pg_indexes
+ where tablename in ('infolettre_inscriptions', 'infolettre_numeros')
+ order by tablename, indexname;
+
 
 -- ───────────────────────────────────────────────────────────────────────────
 -- BLOC 1 — La colonne `site`
 -- ───────────────────────────────────────────────────────────────────────────
+-- PASSÉ le 17 déc. 2026. « Success. No rows returned. » Vérifié ensuite : les 68
+-- inscriptions et les 99 numéros portent 'qc'.
+--
 -- Deux lettres : qc, ab, mb, nl, nb, sk, bc, on, ca (DossierCanada).
 -- Le défaut 'qc' remplit les lignes existantes : tout ce qui est là aujourd'hui a été
 -- créé par DossierQuébec, SAUF les inscriptions venues de l'Alberta et de Terre-Neuve,
 -- qu'on ne sait pas distinguer. Le bloc 2 sert à corriger celles-là si on décide quoi faire.
+-- Ce bloc est additif : le code en ligne continue de fonctionner sans rien savoir du site.
 
 alter table public.infolettre_inscriptions
   add column if not exists site text not null default 'qc'
@@ -85,16 +114,34 @@ alter table public.infolettre_numeros
 
 
 -- ───────────────────────────────────────────────────────────────────────────
--- BLOC 3 — Les clés, élargies au site
+-- BLOC 3a — Les nouvelles clés, À CÔTÉ des anciennes
 -- ───────────────────────────────────────────────────────────────────────────
+-- À passer AVANT de déployer le code. Rien n'est supprimé ici, donc les upserts
+-- d'aujourd'hui continuent de trouver leur ancienne clé pendant que les nouveaux
+-- trouvent déjà la leur. Pour infolettre_numeros c'est un index unique et non une clé
+-- primaire, parce qu'une table n'en a qu'une : PostgREST accepte l'un comme l'autre.
+
+create unique index if not exists infolettre_inscriptions_unique_site
+  on public.infolettre_inscriptions (site, email, ville, type, arrondissement, langue);
+
+create unique index if not exists infolettre_numeros_unique_site
+  on public.infolettre_numeros (site, ville, type, arrondissement, mois, langue);
+
+
+-- ───────────────────────────────────────────────────────────────────────────
+-- BLOC 3b — Laisser tomber les anciennes clés
+-- ───────────────────────────────────────────────────────────────────────────
+-- À NE PASSER QU'UNE FOIS LES 14 FICHIERS DÉPLOYÉS. Avant ça, ce bloc ferme les
+-- formulaires d'inscription de 3 sites et arrête les numéros de ville de DQ.
+-- Vérifier d'abord qu'aucun on_conflict sans `site` ne reste en ligne :
+--   grep -rn "on_conflict" les 9 dépôts.
 
 drop index if exists public.infolettre_inscriptions_unique;
-create unique index if not exists infolettre_inscriptions_unique
-  on public.infolettre_inscriptions (site, email, ville, type, arrondissement, langue);
 
 alter table public.infolettre_numeros drop constraint if exists infolettre_numeros_pkey;
 alter table public.infolettre_numeros
   add primary key (site, ville, type, arrondissement, mois, langue);
+drop index if exists public.infolettre_numeros_unique_site;
 
 
 -- ───────────────────────────────────────────────────────────────────────────
@@ -102,6 +149,7 @@ alter table public.infolettre_numeros
 -- ───────────────────────────────────────────────────────────────────────────
 -- Celui que lit envoyerNumerosEnAttente() pour trouver les abonné·e·s d'un numéro.
 -- Les anciens index restent valides mais ne servent plus : on les laisse tomber.
+-- À passer avec le bloc 3b.
 
 create index if not exists infolettre_inscriptions_envoi_site
   on public.infolettre_inscriptions (site, ville, type, arrondissement, langue, statut, dernier_mois);
