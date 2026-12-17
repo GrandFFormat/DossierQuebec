@@ -27,9 +27,16 @@
 -- ORDRE À SUIVRE
 --   1. Bloc 0 (lecture seule), puis bloc 1.                      ← FAIT le 17 déc. 2026
 --   2. Bloc 3a : les nouvelles clés, à côté des anciennes.
---   3. Déployer avec `site` dans les charges, dans les filtres et dans les on_conflict :
---      les 5 api/infolettre.js (inscription), les 5 api/_infolettre.js (envoi) et les
---      4 scripts de DQ qui publient les numéros de ville.
+--   3. Déployer avec `site` dans les charges, dans les filtres et dans les on_conflict.
+--      Les 16 fichiers qui touchent ces deux tables, relevés le 17 déc. par
+--      grep -rln "infolettre_inscriptions\|infolettre_numeros" sur les 5 dépôts :
+--        DQ   api/infolettre.js, api/_infolettre.js, scripts/infolettre-assemblee.js,
+--             scripts/section-abonnes.js, montreal/scripts/infolettre.js,
+--             montreal/scripts/retirer-numero.js, quebec/scripts/infolettre.js,
+--             levis/scripts/infolettre.js
+--        AB, MB, NL, NB   api/infolettre.js et api/_infolettre.js chacun
+--      Plus 2 fichiers de test chez DQ : scripts/test-infolettre-abonnes.js et
+--      scripts/test-infolettre-assemblee.js.
 --   4. Blocs 3b et 4 : seulement là, laisser tomber les anciennes clés.
 --   5. Rallumer les crons. Ceux de DossierNewfoundland sont désactivés dans Vercel
 --      depuis le 17 déc.
@@ -131,10 +138,14 @@ create unique index if not exists infolettre_numeros_unique_site
 -- ───────────────────────────────────────────────────────────────────────────
 -- BLOC 3b — Laisser tomber les anciennes clés
 -- ───────────────────────────────────────────────────────────────────────────
--- À NE PASSER QU'UNE FOIS LES 14 FICHIERS DÉPLOYÉS. Avant ça, ce bloc ferme les
+-- À NE PASSER QU'UNE FOIS LES 16 FICHIERS DÉPLOYÉS. Avant ça, ce bloc ferme les
 -- formulaires d'inscription de 3 sites et arrête les numéros de ville de DQ.
 -- Vérifier d'abord qu'aucun on_conflict sans `site` ne reste en ligne :
---   grep -rn "on_conflict" les 9 dépôts.
+--   grep -rn "on_conflict" les 5 dépôts.
+-- Les deux instructions ci-dessous sont valides telles quelles (vérifié le 17 déc. dans
+-- pg_constraint) : `infolettre_inscriptions_unique` est un index nu et non une contrainte,
+-- donc `drop index` suffit, et aucune clé étrangère ne pointe vers la clé primaire de
+-- `infolettre_numeros`, donc elle se remplace sans cascade.
 
 drop index if exists public.infolettre_inscriptions_unique;
 
