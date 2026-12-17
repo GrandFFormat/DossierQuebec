@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-16T03:51:03.470Z",
+ "generatedAt": "2026-12-17T15:17:09.776Z",
  "source": "https://decisions.ville.quebec.qc.ca/",
  "methode": "Extraction par analyse du texte des résolutions (champ « content » de l'index de la Ville). Les noms sont lus dans les passages « Ont voté en faveur / Ont voté contre ». Chaque vote conserve le texte brut et signale tout écart avec le décompte officiel.",
  "parametres": {
   "annee": "2026",
   "max": 1000,
-  "depuis": "2026-10-17"
+  "depuis": "2026-10-18"
  },
  "totalDisponible": 319,
  "documentsAnalyses": 56,
  "nombre": 319,
- "nouveauxDepuisDerniereExecution": 1,
+ "nouveauxDepuisDerniereExecution": 0,
  "avecAvertissement": 11,
  "themes": {
   "procedure": {
@@ -106,7 +106,7 @@
    "texteSourceDegrade": false,
    "avertissements": [],
    "brut": "Ont voté en faveur : madame la présidente Elisa Verreault et monsieur le conseiller Éric Courtemanche Baril. | Ont voté contre : madame la conseillère Mélanie Sauvé.",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T03:51:50.021Z",
+ "generatedAt": "2026-12-17T15:17:39.594Z",
  "modele": "claude-opus-5",
  "genereParIA": true,
  "avertissement": "Résumés produits automatiquement à partir du texte du sommaire décisionnel, sans jugement de valeur et sans ajout extérieur au document. En cas d'écart, le PDF officiel fait foi.",
@@ -7,17 +7,17 @@
   "annee": "2026",
   "max": 40,
   "batch": false,
-  "depuis": "2026-10-17",
+  "depuis": "2026-10-18",
   "plafond": 120
  },
- "nombre": 2077,
- "genereCetteFois": 22,
+ "nombre": 2091,
+ "genereCetteFois": 14,
  "echecs": [],
  "cout": {
   "devise": "USD",
-  "montant": 1.0101,
-  "jetonsEntree": 147231,
-  "jetonsSortie": 10958
+  "montant": 0.5713,
+  "jetonsEntree": 81472,
+  "jetonsSortie": 6557
  },
  "resumes": [
   {
@@ -271,6 +271,361 @@
    "jetons": {
     "entree": 3855,
     "sortie": 343
+   }
+  },
+  {
+   "id": "LS2026-284.pdf",
+   "numero": "LS2026-284",
+   "date": "2026-12-14",
+   "unite": "Loisirs, sports et vie communautaire",
+   "objet": "Versement de quinze (15) subventions totalisant un montant de 46 457 $ à treize (13) organismes pour des demandes déposées dans les programmes de soutien financier du Cadre de soutien aux organismes reconnus, pour la date de dépôt du 15 septembre 2026, de même que pour des subventions à verser pour",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/LS2026-284.pdf",
+   "puces": [
+    "L'arrondissement de Sainte-Foy–Sillery–Cap-Rouge verse 46 457 $ en 15 subventions à 13 organismes du secteur.",
+    "L'argent répond aux demandes déposées le 15 septembre 2026 dans les programmes du Cadre de soutien aux organismes reconnus.",
+    "Les plus gros montants vont à Laura Lémerveil (10 000 $), au Service 211 (8 289 $) et au Centre de céramique de Sainte-Foy (5 000 $ pour des tours de potier).",
+    "D'autres sommes servent à acheter du matériel : équipement de water-polo (3 916 $), sonorisation et costumes (3 712 $), costumes de chorale (1 788 $), mobilier (1 117 $), toile de fond (112 $).",
+    "Deux organismes reçoivent de l'aide pour la visibilité : Tseladanski (3 980 $, site Internet et photos) et Expression Forté (1 734 $).",
+    "Trois organismes touchent 500 $ chacun pour des activités rassemblant bénévoles et employés.",
+    "Les fonds proviennent du budget de fonctionnement de l'arrondissement; la décision est prévue au conseil d'arrondissement du 14 décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "46 457 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:17:21.046Z",
+   "jetons": {
+    "entree": 6652,
+    "sortie": 526
+   }
+  },
+  {
+   "id": "TM2026-039.pdf",
+   "numero": "TM2026-039",
+   "date": "2026-12-14",
+   "unite": "Transport et mobilité intelligente",
+   "objet": "Ordonnance numéro O-749 concernant des modifications aux règles portant sur le stationnement sur le réseau local relativement à la rue du Viaduc - Arrondissement de Sainte-Foy-Sillery-Cap-Rouge - District électoral du Plateau",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/TM2026-039.pdf",
+   "puces": [
+    "La Ville interdit le stationnement en tout temps sur deux courbes de la rue du Viaduc, dans l'arrondissement de Sainte-Foy–Sillery–Cap-Rouge (district du Plateau).",
+    "Ces deux zones remplacent le stationnement limité à 120 minutes de 8 h à 16 h les lundi, mercredi et vendredi.",
+    "Environ neuf espaces de stationnement sont retirés.",
+    "Le Service des travaux publics avait demandé l'interdiction du 15 novembre au 31 mars pour faciliter le déneigement de la chaussée.",
+    "Selon la Ville, la forme de la rue complique les opérations de déneigement et les véhicules stationnés nuisent au passage des équipements.",
+    "Le reste de la rue garde l'interdiction de stationner de 8 h à 16 h les mardi et jeudi et la limite de 120 minutes les lundi, mercredi et vendredi."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:17:19.266Z",
+   "jetons": {
+    "entree": 5109,
+    "sortie": 412
+   }
+  },
+  {
+   "id": "TM2026-290.pdf",
+   "numero": "TM2026-290",
+   "date": "2026-12-14",
+   "unite": "Transport et mobilité intelligente",
+   "objet": "Ordonnance numéro O-813 concernant des modifications aux règles portant sur le stationnement sur le réseau local relativement à la rue Barolet - Arrondissement de Sainte-Foy-Sillery-Cap-Rouge - District électoral du Plateau",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/TM2026-290.pdf",
+   "puces": [
+    "La Ville interdit le stationnement en tout temps du côté nord de la rue Barolet, sur 30 mètres à partir de l'avenue Chevremont, vers l'ouest.",
+    "Cette interdiction remplace les règles actuelles : interdiction de 8 h à 16 h les lundis, mercredis et vendredis, et limite de 120 minutes les mardis et jeudis pour les détenteurs du permis de zone A3-29.",
+    "Le secteur touché est la rue Barolet, dans l'arrondissement de Sainte-Foy–Sillery–Cap-Rouge, district du Plateau.",
+    "Le Service du transport et de la mobilité intelligente explique que les voitures stationnées près de l'intersection réduisent la visibilité au carrefour.",
+    "Les voitures garées là nuisent aussi aux manœuvres des camions de déneigement l'hiver.",
+    "L'intersection ne compte qu'un seul arrêt obligatoire, situé sur la rue Barolet."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:17:20.168Z",
+   "jetons": {
+    "entree": 4043,
+    "sortie": 429
+   }
+  },
+  {
+   "id": "A3DA2026-013.pdf",
+   "numero": "A3DA2026-013",
+   "date": "2026-12-14",
+   "unite": "Arrondissement de Sainte-Foy - Sillery - Cap-Rouge",
+   "objet": "Participation de quatre membres du conseil de l'Arrondissement de Sainte-Foy-Sillery-Cap-Rouge aux Assises annuelles de l'Union des municipalités du Québec (UMQ) les 22 et 23 avril 2027",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/A3DA2026-013.pdf",
+   "puces": [
+    "L'arrondissement de Sainte-Foy–Sillery–Cap-Rouge autorise quatre élus à assister aux assises annuelles de l'Union des municipalités du Québec, à Montréal.",
+    "Les participants sont le président Jean-Luc Lavoie, la conseillère Marianne White et les conseillers Gabriel Dusablon et Yannick Fauteux.",
+    "L'événement est indiqué les 22 et 23 avril 2027 dans l'objet du document, et les 23 et 24 avril 2027 dans la recommandation.",
+    "La Ville paie ou rembourse les frais d'inscription : 925 $ pour les 36 ans et plus, 460 $ pour les 35 ans et moins, plus taxes.",
+    "Les autres dépenses des élus sont remboursées sur présentation de pièces justificatives, selon le règlement R.C.E.V.Q. 17.",
+    "L'argent provient du budget de l'arrondissement, à l'activité « Soutenir les conseils d'arrondissement »."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "925 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:17:19.371Z",
+   "jetons": {
+    "entree": 4093,
+    "sortie": 441
+   }
+  },
+  {
+   "id": "GT2026-371.pdf",
+   "numero": "GT2026-371",
+   "date": "2026-12-14",
+   "unite": "Gestion du territoire",
+   "objet": "Demande de dérogation mineure pour la propriété sise au 3077, chemin Saint-Louis, lot 6 712 019, quartier de Saint-Louis, district électoral de Saint-Louis-Sillery, Arrondissement de Sainte-Foy-Sillery-Cap-Rouge",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/GT2026-371.pdf",
+   "puces": [
+    "La Ville accorde une dérogation aux règles d'urbanisme pour le 3077, chemin Saint-Louis, dans le quartier de Saint-Louis (arrondissement de Sainte-Foy–Sillery–Cap-Rouge).",
+    "Le bâtiment existant sera agrandi pour y aménager une clinique médicale.",
+    "La distance entre le bâtiment et la limite arrière du terrain pourra être de 5,5 mètres au lieu des 9 mètres exigés.",
+    "La proportion de cases de stationnement souterraines pourra être de 80 % au lieu des 90 % exigés, à cause du dénivelé du terrain.",
+    "Le terrain voisin, à l'arrière, est un terrain vacant qui appartient à la Ville de Québec.",
+    "Le comité consultatif d'urbanisme s'est dit favorable à la demande à l'unanimité le 10 novembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:17:26.300Z",
+   "jetons": {
+    "entree": 5895,
+    "sortie": 402
+   }
+  },
+  {
+   "id": "GT2026-383.pdf",
+   "numero": "GT2026-383",
+   "date": "2026-12-14",
+   "unite": "Gestion du territoire",
+   "objet": "Adoption du Règlement modifiant le Règlement de l'Arrondissement de Sainte-Foy-Sillery-Cap-Rouge sur l'urbanisme relativement à l'approbation d'un plan de construction sur une partie des lots numéros 1 738 385 et 1 738 386 du cadastre du Québec, R.C.A.3V.Q. 433 (2330, rue Jean-Durand, quartier de",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/GT2026-383.pdf",
+   "puces": [
+    "Le conseil d'arrondissement de Sainte-Foy–Sillery–Cap-Rouge modifie son règlement d'urbanisme pour autoriser un projet de construction au 2330, rue Jean-Durand, dans le quartier de la Cité-Universitaire.",
+    "Le projet prévoit un immeuble résidentiel de sept étages d'environ 250 logements, à l'intersection de la rue Jean-Durand et de l'avenue Nérée-Tremblay.",
+    "Il prévoit aussi un hôtel d'environ 200 chambres, de 1 à 12 étages, sur l'avenue Nérée-Tremblay. L'hébergement touristique n'était pas permis dans cette zone, où la hauteur maximale était de six étages.",
+    "Les deux premières phases exigent la démolition de quatre bâtiments existants, soit 80 logements. Les phases suivantes seraient uniquement résidentielles.",
+    "Au moins 23 % des logements du bâtiment résidentiel devront compter deux chambres ou plus, et 4,5 % de la superficie devra servir d'espaces communs aux résidents.",
+    "Le promoteur doit aménager une placette et un sentier menant à un belvédère, ouverts à toute la population, ainsi qu'un trottoir le long de la rue Jean-Durand.",
+    "Le règlement contient des dispositions susceptibles d'approbation référendaire; le conseil de quartier de la Cité-Universitaire tiendra une assemblée publique de consultation, suivie de sept jours pour envoyer des observations écrites."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:17:27.625Z",
+   "jetons": {
+    "entree": 7908,
+    "sortie": 626
+   }
+  },
+  {
+   "id": "AP2026-422.pdf",
+   "numero": "AP2026-422",
+   "date": "2026-12-14",
+   "unite": "Approvisionnements",
+   "objet": "Conclusion d'une entente entre la Ville de Québec et l'organisme Québec BD pour la fourniture de services relative à l'animation culturelle du Centre d'interprétation historique de Sainte-Foy (Dossier 97022)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-422.pdf",
+   "puces": [
+    "La Ville de Québec confie à l'organisme Québec BD l'animation culturelle du Centre d'interprétation historique de Sainte-Foy, dans l'arrondissement de Sainte-Foy–Sillery–Cap-Rouge.",
+    "L'entente couvre du 1er janvier au 31 décembre 2027, pour 88 434 $ (plus TPS et TVQ).",
+    "La dépense nette pour la Ville, après récupération de la TVQ, est de 92 844,65 $.",
+    "Québec BD doit planifier et réaliser la programmation d'activités et assurer l'ouverture du lieu au grand public.",
+    "L'entente peut être renouvelée pour 12 mois de plus (2028), avec un ajustement selon l'indice des prix à la consommation.",
+    "Le financement dépend de l'approbation du budget 2027 par les autorités compétentes."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "88 434 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:17:25.542Z",
+   "jetons": {
+    "entree": 7329,
+    "sortie": 391
+   }
+  },
+  {
+   "id": "GT2026-368.pdf",
+   "numero": "GT2026-368",
+   "date": "2026-12-14",
+   "unite": "Gestion du territoire",
+   "objet": "Demande de dérogation mineure pour la propriété sise au 3080, rue De La Forest, lot 1 665 414, quartier de Saint-Louis, district électoral de Saint-Louis-Sillery, Arrondissement de Sainte-Foy-Sillery-Cap-Rouge",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/GT2026-368.pdf",
+   "puces": [
+    "La Ville accorde une dérogation mineure au 3080, rue De La Forest, dans le quartier Saint-Louis (arrondissement Sainte-Foy–Sillery–Cap-Rouge).",
+    "La dérogation permet un accès à la rue de 7 mètres de large pour les conteneurs de matières résiduelles, alors que l'allée d'accès qui y mène fait 4 mètres.",
+    "Condition imposée : ramener la largeur de l'allée d'accès de 7 à 4 mètres, avec un aménagement en diagonale et non échelonné.",
+    "L'aire d'entreposage des conteneurs se trouve en cour avant, à la suite d'un agrandissement du bâtiment principal.",
+    "Selon l'analyse, 4 mètres ne suffisent pas pour qu'un camion de collecte tourne à 90 degrés depuis la rue; un élargissement à 6 mètres près de la rue est jugé nécessaire.",
+    "Le comité consultatif d'urbanisme s'est prononcé en faveur de la demande à l'unanimité le 10 novembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:17:27.287Z",
+   "jetons": {
+    "entree": 5647,
+    "sortie": 465
+   }
+  },
+  {
+   "id": "TM2026-068.pdf",
+   "numero": "TM2026-068",
+   "date": "2026-12-14",
+   "unite": "Transport et mobilité intelligente",
+   "objet": "Ordonnances numéros O-755, O-756, O-757, O-758 et O-759 concernant des modifications aux règles portant sur la circulation sur le réseau local relativement aux avenues Lavigerie, de Germain-des-Prés et Jean-De Quen et aux rues de Soulanges et Fiedmont - Arrondissement de Sainte-Foy-Sillery-Cap-Rouge",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/TM2026-068.pdf",
+   "puces": [
+    "La Ville interdit le virage à droite au feu rouge à cinq intersections du boulevard Hochelaga, dans Sainte-Foy–Sillery–Cap-Rouge (district du Plateau).",
+    "L'interdiction vise les automobilistes comme les cyclistes, en tout temps.",
+    "Les intersections touchées : avenue Lavigerie, rue de Soulanges, avenue de Germain-des-Prés et avenue Jean-De Quen (approches sud), ainsi que la rue Fiedmont (approche nord).",
+    "Sur l'avenue Lavigerie, l'interdiction existait déjà de 7 h à 22 h et s'appliquera maintenant 24 heures sur 24.",
+    "Ces changements accompagnent la conversion de l'axe cyclable du boulevard Hochelaga, entre l'avenue Lavigerie et l'autoroute Robert-Bourassa, en corridor VivaCité accessible à l'année.",
+    "Les travaux ajoutent aussi du marquage vert et des feux de circulation pour les cyclistes.",
+    "D'autres modifications touchant le réseau artériel seront traitées séparément."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:17:33.775Z",
+   "jetons": {
+    "entree": 8587,
+    "sortie": 483
+   }
+  },
+  {
+   "id": "TM2026-310.pdf",
+   "numero": "TM2026-310",
+   "date": "2026-12-14",
+   "unite": "Transport et mobilité intelligente",
+   "objet": "Ordonnance numéro O-824 concernant des modifications aux règles portant sur le stationnement sur le réseau local relativement au boulevard Auclair - Arrondissement de Sainte-Foy-Sillery-Cap-Rouge - District électoral de Cap-Rouge-Laurentien",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/TM2026-310.pdf",
+   "puces": [
+    "La Ville interdit le stationnement en tout temps sur un tronçon du boulevard Auclair, à Cap-Rouge, dans l'arrondissement de Sainte-Foy–Sillery–Cap-Rouge.",
+    "L'interdiction vise le côté nord, entre le 1486, boulevard Auclair et la rue des Rafales. L'ordonnance décrit le secteur comme le côté ouest, de 68 m au sud de la rue De La Peltrie jusqu'à la rue des Rafales.",
+    "Environ 21 cases de stationnement disparaissent.",
+    "La Ville a agi après des demandes de citoyens et une hausse du stationnement liée à l'ouverture d'une clinique médicale sur l'avenue Jules-Verne.",
+    "Selon l'analyse, les autos stationnées dans la courbe nuisent à la visibilité des résidants qui s'engagent sur le boulevard et gênent un arrêt d'autobus du RTC.",
+    "La Ville note que les résidants ont des stationnements privés, mais que des automobilistes pourraient se stationner dans les rues voisines.",
+    "Sur le côté sud, le stationnement reste interdit du 1er avril au 14 novembre pour la piste cyclable bidirectionnelle."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:17:33.484Z",
+   "jetons": {
+    "entree": 4164,
+    "sortie": 521
+   }
+  },
+  {
+   "id": "FN2026-065.pdf",
+   "numero": "FN2026-065",
+   "date": "2026-12-14",
+   "unite": "Finances",
+   "objet": "Règlement de l'Arrondissement de Sainte-Foy - Sillery - Cap-Rouge sur le coût des permis et des licences, la tarification de biens et de services et les autres frais, R.C.A.3V.Q. 429",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/FN2026-065.pdf",
+   "puces": [
+    "L'arrondissement de Sainte-Foy–Sillery–Cap-Rouge adopte un nouveau règlement qui fixe le prix des permis, des licences et de plusieurs services municipaux.",
+    "Les tarifs sont indexés selon l'indice des prix à la consommation de la région de Québec, qui s'établit à 3,2 % pour la période du 1er septembre 2025 au 31 août 2026.",
+    "Les nouveaux tarifs entrent en vigueur le 1er janvier 2027 et remplacent le règlement R.C.A.3V.Q. 403.",
+    "Sont visés notamment les activités culturelles et de loisirs, les permis et licences, le stationnement et d'autres biens et services municipaux.",
+    "La tarification des demandes de modification aux règlements d'urbanisme a été revue; certains tarifs sont arrondis au dollar près et peuvent donc différer du 3,2 %.",
+    "Les demandes faites par les services municipaux, les organismes de charité enregistrés et les institutions religieuses sont exemptées des tarifs d'urbanisme.",
+    "La Ville évalue à 2,1 M$ les revenus supplémentaires générés en 2027 par les ajustements prévus dans les huit règlements de tarification."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "2,1 M$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:17:34.067Z",
+   "jetons": {
+    "entree": 7674,
+    "sortie": 522
+   }
+  },
+  {
+   "id": "TM2026-279.pdf",
+   "numero": "TM2026-279",
+   "date": "2026-12-14",
+   "unite": "Transport et mobilité intelligente",
+   "objet": "Ordonnance numéro O-812 concernant des modifications aux règles portant sur le stationnement sur le réseau local relativement à l'avenue des Maires-Gauthier - Arrondissement de Sainte-Foy-Sillery-Cap-Rouge - District électoral de Saint-Louis-Sillery",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/TM2026-279.pdf",
+   "puces": [
+    "La Ville modifie les règles de stationnement sur l'avenue des Maires-Gauthier, côté ouest, entre le boulevard René-Lévesque Ouest et l'avenue de Ploërmel (arrondissement de Sainte-Foy–Sillery–Cap-Rouge).",
+    "Sur les 99 premiers mètres au sud de René-Lévesque Ouest, le stationnement reste interdit de 8 h à 18 h du lundi au vendredi, sauf pour les véhicules avec un permis zone A3-4.",
+    "Au-delà de ces 99 mètres jusqu'à l'avenue de Ploërmel, le stationnement devient interdit en tout temps.",
+    "Le changement retire environ neuf cases de stationnement.",
+    "La Ville explique que la chaussée, large de 6 à 9 mètres, ne permet pas la circulation à double sens quand des véhicules sont stationnés des deux côtés.",
+    "La démarche fait suite à une requête d'un citoyen; selon la Ville, l'impact est limité parce que les résidants du secteur ont des stationnements privés."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:17:33.695Z",
+   "jetons": {
+    "entree": 4351,
+    "sortie": 466
+   }
+  },
+  {
+   "id": "GT2026-370.pdf",
+   "numero": "GT2026-370",
+   "date": "2026-12-14",
+   "unite": "Gestion du territoire",
+   "objet": "Demande de dérogation mineure pour la propriété sise au 240, chemin de la Plage-Saint-Laurent, lot 3 906 683, quartier du Cap-Rouge, district électoral de Cap-Rouge-Laurentien, Arrondissement de Sainte-Foy-Sillery-Cap-Rouge",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/GT2026-370.pdf",
+   "puces": [
+    "La Ville autorise une dérogation pour la maison du 240, chemin de la Plage-Saint-Laurent, dans le quartier du Cap-Rouge (arrondissement de Sainte-Foy–Sillery–Cap-Rouge).",
+    "Le propriétaire pourra ajouter un avant-toit à seulement 1,0 mètre de la limite arrière du terrain, alors que le règlement d'urbanisme en exige 5,0 mètres.",
+    "Le bâtiment est déjà situé à 1,5 mètre de la ligne arrière et à 2,6 mètres de la ligne avant, ce qui limite les possibilités d'ajout conforme.",
+    "Selon l'analyse, l'avant-toit est éloigné du terrain voisin et une haie de cèdres préserve l'intimité.",
+    "Une dérogation similaire avait été accordée en 2024 pour un agrandissement, un auvent et un balcon à 1,5 mètre, mais le projet a été modifié depuis.",
+    "Le comité consultatif d'urbanisme a recommandé la demande à l'unanimité le 10 novembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:17:39.593Z",
+   "jetons": {
+    "entree": 5720,
+    "sortie": 473
+   }
+  },
+  {
+   "id": "TM2026-293.pdf",
+   "numero": "TM2026-293",
+   "date": "2026-12-14",
+   "unite": "Transport et mobilité intelligente",
+   "objet": "Ordonnance numéro O-814 concernant des modifications aux règles portant sur le stationnement sur le réseau local relativement à la rue William-Stuart - Arrondissement de Sainte-Foy-Sillery-Cap-Rouge - District électoral de Saint-Louis-Sillery",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/TM2026-293.pdf",
+   "puces": [
+    "La Ville crée une zone de débarcadère de 15 mètres sur la rue William-Stuart, côté est, entre le chemin Saint-Louis et la rue de Tournai.",
+    "Le débarcadère sera accessible en tout temps et commencera à 34 mètres au sud du chemin Saint-Louis.",
+    "Le stationnement reste interdit en tout temps de chaque côté de cette nouvelle zone.",
+    "La demande vient du Centre de formation Eastern Québec, au 3005, rue William-Stuart, qui reçoit des livraisons et des véhicules d'entrepreneurs.",
+    "Le changement touche l'arrondissement de Sainte-Foy–Sillery–Cap-Rouge, district de Saint-Louis–Sillery.",
+    "Selon l'analyse de la Ville, il n'y a aucun impact sur l'offre de stationnement ni sur la circulation du secteur."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:17:38.372Z",
+   "jetons": {
+    "entree": 4300,
+    "sortie": 400
    }
   },
   {

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T03:52:38.242Z",
+ "generatedAt": "2026-12-17T15:18:07.359Z",
  "modele": "claude-haiku-4-5",
  "genereParIA": true,
  "avertissement": "Phrase de résumé générée par IA à partir des décisions de la séance ; les points marquants sont choisis sans IA. Le procès-verbal officiel fait foi.",
@@ -128,6 +128,80 @@
     "loisirs",
     "transport"
    ]
+  },
+  {
+   "id": "2026-12-14__Conseil de l'Arrondissement de Sainte-Foy - Sillery - Cap-Rouge",
+   "instance": "Conseil de l'Arrondissement de Sainte-Foy - Sillery - Cap-Rouge",
+   "instanceEn": "Sainte-Foy - Sillery - Cap-Rouge borough council",
+   "date": "2026-12-14",
+   "nDecisions": 18,
+   "pv": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PV_CA3_OR_2026-12-14_00h00.pdf",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "transport",
+     "n": 6
+    },
+    {
+     "theme": "urbanisme",
+     "n": 5
+    },
+    {
+     "theme": "subventions",
+     "n": 1
+    },
+    {
+     "theme": "culture",
+     "n": 1
+    }
+   ],
+   "points": [
+    {
+     "id": "CA3-2026-0226.pdf",
+     "numero": "CA3-2026-0226",
+     "titre": "Conclusion d'une entente entre la Ville de Québec et l'organisme Québec BD pour la fourniture de services relative à l'animation culturelle du Centre d'interprétation historique de Sainte-Foy (Dossier 97022)",
+     "titreEn": null,
+     "montant": "88 434 $",
+     "montantEn": "$88,434",
+     "divise": false,
+     "theme": "culture"
+    },
+    {
+     "id": "CA3-2026-0225.pdf",
+     "numero": "CA3-2026-0225",
+     "titre": "Versement de quinze (15) subventions totalisant un montant de 46 457 $ à treize (13) organismes pour des demandes déposées dans les programmes de soutien financier du Cadre de soutien aux organismes reconnus, pour la date de dépôt du 15 septembre 2026, de même que pour des subventions à verser pour",
+     "titreEn": null,
+     "montant": "46 457 $",
+     "montantEn": "$46,457",
+     "divise": false,
+     "theme": "subventions"
+    },
+    {
+     "id": "CA3-2026-0224.pdf",
+     "numero": "CA3-2026-0224",
+     "titre": "Approbation du projet de modification intitulé Règlement modifiant le Règlement de l'Arrondissement de Sainte-Foy-Sillery-Cap-Rouge sur l'urbanisme relativement à l'approbation d'un plan de construction sur une partie des lots numéros 1 738 385 et 1 738 386 du cadastre du Québec, R.C.A.3V.Q. 433 (23",
+     "titreEn": null,
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "urbanisme"
+    },
+    {
+     "id": "CA3-2026-0235.pdf",
+     "numero": "CA3-2026-0235",
+     "titre": "Adoption du Règlement modifiant le Règlement de l'Arrondissement de Sainte-Foy-Sillery-Cap-Rouge sur l'urbanisme relativement à la zone 35008Ha, R.C.A.3V.Q. 420 (Diminution de la marge latérale, quartier de la Pointe-de-Sainte-Foy, district électoral de la Pointe-de-Sainte-Foy)",
+     "titreEn": null,
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "urbanisme"
+    }
+   ],
+   "signature": "18:13",
+   "rejets": 1,
+   "phrase": null,
+   "phraseEn": null,
+   "motsThemes": []
   },
   {
    "id": "2026-12-11__Conseil de l'Arrondissement de Sainte-Foy - Sillery - Cap-Rouge",
@@ -5093,427 +5167,6 @@
     "subventions"
    ],
    "votes": []
-  },
-  {
-   "id": "2026-09-16__Comité exécutif",
-   "instance": "Comité exécutif",
-   "instanceEn": "Executive committee",
-   "date": "2026-09-16",
-   "nDecisions": 24,
-   "pv": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PV_CE_PL_2026-09-16_00h00.pdf",
-   "themes": [
-    {
-     "theme": "loisirs",
-     "n": 4
-    },
-    {
-     "theme": "contrats",
-     "n": 3
-    },
-    {
-     "theme": "immobilier",
-     "n": 3
-    },
-    {
-     "theme": "subventions",
-     "n": 3
-    },
-    {
-     "theme": "rh",
-     "n": 2
-    },
-    {
-     "theme": "travaux",
-     "n": 1
-    }
-   ],
-   "points": [
-    {
-     "id": "CE-2026-1170.pdf",
-     "numero": "CE-2026-1170",
-     "titre": "Comité de supervision de la Réserve financière relative au déficit actuariel initial du régime de retraite de l'ancienne Ville de Québec (réf. : R.V.Q. 1103) - Dépôt du suivi de performance au 30 juin 2026",
-     "titreEn": null,
-     "montant": "365,6 M$",
-     "montantEn": "$365.6M",
-     "divise": false,
-     "theme": "rh"
-    },
-    {
-     "id": "CE-2026-1167.pdf",
-     "numero": "CE-2026-1167",
-     "titre": "Adjudication d'un contrat pour la construction d'une conduite principale d'eau potable, la réfection de ponceaux et des travaux connexes - Secteur 8e avenue de l'Aéroport (PSP200280) (Appel d'offres public 96048)",
-     "titreEn": null,
-     "montant": "4 670 636,40 $",
-     "montantEn": "$4,670,636.40",
-     "divise": false,
-     "theme": "environnement"
-    },
-    {
-     "id": "CE-2026-1159.pdf",
-     "numero": "CE-2026-1159",
-     "titre": "Autorisation de soumettre au conseil d'agglomération - Avenant à l'entente entre la Ville de Québec et Un Toit en Réserve inc. en vertu de la résolution CA-2025-0137 relativement au versement d'une aide financière sous forme de prêt pour l'acquisition d'un immeuble situé au 2582-2600A, boulevard Mon",
-     "titreEn": null,
-     "montant": "4 300 000 $",
-     "montantEn": "$4,300,000",
-     "divise": false,
-     "theme": "immobilier"
-    },
-    {
-     "id": "CE-2026-1154.pdf",
-     "numero": "CE-2026-1154",
-     "titre": "Autorisation de soumettre au conseil d'agglomération - Contrats pour les services de soutien, d'entretien et de mise à jour des modules de la suite eBusiness PGI financier d'Oracle (Dossier 96396)",
-     "titreEn": null,
-     "montant": "4 073 266,37 $",
-     "montantEn": "$4,073,266.37",
-     "divise": false,
-     "theme": "contrats"
-    }
-   ],
-   "signature": "24:22",
-   "phrase": "Le comité exécutif a approuvé le soutien et l'entretien des logiciels financiers d'Oracle pour 4 073 266,37 $, l'aide à Canards Illimités Canada pour l'acquisition de 165,8 hectares pour 900 000 $, et des travaux de conduite d'eau potable dans Sainte-Foy–Sillery–Cap-Rouge pour 4 670 636,40 $.",
-   "phraseEn": "The executive committee approved support and maintenance of Oracle financial software for 4 073 266,37 $, aid to Ducks Unlimited Canada for the acquisition of 165.8 hectares for 900 000 $, and drinking water main construction work in Sainte-Foy–Sillery–Cap-Rouge for 4 670 636,40 $.",
-   "motsCles": [
-    "conduite d'eau potable"
-   ],
-   "motsClesEn": [
-    "Oracle financial software",
-    "drinking water main"
-   ],
-   "genereLe": "2026-11-13T11:30:39.229Z",
-   "motsThemes": [
-    "environnement"
-   ],
-   "votes": []
-  },
-  {
-   "id": "2026-09-16__Conseil d'agglomération de Québec",
-   "instance": "Conseil d'agglomération de Québec",
-   "instanceEn": "Québec agglomeration council",
-   "date": "2026-09-16",
-   "nDecisions": 34,
-   "pv": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PV_CAG_PL_2026-09-16_13h00.pdf",
-   "themes": [
-    {
-     "theme": "subventions",
-     "n": 10
-    },
-    {
-     "theme": "transport",
-     "n": 6
-    },
-    {
-     "theme": "immobilier",
-     "n": 4
-    },
-    {
-     "theme": "contrats",
-     "n": 2
-    },
-    {
-     "theme": "finances",
-     "n": 2
-    },
-    {
-     "theme": "loisirs",
-     "n": 1
-    }
-   ],
-   "points": [
-    {
-     "id": "CA-2026-0504.pdf",
-     "numero": "CA-2026-0504",
-     "titre": "Approbation du Règlement No 455 décrétant un emprunt n'excédant pas 9 037 000 $ concernant l'acquisition de 29 véhicules de type minibus du Réseau de transport de la Capitale",
-     "titreEn": null,
-     "montant": "9 037 000 $",
-     "montantEn": "$9,037,000",
-     "divise": false,
-     "theme": "transport"
-    },
-    {
-     "id": "CA-2026-0510.pdf",
-     "numero": "CA-2026-0510",
-     "titre": "Règlement de l'agglomération de nature mixte sur des interventions relatives à la mise en place d'une stratégie de suivi de la qualité de l'air du territoire de la ville de Québec et sur l'emprunt nécessaire au paiement des coûts qui y sont rattachés, R.A.V.Q. 1878",
-     "titreEn": null,
-     "montant": "450 000 $",
-     "montantEn": "$450,000",
-     "divise": false,
-     "theme": "finances"
-    },
-    {
-     "id": "CA-2026-0509.pdf",
-     "numero": "CA-2026-0509",
-     "titre": "Règlement de l'agglomération sur des travaux de nature mixte de caractérisation et d'amélioration de la qualité du milieu et sur l'emprunt nécessaire au paiement des coûts qui y sont rattachés, R.A.V.Q. 1877",
-     "titreEn": null,
-     "montant": "287 000 $",
-     "montantEn": "$287,000",
-     "divise": false,
-     "theme": "finances"
-    },
-    {
-     "id": "CA-2026-0487.pdf",
-     "numero": "CA-2026-0487",
-     "titre": "Règlement hors tribunal du dossier relatif à l'expropriation du lot 6 697 154 du cadastre du Québec, situé sur le boulevard René¿Lévesque Ouest (Ville de Québec c. Renée Lévesque et Ginette Goulet, SAI-Q-280543-2503)",
-     "titreEn": null,
-     "montant": "59 458,47 $",
-     "montantEn": "$59,458.47",
-     "divise": false,
-     "theme": "immobilier"
-    }
-   ],
-   "signature": "34:30",
-   "phrase": "Le conseil a approuvé l'achat de 29 minibus pour le RTC pour 9 037 000 $, la modernisation du Centre de récupération de la matière organique pour 1 708 980 $ et l'acquisition d'un terrain en bordure du boulevard Pierre-Bertrand pour 4 230 000 $.",
-   "phraseEn": "The council approved the purchase of 29 minibuses for the RTC for 9 037 000 $, the modernization of the organic waste recovery centre for 1 708 980 $ and the acquisition of land on the edge of Boulevard Pierre-Bertrand for 4 230 000 $.",
-   "motsCles": [
-    "minibus",
-    "terrain"
-   ],
-   "motsClesEn": [
-    "minibuses",
-    "organic waste recovery centre",
-    "land"
-   ],
-   "motsEssais": 1,
-   "genereLe": "2026-11-13T11:58:03.656Z",
-   "motsThemes": [
-    "transport",
-    null
-   ],
-   "votes": [
-    {
-     "numero": "CA-2026-0479",
-     "titre": "Entente entre la Ville de Québec et La Parade des jouets inc. relativement au versement d'une subvention, à la fourniture à titre gratuit de services municipaux et à l'achat de biens et services, à titre d'assistance, dans le cadre de la tenue de l'événement Parade des jouets, en 2026",
-     "pour": 6,
-     "contre": 1,
-     "resultat": "Adoptée à la majorité"
-    },
-    {
-     "numero": "CA-2026-0480",
-     "titre": "Adjudication de contrats pour la fourniture de pièces et d'outillage pour les unités du parc véhiculaire (Appel d'offres public 95715)",
-     "pour": 6,
-     "contre": 1,
-     "resultat": "Adoptée à la majorité"
-    },
-    {
-     "numero": "CA-2026-0482",
-     "titre": "Entente entre la Ville de Québec et 8348871 Canada inc. (Terapro Construction) pour le service de réparation d'équipements de génie civil incluant les pièces chez le concessionnaire du fabricant Case (Dossier 95942)",
-     "pour": 6,
-     "contre": 1,
-     "resultat": "Adoptée à la majorité"
-    },
-    {
-     "numero": "CA-2026-0486",
-     "titre": "Règlement hors tribunal du dossier relatif à l'expropriation de servitudes sur des parties du lot 1 302 593 du cadastre du Québec, situé au 1092, rue du Parc-Thornhill (Ville de Québec c. Axel Benhamed et Amaury Gossiôme, SAI-Q-282121-2506)",
-     "pour": 6,
-     "contre": 1,
-     "resultat": "Adoptée à la majorité"
-    },
-    {
-     "numero": "CA-2026-0487",
-     "titre": "Règlement hors tribunal du dossier relatif à l'expropriation du lot 6 697 154 du cadastre du Québec, situé sur le boulevard René¿Lévesque Ouest (Ville de Québec c. Renée Lévesque et Ginette Goulet, SAI-Q-280543-2503)",
-     "pour": 6,
-     "contre": 1,
-     "resultat": "Adoptée à la majorité"
-    },
-    {
-     "numero": "CA-2026-0488",
-     "titre": "Adjudication de contrats pour l'opération des dépôts à neige Jonquière, Saint-Thomas-d'Aquin et Godin (Appel d'offres public 94888)",
-     "pour": 6,
-     "contre": 1,
-     "resultat": "Adoptée à la majorité"
-    },
-    {
-     "numero": "CA-2026-0489",
-     "titre": "Adjudication d'un contrat de services professionnels d'accompagnement pour l'intégration des pratiques d'affaires en lien avec la modélisation des données des infrastructures (Appel d'offres public 96079)",
-     "pour": 6,
-     "contre": 1,
-     "resultat": "Adoptée à la majorité"
-    },
-    {
-     "numero": "CA-2026-0491",
-     "titre": "Acquisition, de gré à gré ou par expropriation, à des fins municipales, d'une servitude sur un immeuble situé en bordure de la 1re Avenue, connu et désigné comme étant une partie du lot 6 460 865 du cadastre du Québec, relativement au projet de réseau structurant de transport en commun de la Ville d",
-     "pour": 6,
-     "contre": 1,
-     "resultat": "Adoptée à la majorité"
-    },
-    {
-     "numero": "CA-2026-0492",
-     "titre": "Acquisition, de gré à gré ou par expropriation, à des fins municipales, d'un immeuble situé en bordure de la 1re Avenue, connu et désigné comme étant une partie du lot 5 213 647 du cadastre du Québec, relativement au projet de réseau structurant de transport en commun de la Ville de Québec (projet T",
-     "pour": 6,
-     "contre": 1,
-     "resultat": "Adoptée à la majorité"
-    },
-    {
-     "numero": "CA-2026-0494",
-     "titre": "Acquisition, de gré à gré ou par expropriation, à des fins municipales, d'une servitude sur une partie d'une ruelle, connue et désignée comme étant une partie du lot 1 317 747 du cadastre du Québec, relativement au projet de réseau structurant de transport en commun de la Ville de Québec (projet Tra",
-     "pour": 6,
-     "contre": 1,
-     "resultat": "Adoptée à la majorité"
-    },
-    {
-     "numero": "CA-2026-0496",
-     "titre": "Acquisition à des fins municipales d'un immeuble situé en bordure du boulevard Pierre-Bertrand, connu et désigné comme étant le lot 6 090 872 du cadastre du Québec - Arrondissement des Rivières",
-     "pour": 6,
-     "contre": 1,
-     "resultat": "Adoptée à la majorité"
-    },
-    {
-     "numero": "CA-2026-0497",
-     "titre": "Acquisition, de gré à gré ou par expropriation, à des fins municipales, d'immeubles et d'une servitude situés en bordure de la 1re Avenue, connus et désignés comme étant des parties du lot 3 940 826 du cadastre du Québec, relativement au projet de réseau structurant de transport en commun de la Vill",
-     "pour": 6,
-     "contre": 1,
-     "resultat": "Adoptée à la majorité"
-    },
-    {
-     "numero": "CA-2026-0509",
-     "titre": "Règlement de l'agglomération sur des travaux de nature mixte de caractérisation et d'amélioration de la qualité du milieu et sur l'emprunt nécessaire au paiement des coûts qui y sont rattachés, R.A.V.Q. 1877",
-     "pour": 6,
-     "contre": 1,
-     "resultat": "Adoptée à la majorité"
-    },
-    {
-     "numero": "CA-2026-0510",
-     "titre": "Règlement de l'agglomération de nature mixte sur des interventions relatives à la mise en place d'une stratégie de suivi de la qualité de l'air du territoire de la ville de Québec et sur l'emprunt nécessaire au paiement des coûts qui y sont rattachés, R.A.V.Q. 1878",
-     "pour": 6,
-     "contre": 1,
-     "resultat": "Adoptée à la majorité"
-    }
-   ]
-  },
-  {
-   "id": "2026-09-15__Conseil de la ville",
-   "instance": "Conseil de la ville",
-   "instanceEn": "City council",
-   "date": "2026-09-15",
-   "nDecisions": 48,
-   "pv": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PV_CV_OR_2026-09-15_00h00.pdf",
-   "themes": [
-    {
-     "theme": "immobilier",
-     "n": 10
-    },
-    {
-     "theme": "subventions",
-     "n": 10
-    },
-    {
-     "theme": "urbanisme",
-     "n": 5
-    },
-    {
-     "theme": "finances",
-     "n": 3
-    },
-    {
-     "theme": "rh",
-     "n": 3
-    },
-    {
-     "theme": "contrats",
-     "n": 3
-    }
-   ],
-   "points": [
-    {
-     "id": "CV-2026-0791.pdf",
-     "numero": "CV-2026-0791",
-     "titre": "Autorisation de soumettre au conseil d'agglomération - Approbation du Règlement No 455 décrétant un emprunt n'excédant pas 9 037 000 $ concernant l'acquisition de 29 véhicules de type minibus du Réseau de transport de la Capitale",
-     "titreEn": null,
-     "montant": "9 037 000 $",
-     "montantEn": "$9,037,000",
-     "divise": false,
-     "theme": "transport"
-    },
-    {
-     "id": "AM-2026-0797.pdf",
-     "numero": "AM-2026-0797",
-     "titre": "Avis de motion relatif au Règlement sur l'acquisition d'immeubles à des fins municipales et sur l'emprunt nécessaire au paiement des coûts qui y sont rattachés, R.V.Q. 3577, et dépôt du projet de règlement",
-     "titreEn": null,
-     "montant": "20 000 000 $",
-     "montantEn": "$20,000,000",
-     "divise": false,
-     "theme": "finances"
-    },
-    {
-     "id": "CV-2026-0798.pdf",
-     "numero": "CV-2026-0798",
-     "titre": "Appropriation d'une somme de 3 000 000 $ au fonds général",
-     "titreEn": null,
-     "montant": "20 000 000 $",
-     "montantEn": "$20,000,000",
-     "divise": false,
-     "theme": "finances"
-    },
-    {
-     "id": "CV-2026-0773.pdf",
-     "numero": "CV-2026-0773",
-     "titre": "Autorisation de soumettre au conseil d'agglomération - Règlement hors tribunal du dossier relatif à l'expropriation du lot 6 697 154 du cadastre du Québec, situé sur le boulevard René-Lévesque Ouest (Ville de Québec c. Renée Lévesque et Ginette Goulet, SAI-Q-280543-2503)",
-     "titreEn": null,
-     "montant": "59 458,47 $",
-     "montantEn": "$59,458.47",
-     "divise": false,
-     "theme": "immobilier"
-    }
-   ],
-   "signature": "48:43",
-   "phrase": "Le conseil a autorisé l'emprunt de 20 000 000 $ pour l'acquisition d'immeubles, approuvé la construction d'une école primaire de 24 classes à Sainte-Foy–Sillery–Cap-Rouge et confié la collecte des ordures à Villéco inc. pour 6 273 400 $ à Charlesbourg.",
-   "phraseEn": "The council authorized a loan of 20 000 000 $ for the acquisition of properties, approved the construction of a 24-classroom primary school in Sainte-Foy–Sillery–Cap-Rouge and entrusted garbage collection to Villéco inc. for 6 273 400 $ in Charlesbourg.",
-   "motsCles": [
-    "école primaire",
-    "collecte des ordures"
-   ],
-   "motsClesEn": [
-    "primary school",
-    "garbage collection"
-   ],
-   "genereLe": "2026-11-13T11:30:44.088Z",
-   "motsThemes": [
-    null,
-    "contrats"
-   ],
-   "votes": [
-    {
-     "numero": "CV-2026-0775",
-     "titre": "Autorisation de soumettre au conseil d'agglomération - Adjudication d'un contrat de services professionnels d'accompagnement pour l'intégration des pratiques d'affaires en lien avec la modélisation des données des infrastructures (Appel d'offres public 96079)",
-     "pour": 18,
-     "contre": 3,
-     "resultat": "Adoptée à la majorité"
-    },
-    {
-     "numero": "CV-2026-0777",
-     "titre": "Autorisation de soumettre au conseil d'agglomération - Acquisition, de gré à gré ou par expropriation, à des fins municipales, d'une servitude sur un immeuble situé en bordure de la 1re Avenue, connu et désigné comme étant une partie du lot 6 460 865 du cadastre du Québec, relativement au projet de",
-     "pour": 18,
-     "contre": 3,
-     "resultat": "Adoptée à la majorité"
-    },
-    {
-     "numero": "CV-2026-0778",
-     "titre": "Autorisation de soumettre au conseil d'agglomération - Acquisition, de gré à gré ou par expropriation, à des fins municipales, d'un immeuble situé en bordure de la 1re Avenue, connu et désigné comme étant une partie du lot 5 213 647 du cadastre du Québec, relativement au projet de réseau structurant",
-     "pour": 18,
-     "contre": 3,
-     "resultat": "Adoptée à la majorité"
-    },
-    {
-     "numero": "CV-2026-0780",
-     "titre": "Autorisation de soumettre au conseil d'agglomération - Acquisition, de gré à gré ou par expropriation, à des fins municipales, d'une servitude sur une partie d'une ruelle, connue et désignée comme étant une partie du lot 1 317 747 du cadastre du Québec, relativement au projet de réseau structurant d",
-     "pour": 18,
-     "contre": 3,
-     "resultat": "Adoptée à la majorité"
-    },
-    {
-     "numero": "CV-2026-0783",
-     "titre": "Autorisation de soumettre au conseil d'agglomération - Acquisition, de gré à gré ou par expropriation, à des fins municipales, d'immeubles et d'une servitude situés en bordure de la 1re Avenue, connus et désignés comme étant des parties du lot 3 940 826 du cadastre du Québec, relativement au projet",
-     "pour": 18,
-     "contre": 3,
-     "resultat": "Adoptée à la majorité"
-    },
-    {
-     "numero": "CV-2026-0790",
-     "titre": "Autorisation de soumettre au conseil d'agglomération - Contribution au déficit d'opération encouru par QMI Spectacles inc. pour l'exercice financier clos le 31 décembre 2025",
-     "pour": 18,
-     "contre": 3,
-     "resultat": "Adoptée à la majorité"
-    }
-   ]
   }
  ],
  "ordresDuJour": [],
