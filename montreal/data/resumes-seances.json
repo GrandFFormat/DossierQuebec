@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T04:35:51.468Z",
+ "generatedAt": "2026-12-17T16:06:06.423Z",
  "modele": "claude-haiku-4-5",
  "genereParIA": true,
  "avertissement": "Phrase de résumé générée par IA à partir des décisions de la séance ; les points marquants sont choisis sans IA. Le procès-verbal officiel fait foi.",
@@ -37,7 +37,7 @@
     }
    ],
    "signature": "3:2",
-   "rejets": 1,
+   "rejets": 2,
    "phrase": null,
    "phraseEn": null,
    "motsThemes": []
@@ -509,6 +509,101 @@
    "genereLe": "2026-12-07T22:53:59.662Z",
    "motsThemes": [
     "economie"
+   ]
+  },
+  {
+   "id": "CA_Out_2026-11-03_19h00",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "instanceEn": "Outremont borough council",
+   "date": "2026-11-03",
+   "nDecisions": 24,
+   "pv": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "transport",
+     "n": 7
+    },
+    {
+     "theme": "finances",
+     "n": 5
+    },
+    {
+     "theme": "travaux",
+     "n": 1
+    },
+    {
+     "theme": "subventions",
+     "n": 1
+    },
+    {
+     "theme": "contrats",
+     "n": 1
+    },
+    {
+     "theme": "loisirs",
+     "n": 1
+    }
+   ],
+   "points": [
+    {
+     "id": "CA26 16 0250",
+     "numero": "CA26 16 0250",
+     "titre": "Offrir au conseil municipal, en vertu du deuxième alinéa de l'article 85 de la Charte de la Ville de Montréal, métropole du Québec (RLRQ, c. C-11.4), de prendre en charge la réalisation des travaux de réaménagement et sécurisation de l'avenue de Vimy, entre le chemin de la Côte-Sainte- Catherine et l'avenue Peronne, située sur le réseau artériel administratif de la ville (RAAV), dans le cadre des actions du plan de mobilité durable (PMD) de l'arrondissement d'Outremont",
+     "titreEn": "Offer to city council, under the second paragraph of section 85 of the Charter of Ville de Montréal, metropolis of Québec (RLRQ, c. C-11.4), to take charge of carrying out the redevelopment and safety improvement work on avenue de Vimy, between chemin de la Côte-Sainte-Catherine and avenue Peronne, located on the city's administrative arterial network (RAAV), as part of the actions of the Outremont borough's sustainable mobility plan (PMD)",
+     "montant": "1 580 000 $",
+     "montantEn": null,
+     "divise": true,
+     "theme": "transport"
+    },
+    {
+     "id": "CA26 16 0247",
+     "numero": "CA26 16 0247",
+     "titre": "Octroyer un contrat d'un montant de 229 518,84 $, taxes incluses, à la firme d'architecture Beaupré Michaud et Associés, Architectes s.e.n.c.r.l., pour des services professionnels en architecture et en ingénierie visant la conception des plans et devis pour la restauration et la mise aux normes de la Maison Holmes-McFarlane, à la suite de l'appel d'offres public 2675-AOP-SP02 (9 soumissionnaires) - Autoriser une dépense totale de 367 230,15 $, taxes incluses, comprenant le contrat de 229 518,84 $, des contingences (20%) de 45 903,77 $, des incidences (20%) de 45 903,77 $ et une provision pour variation des quantités (20%) de 45 903,77 $ - Dépense financée à même le Programme décennal",
+     "titreEn": "Grant a contract in the amount of $229,518.84, taxes included, to the architecture firm Beaupré Michaud et Associés, Architectes s.e.n.c.r.l., for professional architecture and engineering services for the design of plans and specifications for the restoration and code upgrade of the Maison Holmes-McFarlane, further to public call for tenders 2675-AOP-SP02 (9 bidders) - Authorize a total expenditure of $367,230.15, taxes included, comprising the contract of $229,518.84, contingencies (20%) of $45,903.77, incidentals (20%) of $45,903.77, and a provision for quantity variation (20%) of $45,903.77 - Expenditure funded from the Ten-Year Program",
+     "montant": "229 518,84 $",
+     "montantEn": null,
+     "divise": true,
+     "theme": "travaux"
+    },
+    {
+     "id": "CA26 16 0267",
+     "numero": "CA26 16 0267",
+     "titre": "Rendre une décision par résolution pour l'immeuble situé au 945, 947, 949 et 949A, avenue Davaar relativement à une demande d'occupation permanente du domaine public, et ce, conformément à l'article 4 du Règlement sur l'occupation du domaine public (AO-48)",
+     "titreEn": "Render a decision by resolution for the building located at 945, 947, 949 and 949A, avenue Davaar regarding a request for permanent occupancy of public property, in accordance with section 4 of the By-law on the occupancy of public property (AO-48)",
+     "montant": "116,00 $",
+     "montantEn": null,
+     "divise": true,
+     "theme": "immobilier"
+    },
+    {
+     "id": "CA26 16 0248",
+     "numero": "CA26 16 0248",
+     "titre": "Accorder une contribution financière de 2 300 $, toutes taxes applicables incluses, à l'organisme Outremont en Famille dans le cadre de leur projet de couches lavables et produits d'hygiène durables pour la période du 1er janvier au 31 décembre 2027 - Dépense financée à même le budget de fonctionnement de l'arrondissement",
+     "titreEn": "Grant a financial contribution of $2,300, all applicable taxes included, to the organization Outremont en Famille as part of their reusable diapers and sustainable hygiene products project for the period from January 1 to December 31, 2027 - Expenditure funded from the borough's operating budget",
+     "montant": "2 300 $",
+     "montantEn": null,
+     "divise": true,
+     "theme": "subventions"
+    }
+   ],
+   "signature": "24:21",
+   "phrase": "Le conseil d'arrondissement a accordé un contrat de 229 518,84 $ à la firme Beaupré Michaud et Associés pour la restauration et la mise aux normes de la Maison Holmes-McFarlane, et a autorisé des emprunts de 1 200 000 $ pour l'aménagement des parcs et de 4 400 000 $ pour des travaux sur ses bâtiments.",
+   "phraseEn": "The borough council awarded a contract of 229 518,84 $ to the Beaupré Michaud et Associés firm for the restoration and updating of the Holmes-McFarlane House, and authorized borrowing of 1 200 000 $ for park development and 4 400 000 $ for building work.",
+   "motsCles": [
+    "Maison Holmes-McFarlane",
+    "aménagement des parcs"
+   ],
+   "motsClesEn": [
+    "Holmes-McFarlane House",
+    "park development",
+    "building work"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-17T16:05:20.913Z",
+   "motsThemes": [
+    "travaux",
+    "loisirs"
    ]
   },
   {
@@ -1107,7 +1202,7 @@
      "titre": "Avis de motion - Règlement LAS-0174 imposant une taxe relative aux services pour l'exercice financier 2027 AVIS DE MOTION est donné par madame Laura Palestini, conseillère de la Ville, de l'adoption à une séance subséquente du conseil d'arrondissement du Règlement LAS-0174 imposant une taxe relative aux services pour l’exercice financier 2027.",
      "titreEn": "Notice of motion - By-law LAS-0174 imposing a tax relating to services for the 2027 fiscal year NOTICE OF MOTION is given by Ms. Laura Palestini, city councillor, of the adoption at a subsequent meeting of the borough council of By-law LAS-0174 imposing a tax relating to services for the 2027 fiscal year.",
      "montant": "9 188 700 $",
-     "montantEn": null,
+     "montantEn": "$9,188,700",
      "divise": false,
      "theme": "finances"
     },
@@ -1117,7 +1212,7 @@
      "titre": "Dépôt et présentation - Projet de Règlement LAS-0174 imposant une taxe relative aux services pour l'exercice financier 2027",
      "titreEn": "Filing and presentation - Draft By-law LAS-0174 imposing a tax relating to services for the 2027 fiscal year",
      "montant": "9 188 700 $",
-     "montantEn": null,
+     "montantEn": "$9,188,700",
      "divise": false,
      "theme": "finances"
     },
@@ -1127,7 +1222,7 @@
      "titre": "Prolongation du contrat de gestion des installations aquatiques au Groupe Sodem inc. pour l'année 2027 - Appel d'offres public no. 23-19918",
      "titreEn": "Extension of the contract for the management of aquatic facilities with Groupe Sodem inc. for the year 2027 - Public call for tenders no. 23-19918",
      "montant": "1 230 215,49 $",
-     "montantEn": null,
+     "montantEn": "$1,230,215.49",
      "divise": false,
      "theme": "contrats"
     },
@@ -1203,7 +1298,7 @@
      "titre": "Adopter le second projet de résolution du projet particulier PP27-0372 en vue de permettre la démolition de deux bâtiments commerciaux situés au 3155, boulevard de l'Assomption et au 5455, rue Chauveau, ainsi que la construction d'un bâtiment mixte (résidentiel-commercial).",
      "titreEn": "Adopt the second draft resolution of the special project PP27-0372 in order to allow the demolition of two commercial buildings located at 3155, boulevard de l'Assomption and at 5455, rue Chauveau, as well as the construction of a mixed-use building (residential-commercial).",
      "montant": "1 220 700 $",
-     "montantEn": null,
+     "montantEn": "$1,220,700",
      "divise": false,
      "theme": "urbanisme"
     },
@@ -5759,6 +5854,92 @@
  ],
  "ordresDuJour": [
   {
+   "id": "CG_2026-12-17_16h00",
+   "version": 6,
+   "instance": "Conseil d'agglomération",
+   "instanceEn": "Agglomeration council",
+   "date": "2026-12-17",
+   "odj": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-12-17_16h00_FR.pdf",
+   "nPoints": 214,
+   "themes": [
+    {
+     "theme": "transport",
+     "n": 37
+    },
+    {
+     "theme": "contrats",
+     "n": 31
+    },
+    {
+     "theme": "environnement",
+     "n": 18
+    },
+    {
+     "theme": "social",
+     "n": 16
+    },
+    {
+     "theme": "culture",
+     "n": 16
+    },
+    {
+     "theme": "travaux",
+     "n": 10
+    }
+   ],
+   "points": [
+    {
+     "article": "20.22",
+     "titre": "Autoriser un soutien financier maximal de 11 000 000 $, sous forme de contribution financière, à la Société d'habitation et de développement de Montréal, pour l'acquisition d'un immeuble situé au 1400, boulevard de Maisonneuve Est dans l'arrondissement de Ville-Marie / Approuver la convention de contribution financière à cet effet Compétence Acte mixte d’agglomération :",
+     "montant": "11 000 000 $",
+     "theme": "transport",
+     "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-12-17_16h00_FR.pdf#page=12",
+     "titreEn": "Authorize maximum financial support of 11 000 000 $ in the form of financial contribution to the Montreal Housing and Development Corporation for the acquisition of a building located at 1400 boulevard de Maisonneuve East in the Ville-Marie borough"
+    },
+    {
+     "article": "20.64",
+     "titre": "Accorder un soutien financier de 5 528 395 $ à Fonds Plancher, pour des prêts de pré-développement destinés aux projets de logement social et abordable / Approuver le projet de convention à cet effet Compétence Logement social et l'aide destinée spécifiquement aux d’agglomération : sans-abri",
+     "montant": "5 528 395 $",
+     "theme": "transport",
+     "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-12-17_16h00_FR.pdf#page=25",
+     "titreEn": "Grant financial support of 5 528 395 $ to Fonds Plancher for pre-development loans intended for social and affordable housing projects"
+    },
+    {
+     "article": "20.32",
+     "titre": "Exercer l'option de la deuxième prolongation de 12 mois / Autoriser une dépense additionnelle de 4 106 731,14 $, taxes incluses, pour la location de circuits de transmission de données dans le cadre du contrat accordé à Bell Canada (CG24 0017), majorant ainsi le montant total du contrat à 15 488 634,85 $, taxes incluses Compétence Acte mixte d’agglomération :",
+     "montant": "4 106 731,14 $",
+     "theme": "contrats",
+     "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-12-17_16h00_FR.pdf#page=15",
+     "titreEn": "Exercise the option of the second renewal of 12 months and authorize an additional expense of 4 106 731,14 $, taxes included, for the rental of data transmission circuits under the contract awarded to Bell Canada (CG24 0017), thus increasing the total amount of the contract to 15 488 634,85 $, taxes included"
+    },
+    {
+     "article": "20.20",
+     "titre": "Accorder un soutien financier de 3 300 000 $ à Cité des arts du cirque, pour la réalisation de son projet d'animation et de programmation pour les années 2027, 2028 et 2029 / Approuver le projet de convention à cet effet Compétence Annexe du décret - Cité des Arts du cirque d’agglomération :",
+     "montant": "3 300 000 $",
+     "theme": "subventions",
+     "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-12-17_16h00_FR.pdf#page=11",
+     "titreEn": "Grant financial support of 3 300 000 $ to Cité des arts du cirque for the realization of its animation and programming project for the years 2027, 2028 and 2029"
+    }
+   ],
+   "phrase": "À l'ordre du jour : l'installation d'un système de soude caustique à l'usine de Pierrefonds pour 1 695 018,94 $, le remplacement de contrôles au quartier général du Service de police pour 555 904,13 $, et un contrat d'enregistrement en salle d'interrogatoires pour 1 398 838,74 $.",
+   "phraseEn": "On the agenda: installation of a caustic soda system at the Pierrefonds plant for 1 695 018,94 $, replacement of controls at police headquarters for 555 904,13 $, and an interrogation room recording contract for 1 398 838,74 $.",
+   "motsCles": [
+    "système de soude caustique",
+    "remplacement de contrôles"
+   ],
+   "motsClesEn": [
+    "caustic soda system",
+    "replacement of controls",
+    "interrogation room recording"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-17T16:06:06.411Z",
+   "motsThemes": [
+    "environnement",
+    "securite"
+   ]
+  },
+  {
    "id": "CM_2026-12-16_09h30",
    "version": 6,
    "instance": "Conseil municipal",
@@ -7267,61 +7448,17 @@
     "environnement",
     "contrats"
    ]
-  },
-  {
-   "id": "CG_2026-11-24_19h00",
-   "version": 6,
-   "instance": "Conseil d'agglomération",
-   "instanceEn": "Agglomeration council",
-   "date": "2026-11-24",
-   "odj": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_EXTRA_2026-11-24_19h00_FR.pdf",
-   "nPoints": 22,
-   "themes": [
-    {
-     "theme": "finances",
-     "n": 7
-    },
-    {
-     "theme": "social",
-     "n": 3
-    },
-    {
-     "theme": "transport",
-     "n": 2
-    },
-    {
-     "theme": "environnement",
-     "n": 1
-    },
-    {
-     "theme": "loisirs",
-     "n": 1
-    },
-    {
-     "theme": "rh",
-     "n": 1
-    }
-   ],
-   "points": [],
-   "phrase": "À l'ordre du jour : le budget 2027 de la Ville de Montréal (volet agglomération), le programme décennal d'immobilisations 2027-2036 et les contributions financières aux organismes d'agglomération.",
-   "phraseEn": "On the agenda: the 2027 budget of the City of Montreal (agglomeration component), the 2027-2036 ten-year capital program and financial contributions to agglomeration organizations.",
-   "motsCles": [
-    "programme décennal d'immobilisations",
-    "contributions financières"
-   ],
-   "motsClesEn": [
-    "ten-year capital program",
-    "financial contributions"
-   ],
-   "motsEssais": 1,
-   "genereLe": "2026-11-24T20:29:03.328Z",
-   "motsThemes": [
-    "finances",
-    null
-   ]
   }
  ],
  "enAttente": [
+  {
+   "instance": "Conseil d'agglomération",
+   "date": "2026-12-17"
+  },
+  {
+   "instance": "Conseil d'agglomération",
+   "date": "2026-12-17"
+  },
   {
    "instance": "Conseil municipal",
    "date": "2026-12-16"
@@ -7445,10 +7582,6 @@
   {
    "instance": "Comité exécutif",
    "date": "2026-11-11"
-  },
-  {
-   "instance": "Conseil d'arrondissement de Outremont",
-   "date": "2026-11-03"
   },
   {
    "instance": "Conseil d'arrondissement de Rosemont–La Petite-Patrie",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T04:24:03.020Z",
+ "generatedAt": "2026-12-17T15:56:03.091Z",
  "source": "https://ville.montreal.qc.ca/documents/Adi_Public/",
  "licence": "Documents publics de la Ville de Montréal — reproduction avec mention de la source, lecture gratuite (voir README).",
  "parametres": {
@@ -11,11 +11,11 @@
   ]
  },
  "partiel": false,
- "totalDisponible": 8643,
- "nombre": 8643,
- "nouveauxDepuisDerniereExecution": 65,
- "seancesLues": 215,
- "seancesEnAttente": 41,
+ "totalDisponible": 8669,
+ "nombre": 8669,
+ "nouveauxDepuisDerniereExecution": 26,
+ "seancesLues": 216,
+ "seancesEnAttente": 42,
  "themes": {
   "procedure": {
    "libelle": "Procédure",
@@ -86,20 +86,20 @@
    "couleur": "#0D9488"
   }
  },
- "sansTheme": 280,
+ "sansTheme": 281,
  "facettes": {
   "type": [
    {
     "valeur": "Résolution",
-    "n": 8213
+    "n": 8237
    },
    {
     "valeur": "Procès-verbal",
-    "n": 215
+    "n": 216
    },
    {
     "valeur": "Ordre du jour",
-    "n": 215
+    "n": 216
    }
   ],
   "instance": [
@@ -144,6 +144,10 @@
     "n": 275
    },
    {
+    "valeur": "Conseil d'arrondissement de Outremont",
+    "n": 272
+   },
+   {
     "valeur": "Conseil d'arrondissement de Villeray–Saint-Michel–Parc-Extension",
     "n": 272
    },
@@ -154,10 +158,6 @@
    {
     "valeur": "Conseil d'arrondissement de Anjou",
     "n": 267
-   },
-   {
-    "valeur": "Conseil d'arrondissement de Outremont",
-    "n": 246
    },
    {
     "valeur": "Conseil d'arrondissement de Pierrefonds-Roxboro",
@@ -1381,15 +1381,15 @@
   "theme": [
    {
     "valeur": "procedure",
-    "n": 1615
+    "n": 1620
    },
    {
     "valeur": "urbanisme",
-    "n": 1191
+    "n": 1192
    },
    {
     "valeur": "transport",
-    "n": 1089
+    "n": 1096
    },
    {
     "valeur": "environnement",
@@ -1397,15 +1397,15 @@
    },
    {
     "valeur": "administration",
-    "n": 564
+    "n": 566
    },
    {
     "valeur": "contrats",
-    "n": 561
+    "n": 562
    },
    {
     "valeur": "loisirs",
-    "n": 414
+    "n": 415
    },
    {
     "valeur": "culture",
@@ -1413,23 +1413,23 @@
    },
    {
     "valeur": "subventions",
-    "n": 324
+    "n": 325
    },
    {
     "valeur": "finances",
-    "n": 305
+    "n": 310
    },
    {
     "valeur": "travaux",
-    "n": 273
+    "n": 274
    },
    {
     "valeur": "immobilier",
-    "n": 268
+    "n": 269
    },
    {
     "valeur": "economie",
-    "n": 263
+    "n": 264
    },
    {
     "valeur": "honneurs",
@@ -1508,7 +1508,7 @@
   "itinerance": {
    "titre": "Itinérance et hébergement d'urgence",
    "description": "Soutien aux organismes, haltes-chaleur et refuges pour les personnes en situation d'itinérance.",
-   "n": 50
+   "n": 51
   },
   "deneigement": {
    "titre": "Déneigement",
@@ -1558,9 +1558,16 @@
    "titre": "Séance du conseil d'agglomération",
    "lien": "https://montreal.ca/evenements/seance-du-conseil-dagglomeration-102509",
    "source": "calendrier",
-   "etat": "à venir",
+   "etat": "procès-verbal non publié",
    "pv": null,
-   "odj": null
+   "odj": null,
+   "essaye": "2026-12-17",
+   "essais": [
+    {
+     "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_PV_ORDI_2026-12-17_16h00_FR.pdf",
+     "resultat": "pas un PDF — page « 404 Page introuvable - 404 not found »"
+    }
+   ]
   },
   {
    "id": "CG_2026-12-17_09h30",
@@ -1573,9 +1580,16 @@
    "titre": "Séance extraordinaire du conseil d'agglomération",
    "lien": "https://montreal.ca/evenements/seance-extraordinaire-du-conseil-dagglomeration-121157",
    "source": "calendrier",
-   "etat": "à venir",
+   "etat": "procès-verbal non publié",
    "pv": null,
-   "odj": null
+   "odj": null,
+   "essaye": "2026-12-17",
+   "essais": [
+    {
+     "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_PV_EXTRA_2026-12-17_09h30_FR.pdf",
+     "resultat": "pas un PDF — page « 404 Page introuvable - 404 not found »"
+    }
+   ]
   },
   {
    "id": "CM_2026-12-16_09h30",
@@ -1591,7 +1605,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_EXTRA_2026-12-16_09h30_FR.pdf",
@@ -1613,7 +1627,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-12-15_09h00_FR.pdf",
@@ -1635,7 +1649,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-12-14_13h00_FR.pdf",
@@ -1657,7 +1671,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-12-09_09h00_FR.pdf",
@@ -1682,7 +1696,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_PV_ORDI_2026-12-09_18h30_FR.pdf",
@@ -1704,7 +1718,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vma/CA_Vma_PV_ORDI_2026-12-08_18h30_FR.pdf",
@@ -1730,7 +1744,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ahu/CA_Ahu_PV_ORDI_2026-12-07_19h00_FR.pdf",
@@ -1752,7 +1766,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Lac/CA_Lac_PV_ORDI_2026-12-07_19h00_FR.pdf",
@@ -1774,7 +1788,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-12-07_19h00_FR.pdf",
@@ -1796,7 +1810,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-12-07_18h30_FR.pdf",
@@ -1818,7 +1832,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mtn/CA_Mtn_PV_ORDI_2026-12-07_19h00_FR.pdf",
@@ -1844,7 +1858,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pir/CA_Pir_PV_ORDI_2026-12-07_19h00_FR.pdf",
@@ -1866,7 +1880,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sld/CA_Sld_PV_ORDI_2026-12-07_19h00_FR.pdf",
@@ -1888,7 +1902,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_PV_ORDI_2026-12-07_19h00_FR.pdf",
@@ -1910,7 +1924,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-12-02_09h00_FR.pdf",
@@ -1936,7 +1950,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Anj/CA_Anj_PV_ORDI_2026-12-01_19h00_FR.pdf",
@@ -1958,7 +1972,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Cdn/CA_Cdn_PV_ORDI_2026-12-01_18h30_FR.pdf",
@@ -1980,7 +1994,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ibs/CA_Ibs_PV_ORDI_2026-12-01_19h30_FR.pdf",
@@ -2002,7 +2016,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-12-01_19h00_FR.pdf",
@@ -2024,7 +2038,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rdp/CA_Rdp_PV_ORDI_2026-12-01_19h00_FR.pdf",
@@ -2046,7 +2060,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-12-01_19h30_FR.pdf",
@@ -2068,7 +2082,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-12-01_19h00_FR.pdf",
@@ -2090,7 +2104,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Vsm/CA_Vsm_PV_ORDI_2026-12-01_18h30_FR.pdf",
@@ -2112,7 +2126,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-11-25_09h00_FR.pdf",
@@ -2134,7 +2148,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_PV_EXTRA_2026-11-24_19h00_FR.pdf",
@@ -2156,7 +2170,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_EXTRA_2026-11-24_13h00_FR.pdf",
@@ -2178,7 +2192,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_PV_ORDI_2026-11-19_16h00_FR.pdf",
@@ -2222,7 +2236,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-11-17_09h00_FR.pdf",
@@ -2244,7 +2258,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-11-16_13h00_FR.pdf",
@@ -2266,7 +2280,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-11-11_09h00_FR.pdf",
@@ -2288,7 +2302,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-11-11_08h00_FR.pdf",
@@ -2401,16 +2415,12 @@
    "source": "sondage des documents publiés",
    "preuve": "CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf",
    "nom": "Conseil d'arrondissement de Outremont",
-   "etat": "procès-verbal non publié",
-   "pv": null,
-   "odj": null,
-   "essaye": "2026-12-16",
-   "essais": [
-    {
-     "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf",
-     "resultat": "pas un PDF — page « 404 Page introuvable - 404 not found »"
-    }
-   ]
+   "etat": "lue",
+   "versionLecture": "13.2",
+   "pv": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf",
+   "odj": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf",
+   "nombreResolutions": 24,
+   "lueLe": "2026-12-17"
   },
   {
    "id": "CA_Rdp_2026-11-03_19h00",
@@ -2632,7 +2642,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Rpp/CA_Rpp_PV_ORDI_2026-11-02_19h00_FR.pdf",
@@ -2708,7 +2718,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-10-20_09h00_FR.pdf",
@@ -3142,7 +3152,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-09-22_09h00_FR.pdf",
@@ -3522,7 +3532,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-08-25_09h00_FR.pdf",
@@ -3992,7 +4002,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-06-16_09h00_FR.pdf",
@@ -4480,7 +4490,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-05-12_09h00_FR.pdf",
@@ -5326,7 +5336,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Ver/CA_Ver_PV_ORDI_2026-04-07_19h00_FR.pdf",
@@ -5854,7 +5864,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-02-17_09h00_FR.pdf",
@@ -6342,7 +6352,7 @@
    "etat": "procès-verbal non publié",
    "pv": null,
    "odj": null,
-   "essaye": "2026-12-16",
+   "essaye": "2026-12-17",
    "essais": [
     {
      "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-01-27_09h00_FR.pdf",
@@ -11872,6 +11882,607 @@
    "themeSource": "objet"
   },
   {
+   "id": "CA_Out_2026-11-03_19h00_PV",
+   "numero": null,
+   "objet": "Procès-verbal — Conseil d'arrondissement de Outremont, séance ordinaire du 2026-11-03",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Procès-verbal",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": null,
+   "dossier": null,
+   "resultat": null,
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf",
+   "sommairePdf": null,
+   "sommaireId": null,
+   "nombreResolutions": 24,
+   "nombrePages": 14,
+   "nouveau": true,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA_Out_2026-11-03_19h00_ODJ",
+   "numero": null,
+   "objet": "Ordre du jour — Conseil d'arrondissement de Outremont, séance du 2026-11-03 (28 points)",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Ordre du jour",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": null,
+   "dossier": null,
+   "resultat": null,
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf",
+   "sommairePdf": null,
+   "sommaireId": null,
+   "nouveau": true,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0245",
+   "numero": "CA26 16 0245",
+   "objet": "Adopter l'ordre du jour de la séance ordinaire du conseil d'arrondissement d'Outremont du 3 novembre 2026, à 19 h, tel que proposé",
+   "categorie": "Adopter l'ordre du jour de la séance ordinaire du conseil d'arrondissement d'Outremont du 3",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "10.03",
+   "dossier": null,
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": true,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=1",
+   "sommairePdf": null,
+   "sommaireId": null,
+   "nouveau": true,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0246",
+   "numero": "CA26 16 0246",
+   "objet": "Approuver les procès-verbaux des séances ordinaire et extraordinaire du conseil d'arrondissement d'Outremont tenues les 6 octobre 2026 (ordinaire) à 19 h et 14 octobre 2026 (extraordinaire) à 18 h",
+   "categorie": "Approuver les procès-verbaux des séances ordinaire et extraordinaire du conseil",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "10.05",
+   "dossier": null,
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": true,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=3",
+   "sommairePdf": null,
+   "sommaireId": null,
+   "nouveau": true,
+   "theme": "administration",
+   "themeSource": "defaut"
+  },
+  {
+   "id": "CA26 16 0247",
+   "numero": "CA26 16 0247",
+   "objet": "Octroyer un contrat d'un montant de 229 518,84 $, taxes incluses, à la firme d'architecture Beaupré Michaud et Associés, Architectes s.e.n.c.r.l., pour des services professionnels en architecture et en ingénierie visant la conception des plans et devis pour la restauration et la mise aux normes de la Maison Holmes-McFarlane, à la suite de l'appel d'offres public 2675-AOP-SP02 (9 soumissionnaires) - Autoriser une dépense totale de 367 230,15 $, taxes incluses, comprenant le contrat de 229 518,84 $, des contingences (20%) de 45 903,77 $, des incidences (20%) de 45 903,77 $ et une provision pour variation des quantités (20%) de 45 903,77 $ - Dépense financée à même le Programme décennal",
+   "categorie": "Octroyer un contrat d'un montant de 229 518,84 $, taxes incluses, à la firme d'architecture",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "20.01",
+   "dossier": "1260351002",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": true,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=4",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=5",
+   "sommaireId": "1260351002",
+   "nouveau": true,
+   "theme": "travaux",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0248",
+   "numero": "CA26 16 0248",
+   "objet": "Accorder une contribution financière de 2 300 $, toutes taxes applicables incluses, à l'organisme Outremont en Famille dans le cadre de leur projet de couches lavables et produits d'hygiène durables pour la période du 1er janvier au 31 décembre 2027 - Dépense financée à même le budget de fonctionnement de l'arrondissement",
+   "categorie": "Accorder une contribution financière de 2 300 $, toutes taxes applicables incluses, à l'organisme",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "20.02",
+   "dossier": "1269451003",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": true,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=5",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=16",
+   "sommaireId": "1269451003",
+   "nouveau": true,
+   "theme": "subventions",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0249",
+   "numero": "CA26 16 0249",
+   "objet": "Accepter, en vertu de l'article 85.1 de la Charte de la Ville de Montréal, métropole du Québec (RLRQ, c. C-11.4), l'offre de l'arrondissement de Villeray-Saint-Michel-Parc-Extension visant la prise en charge de l'offre de services d'une équipe de travaux publics dédiée au soutien des arrondissements relativement aux enjeux liés à l'itinérance (Brigade sociale), pour l'arrondissement d'Outremont, pour la période du 3 novembre 2026 au 31 décembre 2028",
+   "categorie": "Accepter, en vertu de l'article 85.1 de la Charte de la Ville de Montréal, métropole du Québec",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "30.01",
+   "dossier": "1269203005",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": true,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=5",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=21",
+   "sommaireId": "1269203005",
+   "nouveau": true,
+   "theme": "transport",
+   "themeSource": "objet",
+   "projets": [
+    "itinerance"
+   ]
+  },
+  {
+   "id": "CA26 16 0250",
+   "numero": "CA26 16 0250",
+   "objet": "Offrir au conseil municipal, en vertu du deuxième alinéa de l'article 85 de la Charte de la Ville de Montréal, métropole du Québec (RLRQ, c. C-11.4), de prendre en charge la réalisation des travaux de réaménagement et sécurisation de l'avenue de Vimy, entre le chemin de la Côte-Sainte- Catherine et l'avenue Peronne, située sur le réseau artériel administratif de la ville (RAAV), dans le cadre des actions du plan de mobilité durable (PMD) de l'arrondissement d'Outremont",
+   "categorie": "Offrir au conseil municipal, en vertu du deuxième alinéa de l'article 85 de la Charte de la Ville de",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "30.02",
+   "dossier": "1266965007",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": true,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=6",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=26",
+   "sommaireId": "1266965007",
+   "nouveau": true,
+   "theme": "transport",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0251",
+   "numero": "CA26 16 0251",
+   "objet": "Déposer le rapport des décisions déléguées pour le mois de septembre 2026 DÉPOSER le rapport des décisions déléguées pour le mois de septembre 2026.",
+   "categorie": "Déposer le rapport des décisions déléguées pour le mois de septembre 2026",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "30.03",
+   "dossier": "1260564008",
+   "resultat": null,
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=6",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=31",
+   "sommaireId": "1260564008",
+   "nouveau": true,
+   "theme": "administration",
+   "themeSource": "categorie"
+  },
+  {
+   "id": "CA26 16 0252",
+   "numero": "CA26 16 0252",
+   "objet": "Déposer la liste des bons de commande et des paiements sans bon de commande pour le mois de septembre 2026 DÉPOSER la liste des bons de commande et des paiements sans bon de commande pour le mois de septembre 2026.",
+   "categorie": "Déposer la liste des bons de commande et des paiements sans bon de commande pour le mois",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "30.04",
+   "dossier": "1260564009",
+   "resultat": null,
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=7",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=35",
+   "sommaireId": "1260564009",
+   "nouveau": true,
+   "theme": "finances",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0253",
+   "numero": "CA26 16 0253",
+   "objet": "Déposer la liste des achats effectués par l'entremise de cartes de crédit pour le mois de septembre 2026 DÉPOSER la liste des achats effectués par l'entremise de cartes de crédit pour le mois de septembre 2026.",
+   "categorie": "Déposer la liste des achats effectués par l'entremise de cartes de crédit pour le mois de",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "30.05",
+   "dossier": "1260564010",
+   "resultat": null,
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=7",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=39",
+   "sommaireId": "1260564010",
+   "nouveau": true,
+   "theme": "contrats",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0254",
+   "numero": "CA26 16 0254",
+   "objet": "Déposer la liste des virements de crédits pour le mois de septembre 2026 DÉPOSER la liste des virements de crédits pour le mois de septembre 2026.",
+   "categorie": "Déposer la liste des virements de crédits pour le mois de septembre 2026",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "30.06",
+   "dossier": "1260564011",
+   "resultat": null,
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=7",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=43",
+   "sommaireId": "1260564011",
+   "nouveau": true,
+   "theme": "finances",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0255",
+   "numero": "CA26 16 0255",
+   "objet": "Adoption - Règlement modifiant le Règlement relatif à la circulation et au stationnement (1171) - L'objet du règlement vise à réviser le dossier décisionnel 1265069023 afin de maintenir le stationnement sur le côté ouest de l'avenue Bloomfield uniquement entre les avenues Laurier et Fairmount",
+   "categorie": "Adoption - Règlement modifiant le Règlement relatif à la circulation et au stationnement (1171) -",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "40.01",
+   "dossier": "1265069033",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": true,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=7",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=47",
+   "sommaireId": "1265069033",
+   "nouveau": true,
+   "theme": "transport",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0256",
+   "numero": "CA26 16 0256",
+   "objet": "Adoption - Règlement modifiant le Règlement relatif à la circulation et au stationnement (1171) - L'objet du règlement vise à implanter une zone de stationnement d'une durée maximale de 15 minutes sur le côté ouest de l'avenue Querbes entre les avenues Bernard et Saint-Viateur",
+   "categorie": "Adoption - Règlement modifiant le règlement relatif à la circulation et au stationnement (1171) -",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "40.02",
+   "dossier": "1265069034",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": true,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=8",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=52",
+   "sommaireId": "1265069034",
+   "nouveau": true,
+   "theme": "transport",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0257",
+   "numero": "CA26 16 0257",
+   "objet": "Avis de motion et dépôt d'un projet de règlement - Règlement modifiant le Règlement relatif à la circulation et au stationnement (1171) - L'objet du règlement vise à implanter une zone de stationnement d'une durée maximale de 15 minutes sur le côté est de l'avenue Outremont au sud de l'avenue Thérèse-Lavoie-Roux",
+   "categorie": "Avis de motion et dépôt d'un projet de règlement - Règlement modifiant le règlement relatif à la",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "40.03",
+   "dossier": "1265069035",
+   "resultat": null,
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=8",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=56",
+   "sommaireId": "1265069035",
+   "nouveau": true,
+   "theme": "transport",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0258",
+   "numero": "CA26 16 0258",
+   "objet": "Avis de motion et dépôt d'un projet de règlement - Règlement modifiant le Règlement relatif à la circulation et au stationnement (1171) - L'objet du règlement vise établir les dates de fermeture du boulevard Dollard entre les avenues Lajoie et Van Horne et de l'avenue de l'Épée entre les avenues Fairmount et Elmwood Le projet de règlement a été déposé aux élues avec le sommaire décisionnel et est disponible à l’entrée de la salle du conseil à l’attention du public ; Conformément à l’article 356 de la Loi sur les cités et villes, (RLRQ, chap. C-19), la mairesse Caroline Braun donne un avis de motion à l’effet qu’un projet de règlement intitulé « Règlement modifiant le Règlement relatif à la",
+   "categorie": "Avis de motion et dépôt d'un projet de règlement - Règlement modifiant le règlement relatif à la",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "40.04",
+   "dossier": "1265069036",
+   "resultat": null,
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=9",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=60",
+   "sommaireId": "1265069036",
+   "nouveau": true,
+   "theme": "transport",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0259",
+   "numero": "CA26 16 0259",
+   "objet": "Avis de motion et dépôt d'un projet de règlement - Règlement portant sur l'approbation du budget de fonctionnement de la Société de développement commercial Laurier Ouest - Outremont pour la période du 1er janvier au 31 décembre 2027, et imposant une cotisation à ses membres Le projet de règlement a été déposé aux élues avec le sommaire décisionnel et est disponible à l’entrée de la salle du conseil à l’attention du public ; Conformément à l’article 356 de la Loi sur les cités et villes, (RLRQ, chap. C-19), la mairesse Caroline Braun donne un avis de motion à l’effet qu’un projet de règlement intitulé « Règlement portant sur l'approbation du budget de fonctionnement de la SDC Laurier Ouest -",
+   "categorie": "Avis de motion et dépôt d'un projet de règlement - Règlement portant sur l'approbation du budget",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "40.05",
+   "dossier": "1269943003",
+   "resultat": null,
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=9",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=65",
+   "sommaireId": "1269943003",
+   "nouveau": true,
+   "theme": "transport",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0260",
+   "numero": "CA26 16 0260",
+   "objet": "Avis de motion et dépôt d'un projet de règlement - Règlement sur la taxe relative aux services (exercice financier 2027) de l'arrondissement d'Outremont - L'objet de ce règlement est d'imposer et de prélever, sur tout immeuble imposable porté au rôle de l'évaluation foncière et situé dans l'arrondissement, une taxe spéciale relative aux services, au taux de 0,0469 $ par 100 $ appliqué sur la valeur imposable de l'immeuble",
+   "categorie": "Avis de motion et dépôt d'un projet de règlement - Règlement sur la taxe relative aux services",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "40.06",
+   "dossier": "1263711019",
+   "resultat": null,
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=9",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=71",
+   "sommaireId": "1263711019",
+   "nouveau": true,
+   "theme": "finances",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0261",
+   "numero": "CA26 16 0261",
+   "objet": "Avis de motion et dépôt d'un projet de règlement - Règlement sur les tarifs (exercice financier 2027) de l'arrondissement d'Outremont - L'objet de ce règlement vise à adopter les tarifs applicables aux biens et services de l'arrondissement pour l'année 2027 Le projet de règlement a été déposé aux élues avec le sommaire décisionnel et est disponible à l’entrée de la salle du conseil à l’attention du public ; Conformément à l’article 356 de la Loi sur les cités et villes, (RLRQ, chap. C-19), la mairesse Caroline Braun donne un avis de motion à l’effet qu’un projet de règlement intitulé « Règlement sur les tarifs (exercice financier 2027) » sera adopté au cours d’une prochaine séance du conseil",
+   "categorie": "Avis de motion et dépôt d'un projet de règlement - Règlement sur les tarifs (exercice financier",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "40.07",
+   "dossier": "1263711021",
+   "resultat": null,
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=10",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=77",
+   "sommaireId": "1263711021",
+   "nouveau": true,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0262",
+   "numero": "CA26 16 0262",
+   "objet": "Avis de motion et dépôt d'un projet de règlement - Règlement autorisant un emprunt de 1 200 000 $ pour financer le Programme d'aménagement des parcs de l'arrondissement d'Outremont - Programme décennal d'immobilisations (PDI) 2027-2036 Le projet de règlement a été déposé aux élues avec le sommaire décisionnel et est disponible à l’entrée de la salle du conseil à l’attention du public ; Conformément à l’article 356 de la Loi sur les cités et villes, (RLRQ, chap. C-19), la mairesse Caroline Braun donne un avis de motion à l’effet qu’un projet de règlement intitulé « Règlement autorisant un emprunt de 1 200 000 $ pour financer les travaux d’aménagement de parcs de l’arrondissement d’Outremont »",
+   "categorie": "Avis de motion et dépôt d'un projet de règlement - Règlement autorisant un emprunt de 1 200",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "40.08",
+   "dossier": "1263711025",
+   "resultat": null,
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=10",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=82",
+   "sommaireId": "1263711025",
+   "nouveau": true,
+   "theme": "loisirs",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0263",
+   "numero": "CA26 16 0263",
+   "objet": "Avis de motion et dépôt d'un projet de règlement - Règlement autorisant un emprunt de 4 400 000 $ afin de financer les travaux prévus au Programme de protection de bâtiments de l'arrondissement - Programme décennal d'immobilisations (PDI) 2027-2036",
+   "categorie": "Avis de motion et dépôt d'un projet de règlement - Règlement autorisant un emprunt de 4 400",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "40.09",
+   "dossier": "1263711026",
+   "resultat": null,
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=10",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=88",
+   "sommaireId": "1263711026",
+   "nouveau": true,
+   "theme": "finances",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0264",
+   "numero": "CA26 16 0264",
+   "objet": "Avis de motion et dépôt d'un projet de règlement - Règlement autorisant un emprunt de 444 000 $ pour l'acquisition et le remplacement d'équipements et de mobilier urbain - Programme décennal d'immobilisations (PDI) 2027-2036 Le projet de règlement a été déposé aux élues avec le sommaire décisionnel et est disponible à l’entrée de la salle du conseil à l’attention du public ; Conformément à l’article 356 de la Loi sur les cités et villes, (RLRQ, chap. C-19), la mairesse Caroline Braun donne un avis de motion à l’effet qu’un projet de règlement intitulé « Règlement autorisant un emprunt de 444 000 $ pour l'acquisition et le remplacement d'équipements et de mobilier urbain » sera adopté au",
+   "categorie": "Avis de motion et dépôt d'un projet de règlement - Règlement autorisant un emprunt de 444 000",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "40.10",
+   "dossier": "1263711027",
+   "resultat": null,
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=11",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=94",
+   "sommaireId": "1263711027",
+   "nouveau": true,
+   "theme": "finances",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0265",
+   "numero": "CA26 16 0265",
+   "objet": "Édicter les ordonnances pour la programmation d'événements publics à venir sur le territoire de l'arrondissement d'Outremont pour les mois de novembre 2026 et mars 2027",
+   "categorie": "Édicter les ordonnances pour la programmation d'événements publics à venir sur le territoire de",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "40.11",
+   "dossier": "1266737021",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": true,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=11",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=100",
+   "sommaireId": "1266737021",
+   "nouveau": true,
+   "theme": "economie",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0266",
+   "numero": "CA26 16 0266",
+   "objet": "Adopter, en vertu du Règlement concernant les plans d'implantation et d'intégration architecturale (AO-530), une résolution visant une demande d'approbation d'un plan d'implantation et d'intégration architecturale (PIIA) pour l'immeuble situé au 258, avenue Willowdale",
+   "categorie": "Adopter, en vertu du Règlement concernant les plans d'implantation et d'intégration architecturale",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "47.01",
+   "dossier": "1265753024",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": true,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=12",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=106",
+   "sommaireId": "1265753024",
+   "nouveau": true,
+   "theme": "urbanisme",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0267",
+   "numero": "CA26 16 0267",
+   "objet": "Rendre une décision par résolution pour l'immeuble situé au 945, 947, 949 et 949A, avenue Davaar relativement à une demande d'occupation permanente du domaine public, et ce, conformément à l'article 4 du Règlement sur l'occupation du domaine public (AO-48)",
+   "categorie": "Rendre une décision par résolution pour l'immeuble situé au 945, 947, 949 et 949A, avenue",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "47.02",
+   "dossier": "1268358002",
+   "resultat": "Adoptée à l'unanimité",
+   "dissidences": [],
+   "voteEnregistre": true,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=12",
+   "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=111",
+   "sommaireId": "1268358002",
+   "nouveau": true,
+   "theme": "immobilier",
+   "themeSource": "objet"
+  },
+  {
+   "id": "CA26 16 0268",
+   "numero": "CA26 16 0268",
+   "objet": "Dépôt du procès-verbal de correction modifiant la résolution CA26 160223 en remplaçant la date de la séance ordinaire du mois de septembre 2027 par le mercredi 1er septembre 2027 DÉPOSER le procès-verbal de correction modifiant la résolution CA26 160223 en remplaçant la date de la séance ordinaire du mois de septembre 2027 par le mercredi 1er septembre 2027. PROCÈS-VERBAL DE CORRECTION RÉSOLUTION CA26 160223 DE LA SÉANCE ORDINAIRE DU CONSEIL D’ARRONDISSEMENT TENUE LE 6 OCTOBRE 2026",
+   "categorie": "Levée de la séance",
+   "date": "2026-11-03",
+   "annee": "2026",
+   "type": "Résolution",
+   "instance": "Conseil d'arrondissement de Outremont",
+   "seanceId": "CA_Out_2026-11-03_19h00",
+   "unite": null,
+   "article": "70.01",
+   "dossier": null,
+   "resultat": null,
+   "dissidences": [],
+   "voteEnregistre": false,
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=13",
+   "sommairePdf": null,
+   "sommaireId": null,
+   "nouveau": true,
+   "theme": "procedure",
+   "themeSource": "objet"
+  },
+  {
    "id": "CA_Rdp_2026-11-03_19h00_PV",
    "numero": null,
    "objet": "Procès-verbal — Conseil d'arrondissement de Rivière-des-Prairies–Pointe-aux-Trembles, séance ordinaire du 2026-11-03",
@@ -16366,7 +16977,7 @@
    "sommaireId": null,
    "nombreResolutions": 38,
    "nombrePages": 14,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -16388,7 +16999,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -16411,7 +17022,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=1",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -16434,7 +17045,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=1",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -16457,7 +17068,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=2",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "honneurs",
    "themeSource": "objet"
   },
@@ -16480,7 +17091,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=2",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "honneurs",
    "themeSource": "objet"
   },
@@ -16503,7 +17114,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=2",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "unite"
   },
@@ -16526,7 +17137,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=2",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "unite"
   },
@@ -16549,7 +17160,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=3",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "categorie"
   },
@@ -16572,7 +17183,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=3",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=9",
    "sommaireId": "1265459080",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -16595,7 +17206,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=3",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=12",
    "sommaireId": "1261526012",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "culture",
    "themeSource": "objet"
   },
@@ -16618,7 +17229,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=3",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=17",
    "sommaireId": "1262484028",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "honneurs",
    "themeSource": "objet"
   },
@@ -16641,7 +17252,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=4",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=20",
    "sommaireId": "1269154001",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "contrats",
    "themeSource": "objet"
   },
@@ -16664,7 +17275,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=4",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=24",
    "sommaireId": "1267151026",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "contrats",
    "themeSource": "objet"
   },
@@ -16687,7 +17298,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=5",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=30",
    "sommaireId": "1269103005",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "contrats",
    "themeSource": "objet"
   },
@@ -16710,7 +17321,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=5",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=34",
    "sommaireId": "1267475014",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "subventions",
    "themeSource": "objet"
   },
@@ -16733,7 +17344,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=5",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=39",
    "sommaireId": "1265480013",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "honneurs",
    "themeSource": "objet"
   },
@@ -16756,7 +17367,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=5",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=43",
    "sommaireId": "1267475013",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "loisirs",
    "themeSource": "objet"
   },
@@ -16779,7 +17390,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=6",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=48",
    "sommaireId": "1265480014",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "honneurs",
    "themeSource": "objet"
   },
@@ -16802,7 +17413,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=6",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=52",
    "sommaireId": "1265480015",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "subventions",
    "themeSource": "objet"
   },
@@ -16825,7 +17436,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=6",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=56",
    "sommaireId": "1261526011",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "culture",
    "themeSource": "objet"
   },
@@ -16848,7 +17459,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=7",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=60",
    "sommaireId": "1268891019",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "honneurs",
    "themeSource": "objet"
   },
@@ -16871,7 +17482,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=7",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=65",
    "sommaireId": "1262484022",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -16894,7 +17505,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=7",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=69",
    "sommaireId": "1268797005",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "categorie"
   },
@@ -16917,7 +17528,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=8",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=73",
    "sommaireId": "1265459087",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -16940,7 +17551,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=8",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=76",
    "sommaireId": "1265459088",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -16963,7 +17574,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=8",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=80",
    "sommaireId": "1263035012",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "unite"
   },
@@ -16986,7 +17597,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=9",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=83",
    "sommaireId": "1263035009",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "finances",
    "themeSource": "objet"
   },
@@ -17009,7 +17620,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=9",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=83",
    "sommaireId": "1263035009",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "finances",
    "themeSource": "objet"
   },
@@ -17032,7 +17643,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=9",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=91",
    "sommaireId": "1265459085",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -17055,7 +17666,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=11",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -17078,7 +17689,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=11",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -17101,7 +17712,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=11",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=96",
    "sommaireId": "1265459084",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -17124,7 +17735,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=12",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=100",
    "sommaireId": "1265459083",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -17147,7 +17758,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=12",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=104",
    "sommaireId": "1265459082",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -17170,7 +17781,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=12",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=108",
    "sommaireId": "1265459081",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -17193,7 +17804,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=13",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=112",
    "sommaireId": "1265479010",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "social",
    "themeSource": "objet"
   },
@@ -17216,7 +17827,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=13",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=115",
    "sommaireId": "1265459086",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -17239,7 +17850,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=13",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_ODJ_LPP_ORDI_2026-11-02_19h00_FR.pdf#page=119",
    "sommaireId": "1262484021",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -17262,7 +17873,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Las/CA_Las_PV_ORDI_2026-11-02_19h00_FR.pdf#page=14",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "unite"
   },
@@ -17286,7 +17897,7 @@
    "sommaireId": null,
    "nombreResolutions": 23,
    "nombrePages": 16,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -17308,7 +17919,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_ODJP_ORDI_2026-11-02_18h30_FR.pdf",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -17331,7 +17942,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=1",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -17354,7 +17965,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=3",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "defaut"
   },
@@ -17377,7 +17988,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=4",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "categorie"
   },
@@ -17400,7 +18011,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=4",
    "sommairePdf": null,
    "sommaireId": null,
-   "nouveau": true,
+   "nouveau": false,
    "theme": "administration",
    "themeSource": "defaut"
   },
@@ -17423,7 +18034,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=4",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_ODJP_ORDI_2026-11-02_18h30_FR.pdf#page=4",
    "sommaireId": "1268945002",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "economie",
    "themeSource": "objet"
   },
@@ -17446,7 +18057,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=5",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_ODJP_ORDI_2026-11-02_18h30_FR.pdf#page=9",
    "sommaireId": "1269686004",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "contrats",
    "themeSource": "objet"
   },
@@ -17469,7 +18080,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=5",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_ODJP_ORDI_2026-11-02_18h30_FR.pdf#page=16",
    "sommaireId": "1260616002",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "procedure",
    "themeSource": "objet"
   },
@@ -17492,7 +18103,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=6",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_ODJP_ORDI_2026-11-02_18h30_FR.pdf#page=21",
    "sommaireId": "1260054007",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -17515,7 +18126,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=6",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_ODJP_ORDI_2026-11-02_18h30_FR.pdf#page=25",
    "sommaireId": "1268293005",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "finances",
    "themeSource": "objet"
   },
@@ -17538,7 +18149,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=6",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_ODJP_ORDI_2026-11-02_18h30_FR.pdf#page=29",
    "sommaireId": "1268945001",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -17561,7 +18172,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=6",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_ODJP_ORDI_2026-11-02_18h30_FR.pdf#page=33",
    "sommaireId": "1264525005",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "finances",
    "themeSource": "objet"
   },
@@ -17584,7 +18195,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=7",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_ODJP_ORDI_2026-11-02_18h30_FR.pdf#page=37",
    "sommaireId": "1268409014",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -17607,7 +18218,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=7",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_ODJP_ORDI_2026-11-02_18h30_FR.pdf#page=43",
    "sommaireId": "1264252007",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet"
   },
@@ -17630,7 +18241,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=8",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_ODJP_ORDI_2026-11-02_18h30_FR.pdf#page=49",
    "sommaireId": "1260225006",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "transport",
    "themeSource": "objet",
    "projets": [
@@ -17656,7 +18267,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=8",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_ODJP_ORDI_2026-11-02_18h30_FR.pdf#page=53",
    "sommaireId": "1265092013",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -17679,7 +18290,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=9",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_ODJP_ORDI_2026-11-02_18h30_FR.pdf#page=60",
    "sommaireId": "1265092014",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -17702,7 +18313,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=10",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_ODJP_ORDI_2026-11-02_18h30_FR.pdf#page=66",
    "sommaireId": "1260054001",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -17725,7 +18336,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=11",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_ODJP_ORDI_2026-11-02_18h30_FR.pdf#page=72",
    "sommaireId": "1268208002",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -17748,7 +18359,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=12",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_ODJP_ORDI_2026-11-02_18h30_FR.pdf#page=79",
    "sommaireId": "1265092018",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -17771,7 +18382,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=13",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_ODJP_ORDI_2026-11-02_18h30_FR.pdf#page=85",
    "sommaireId": "1268208003",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -17794,7 +18405,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=14",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_ODJP_ORDI_2026-11-02_18h30_FR.pdf#page=92",
    "sommaireId": "1268208006",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -17817,7 +18428,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=14",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_ODJP_ORDI_2026-11-02_18h30_FR.pdf#page=98",
    "sommaireId": "1268208005",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "urbanisme",
    "themeSource": "objet"
   },
@@ -17840,7 +18451,7 @@
    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_PV_ORDI_2026-11-02_18h30_FR.pdf#page=15",
    "sommairePdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Mhm/CA_Mhm_ODJP_ORDI_2026-11-02_18h30_FR.pdf#page=104",
    "sommaireId": "1260616001",
-   "nouveau": true,
+   "nouveau": false,
    "theme": "rh",
    "themeSource": "objet"
   },

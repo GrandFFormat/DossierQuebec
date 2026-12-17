@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T04:34:39.741Z",
+ "generatedAt": "2026-12-17T16:05:13.982Z",
  "modele": "claude-opus-5",
  "genereParIA": true,
  "avertissement": "Résumés produits automatiquement à partir du texte du sommaire décisionnel quand il est publié (source « sommaire »), sinon du texte de la résolution elle-même (source « resolution »), sans jugement de valeur et sans ajout extérieur au document. En cas d'écart, le PDF officiel fait foi.",
@@ -7,17 +7,17 @@
   "annee": "2026",
   "max": 40,
   "batch": true,
-  "depuis": "2026-10-17",
+  "depuis": "2026-10-18",
   "plafond": 120
  },
- "nombre": 9803,
- "genereCetteFois": 55,
+ "nombre": 9823,
+ "genereCetteFois": 20,
  "echecs": [],
  "cout": {
   "devise": "USD",
-  "montant": 0.8488,
-  "jetonsEntree": 229016,
-  "jetonsSortie": 22103
+  "montant": 0.3446,
+  "jetonsEntree": 95588,
+  "jetonsSortie": 8453
  },
  "resumes": [
   {
@@ -8017,6 +8017,532 @@
    "jetons": {
     "entree": 2921,
     "sortie": 237
+   }
+  },
+  {
+   "id": "1260564009",
+   "numero": "1260564009",
+   "resolution": "CA26 16 0252",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Déposer la liste des bons de commande et des paiements sans bon de commande pour le mois de septembre 2026 DÉPOSER la liste des bons de commande et des paiements sans bon de commande pour le mois de septembre 2026.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=35",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont dépose devant son conseil la liste des bons de commande et des paiements sans bon de commande du mois de septembre 2026, un rapport mensuel exigé par son règlement de délégation de pouvoirs aux fonctionnaires.",
+    "La liste sera publiée sur Montreal.ca, avec les ordres du jour et procès-verbaux de l'arrondissement."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T16:05:13.978Z",
+   "jetons": {
+    "entree": 3490,
+    "sortie": 229
+   }
+  },
+  {
+   "id": "1263711025",
+   "numero": "1263711025",
+   "resolution": "CA26 16 0262",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Avis de motion et dépôt d'un projet de règlement - Règlement autorisant un emprunt de 1 200 000 $ pour financer le Programme d'aménagement des parcs de l'arrondissement d'Outremont - Programme décennal d'immobilisations (PDI) 2027-2036 Le projet de règlement a été déposé aux élues avec le sommaire décisionnel et est disponible à l’entrée de la salle du conseil à l’attention du public ; Conformément à l’article 356 de la Loi sur les cités et villes, (RLRQ, chap. C-19), la mairesse Caroline Braun donne un avis de motion à l’effet qu’un projet de règlement intitulé « Règlement autorisant un emprunt de 1 200 000 $ pour financer les travaux d’aménagement de parcs de l’arrondissement d’Outremont »",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=82",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont amorce un emprunt de 1 200 000 $ pour financer l'aménagement de ses parcs.",
+    "L'argent couvre trois années du programme décennal d'immobilisations 2027-2036 : 200 000 $ en 2027, 500 000 $ en 2028 et 500 000 $ en 2029.",
+    "Les dépenses seront à la charge des citoyens de l'arrondissement d'Outremont; aucune subvention n'est prévue.",
+    "Le terme de l'emprunt ne pourra pas dépasser 20 ans.",
+    "Il s'agit ici de l'avis de motion et du dépôt du projet de règlement, le 3 novembre 2026; l'adoption est prévue le 1er décembre 2026.",
+    "Le règlement devra ensuite être approuvé par le ministère (MAMH), mais il n'est pas soumis à l'approbation des personnes habiles à voter."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "1 200 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T16:05:13.978Z",
+   "jetons": {
+    "entree": 4915,
+    "sortie": 413
+   }
+  },
+  {
+   "id": "CA26 16 0246",
+   "numero": null,
+   "resolution": "CA26 16 0246",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Approuver les procès-verbaux des séances ordinaire et extraordinaire du conseil d'arrondissement d'Outremont tenues les 6 octobre 2026 (ordinaire) à 19 h et 14 octobre 2026 (extraordinaire) à 18 h",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_PV_ORDI_2026-11-03_19h00_FR.pdf#page=3",
+   "source": "resolution",
+   "puces": [
+    "Le conseil d'arrondissement d'Outremont approuve les procès-verbaux de deux de ses séances : celle du 6 octobre 2026 (ordinaire, 19 h) et celle du 14 octobre 2026 (extraordinaire, 18 h)."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T16:05:13.978Z",
+   "jetons": {
+    "entree": 1825,
+    "sortie": 183
+   }
+  },
+  {
+   "id": "1268358002",
+   "numero": "1268358002",
+   "resolution": "CA26 16 0267",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Rendre une décision par résolution pour l'immeuble situé au 945, 947, 949 et 949A, avenue Davaar relativement à une demande d'occupation permanente du domaine public, et ce, conformément à l'article 4 du Règlement sur l'occupation du domaine public (AO-48)",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=111",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont autorise un escalier à empiéter en permanence sur le domaine public devant le 945, 947, 949 et 949A, avenue Davaar.",
+    "L'empiètement touche 0,26 m² et existe depuis la construction de l'immeuble; la décision le régularise.",
+    "Des travaux de remplacement des marches et contre-marches de l'escalier d'entrée sont prévus, sans changer son implantation ni l'empiètement.",
+    "Le tarif calculé (15 % de la valeur du domaine public occupé) est de 28,28 $, mais le prix minimum exigé pour une occupation permanente est de 116 $ par exercice financier.",
+    "Le premier paiement couvre l'année où l'occupation commence; les années suivantes sont perçues comme la taxe foncière."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "116,00 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T16:05:13.978Z",
+   "jetons": {
+    "entree": 4299,
+    "sortie": 370
+   }
+  },
+  {
+   "id": "1260564010",
+   "numero": "1260564010",
+   "resolution": "CA26 16 0253",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Déposer la liste des achats effectués par l'entremise de cartes de crédit pour le mois de septembre 2026 DÉPOSER la liste des achats effectués par l'entremise de cartes de crédit pour le mois de septembre 2026.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=39",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont dépose devant son conseil la liste des achats faits par cartes de crédit en septembre 2026.",
+    "Il s'agit d'un dépôt d'information : aucune dépense n'est autorisée et aucun montant n'est indiqué.",
+    "La liste sera publiée sur Montreal.ca, avec les ordres du jour et procès-verbaux de l'arrondissement."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T16:05:13.978Z",
+   "jetons": {
+    "entree": 3736,
+    "sortie": 230
+   }
+  },
+  {
+   "id": "1269451003",
+   "numero": "1269451003",
+   "resolution": "CA26 16 0248",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Accorder une contribution financière de 2 300 $, toutes taxes applicables incluses, à l'organisme Outremont en Famille dans le cadre de leur projet de couches lavables et produits d'hygiène durables pour la période du 1er janvier au 31 décembre 2027 - Dépense financée à même le budget de fonctionnement de l'arrondissement",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=16",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont verse 2 300 $, taxes incluses, à l'organisme Outremont en Famille pour l'année 2027.",
+    "L'argent sert à subventionner l'achat de couches lavables et de produits d'hygiène durables par les résidents d'Outremont.",
+    "Une famille peut obtenir jusqu'à 300 $ par année pour des couches lavables, ou 400 $ si elle est à faible revenu.",
+    "Pour les produits d'hygiène menstruelle durables : jusqu'à 100 $ par année, ou 150 $ à faible revenu. Pour les produits d'incontinence : 150 $, ou 200 $ à faible revenu.",
+    "Le programme couvre la période du 1er janvier au 31 décembre 2027 et est payé à même le budget de fonctionnement de l'arrondissement.",
+    "L'organisme devra remettre à l'arrondissement un rapport trimestriel sur les subventions accordées et le profil des bénéficiaires, puis un rapport final.",
+    "Une convention entre l'arrondissement et l'organisme sera signée par la secrétaire d'arrondissement."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "2 300 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T16:05:13.979Z",
+   "jetons": {
+    "entree": 5545,
+    "sortie": 482
+   }
+  },
+  {
+   "id": "1266965007",
+   "numero": "1266965007",
+   "resolution": "CA26 16 0250",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Offrir au conseil municipal, en vertu du deuxième alinéa de l'article 85 de la Charte de la Ville de Montréal, métropole du Québec (RLRQ, c. C-11.4), de prendre en charge la réalisation des travaux de réaménagement et sécurisation de l'avenue de Vimy, entre le chemin de la Côte-Sainte- Catherine et l'avenue Peronne, située sur le réseau artériel administratif de la ville (RAAV), dans le cadre des actions du plan de mobilité durable (PMD) de l'arrondissement d'Outremont",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=26",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont propose au conseil municipal de prendre lui-même en charge les travaux de réaménagement et de sécurisation de l'avenue de Vimy, entre le chemin de la Côte-Sainte-Catherine et l'avenue Peronne, une rue qui relève normalement de la Ville-centre.",
+    "Le projet prévoit d'étudier l'ajout d'un lien cyclable sur de Vimy pour rejoindre les réseaux existants sur Lajoie et Côte-Sainte-Catherine / Vincent-d'Indy.",
+    "Au menu des aménagements : sécurisation des intersections, redressement de la courbe à l'intersection Vimy / Kelvin avec une intersection surélevée, voies de circulation plus étroites et plus de confort pour les piétons.",
+    "Les abords du parc Jacques-Parizeau pourraient être revus; le verdissement en saillie sera évalué, mais l'arrondissement veut en limiter l'ajout à cause des coûts d'entretien.",
+    "Les travaux touchent la surface de la rue seulement : pas de reprise des infrastructures souterraines, sauf quelques entrées de service en plomb et le drainage nécessaire.",
+    "Le Service de l'urbanisme et de la mobilité verse une subvention de 1 580 000 $ (net de taxes) pour le projet.",
+    "Échéancier prévu : conception de novembre 2026 à janvier 2027, appel d'offres en février 2027, octroi du contrat en avril 2027 et travaux de mai à août 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "1 580 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T16:05:13.979Z",
+   "jetons": {
+    "entree": 4924,
+    "sortie": 632
+   }
+  },
+  {
+   "id": "1266737021",
+   "numero": "1266737021",
+   "resolution": "CA26 16 0265",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Édicter les ordonnances pour la programmation d'événements publics à venir sur le territoire de l'arrondissement d'Outremont pour les mois de novembre 2026 et mars 2027",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=100",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont autorise deux événements publics sur le domaine public et permet les dérogations aux règlements sur les parcs, le bruit, l'occupation de la voie publique, les nuisances et le stationnement.",
+    "Le 8 novembre 2026 : défilé « Hachnasat Sefer Torah » de la congrégation Kehal Toldos Yakov Yosef, sur les avenues Durocher et Lajoie, avec musique et danse jusqu'à la synagogue. Environ 250 personnes attendues.",
+    "Les avenues Lajoie et Durocher seront fermées le temps du défilé, selon le trajet proposé. Aucune prière ni cérémonie religieuse sur la voie publique.",
+    "Du 1er au 6 mars 2027 : Festival OUF! Off Casteliers, consacré aux arts de la marionnette, au parc et au pavillon Saint-Viateur, réservé pour toute la durée. Environ 200 personnes par jour.",
+    "Les organisateurs du Festival OUF! reçoivent un prêt de matériel de l'arrondissement.",
+    "Les événements sont gratuits et ouverts à tous. Les promoteurs doivent installer les avis de fermeture de rues 10 jours d'avance et prévenir résidents et commerçants.",
+    "Les coûts du soutien de la Ville sont absorbés dans les budgets de fonctionnement existants."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T16:05:13.979Z",
+   "jetons": {
+    "entree": 6179,
+    "sortie": 573
+   }
+  },
+  {
+   "id": "1260564008",
+   "numero": "1260564008",
+   "resolution": "CA26 16 0251",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Déposer le rapport des décisions déléguées pour le mois de septembre 2026 DÉPOSER le rapport des décisions déléguées pour le mois de septembre 2026.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=31",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'arrondissement d'Outremont prend acte du dépôt du rapport des décisions prises par des fonctionnaires en septembre 2026, une formalité mensuelle de reddition de comptes."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T16:05:13.979Z",
+   "jetons": {
+    "entree": 3374,
+    "sortie": 164
+   }
+  },
+  {
+   "id": "1265753024",
+   "numero": "1265753024",
+   "resolution": "CA26 16 0266",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Adopter, en vertu du Règlement concernant les plans d'implantation et d'intégration architecturale (AO-530), une résolution visant une demande d'approbation d'un plan d'implantation et d'intégration architecturale (PIIA) pour l'immeuble situé au 258, avenue Willowdale",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=106",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont autorise le remplacement de 12 fenêtres aux quatre coins de l'immeuble du 258, avenue Willowdale, un immeuble à logements construit en 1938.",
+    "Les nouvelles fenêtres seront en aluminium, de type guillotine 50/50.",
+    "L'autorisation vient avec une réserve : les fenêtres doivent reprendre exactement les caractéristiques approuvées au permis de 2013 (dimensions, proportions, subdivisions, matériaux, couleurs, détails).",
+    "Le propriétaire voulait retirer les barrotins horizontaux pour plus de lumière naturelle; le comité consultatif d'urbanisme note que l'horizontalité est essentielle à l'esthétique Streamline du bâtiment.",
+    "Le bâtiment est reconnu comme « témoin architectural significatif » et se trouve dans l'unité de paysage « 3.1 Willowdale ».",
+    "Le comité consultatif d'urbanisme a recommandé l'acceptation à l'unanimité le 9 septembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T16:05:13.979Z",
+   "jetons": {
+    "entree": 4333,
+    "sortie": 463
+   }
+  },
+  {
+   "id": "1260351002",
+   "numero": "1260351002",
+   "resolution": "CA26 16 0247",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Octroyer un contrat d'un montant de 229 518,84 $, taxes incluses, à la firme d'architecture Beaupré Michaud et Associés, Architectes s.e.n.c.r.l., pour des services professionnels en architecture et en ingénierie visant la conception des plans et devis pour la restauration et la mise aux normes de la Maison Holmes-McFarlane, à la suite de l'appel d'offres public 2675-AOP-SP02 (9 soumissionnaires) - Autoriser une dépense totale de 367 230,15 $, taxes incluses, comprenant le contrat de 229 518,84 $, des contingences (20%) de 45 903,77 $, des incidences (20%) de 45 903,77 $ et une provision pour variation des quantités (20%) de 45 903,77 $ - Dépense financée à même le Programme décennal",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=5",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont accorde un contrat de 229 518,84 $ à la firme Beaupré Michaud et Associés, Architectes, pour préparer les plans et devis de restauration et de mise aux normes de la Maison Holmes-McFarlane.",
+    "La dépense totale autorisée atteint 367 230,15 $, incluant 45 903,77 $ de contingences, 45 903,77 $ d'incidences et 45 903,77 $ pour la variation des quantités.",
+    "Le bâtiment, inoccupé depuis plus de vingt ans, est en détérioration et nécessite des interventions pour sa stabilisation et sa conservation.",
+    "Ce mandat couvre seulement la première phase : restaurer et mettre aux normes le bâtiment de base, avant une éventuelle réoccupation.",
+    "Le contrat touche l'architecture patrimoniale, la structure, la mécanique, l'électricité, le génie civil et la gestion des matières dangereuses.",
+    "Neuf soumissions ont été reçues à l'appel d'offres public lancé le 26 août 2026; l'offre retenue est inférieure de 270 622,41 $ à l'estimation de 500 141,25 $.",
+    "La dépense est financée entièrement par l'arrondissement, à même son Programme décennal d'immobilisations."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "229 518,84 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T16:05:13.979Z",
+   "jetons": {
+    "entree": 7827,
+    "sortie": 548
+   }
+  },
+  {
+   "id": "1260564011",
+   "numero": "1260564011",
+   "resolution": "CA26 16 0254",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Déposer la liste des virements de crédits pour le mois de septembre 2026 DÉPOSER la liste des virements de crédits pour le mois de septembre 2026.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=43",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont dépose devant son conseil la liste des virements de crédits faits en septembre 2026, c'est-à-dire les sommes déplacées d'un poste budgétaire à un autre.",
+    "Le document ne contient aucun montant ni aucune nouvelle dépense : il sert uniquement à informer les élus des ajustements au budget initial.",
+    "La liste sera publiée sur Montreal.ca, avec les ordres du jour et procès-verbaux de l'arrondissement."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T16:05:13.979Z",
+   "jetons": {
+    "entree": 3325,
+    "sortie": 263
+   }
+  },
+  {
+   "id": "1263711021",
+   "numero": "1263711021",
+   "resolution": "CA26 16 0261",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Avis de motion et dépôt d'un projet de règlement - Règlement sur les tarifs (exercice financier 2027) de l'arrondissement d'Outremont - L'objet de ce règlement vise à adopter les tarifs applicables aux biens et services de l'arrondissement pour l'année 2027 Le projet de règlement a été déposé aux élues avec le sommaire décisionnel et est disponible à l’entrée de la salle du conseil à l’attention du public ; Conformément à l’article 356 de la Loi sur les cités et villes, (RLRQ, chap. C-19), la mairesse Caroline Braun donne un avis de motion à l’effet qu’un projet de règlement intitulé « Règlement sur les tarifs (exercice financier 2027) » sera adopté au cours d’une prochaine séance du conseil",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=77",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont prépare ses nouveaux tarifs pour les biens et services qu'il offre en 2027.",
+    "La grande majorité des tarifs augmentent de 4 %, conformément au budget 2027 adopté le 14 octobre 2026.",
+    "Le conseil reçoit le projet de règlement et annonce qu'il sera adopté lors d'une séance ultérieure.",
+    "L'adoption du règlement est prévue le 1er décembre 2026, avec un avis public d'entrée en vigueur en décembre 2026.",
+    "Les nouveaux tarifs s'appliqueraient à partir du 1er janvier 2027.",
+    "Les revenus prévus au budget 2027 de l'arrondissement dépendent de l'application de ces tarifs."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T16:05:13.979Z",
+   "jetons": {
+    "entree": 4771,
+    "sortie": 349
+   }
+  },
+  {
+   "id": "1269203005",
+   "numero": "1269203005",
+   "resolution": "CA26 16 0249",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Accepter, en vertu de l'article 85.1 de la Charte de la Ville de Montréal, métropole du Québec (RLRQ, c. C-11.4), l'offre de l'arrondissement de Villeray-Saint-Michel-Parc-Extension visant la prise en charge de l'offre de services d'une équipe de travaux publics dédiée au soutien des arrondissements relativement aux enjeux liés à l'itinérance (Brigade sociale), pour l'arrondissement d'Outremont, pour la période du 3 novembre 2026 au 31 décembre 2028",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=21",
+   "source": "sommaire",
+   "puces": [
+    "Outremont accepte l'offre de l'arrondissement de Villeray–Saint-Michel–Parc-Extension : une équipe de travaux publics viendra faire la propreté aux abords des campements sur son territoire, du 3 novembre 2026 au 31 décembre 2028.",
+    "Cette « Brigade sociale » compte 6 personnes et 4 véhicules, et travaille de jour du mardi au vendredi.",
+    "L'équipe intervient à la demande d'Outremont; les lieux d'intervention sont choisis conjointement par les deux arrondissements.",
+    "L'opération n'entraîne aucun impact financier pour l'arrondissement d'Outremont.",
+    "La Ville crée deux pôles de service pour couvrir les 19 arrondissements : un pôle Sud géré par Ville-Marie et un pôle Nord géré par Villeray–Saint-Michel–Parc-Extension.",
+    "Selon le document, Outremont ne compte pas assez d'interventions liées à l'itinérance pour justifier sa propre équipe dédiée formée à ce type de travail.",
+    "Les services couverts incluent la propreté près des campements, le désencombrement et la collaboration lors de relocalisations de campements."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T16:05:13.979Z",
+   "jetons": {
+    "entree": 5987,
+    "sortie": 661
+   }
+  },
+  {
+   "id": "1265069035",
+   "numero": "1265069035",
+   "resolution": "CA26 16 0257",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Avis de motion et dépôt d'un projet de règlement - Règlement modifiant le Règlement relatif à la circulation et au stationnement (1171) - L'objet du règlement vise à implanter une zone de stationnement d'une durée maximale de 15 minutes sur le côté est de l'avenue Outremont au sud de l'avenue Thérèse-Lavoie-Roux",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=56",
+   "source": "sommaire",
+   "puces": [
+    "Outremont veut créer deux places de stationnement de 15 minutes maximum sur le côté est de l'avenue Outremont, juste au sud de l'avenue Thérèse-Lavoie-Roux.",
+    "La limite de 15 minutes s'appliquerait de 8 h à 15 h, du lundi au vendredi, sur une bande de 18 mètres devant le commerce « Café Dépôt ».",
+    "En dehors de ces heures, les règles actuelles restent : stationnement de plus de 2 heures interdit de 8 h à 22 h, sauf pour les détenteurs de permis de résidant du secteur n° 1.",
+    "L'interdiction de stationner le jeudi de 13 h à 15 h, du 1er avril au 30 novembre, demeure.",
+    "La demande vient du propriétaire du 1250, avenue Thérèse-Lavoie-Roux et a été recommandée par le Comité de circulation le 15 septembre.",
+    "Il s'agit pour l'instant d'un avis de motion et du dépôt du projet de règlement; l'adoption est prévue le 1er décembre 2026.",
+    "Les coûts de la nouvelle signalisation seront payés à même le budget de fonctionnement de l'arrondissement."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T16:05:13.979Z",
+   "jetons": {
+    "entree": 4346,
+    "sortie": 511
+   }
+  },
+  {
+   "id": "1263711019",
+   "numero": "1263711019",
+   "resolution": "CA26 16 0260",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Avis de motion et dépôt d'un projet de règlement - Règlement sur la taxe relative aux services (exercice financier 2027) de l'arrondissement d'Outremont - L'objet de ce règlement est d'imposer et de prélever, sur tout immeuble imposable porté au rôle de l'évaluation foncière et situé dans l'arrondissement, une taxe spéciale relative aux services, au taux de 0,0469 $ par 100 $ appliqué sur la valeur imposable de l'immeuble",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=71",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont annonce une taxe locale sur les services pour 2027, au taux de 0,0469 $ par 100 $ de la valeur imposable de chaque immeuble porté au rôle d'évaluation foncière.",
+    "Tous les propriétaires d'immeubles imposables situés dans Outremont paieraient cette taxe, qui s'ajoute à la dotation budgétaire versée par le Service des finances.",
+    "Le taux passe de 0,0431 $ pour 2025 (selon le tableau du dossier) à 0,0469 $ pour 2027; le sommaire indique une indexation prévue de 12 % pour 2027.",
+    "À cette étape, le conseil d'arrondissement dépose le projet de règlement et donne un avis de motion : l'adoption est prévue le 1er décembre 2026.",
+    "La taxe entrerait en vigueur le 1er janvier 2027, à condition que le conseil municipal adopte le budget d'arrondissement d'Outremont.",
+    "Le conseil a adopté le budget de fonctionnement 2027 d'Outremont le 14 octobre 2026; cette taxe sert à équilibrer ce budget."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "0,0469 $ par 100 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T16:05:13.980Z",
+   "jetons": {
+    "entree": 5892,
+    "sortie": 502
+   }
+  },
+  {
+   "id": "1263711026",
+   "numero": "1263711026",
+   "resolution": "CA26 16 0263",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Avis de motion et dépôt d'un projet de règlement - Règlement autorisant un emprunt de 4 400 000 $ afin de financer les travaux prévus au Programme de protection de bâtiments de l'arrondissement - Programme décennal d'immobilisations (PDI) 2027-2036",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=88",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont amorce un emprunt de 4 400 000 $ pour financer des travaux sur ses bâtiments.",
+    "L'argent couvre trois années du programme décennal d'immobilisations : 1 600 000 $ en 2027, 1 400 000 $ en 2028 et 1 400 000 $ en 2029.",
+    "Les dépenses seront à la charge des citoyens de l'arrondissement d'Outremont; aucune subvention n'est prévue.",
+    "L'emprunt devra être remboursé sur un terme d'au plus 20 ans.",
+    "Le 3 novembre 2026, le conseil dépose le projet de règlement et donne l'avis de motion; l'adoption est prévue le 1er décembre 2026.",
+    "Le règlement devra ensuite être approuvé par les personnes habiles à voter, puis par le ministère (MAMH)."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "4 400 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T16:05:13.980Z",
+   "jetons": {
+    "entree": 4831,
+    "sortie": 397
+   }
+  },
+  {
+   "id": "1269943003",
+   "numero": "1269943003",
+   "resolution": "CA26 16 0259",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Avis de motion et dépôt d'un projet de règlement - Règlement portant sur l'approbation du budget de fonctionnement de la Société de développement commercial Laurier Ouest - Outremont pour la période du 1er janvier au 31 décembre 2027, et imposant une cotisation à ses membres Le projet de règlement a été déposé aux élues avec le sommaire décisionnel et est disponible à l’entrée de la salle du conseil à l’attention du public ; Conformément à l’article 356 de la Loi sur les cités et villes, (RLRQ, chap. C-19), la mairesse Caroline Braun donne un avis de motion à l’effet qu’un projet de règlement intitulé « Règlement portant sur l'approbation du budget de fonctionnement de la SDC Laurier Ouest -",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=65",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont amorce l'approbation du budget 2027 de la Société de développement commercial (SDC) Laurier Ouest - Outremont, pour la période du 1er janvier au 31 décembre 2027.",
+    "Les cotisations payées par les commerçants membres de la SDC augmenteront de 4,6 % en 2027. Après une hausse en 2024, un gel en 2025 et une hausse de 5 % en 2026.",
+    "La cotisation se calcule selon la superficie du local, l'étage de l'établissement et sa localisation (front sur l'avenue Laurier ou sur une avenue transversale), avec un montant minimal et maximal.",
+    "Les membres de la SDC ont voté cette hausse sans opposition lors de l'assemblée générale du 30 septembre 2026.",
+    "Le Service des finances de la Ville continuera en 2027 de facturer et de percevoir les cotisations à la place de l'arrondissement.",
+    "Étapes à venir : adoption du règlement le 1er décembre 2026, entrée en vigueur le 1er janvier 2027.",
+    "Selon le document, sans ce règlement adopté d'ici décembre 2026, la SDC serait privée de ses revenus et deviendrait inopérante en 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T16:05:13.980Z",
+   "jetons": {
+    "entree": 5963,
+    "sortie": 520
+   }
+  },
+  {
+   "id": "1265069036",
+   "numero": "1265069036",
+   "resolution": "CA26 16 0258",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Avis de motion et dépôt d'un projet de règlement - Règlement modifiant le Règlement relatif à la circulation et au stationnement (1171) - L'objet du règlement vise établir les dates de fermeture du boulevard Dollard entre les avenues Lajoie et Van Horne et de l'avenue de l'Épée entre les avenues Fairmount et Elmwood Le projet de règlement a été déposé aux élues avec le sommaire décisionnel et est disponible à l’entrée de la salle du conseil à l’attention du public ; Conformément à l’article 356 de la Loi sur les cités et villes, (RLRQ, chap. C-19), la mairesse Caroline Braun donne un avis de motion à l’effet qu’un projet de règlement intitulé « Règlement modifiant le Règlement relatif à la",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=60",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont veut inscrire de façon permanente dans son règlement de circulation les fermetures de rue aux abords des écoles, au lieu de les réautoriser chaque année par ordonnance.",
+    "Le boulevard Dollard serait fermé entre les avenues Lajoie et Van Horne : de la dernière semaine d'avril à la première semaine de juillet, et de la troisième semaine d'août à la dernière semaine de novembre (direction nord aussi l'hiver, de fin novembre à fin avril), sous réserve de la météo.",
+    "L'avenue de l'Épée serait fermée à partir de l'avenue Fairmount sur 61 mètres vers le nord : de la première semaine de mai à la première semaine de juillet, et de la troisième semaine d'août à la dernière semaine d'octobre.",
+    "L'arrondissement dit vouloir ainsi alléger les démarches des écoles, des comités de parents et des services municipaux, et sécuriser les abords des écoles.",
+    "Étape actuelle : avis de motion et dépôt du projet de règlement le 3 novembre 2026; adoption prévue le 1er décembre 2026.",
+    "Aucune dépense n'est associée au dossier; la modification sera annoncée aux citoyens via les plateformes de communication de l'arrondissement."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T16:05:13.980Z",
+   "jetons": {
+    "entree": 4971,
+    "sortie": 542
+   }
+  },
+  {
+   "id": "1263711027",
+   "numero": "1263711027",
+   "resolution": "CA26 16 0264",
+   "date": "2026-11-03",
+   "unite": null,
+   "objet": "Avis de motion et dépôt d'un projet de règlement - Règlement autorisant un emprunt de 444 000 $ pour l'acquisition et le remplacement d'équipements et de mobilier urbain - Programme décennal d'immobilisations (PDI) 2027-2036 Le projet de règlement a été déposé aux élues avec le sommaire décisionnel et est disponible à l’entrée de la salle du conseil à l’attention du public ; Conformément à l’article 356 de la Loi sur les cités et villes, (RLRQ, chap. C-19), la mairesse Caroline Braun donne un avis de motion à l’effet qu’un projet de règlement intitulé « Règlement autorisant un emprunt de 444 000 $ pour l'acquisition et le remplacement d'équipements et de mobilier urbain » sera adopté au",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Out/CA_Out_ODJP_ORDI_2026-11-03_19h00_FR.pdf#page=94",
+   "source": "sommaire",
+   "puces": [
+    "L'arrondissement d'Outremont amorce un emprunt de 444 000 $ pour acheter et remplacer des équipements et du mobilier urbain sur son territoire.",
+    "La somme couvre trois années du programme décennal d'immobilisations 2027-2036 : 148 000 $ en 2027, 148 000 $ en 2028 et 148 000 $ en 2029.",
+    "Le remboursement de l'emprunt sera à la charge des citoyens de l'arrondissement, sur un terme maximal de 5 ans.",
+    "Aucune subvention n'est prévue pour cette dépense.",
+    "Il s'agit ici de l'avis de motion et du dépôt du projet de règlement, le 3 novembre 2026 ; l'adoption est prévue le 1er décembre 2026.",
+    "Le règlement devra ensuite être soumis aux personnes habiles à voter, puis approuvé par le ministère (MAMH) avant d'entrer en vigueur."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "444 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T16:05:13.980Z",
+   "jetons": {
+    "entree": 5055,
+    "sortie": 421
    }
   },
   {

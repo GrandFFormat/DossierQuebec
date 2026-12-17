@@ -2,7 +2,7 @@
 > dossiervillemontreal@0.1.0 refresh
 > node scripts/refresh.js
 
-Code : commit 1f96f7a — Node v22.23.5
+Code : commit b805731 — Node v22.23.5
 
 === Archivage des années révolues ===
 data/decisions.json porte l'année courante (2026) — rien à archiver.
@@ -16,7 +16,7 @@ https://donnees.montreal.ca/robots.txt : règles sur nos chemins : disallow /dat
 https://montreal.ca/robots.txt : rien qui concerne nos chemins
 
 === Calendrier des séances ===
-Calendrier : https://donnees.montreal.ca/dataset/ef6ce312-9737-4253-8b25-94ba17eec23e/resource/9d9d839a-8131-40e4-a2f4-7e82bf9bd58c/download/calendrier-seances-executif-municipal-agglo.csv (modifié 2026-12-15T23:31:09.682880)
+Calendrier : https://donnees.montreal.ca/dataset/ef6ce312-9737-4253-8b25-94ba17eec23e/resource/9d9d839a-8131-40e4-a2f4-7e82bf9bd58c/download/calendrier-seances-executif-municipal-agglo.csv (modifié 2026-12-16T23:30:58.689352)
 Colonnes : seance | lien_site_ville | date | heure_debut | heure_fin | lien_video_seance
 75 séance(s) de 2026 lue(s) dans le calendrier.
 
@@ -43,7 +43,7 @@ Colonnes : seance | lien_site_ville | date | heure_debut | heure_fin | lien_vide
     Le Plateau-Mont-Royal : 19 document(s) sur la page, 0 daté(s) aujourd'hui, 12 séance(s) en 2026.
   Le Plateau-Mont-Royal                      12 séance(s)  (1 requêtes)
   Rivière-des-Prairies–Pointe-aux-Trembles   10 séance(s)  (82 requêtes)
-  Rosemont–La Petite-Patrie                   9 séance(s)  (116 requêtes)
+  Rosemont–La Petite-Patrie                   9 séance(s)  (117 requêtes)
   Saint-Laurent                              10 séance(s)  (84 requêtes)
   Saint-Léonard                               9 séance(s)  (124 requêtes)
   Le Sud-Ouest                                8 séance(s)  (165 requêtes)
@@ -51,10 +51,12 @@ Colonnes : seance | lien_site_ville | date | heure_debut | heure_fin | lien_vide
   Ville-Marie                                10 séance(s)  (82 requêtes)
   Villeray–Saint-Michel–Parc-Extension       10 séance(s)  (82 requêtes)
 
-183 séance(s) d'arrondissement pour 2026, en 1978 requête(s).
+183 séance(s) d'arrondissement pour 2026, en 1979 requête(s).
 
 === Décisions de l'année ===
 183 séance(s) d'arrondissement au calendrier.
+CG_2026-12-17_16h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
+CG_2026-12-17_09h30 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
 CM_2026-12-16_09h30 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
 CM_2026-12-15_09h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
 CM_2026-12-14_13h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
@@ -76,10 +78,8 @@ CM_2026-05-12_09h00 : procès-verbal non publié — pas un PDF — page « 404 
 CM_2026-02-17_09h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
 CM_2026-01-27_09h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
 CA_Ver_2026-04-07_19h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Las_2026-11-02_19h00 : 14 pages, 38 résolutions, 39 points à l'ordre du jour, 28 liens vers un sommaire, 27 sommaires annexés à l'ordre du jour
-CA_Mhm_2026-11-02_18h30 : 16 pages, 23 résolutions, 28 points à l'ordre du jour, 19 liens vers un sommaire, 19 sommaires annexés à l'ordre du jour
 CA_Rpp_2026-11-02_19h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Out_2026-11-03_19h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
+CA_Out_2026-11-03_19h00 : 14 pages, 24 résolutions, 28 points à l'ordre du jour, 21 liens vers un sommaire, 21 sommaires annexés à l'ordre du jour
 CA_Anj_2026-12-01_19h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
 CA_Cdn_2026-12-01_18h30 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
 CA_Ibs_2026-12-01_19h30 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
@@ -99,31 +99,31 @@ CA_Sud_2026-12-07_19h00 : procès-verbal non publié — pas un PDF — page « 
 CA_Vma_2026-12-08_18h30 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
 CA_Pmr_2026-12-09_18h30 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
 
-8643 décisions écrites dans data/decisions.json — 2 séance(s) lue(s) cette fois, 41 en attente de procès-verbal.
-65 nouveauté(s) depuis la dernière exécution.
+8669 décisions écrites dans data/decisions.json — 1 séance(s) lue(s) cette fois, 42 en attente de procès-verbal.
+26 nouveauté(s) depuis la dernière exécution.
 
 Pastilles thématiques :
-   1615  Procédure
-   1191  Urbanisme
-   1089  Transport
+   1620  Procédure
+   1192  Urbanisme
+   1096  Transport
     696  Environnement
-    564  Administration
-    561  Contrats
-    414  Loisirs et communauté
+    566  Administration
+    562  Contrats
+    415  Loisirs et communauté
     346  Culture et patrimoine
-    324  Subventions
-    305  Finances
-    273  Travaux et infrastructures
-    268  Immobilier
-    263  Développement économique
+    325  Subventions
+    310  Finances
+    274  Travaux et infrastructures
+    269  Immobilier
+    264  Développement économique
     260  Motions et hommages
     202  Logement et social
     157  Sécurité publique
     115  Ressources humaines
-    280  (classées par défaut — aucune règle n'a tranché)
+    281  (classées par défaut — aucune règle n'a tranché)
 
-=== Votes enregistrés (depuis 2026-10-17) ===
-Fenêtre depuis 2026-10-17 : 4 séance(s) relue(s), 17 vote(s) conservé(s) du fichier précédent.
+=== Votes enregistrés (depuis 2026-10-18) ===
+Fenêtre depuis 2026-10-18 : 4 séance(s) relue(s), 17 vote(s) conservé(s) du fichier précédent.
 
 18 votes enregistrés écrits dans data/votes.json (4 procès-verbaux analysés).
 2 portent un avertissement d'extraction (à vérifier à la main).
@@ -132,34 +132,34 @@ Fenêtre depuis 2026-10-17 : 4 séance(s) relue(s), 17 vote(s) conservé(s) du f
 Votes par décision : 18 décisions, 64 noms.
 
 === Contrats octroyés (SEAO) ===
-Contrats : lecture de hebdo_20261207_20261213.json… 168 octroi(s).
-Contrats : 720 reliés à une décision du conseil (773 décisions).
+Contrats : aucun nouveau fichier SEAO (2261 octrois connus).
+Contrats : 721 reliés à une décision du conseil (774 décisions).
 Contrats : 2261 octrois écrits dans data/contrats.json et data/contrats-page.json.
 
 === Permis et travaux en cours ===
-Permis : 428 du 2025-12-07 au 2026-12-07. Travaux : 1132 chantiers actifs, dont 32 reliés à un contrat SEAO.
+Permis : 428 du 2025-12-14 au 2026-12-14. Travaux : 1120 chantiers actifs, dont 18 reliés à un contrat SEAO.
 
 === Lexique, mesuré sur les procès-verbaux ===
-Mesure de 33 termes sur 211 procès-verbaux de 2026 en cache et 8643 décisions…
+Mesure de 33 termes sur 212 procès-verbaux de 2026 en cache et 8669 décisions…
 
    120 PV    4095 résolutions   Résolution
-    88 PV     576 résolutions   Sommaire décisionnel
-   211 PV    7093 résolutions   Dossier décisionnel
-   211 PV     545 résolutions   Procès-verbal
-   211 PV     887 résolutions   Ordre du jour
-   169 PV     672 résolutions   Avis de motion
-    91 PV     265 résolutions   Règlement
-   122 PV    1536 résolutions   Conseil municipal
+    89 PV     592 résolutions   Sommaire décisionnel
+   212 PV    7115 résolutions   Dossier décisionnel
+   212 PV     545 résolutions   Procès-verbal
+   212 PV     888 résolutions   Ordre du jour
+   170 PV     682 résolutions   Avis de motion
+    92 PV     267 résolutions   Règlement
+   123 PV    1537 résolutions   Conseil municipal
     83 PV    1724 résolutions   Comité exécutif
-   189 PV    2803 résolutions   Conseil d'arrondissement
+   190 PV    2820 résolutions   Conseil d'arrondissement
     96 PV     100 résolutions   Conseiller d'arrondissement
-    63 PV     201 résolutions   Greffier
-    30 PV     196 résolutions   Présidence du conseil
+    64 PV     202 résolutions   Greffier
+    31 PV     197 résolutions   Présidence du conseil
     67 PV    1566 résolutions   Conseil d'agglomération
     26 PV      34 résolutions   Ville liée
      9 PV      12 résolutions   Compétence d'agglomération
-    27 PV     187 résolutions   Vote enregistré
-   170 PV    6439 résolutions   Adoptée à l'unanimité
+    28 PV     198 résolutions   Vote enregistré
+   171 PV    6450 résolutions   Adoptée à l'unanimité
     31 PV      47 résolutions   Adoptée à la majorité des voix
     11 PV      14 résolutions   Dissidence
    122 PV     315 résolutions   Prise d’acte
@@ -167,50 +167,48 @@ Mesure de 33 termes sur 211 procès-verbaux de 2026 en cache et 8643 décisions�
     95 PV     174 résolutions   Dérogation mineure
     76 PV     143 résolutions   Projet particulier
      6 PV       5 résolutions   Article 89
-   116 PV     358 résolutions   Zonage
+   117 PV     359 résolutions   Zonage
     76 PV     407 résolutions   Accorder un contrat
-   174 PV     957 résolutions   Appel d'offres
+   175 PV     958 résolutions   Appel d'offres
     61 PV     199 résolutions   Gré à gré
-   174 PV     754 résolutions   Contribution financière
-    60 PV      92 résolutions   Programme décennal d'immobilisations
-    57 PV     127 résolutions   Règlement d'emprunt
+   175 PV     755 résolutions   Contribution financière
+    61 PV      96 résolutions   Programme décennal d'immobilisations
+    58 PV     130 résolutions   Règlement d'emprunt
     12 PV      16 résolutions   Expropriation
 
 33 entrées écrites dans data/lexique.json
 
 === Récapitulatifs des sujets suivables ===
-Récapitulatifs des sujets : transport-collectif (52 dossiers)
-  transport-collectif      5 étape(s), 5 à surveiller · retirés : 0 mécanique, 2 contre-lecture
-  coût ≈ 0.84 $ US
+Récapitulatifs des sujets : transport-collectif (52 dossiers), itinerance (42 dossiers)
+  transport-collectif      4 étape(s), 5 à surveiller · retirés : 0 mécanique, 3 contre-lecture
+  itinerance               5 étape(s), 4 à surveiller · retirés : 0 mécanique, 3 contre-lecture
+  coût ≈ 1.30 $ US
 
 === Sujets suivables et dossiers, pour Mes dossiers ===
-Projets publics : 16 sujets · index 18.7 Ko · fichiers de sujet 1093 Ko au total.
-Décisions récentes : 1138 dossiers depuis le 2026-10-05 · 1621 Ko.
-Dossiers de l'année : 6737 · 3942 Ko · organismes suggérés : 593.
+Projets publics : 16 sujets · index 18.7 Ko · fichiers de sujet 1094 Ko au total.
+Décisions récentes : 1160 dossiers depuis le 2026-10-05 · 1652 Ko.
+Dossiers de l'année : 6759 · 3957 Ko · organismes suggérés : 594.
 
 === Sujets suivables en anglais ===
-Sujets en anglais : 0 déjà traduits, 16 à faire — ~0.27 $ US estimés.
-Sujets en anglais : 15 traduits (1 refusés), 15 au total — 0.30 $ US.
+Sujets en anglais : 0 déjà traduits, 16 à faire — ~0.26 $ US estimés.
+Sujets en anglais : 15 traduits (1 refusés), 15 au total — 0.29 $ US.
   ⚠ logement : nombres différents : 2026,2026,2026,2026 ≠ 2026,2026,20262026
 
 === Lexique en anglais ===
 Lexique anglais : à jour.
 
 === Traductions anglaises ===
-Résumés : 5219 déjà traduits, 0 à faire, 0 cette fois.
-Titres  : 8050 déjà traduits, 79 à faire, 79 cette fois en 4 paquet(s).
-Étiquettes : 1447 déjà traduites, 21 à faire en 1 paquet(s).
-~0.04 $ US estimés (lot, moitié prix).
-Lot msgbatch_01J1hi1Hxg4ur84dPvDfbCzP envoyé (0 résumés, 4 paquets de titres, 1 paquets d'étiquettes).
-  in_progress — 0 réussis, 5 en cours, 0 en erreur
-  in_progress — 0 réussis, 5 en cours, 0 en erreur
-  in_progress — 0 réussis, 5 en cours, 0 en erreur
-  in_progress — 0 réussis, 5 en cours, 0 en erreur
-  ended — 5 réussis, 0 en cours, 0 en erreur
-Traductions : 0 résumés et 60 titres et 9 étiquettes faits (31 refusés ou en échec) — 5219 résumés et 8110 titres au total, 0.05 $ US.
-  ⚠ titre CA26 240458 : nombres différents
-  ⚠ titre CA26 22 0213 : nombres différents
-  ⚠ titre CA26 12238 : nombres différents
+Résumés : 5219 déjà traduits, 42 à faire, 42 cette fois.
+Titres  : 8110 déjà traduits, 43 à faire, 43 cette fois en 3 paquet(s).
+Étiquettes : 1456 déjà traduites, 22 à faire en 1 paquet(s).
+~0.14 $ US estimés (lot, moitié prix).
+Lot msgbatch_018bQMUCxbc42bd2a3TgqbuL envoyé (42 résumés, 3 paquets de titres, 1 paquets d'étiquettes).
+  in_progress — 0 réussis, 46 en cours, 0 en erreur
+  in_progress — 0 réussis, 46 en cours, 0 en erreur
+  ended — 46 réussis, 0 en cours, 0 en erreur
+Traductions : 31 résumés et 22 titres et 1 étiquettes faits (53 refusés ou en échec) — 5250 résumés et 8132 titres au total, 0.19 $ US.
+  ⚠ 1267475014 : puces reçues sous une forme illisible
+  ⚠ 1260054007 : puces reçues sous une forme illisible
   ⚠ titre CE26 1469 : nombres différents
   ⚠ titre CE26 1474 : nombres différents
   ⚠ titre CE26 1479 : nombres différents
@@ -223,41 +221,42 @@ Traductions : 0 résumés et 60 titres et 9 étiquettes faits (31 refusés ou en
   ⚠ titre CA26 28 084 : nombres différents
   ⚠ titre CA26 25 0167 : nombres différents
   ⚠ titre CA26 09 0110 : nombres différents
+  ⚠ titre CA26 12047 : nombres différents
 
 === Résumés en langage clair ===
-Sommaires depuis 2026-10-17 pas encore résumés (plafond : 120)…
-9748 déjà résumés, 55 à faire.
+Sommaires depuis 2026-10-18 pas encore résumés (plafond : 120)…
+9803 déjà résumés, 20 à faire.
 
 --- Estimation ---
-Documents à résumer  : 55
+Documents à résumer  : 20
 Modèle               : claude-opus-5
-Ratio mesuré         : 1.35 caractères/jeton (sur 12 documents)
-Jetons d'entrée      : ~237 350
-Jetons de sortie     : ~17 600
-Coût estimé          : ~1.63 $ US (0.81 $ via l'API Batches)
+Ratio mesuré         : 1.49 caractères/jeton (sur 12 documents)
+Jetons d'entrée      : ~93 187
+Jetons de sortie     : ~6 400
+Coût estimé          : ~0.63 $ US (0.31 $ via l'API Batches)
 
 Génération…
 Envoi à l'API Batches (50 % du tarif, résultats en moins d'une heure en général)…
-Lot msgbatch_01Fr47QKwZv26xAUervsHN2E — statut in_progress
-  in_progress — 0 réussis, 55 en cours, 0 en erreur
-  in_progress — 0 réussis, 55 en cours, 0 en erreur
-  in_progress — 0 réussis, 55 en cours, 0 en erreur
-  ended — 55 réussis, 0 en cours, 0 en erreur
+Lot msgbatch_01YXNuHyaHae7ETfyx1E2uxk — statut in_progress
+  in_progress — 0 réussis, 20 en cours, 0 en erreur
+  in_progress — 0 réussis, 20 en cours, 0 en erreur
+  in_progress — 0 réussis, 20 en cours, 0 en erreur
+  in_progress — 0 réussis, 20 en cours, 0 en erreur
+  ended — 20 réussis, 0 en cours, 0 en erreur
 
-55 résumés générés, 9803 au total dans data/resumes.json
-Coût réel : 0.85 $ US
+20 résumés générés, 9823 au total dans data/resumes.json
+Coût réel : 0.34 $ US
 
 === En bref, séance par séance ===
-  CA_Pmr_2026-11-19_13h30 : phrase rejetée (nombres absents de la source : 92026) — Le conseil d'arrondissement a déplacé sa séance ordinaire de décembre du lundi 7 décembre au mercredi 9 décembre 2026.
-Séances : 62, appels : 4, rejets : 1, coût : 0.023 $ US
+  CA_Pmr_2026-11-19_13h30 : phrase rejetée (nombres absents de la source : 92026) — Le conseil d'arrondissement a déplacé sa séance ordinaire de décembre du lundi 7 au mercredi 9 décembre 2026.
+Séances : 63, appels : 3, rejets : 1, coût : 0.035 $ US
 
 === Décisions récentes dans la page (Google) ===
 montreal : 30 décisions écrites dans la page des décisions (inchangé).
 
 === Courriels de Montréal publiés ===
 2026-11 : compte rendu en attente de 5 procès-verbal(aux) (CG 2026-11-24, CM 2026-11-24, CG 2026-11-19, CM 2026-11-17, CM 2026-11-16).
---seance=2026-11-02 --instance=lasalle → Publié : lasalle-2026-11-02. Il part aux inscrits confirmés au prochain passage du cron (11 h UTC), et à chaque nouvel inscrit.
---seance=2026-11-02 --instance=mercier-hochelaga-maisonneuve → Publié : mercier-hochelaga-maisonneuve-2026-11-02. Il part aux inscrits confirmés au prochain passage du cron (11 h UTC), et à chaque nouvel inscrit.
+--seance=2026-11-03 --instance=outremont → Publié : outremont-2026-11-03. Il part aux inscrits confirmés au prochain passage du cron (11 h UTC), et à chaque nouvel inscrit.
 --mois=2026-10 → Déjà publié : 2026-10. Rien à faire.
 
 === Bilan ===
