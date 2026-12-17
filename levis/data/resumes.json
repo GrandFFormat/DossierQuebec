@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T04:31:29.956Z",
+ "generatedAt": "2026-12-17T15:58:35.878Z",
  "modele": "claude-opus-5",
  "genereParIA": true,
  "avertissement": "Résumés produits automatiquement à partir du texte du sommaire décisionnel, sans jugement de valeur et sans ajout extérieur au document. En cas d'écart, le PDF officiel fait foi.",
@@ -7,20 +7,314 @@
   "annee": "2026",
   "max": 40,
   "batch": false,
-  "depuis": "2026-10-17",
+  "depuis": "2026-10-18",
   "plafond": 120
  },
- "nombre": 708,
- "genereCetteFois": 36,
+ "nombre": 719,
+ "genereCetteFois": 11,
  "echecs": [],
  "sansTexte": [],
  "cout": {
   "devise": "USD",
-  "montant": 1.4417,
-  "jetonsEntree": 197826,
-  "jetonsSortie": 18104
+  "montant": 0.4323,
+  "jetonsEntree": 59798,
+  "jetonsSortie": 5331
  },
  "resumes": [
+  {
+   "id": "DG-2026-068",
+   "numero": "DG-2026-068",
+   "resolution": "CV3896",
+   "date": "2026-12-15",
+   "unite": "Direction générale",
+   "objet": "Adoption du budget pour l’exercice financier 2027",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/DG-2026-068.pdf",
+   "puces": [
+    "La Ville de Lévis adopte un budget de fonctionnement de 462 855 000 $ pour l'année 2027.",
+    "Le budget augmente de 26,6 M$ (6,1 %) par rapport à 2026 et est équilibré sans puiser dans l'excédent de fonctionnement non affecté.",
+    "Les taxes et la tarification des services augmentent de 3,3 %, soit l'IPC de la région métropolitaine de Québec au 30 septembre 2026.",
+    "La masse salariale grimpe de 17,1 M$ (8,8 %).",
+    "Le service de la dette passe à 84,3 M$, une hausse de 1,5 M$ (1,9 %).",
+    "Les autres dépenses et affectations augmentent de 7,9 M$ (5,0 %).",
+    "Le conseil de ville doit adopter le budget lors d'une séance extraordinaire le 15 décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "462 855 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:58:20.514Z",
+   "jetons": {
+    "entree": 3307,
+    "sortie": 404
+   }
+  },
+  {
+   "id": "DG-2026-060",
+   "numero": "DG-2026-060",
+   "resolution": "CV3921",
+   "date": "2026-12-15",
+   "unite": "Direction générale",
+   "objet": "Désignation d’un membre du conseil de la Ville à titre de membre observateur au comité consultatif sur le développement social et communautaire",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/DG-2026-060.pdf",
+   "puces": [
+    "Le conseil de la Ville prend acte du procès-verbal de la Commission des services à la communauté du 12 novembre 2026.",
+    "Anne-Marie Tremblay remplace Daniel Saindon comme membre observateur de la Commission au Comité consultatif sur le développement social et communautaire.",
+    "Le conseil prend aussi acte du calendrier 2027 des séances de la Commission, prévues le 2e jeudi du mois de 8 h 30 à 12 h.",
+    "Les membres ont demandé de retirer la séance du 12 août 2027 et de déplacer celle du 14 janvier au 15 janvier.",
+    "La Commission recommande d'adopter la Politique documentaire des bibliothèques de Lévis, qui doit être à jour pour obtenir les aides du ministère de la Culture et des Communications; ce point est traité dans un dossier distinct.",
+    "La Ville prévoit participer au forum Les Arts et la Ville, qui se tiendra du 8 au 10 juin 2027.",
+    "Aucun impact financier n'est associé à cette décision."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:58:20.798Z",
+   "jetons": {
+    "entree": 5934,
+    "sortie": 454
+   }
+  },
+  {
+   "id": "GCH-2026-029",
+   "numero": "GCH-2026-029",
+   "resolution": "CV3932",
+   "date": "2026-12-15",
+   "unite": "Gestion du capital humain",
+   "objet": "Ajustement structurel à la Direction des technologies de l’information et de la transformation numérique",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/GCH-2026-029.pdf",
+   "puces": [
+    "La Ville réorganise sa Direction des technologies de l'information et de la transformation numérique (DTITN).",
+    "Cinq nouveaux postes réguliers sont créés, avec salaires et avantages sociaux.",
+    "La Ville réduit en parallèle ses honoraires professionnels de 300 000 $ par année.",
+    "Le coût net récurrent est d'environ 475 000 $ par année, indexé : 388 109 $ en 2027 et 474 896 $ en 2028, sans impact en 2026.",
+    "La somme n'est pas disponible au budget de fonctionnement et le projet n'est pas prévu au programme d'immobilisations.",
+    "La réorganisation vise la gouvernance, l'architecture des systèmes, la sécurité, la valorisation des données et l'usage de l'intelligence artificielle.",
+    "Mise en œuvre prévue après l'approbation du comité exécutif du 1er décembre 2026 et du conseil de ville du 15 décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "environ 475,000 $ par année",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:58:21.007Z",
+   "jetons": {
+    "entree": 3229,
+    "sortie": 433
+   }
+  },
+  {
+   "id": "GCH-2026-033",
+   "numero": "GCH-2026-033",
+   "resolution": "CV3933",
+   "date": "2026-12-15",
+   "unite": "Gestion du capital humain",
+   "objet": "Ajustement structurel à la Direction de l’entretien des infrastructures",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/GCH-2026-033.pdf",
+   "puces": [
+    "La Ville abolit un poste de cadre régulier à temps complet à la Direction de l'entretien des infrastructures.",
+    "Les tâches de ce poste seront redistribuées selon les modalités décidées par la Direction.",
+    "En 2027, l'abolition coûte 167 000 $ à la Ville, à cause de l'indemnité de départ prévue au protocole des cadres.",
+    "À partir de 2028 et les années suivantes, la Ville prévoit une économie de salaire et d'avantages sociaux de 137 290 $ par an.",
+    "La décision doit être approuvée par le Comité exécutif le 8 décembre et par le Conseil de la Ville le 15 décembre."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "167 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:58:21.198Z",
+   "jetons": {
+    "entree": 2885,
+    "sortie": 446
+   }
+  },
+  {
+   "id": "COM-2026-006",
+   "numero": "COM-2026-006",
+   "resolution": "CV3934",
+   "date": "2026-12-15",
+   "unite": "Communications et de l'interraction citoyenne",
+   "objet": "Financement de la dépense relative à la 64e finale des jeux du Québec de l’hiver 2030 et engagements de la Ville",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/COM-2026-006-R-1.pdf",
+   "puces": [
+    "Lévis s'engage à verser 3 000 000 $ au comité organisateur si elle est choisie pour accueillir la 64e Finale des Jeux du Québec à l'hiver 2030 : 1 500 000 $ en argent et 1 500 000 $ en biens et services.",
+    "La contribution en argent serait étalée sur quatre ans : 250 000 $ en 2027, 500 000 $ en 2028, 500 000 $ en 2029 et 250 000 $ en 2030.",
+    "La Ville prêterait gratuitement ses installations sportives, culturelles et communautaires pour la préparation et la tenue des Jeux.",
+    "Lévis doit déposer en janvier 2027 un deuxième cahier à SPORTSQUÉBEC présentant ses partenaires et son budget préliminaire.",
+    "Si Lévis est désignée ville hôte, elle signerait une entente avec SPORTSQUÉBEC et le comité organisateur dans les 150 jours suivants.",
+    "Le conseil accorde une prime de 17 000 $ à la directrice des Communications et de l'Interaction citoyenne (9 600 $ en 2026, 7 400 $ en 2027), soit 15 % de son salaire pour la coordination de la candidature.",
+    "Le dossier passe au comité exécutif le 8 décembre et au conseil de ville le 15 décembre."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "3 000 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:58:27.307Z",
+   "jetons": {
+    "entree": 5581,
+    "sortie": 561
+   }
+  },
+  {
+   "id": "DVC-DIR-2026-016",
+   "numero": "DVC-DIR-2026-016",
+   "resolution": "CV3935",
+   "date": "2026-12-15",
+   "unite": "Vie communautaire",
+   "objet": "Adoption du rapport final du projet de mise en valeur de la rivière Chaudière dans le cadre du Programme de la trame verte et bleue métropolitaine et demande à la Communauté métropolitaine de Québec",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/DVC-DIR-2026-016.pdf",
+   "puces": [
+    "La Ville de Lévis adopte le rapport final du projet de mise en valeur de la rivière Chaudière, réalisé dans le parc des Chutes-de-la-Chaudière, secteur Charny.",
+    "Les travaux refont l'aire d'accueil Est : un gradin-belvédère au sommet de la falaise, un nouveau pavillon et le remplacement des installations sanitaires jugées vétustes.",
+    "Le projet coûte 3 815 001 $ : 1 218 681 $ de la Ville, 825 442 $ de la Communauté métropolitaine de Québec et 1 770 878 $ du ministère des Affaires municipales et de l'Habitation.",
+    "La Ville demande à la Communauté métropolitaine de Québec d'autoriser les deux derniers versements d'aide financière, soit 2 206 872 $ au total.",
+    "Les composantes essentielles de l'aménagement seront mises en service le 18 décembre 2026.",
+    "Le contrat de construction a été accordé à Construction BSL inc. en juillet 2025; le chantier est commencé depuis septembre 2025.",
+    "Le conseil de la Ville doit déposer et adopter le rapport final le 15 décembre 2026, après recommandation du comité exécutif du 8 décembre 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "2 206 872$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:58:27.924Z",
+   "jetons": {
+    "entree": 7251,
+    "sortie": 531
+   }
+  },
+  {
+   "id": "FIN-2026-057",
+   "numero": "FIN-2026-057",
+   "resolution": "CV3942",
+   "date": "2026-12-15",
+   "unite": "Finances et trésorerie",
+   "objet": "Avis de motion du Règlement RV3656 sur l’imposition des taxes et des compensations pour l'exercice financier 2027 et dépôt du projet de règlement",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/FIN-2026-057.pdf",
+   "puces": [
+    "Le conseil municipal dépose le projet de règlement qui fixe les taxes et compensations de 2027 (du 1er janvier au 31 décembre 2027). L'adoption est prévue en janvier 2027.",
+    "Taxe foncière résidentielle de base : 0,6565 $ par 100 $ d'évaluation. Les immeubles de 6 logements et plus paient 0,7501 $.",
+    "Autres taux par 100 $ d'évaluation : 2,2284 $ pour le non résidentiel, 2,6532 $ pour l'industriel, 0,6565 $ pour les terrains vagues desservis, 0,4377 $ pour l'agricole et 0,5435 $ pour le forestier.",
+    "Eau pour le résidentiel : 274 $ par logement, 137 $ pour un logement parental, un chalet ou une maison de villégiature, et 68 $ par chambre.",
+    "Quatre immeubles identifiés par leur matricule paient 339 $ par logement, à cause des coûts de chauffage des tuyaux d'aqueduc.",
+    "Commerces sans compteur d'eau : de 106 $ à 316 $ par local selon la superficie; hôtels et motels, 68 $ par chambre. Avec compteur : 1,009 $ du mètre cube.",
+    "Le règlement prévoit aussi des compensations pour les immeubles exempts de taxes et les modalités de paiement."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "0,6565 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:58:28.349Z",
+   "jetons": {
+    "entree": 7351,
+    "sortie": 575
+   }
+  },
+  {
+   "id": "FIN-2026-064",
+   "numero": "FIN-2026-064",
+   "resolution": "CV3943",
+   "date": "2026-12-15",
+   "unite": "Finances et trésorerie",
+   "objet": "Avis de motion du Règlement RV3657 sur le coût des permis, des licences et de la tarification des biens et services offerts par la Ville et dépôt du projet de règlement",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/FIN-2026-064.pdf",
+   "puces": [
+    "La Ville amorce l'adoption d'un nouveau règlement qui fixe les tarifs de tous ses permis, licences, biens et services.",
+    "Les tarifs en vigueur sont indexés de 3 % pour 2027, puis arrondis selon les règles applicables.",
+    "Toute direction qui voulait s'écarter du tarif indexé devait le justifier et le faire approuver; certains tarifs restent encadrés par des lois et règlements du gouvernement du Québec.",
+    "Les tarifs touchent entre autres les permis d'urbanisme, les licences de chien et de chenil, l'écocentre, les vidanges de fosses septiques, les compteurs d'eau, les vérifications d'antécédents par la police, les permis de brûlage et les locations de salles et de plateaux sportifs.",
+    "Calendrier prévu : avis de motion et dépôt du projet au conseil du 15 décembre 2026, adoption en janvier 2027, puis avis public de promulgation.",
+    "Le sommaire indique qu'il n'y a pas d'impacts financiers inscrits pour la Ville."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:58:26.677Z",
+   "jetons": {
+    "entree": 5548,
+    "sortie": 462
+   }
+  },
+  {
+   "id": "DEI-2026-018",
+   "numero": "DEI-2026-018",
+   "resolution": "CV3945",
+   "date": "2026-12-15",
+   "unite": "Entretien des infrastructures",
+   "objet": "Modification de la Politique relative au déneigement et aux bonnes pratiques hivernales et décret relatif à des voies publiques fermées à la circulation automobile durant la période hivernale",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/DEI-2026-018.pdf",
+   "puces": [
+    "La Ville modifie sa politique de déneigement pour la saison hivernale 2026-2027.",
+    "Elle ajoute à la politique la liste des rues et tronçons créés depuis la dernière mise à jour de décembre 2024.",
+    "Elle dresse une nouvelle liste de rues qui ne seront pas déneigées par la Ville (annexe 2).",
+    "Ces voies publiques seront fermées à la circulation automobile pendant l'hiver.",
+    "Il s'agit surtout de tronçons peu circulés, sans résidents, servant de liens entre routes principales ou d'accès à des terres agricoles et forestières.",
+    "La Ville invoque le faible achalandage, les coûts, la poudrerie et les caractéristiques des infrastructures pour justifier l'exclusion.",
+    "La décision doit être adoptée au conseil de ville du 15 décembre 2026; aucun impact financier n'est prévu."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:58:33.695Z",
+   "jetons": {
+    "entree": 8486,
+    "sortie": 401
+   }
+  },
+  {
+   "id": "GRE-2026-063",
+   "numero": "GRE-2026-063",
+   "resolution": "CE3643",
+   "date": "2026-12-08",
+   "unite": "Greffe",
+   "objet": "Aide financière au bénéfice d'organismes de la communauté",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/GRE-2026-063.pdf",
+   "puces": [
+    "La Ville verse 2 300 $ en aides financières à quatre organismes sans but lucratif de Lévis.",
+    "Le Groupe de ressources techniques Nouvel Habitat reçoit 1 000 $ pour le maintien de ses activités.",
+    "Le Service d'entraide de St-Jean-Chrysostome reçoit 600 $ pour le maintien de ses activités.",
+    "La Société St-Vincent de Paul de Québec (Conférence St-Louis de Pintendre) reçoit 300 $ pour une activité-bénéfice prévue le 16 décembre 2026.",
+    "La Maison des jeunes de St-Jean-Chrysostome reçoit 400 $ pour une activité-bénéfice prévue le 1er septembre 2026.",
+    "L'argent provient du budget de fonctionnement 2026, déjà disponible.",
+    "Le comité exécutif doit adopter la résolution dans les meilleurs délais."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "2 300 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:58:32.675Z",
+   "jetons": {
+    "entree": 2780,
+    "sortie": 413
+   }
+  },
+  {
+   "id": "DVC-SPO-2026-017",
+   "numero": "DVC-SPO-2026-017",
+   "resolution": "CE3645",
+   "date": "2026-12-08",
+   "unite": "Vie communautaire",
+   "objet": "Contrat de service de gestion et d’exploitation à intervenir avec le Centre de plein air de Lévis",
+   "pdf": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/SD/2026/DVC-SPO-2026-017.pdf",
+   "puces": [
+    "La Ville renouvelle pour 4 ans son contrat avec le Centre de plein air de Lévis (65, rue Monseigneur-Bourget) pour la gestion et l'exploitation du site, du 15 novembre 2026 au 15 avril 2030, chaque hiver du 15 novembre au 15 avril.",
+    "Pour la première année, la Ville verse 58 000 $ pour la gestion et l'exploitation, plus 15 000 $ pour l'accès gratuit à la glissade sur chambre à air, soit 73 000 $ avant taxes, payables avant le 1er février 2027.",
+    "Les prix seront ensuite indexés de 2,5 % par année; le coût total sur quatre ans est de 318 252,43 $ avant taxes (252 858,10 $ en gestion, 65 394,34 $ pour la glissade).",
+    "L'accès à la glissade sur chambre à air reste gratuit pour la clientèle du Centre, et l'organisme prête les chambres à air nécessaires.",
+    "La Ville mettra fin progressivement, sur deux ans, au soutien technique et administratif qu'elle offre à l'organisme, dont l'accès à ses systèmes informatiques et téléphoniques et au Wi-Fi.",
+    "Le cadre contractuel est scindé en deux documents : un prêt à usage pour le bâtiment et les équipements, et un contrat de services pour la gestion.",
+    "L'organisme doit opérer le restaurant du bâtiment d'accueil selon l'offre alimentaire autorisée par la Ville; confier cette exploitation à un tiers exige l'autorisation écrite de la Ville."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "318 252,43 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-17T15:58:35.877Z",
+   "jetons": {
+    "entree": 7446,
+    "sortie": 651
+   }
+  },
   {
    "id": "APGI-APP-2026-119",
    "numero": "APGI-APP-2026-119",

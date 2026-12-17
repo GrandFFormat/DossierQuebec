@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T04:29:29.431Z",
+ "generatedAt": "2026-12-17T15:57:53.172Z",
  "source": "https://levis.ca/fr/ville/conseil-municipal/seances-du-conseil-municipal/archives-des-seances-du-conseil-municipal",
  "parametres": {
   "annee": "2026"
@@ -34,7 +34,7 @@
    "secteur": "chutes-de-la-chaudiere-ouest"
   }
  },
- "nombre": 83,
+ "nombre": 84,
  "parInstance": {
   "CAD": {
    "seances": 12,
@@ -42,19 +42,19 @@
   },
   "CV": {
    "seances": 22,
-   "avecProcesVerbal": 19
+   "avecProcesVerbal": 21
   },
   "CACCO": {
    "seances": 12,
    "avecProcesVerbal": 10
   },
+  "CE": {
+   "seances": 26,
+   "avecProcesVerbal": 26
+  },
   "CACCE": {
    "seances": 12,
    "avecProcesVerbal": 11
-  },
-  "CE": {
-   "seances": 25,
-   "avecProcesVerbal": 25
   }
  },
  "nonReconnues": [
@@ -106,8 +106,8 @@
    "titre": "Séance ordinaire du 15 décembre 2026",
    "page": "https://levis.ca/fr/ville/organisation-municipale/participation-citoyenne/calendrier-participation-citoyenne/seance-ordinaire-du-15-decembre-2026",
    "annulee": false,
-   "pv": null,
-   "pvModifieLe": null,
+   "pv": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/Proces-verbaux/2026/PV-CV-2026-12-15-CV3904-a-CV3951.pdf",
+   "pvModifieLe": "2026-12-16T15:03:37-05:00",
    "odj": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/Ordres-du-jour/2026/ODJ-CV-2026-12-15-affaires-courantes.pdf",
    "documents": []
   },
@@ -121,8 +121,8 @@
    "titre": "Séance extraordinaire du 15 décembre 2026",
    "page": "https://levis.ca/fr/ville/organisation-municipale/participation-citoyenne/calendrier-participation-citoyenne/seance-extraordinaire-du-15-decembre-2026",
    "annulee": false,
-   "pv": null,
-   "pvModifieLe": null,
+   "pv": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/Proces-verbaux/2026/PV-CV-2026-12-15-CV3893-a-CV3903-seance-extraordinaire.pdf",
+   "pvModifieLe": "2026-12-16T15:01:27-05:00",
    "odj": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/Ordres-du-jour/ODJ-CV-2026-12-15-Avis-de-convocation-seance-extraordinaire.pdf",
    "documents": []
   },
@@ -139,6 +139,21 @@
    "pv": null,
    "pvModifieLe": null,
    "odj": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/2026-12-09_CACCO_Ordre_du_jour.pdf",
+   "documents": []
+  },
+  {
+   "id": "CE_2026-12-08_EXTRA",
+   "uid": "620fe1d3-10ef-4265-84be-a7d2a4f1fb40",
+   "instance": "CE",
+   "nom": "Comité exécutif",
+   "date": "2026-12-08",
+   "variante": "EXTRA",
+   "titre": "Procès-verbal de la séance du 8 décembre 2026",
+   "page": "https://levis.ca/fr/ville/organisation-municipale/participation-citoyenne/calendrier-participation-citoyenne/proces-verbal-de-la-seance-du-8-decembre-2026",
+   "annulee": false,
+   "pv": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/Proces-verbaux/2026/PV-CE-2026-12-08-extra-CE3638-a-CE3653.pdf",
+   "pvModifieLe": "2026-12-17T09:50:44-05:00",
+   "odj": null,
    "documents": []
   },
   {
@@ -196,8 +211,8 @@
    "titre": "Séance ordinaire du 24 novembre 2026",
    "page": "https://levis.ca/fr/ville/organisation-municipale/participation-citoyenne/calendrier-participation-citoyenne/seance-ordinaire-du-24-novembre-2026",
    "annulee": false,
-   "pv": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/Ordres-du-jour/2026/PROJET-PV-CV-2026-11-24-CV3852-a-CV3892.pdf",
-   "pvModifieLe": "2026-11-25T10:54:42-05:00",
+   "pv": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/Proces-verbaux/2026/PV-CV-2026-11-24-CV3852-a-CV3892.pdf",
+   "pvModifieLe": "2026-12-17T09:54:07-05:00",
    "odj": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/Ordres-du-jour/2026/ODJ-CV-2026-11-24-affaires-courantes.pdf",
    "documents": []
   },

@@ -1,10 +1,263 @@
 {
- "generatedAt": "2026-12-16T04:32:58.184Z",
+ "generatedAt": "2026-12-17T16:00:33.217Z",
  "modele": "claude-haiku-4-5",
  "genereParIA": true,
  "avertissement": "Phrase de résumé générée par IA à partir des décisions de la séance ; les points marquants sont choisis sans IA. Le procès-verbal officiel fait foi.",
  "page": "decisions-de-la-ville-de-levis",
  "seances": [
+  {
+   "id": "CV_2026-12-15_EXTRA",
+   "instance": "Conseil de la Ville",
+   "instanceEn": "City council",
+   "date": "2026-12-15",
+   "nDecisions": 2,
+   "pv": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/Proces-verbaux/2026/PV-CV-2026-12-15-CV3893-a-CV3903-seance-extraordinaire.pdf",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "finances",
+     "n": 2
+    }
+   ],
+   "points": [
+    {
+     "id": "CV3896",
+     "numero": "CV3896",
+     "titre": "Adoption du budget pour l’exercice financier 2027",
+     "titreEn": null,
+     "montant": "462 855 000 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CV3897",
+     "numero": "CV3897",
+     "titre": "Présentation du budget pour l’exercice financier 2027",
+     "titreEn": null,
+     "montant": "462 855 000 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "finances"
+    }
+   ],
+   "signature": "2:2",
+   "phrase": "Le conseil a adopté le budget de fonctionnement de 462 855 000 $ pour l'exercice 2027.",
+   "phraseEn": "The council adopted the operating budget of 462 855 000 $ for fiscal year 2027.",
+   "motsCles": [
+    "budget de fonctionnement"
+   ],
+   "motsClesEn": [
+    "operating budget"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-17T16:00:25.389Z",
+   "motsThemes": [
+    "finances"
+   ]
+  },
+  {
+   "id": "CV_2026-12-15",
+   "instance": "Conseil de la Ville",
+   "instanceEn": "City council",
+   "date": "2026-12-15",
+   "nDecisions": 17,
+   "pv": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/Proces-verbaux/2026/PV-CV-2026-12-15-CV3904-a-CV3951.pdf",
+   "votes": [
+    {
+     "numero": "CV3945",
+     "titre": "Modification de la Politique relative au déneigement et aux bonnes pratiques hivernales et décret relatif à des voies publiques fermées à la circulation automobile durant la période hivernale",
+     "pour": 12,
+     "contre": 4,
+     "resultat": "Adoptée à la majorité"
+    },
+    {
+     "numero": "CV3948",
+     "titre": "Mandat à la Direction générale concernant l’élaboration d’une politique encadrant les missions à l’étranger",
+     "pour": 14,
+     "contre": 2,
+     "resultat": "Adoptée à la majorité"
+    }
+   ],
+   "themes": [
+    {
+     "theme": "transport",
+     "n": 5
+    },
+    {
+     "theme": "travaux",
+     "n": 2
+    },
+    {
+     "theme": "urbanisme",
+     "n": 2
+    },
+    {
+     "theme": "environnement",
+     "n": 1
+    },
+    {
+     "theme": "contrats",
+     "n": 1
+    },
+    {
+     "theme": "culture",
+     "n": 1
+    }
+   ],
+   "points": [
+    {
+     "id": "CV3926",
+     "numero": "CV3926",
+     "titre": "Approbation du Règlement d’emprunt numéro 199 décrétant une dépense et un emprunt de 11 400 000 $ pour l’acquisition de six (6) autobus électriques 12 mètres de la Société de transport de Lévis",
+     "titreEn": null,
+     "montant": "11 400 000 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "transport"
+    },
+    {
+     "id": "CV3925",
+     "numero": "CV3925",
+     "titre": "Financement de la dépense relative à la réalisation du projet de réfection de pavage, de bordures et de trottoirs",
+     "titreEn": null,
+     "montant": "23 685 000 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "travaux"
+    },
+    {
+     "id": "CV3929",
+     "numero": "CV3929",
+     "titre": "Contrat de gré à gré concernant la fourniture de services infonuagiques Microsoft azure par le Secrétariat du Conseil du trésor à intervenir avec Microsoft Canada inc. et désignation de représentantes et représentants",
+     "titreEn": null,
+     "montant": "3 766 860, 00 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "contrats"
+    },
+    {
+     "id": "CV3934",
+     "numero": "CV3934",
+     "titre": "Financement de la dépense relative à la 64e finale des jeux du Québec de l’hiver 2030 et engagements de la Ville",
+     "titreEn": null,
+     "montant": "3 000 000 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "finances"
+    }
+   ],
+   "signature": "17:15",
+   "phrase": "Le conseil a approuvé le financement de 23 685 000 $ pour la réfection de pavage, de bordures et de trottoirs, l'achat de six autobus électriques de 12 mètres pour 11 400 000 $ et demandé 195 376 $ au ministère pour soutenir les entreprises de la filière navale et de la défense.",
+   "phraseEn": "The council approved funding of 23 685 000 $ for the resurfacing of pavement, curbs and sidewalks, the purchase of six 12-meter electric buses for 11 400 000 $, and requested 195 376 $ from the ministry to support businesses in the naval and defence sector.",
+   "motsCles": [
+    "autobus électriques",
+    "filière navale et de la défense"
+   ],
+   "motsClesEn": [
+    "electric buses",
+    "naval and defence sector"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-17T16:00:30.082Z",
+   "motsThemes": [
+    "transport",
+    null
+   ]
+  },
+  {
+   "id": "CE_2026-12-08_EXTRA",
+   "instance": "Comité exécutif",
+   "instanceEn": "Executive committee",
+   "date": "2026-12-08",
+   "nDecisions": 10,
+   "pv": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/Proces-verbaux/2026/PV-CE-2026-12-08-extra-CE3638-a-CE3653.pdf",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "finances",
+     "n": 3
+    },
+    {
+     "theme": "travaux",
+     "n": 1
+    },
+    {
+     "theme": "subventions",
+     "n": 1
+    },
+    {
+     "theme": "loisirs",
+     "n": 1
+    },
+    {
+     "theme": "transport",
+     "n": 1
+    }
+   ],
+   "points": [
+    {
+     "id": "CE3640",
+     "numero": "CE3640",
+     "titre": "Adoption du budget pour l’exercice financier 2027 et mandat à la Direction générale relatif à une modification au règlement intérieur du conseil de la Ville",
+     "titreEn": null,
+     "montant": "462 855 000 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "administration"
+    },
+    {
+     "id": "CE3644",
+     "numero": "CE3644",
+     "titre": "Financement de la dépense relative à la 64 finale des jeux du Québec de l’hiver 2030, financement afférent et engagements de la Ville",
+     "titreEn": null,
+     "montant": "3 000 000 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CE3652",
+     "numero": "CE3652",
+     "titre": "Adoption du rapport final du projet de mise en valeur de la rivière Chaudière dans le cadre du Programme de la trame verte et bleue métropolitaine et demande à la Communauté métropolitaine de Québec",
+     "titreEn": null,
+     "montant": "2 206 872$",
+     "montantEn": null,
+     "divise": false,
+     "theme": "transport"
+    },
+    {
+     "id": "CE3645",
+     "numero": "CE3645",
+     "titre": "Contrat de service de gestion et d’exploitation à intervenir avec le Centre de plein air de Lévis",
+     "titreEn": null,
+     "montant": "318 252,43 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "loisirs"
+    }
+   ],
+   "signature": "10:9",
+   "phrase": "Le comité exécutif a adopté le budget de fonctionnement 2027 de 462 855 000 $, approuvé un financement de 3 000 000 $ pour accueillir la 64e Finale des Jeux du Québec à l'hiver 2030 et validé la mise en valeur de la rivière Chaudière pour 2 206 872 $.",
+   "phraseEn": "The executive committee adopted the 2027 operating budget of 462 855 000 $, approved 3 000 000 $ in funding to host the 64th Quebec Games Final in winter 2030 and validated the enhancement of the Chaudière River for 2 206 872 $.",
+   "motsCles": [
+    "budget de fonctionnement 2027",
+    "Finale des Jeux du Québec",
+    "rivière Chaudière"
+   ],
+   "motsClesEn": [
+    "2027 operating budget",
+    "Quebec Games Final",
+    "Chaudière River"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-17T16:00:33.201Z",
+   "motsThemes": [
+    "finances",
+    "finances",
+    "transport"
+   ]
+  },
   {
    "id": "CE_2026-12-01",
    "instance": "Comité exécutif",
@@ -108,7 +361,7 @@
    "instanceEn": "City council",
    "date": "2026-11-24",
    "nDecisions": 17,
-   "pv": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/Ordres-du-jour/2026/PROJET-PV-CV-2026-11-24-CV3852-a-CV3892.pdf",
+   "pv": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/Proces-verbaux/2026/PV-CV-2026-11-24-CV3852-a-CV3892.pdf",
    "votes": [],
    "themes": [
     {
@@ -1590,205 +1843,6 @@
     null
    ],
    "votes": []
-  },
-  {
-   "id": "CV_2026-09-15",
-   "instance": "Conseil de la Ville",
-   "instanceEn": "City council",
-   "date": "2026-09-15",
-   "nDecisions": 31,
-   "pv": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/Proces-verbaux/2026/PV-CV-2026-09-15.pdf",
-   "themes": [
-    {
-     "theme": "urbanisme",
-     "n": 9
-    },
-    {
-     "theme": "transport",
-     "n": 7
-    },
-    {
-     "theme": "contrats",
-     "n": 4
-    },
-    {
-     "theme": "finances",
-     "n": 2
-    },
-    {
-     "theme": "travaux",
-     "n": 2
-    },
-    {
-     "theme": "social",
-     "n": 1
-    }
-   ],
-   "points": [
-    {
-     "id": "CV3651",
-     "numero": "CV3651",
-     "titre": "Modification de règlements d’emprunt fermés relative à l’annulation du pouvoir d’emprunt",
-     "titreEn": null,
-     "montant": "43 622 555 $",
-     "montantEn": null,
-     "divise": false,
-     "theme": "finances"
-    },
-    {
-     "id": "CV3673",
-     "numero": "CV3673",
-     "titre": "Adoption du Règlement RV3624 modifiant le Règlement RV-2003-00-69 concernant la création d’une réserve financière pour fins de développement du territoire en matière économique, environnementale, patrimoniale et historique",
-     "titreEn": null,
-     "montant": "10 000 000 $",
-     "montantEn": null,
-     "divise": false,
-     "theme": "transport"
-    },
-    {
-     "id": "CV3657",
-     "numero": "CV3657",
-     "titre": "Demande d’aide financière programme au Programme de financement d’infrastructure en eau pour la réalisation d’habitation (FIERH), approbation des conditions d’octroi de l’aide financière relative à l’augmentation de la capacité des postes de pompage du secteur Saint-Romuald et désignation d’un représentant de la Ville",
-     "titreEn": null,
-     "montant": "10 000 000 $",
-     "montantEn": null,
-     "divise": false,
-     "theme": "travaux"
-    },
-    {
-     "id": "CV3656",
-     "numero": "CV3656",
-     "titre": "Demande d’aide financière au Programme de financement d’infrastructure en eau pour la réalisation d’habitation (FIERH), approbation des conditions d’octroi de l’aide financière relative à l’augmentation de la capacité de la conduite de refoulement du poste de pompage SN-G (secteur Saint-Nicolas) et désignation d’un représentant de la Ville",
-     "titreEn": null,
-     "montant": "3 300 000 $",
-     "montantEn": null,
-     "divise": false,
-     "theme": "travaux"
-    }
-   ],
-   "signature": "31:28",
-   "phrase": "Le conseil a approuvé deux demandes d'aide pour augmenter la capacité des postes de pompage : 3 300 000 $ pour le secteur Saint-Nicolas et 10 000 000 $ pour le secteur Saint-Romuald. Il a aussi autorisé l'achat de sel de déglaçage pour 1 842 835,09 $ et le déneigement pour 2 307 896,28 $.",
-   "phraseEn": "The council approved two funding requests to increase pumping station capacity: $3 300 000 for the Saint-Nicolas sector and $10 000 000 for the Saint-Romuald sector. It also authorized the purchase of de-icing salt for $1 842 835.09 and snow removal for $2 307 896.28.",
-   "motsCles": [
-    "postes de pompage",
-    "sel de déglaçage",
-    "déneigement"
-   ],
-   "motsClesEn": [
-    "de-icing salt",
-    "snow removal"
-   ],
-   "genereLe": "2026-11-13T11:36:42.152Z",
-   "motsThemes": [
-    "travaux",
-    "contrats",
-    "transport"
-   ],
-   "votes": [
-    {
-     "numero": "CV3688",
-     "titre": "Majoration de la taxe sur les carburants destinée au financement du transport collectif",
-     "pour": 11,
-     "contre": 4,
-     "resultat": "Adoptée à la majorité"
-    }
-   ]
-  },
-  {
-   "id": "CE_2026-09-08",
-   "instance": "Comité exécutif",
-   "instanceEn": "Executive committee",
-   "date": "2026-09-08",
-   "nDecisions": 43,
-   "pv": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/Proces-verbaux/PV-CE-2026-09-08-CE3331-a-CE3393.pdf",
-   "themes": [
-    {
-     "theme": "urbanisme",
-     "n": 12
-    },
-    {
-     "theme": "contrats",
-     "n": 5
-    },
-    {
-     "theme": "subventions",
-     "n": 4
-    },
-    {
-     "theme": "transport",
-     "n": 4
-    },
-    {
-     "theme": "finances",
-     "n": 3
-    },
-    {
-     "theme": "environnement",
-     "n": 3
-    }
-   ],
-   "points": [
-    {
-     "id": "CE3339",
-     "numero": "CE3339",
-     "titre": "Modification de règlements d’emprunt fermés relative à l’annulation du pouvoir d’emprunt",
-     "titreEn": null,
-     "montant": "43 622 555 $",
-     "montantEn": null,
-     "divise": false,
-     "theme": "finances"
-    },
-    {
-     "id": "CE3379",
-     "numero": "CE3379",
-     "titre": "Adoption du Règlement RV3630 modifiant le Règlement RV-2022-22-52 sur la création d’une réserve financière pour le financement de dépenses relatives à la réalisation de projets reliés au mandat du Comité des services de proximité",
-     "titreEn": null,
-     "montant": "1 000 000 $",
-     "montantEn": null,
-     "divise": false,
-     "theme": "finances"
-    },
-    {
-     "id": "CE3377",
-     "numero": "CE3377",
-     "titre": "Adoption du Règlement RV3629 modifiant le Règlement RV-2022-22-36 sur la création d’une réserve financière pour le financement de dépenses relatives à la réalisation de projets environnementaux de la Politique environnementale",
-     "titreEn": null,
-     "montant": "500 000 $",
-     "montantEn": null,
-     "divise": false,
-     "theme": "environnement"
-    },
-    {
-     "id": "CE3351",
-     "numero": "CE3351",
-     "titre": "Demande d’aide financière programme au Programme de financement d’infrastructure en eau pour la réalisation d’habitation (FIERH), approbation des conditions d’octroi de l’aide financière relative à l’augmentation de la capacité des postes de pompage du secteur Saint-Romuald et désignation d’un représentant de la Ville",
-     "titreEn": null,
-     "montant": "10 000 000 $",
-     "montantEn": null,
-     "divise": false,
-     "theme": "travaux"
-    }
-   ],
-   "signature": "43:40",
-   "phrase": "Le comité exécutif a approuvé des investissements en infrastructures d'eau pour les secteurs Saint-Nicolas et Saint-Romuald (3 300 000 $ et 10 000 000 $), des contrats pour le déneigement et le sel de déglaçage (2 307 896,28 $ et 1 842 835,09 $), ainsi qu'une réduction des réserves financières pour certains projets.",
-   "phraseEn": "The executive committee approved investments in water infrastructure for the Saint-Nicolas and Saint-Romuald sectors (3 300 000 $ and 10 000 000 $), contracts for snow removal and de-icing salt (2 307 896,28 $ and 1 842 835,09 $), as well as a reduction in financial reserves for certain projects.",
-   "motsCles": [
-    "infrastructures d'eau",
-    "déneigement",
-    "sel de déglaçage"
-   ],
-   "motsClesEn": [
-    "water infrastructure",
-    "snow removal",
-    "de-icing salt"
-   ],
-   "genereLe": "2026-11-13T11:36:45.259Z",
-   "motsThemes": [
-    "travaux",
-    "transport",
-    "contrats"
-   ],
-   "votes": []
   }
  ],
  "ordresDuJour": [],
@@ -1796,14 +1850,6 @@
   {
    "instance": "Conseil d'arrondissement de Desjardins",
    "date": "2026-12-16"
-  },
-  {
-   "instance": "Conseil de la Ville",
-   "date": "2026-12-15"
-  },
-  {
-   "instance": "Conseil de la Ville",
-   "date": "2026-12-15"
   },
   {
    "instance": "Conseil d'arrondissement des Chutes-de-la-Chaudière-Ouest",
