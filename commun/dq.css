@@ -3057,3 +3057,9 @@ html[data-theme="dark"] .th-commerce{--th:#aeadf5;}
   max-width:58%; text-align:right; line-height:1.3;}
 .nl-etude-note2{margin-top:-6px;}
 @media (max-width:600px){ .nl-etude-liste{grid-template-columns:1fr;} }
+
+/* Le lien LinkedIn, à la fin du mot de Martin (17 déc. 2026). La couleur n'est pas fixée :
+   le lien prend celle du site, qui n'est pas la même d'un Dossier à l'autre. */
+.createur-lien{margin:18px 0 0;}
+.createur-lien a{color:inherit; font-weight:600; font-size:14px; letter-spacing:.04em; text-decoration:underline; text-underline-offset:3px; text-decoration-color:currentColor; opacity:.9;}
+.createur-lien a:hover{text-decoration-thickness:2px;}
