@@ -363,7 +363,7 @@ décompte partout ailleurs. Avec le garde, novembre annonce le projet de loi 40,
 son robot venait de ramasser une deuxième lecture rejetée du 10 décembre, le projet de loi 20 sur
 la taxe sur l'essence, battu 15 contre 26. C'est le vote qui a le plus de « contre » du mois, donc
 c'est lui qui aurait pris le titre dans le tout premier numéro du Nouveau-Brunswick. Avec le garde,
-le numéro annonce le projet de loi 15 adopté 27 contre 2, et le projet de loi 20 porte la mention
+le numéro annonce le projet de loi 15 adopté 27 contre 2. Le projet de loi 20 porte la mention
 **REJETÉE** dans les étapes. Dans le producteur, une étape battue reste dans le numéro mais porte la mention **REJETÉE**, et
 le titre de la section est passé de « Les étapes franchies par un vote » à « Les étapes passées au
 vote », qui est vrai dans les deux cas. **Appliqué aux trois dépôts, DossierQuébec compris** : il
@@ -404,8 +404,8 @@ qu'elles sont là.
 Trouvé en balayant `api/` au complet plutôt que le seul `api/_infolettre.js`. Ces défauts-là ne
 viennent pas du portage : ils tournaient déjà en ligne sur les deux sites.
 
-- Le courriel de confirmation était signé « DossierQuébec — site citoyen indépendant », et son
-  sujet disait « les courriels de DossierQuébec ».
+- Le courriel de confirmation était signé « DossierQuébec — site citoyen indépendant ». Son sujet
+  disait « les courriels de DossierQuébec ».
 - Les pages de la chaîne portaient « — DossierQuébec » dans leur titre.
 - La page de désinscription, celle du lien au bas de chaque numéro, s'appelait « DossierQuébec ».
 - Le courriel « C'est confirmé » invitait à voir « ce qui se passe à l'Assemblée nationale ».
