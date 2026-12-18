@@ -299,7 +299,8 @@ export async function envoyerBienvenue(inscriptions) {
     const quoi = nomComplet(i);
     if (numero) {
       if (!abonnes && aUneSection(numero.html)) abonnes = await abonnesParmi(inscriptions);
-      const abonne = Boolean(abonnes?.has(i.user_id));
+      // Un droit acquis (17 déc. 2026) reçoit la version complète, comme à l'envoi mensuel.
+      const abonne = Boolean(abonnes?.has(i.user_id) || i.acces_acquis);
       const projets = numero.html.includes('<!--PROJETS-->') ? (await blocsProjetsSuivis(numero, [i])).get(i.user_id) ?? '' : '';
       const consultations = numero.html.includes('<!--PROJETS-->') ? await blocConsultations(numero.ville) : '';
       messages.push({ a: i.email, sujet: `Bienvenue — ${numero.titre}`, html: composer(numero, { id: i.id, bienvenue: true, abonne, projets, consultations }), desinscription: lienSigne('desinscrire', [i.id]) });
