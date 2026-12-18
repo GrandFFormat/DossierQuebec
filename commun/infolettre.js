@@ -82,7 +82,7 @@ function ligneSite(etat, v, mode) {
       <div class="cr-ligne-site">
         <span><b>${echapper(L.nom)}</b> <span class="cr-rythme">${echapper(L.rythme)}</span><span class="cr-quoi">${echapper(L.quoi)}</span></span>
       </div>
-      <a class="cr-abo" data-mesure="infolettre-abonnement" href="/abonnement">${tr('Réservé aux abonné·e·s — voir l’abonnement', 'Subscribers only — see the subscription')}</a>
+      <a class="cr-abo" data-mesure="infolettre-abonnement" href="${tr('/abonnement', '/abonnement?lang=en')}">${tr('Réservé aux abonné·e·s. Voir l’abonnement →', 'Reserved for subscribers. See the subscription →')}</a>
     </div>`;
   }
   return `<div class="cr-site ab-mtl-blocs" data-ville="${echapper(v.cle)}" data-mode="${mode}">${caseLangueCachee(v.cle)}
@@ -135,7 +135,7 @@ function bloc(etat, { site, villes, mode, titre, precoche = false }) {
     ? `<p class="cr-chapeau"><b>${villes.length > 1 ? tr('Vos villes.', 'Your cities.') : tr('La ville.', 'The city.')}</b> ${tr('Ce que la ville a décidé, une fois par mois. En plus, si vous voulez : chaque séance du conseil, votre arrondissement.', 'What the city decided, once a month. On top, if you want: each council meeting, your borough.')}</p>`
     : '';
   return `<header class="cr-tete"><h2 id="crTitre">📬 ${titre}</h2><span class="cr-gratuit">${site?.abonnement
-        ? tr('Les villes, gratuites · un clic pour se désinscrire, dans chaque courriel', 'Cities free · one click to unsubscribe, in every email')
+        ? tr('Les courriels des villes sont gratuits · un clic pour se désinscrire, dans chaque courriel', 'City emails are free · one click to unsubscribe, in every email')
         : tr('Gratuit · un clic pour se désinscrire, dans chaque courriel', 'Free · one click to unsubscribe, in every email')}</span></header>
     ${site ? ligneSite(etat, site, mode) : ''}
     ${chapeau}${villes.map((v) => rangeeVille(etat, v, mode, precoche)).join('')}`;

@@ -192,7 +192,7 @@ export function sectionComplete(s) {
       blocs.push(tableau(a.partis.map((p) => [e(p.parti), repartition(p)])));
     }
     if (v.moinsLarges.length) {
-      blocs.push(sousTitre('Les votes les moins larges'));
+      blocs.push(sousTitre('Les votes où l’écart a été le plus petit'));
       blocs.push(tableau(v.moinsLarges.map((x) => [lien(x.url, nomVote(x)), `${nombre(x.pour)} – ${nombre(x.contre)}`])));
     }
     blocs.push(sousTitre('Un parti, plusieurs votes'));

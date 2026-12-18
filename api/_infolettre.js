@@ -45,8 +45,8 @@ const sorteOfferte = (ville, type) => !TYPES_PAR_VILLE[ville] || TYPES_PAR_VILLE
 const TEXTES_ASSEMBLEE = {
   nom: "L'infolettre DossierQuébec",
   nomEn: 'The DossierQuébec newsletter',
-  quoi: "Au début de chaque mois : les projets de loi, les votes à l'Assemblée nationale, ce qui a bougé sur le site.",
-  quoiEn: 'At the start of each month: the bills, the votes at the National Assembly, what changed on the site.',
+  quoi: "Chaque mois où l'Assemblée siège : les projets de loi, les votes, ce qui a bougé sur le site. Réservé aux abonné·e·s depuis le 17 décembre 2026.",
+  quoiEn: "For each month the Assembly sits: the bills, the votes, what changed on the site. Reserved for subscribers since December 17, 2026.",
 };
 // Le premier numéro de l'Assemblée part au début de décembre 2026 (la 44e législature siège à partir
 // du 17 novembre ; avant, il n'y a rien à raconter).
