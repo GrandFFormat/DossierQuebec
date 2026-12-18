@@ -37,6 +37,7 @@
 --      scripts/section-abonnes.js ne les nomme que dans un commentaire : rien à y faire.
 --      Les 2 fichiers de test de DQ remplacent fetch : ils ne touchent pas la base.
 --   4. Blocs 3b et 4 : seulement là, laisser tomber les anciennes clés.
+--      ← FAIT le 17 déc. 2026. LE CHANTIER EST FINI, sauf les crons.
 --   5. Rallumer les crons. Ceux de DossierNewfoundland sont désactivés dans Vercel
 --      depuis le 17 déc.
 --
@@ -140,6 +141,9 @@ create unique index if not exists infolettre_numeros_unique_site
 -- ───────────────────────────────────────────────────────────────────────────
 -- BLOC 3b — Laisser tomber les anciennes clés
 -- ───────────────────────────────────────────────────────────────────────────
+-- PASSÉ le 17 déc. 2026, une fois les 5 dépôts poussés et déployés. Supabase avertit que
+-- l'opération est destructive : c'est normal, il s'agit d'index et d'une clé primaire,
+-- aucune donnée n'est touchée et la nouvelle clé est posée dans la même transaction.
 -- À NE PASSER QU'UNE FOIS LES 15 FICHIERS DÉPLOYÉS. Avant ça, ce bloc ferme les
 -- formulaires d'inscription de 3 sites et arrête les numéros de ville de DQ.
 -- Vérifier d'abord qu'aucun on_conflict sans `site` ne reste en ligne :
@@ -167,6 +171,7 @@ drop index if exists public.infolettre_numeros_unique_site;
 -- ───────────────────────────────────────────────────────────────────────────
 -- BLOC 4 — L'index de l'envoi
 -- ───────────────────────────────────────────────────────────────────────────
+-- PASSÉ le 17 déc. 2026, avec le bloc 3b.
 -- Celui que lit envoyerNumerosEnAttente() pour trouver les abonné·e·s d'un numéro.
 -- Les anciens index restent valides mais ne servent plus : on les laisse tomber.
 -- À passer avec le bloc 3b.
@@ -216,3 +221,14 @@ grant select, insert, update on public.infolettre_numeros to service_role;
 --   ) t;
 --   return res;
 -- end; $function$;
+
+
+-- ───────────────────────────────────────────────────────────────────────────
+-- CE QUI A ÉTÉ VÉRIFIÉ APRÈS COUP (17 déc. 2026)
+-- ───────────────────────────────────────────────────────────────────────────
+-- Les index restants : infolettre_inscriptions porte pkey(id), unique_site et envoi_site ;
+-- infolettre_numeros porte sa seule clé primaire, celle qui commence par le site. Les deux
+-- colonnes `site` n'ont plus de défaut. Les trois anciens index d'envoi sont partis.
+-- Les deux `on conflict` du code ont été essayés dans une transaction annulée : acceptés.
+-- Les chiffres n'ont pas bougé : 68 inscriptions, 99 numéros, 0 ligne hors 'qc',
+-- 3 numéros publiés en attente d'envoi.
