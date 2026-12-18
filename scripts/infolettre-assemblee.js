@@ -77,11 +77,12 @@ export function chiffresDuMois(mois, { bills, votes, consultations }) {
     // une au Nouveau-Brunswick. Sous un titre « étapes franchies », un projet battu se lisait comme
     // un projet qui avance. L'étape reste dans le numéro, c'est une nouvelle, mais elle dit son
     // résultat. Deux gardes, parce que les dépôts ne portent pas les mêmes champs : le « resultat »
-    // quand il existe (l'Alberta), et le décompte partout ailleurs.
+    // quand il existe (l'Alberta), le décompte partout ailleurs. Le résultat fait foi quand il est
+    // là : une égalité ou un vote dont les listes n'ont pas été lues (0-0) n'est pas un rejet.
     const t = v.totals ?? {};
     const pour = t.pour ?? (v.pour ?? []).length;
     const contre = t.contre ?? (v.contre ?? []).length;
-    etapes.push({ v, b: projetDe(v), rejete: v.resultat === 'rejete' || pour <= contre });
+    etapes.push({ v, b: projetDe(v), rejete: v.resultat ? v.resultat === 'rejete' : contre > pour });
   }
   const section = calculerSection(mois, { consultations, votes });
   const debut = Object.values(DEBUTS).find((d) => dans(d)) ?? null;
