@@ -151,8 +151,7 @@ dit où en est DossierQuébec, la seule installation complète.
 | 11 | Les 3 fichiers de données | `data/bills.json`, `data/votes.json`, `api/consultations-data.json` | oui |
 | 12 | Les 2 tables Supabase | `infolettre_inscriptions`, `infolettre_numeros` | oui |
 | 13 | Les SQL qui les posent | `supabase-schema-infolettre*.sql` (6 fichiers) | oui |
-| 14 | La mise en page des courriels | `commun/courriels.css` | oui |
-| 15 | Les essais | 6 fichiers, `npm run test:abonnement` | oui |
+| 14 | Les essais | 6 fichiers, `npm run test:abonnement` | oui |
 
 **L'ordre compte entre 6 et 7.** Chez DQ le robot tourne à 8 h UTC (`cron: '0 8 * * *'` dans
 `refresh.yml`) et le cron d'envoi passe à 11 h,
@@ -261,3 +260,55 @@ Une ligne avec un `envoye_le` rempli et `envoyes = 3` veut dire que le module a 
 complet pour la première fois. C'est le feu vert pour le porter ailleurs. Un `publie_le` rempli
 avec `envoyes = 0` et aucun `envoye_le` veut dire que la publication a marché mais que l'envoi a
 calé : regarder le journal de la fonction `/api/infolettre-envoi` sur Vercel.
+
+## 8. Le portage, fait pour l'Alberta (18 décembre 2026)
+
+Premier site porté, après DossierQuébec. Martin : « on n'attendra pas une semaine pour le fun ».
+Ce qui a servi, dans l'ordre. C'est la marche à suivre pour les trois autres.
+
+**Les bonnes surprises.** Le site albertain est en français (`lang="fr"`), son `theme-color` est
+le même bleu `#0E4FC1`, le format de sanction dans `note` est identique (`Sanctionné le 2026-12-03
+(SA 2026, c15)`), ses votes portent tous les champs de ceux du Québec. Ses 141 pages de projets
+de loi suivent le même format `NUM-LEG-SESSION`. Le producteur a donc marché sans retouche de
+logique, seulement de libellés.
+
+**Ce qui a changé dans la copie de `scripts/infolettre-assemblee.js`**
+- `SITE` → `https://dossieralberta.ca`
+- `CODE_SITE` **importé** de `api/_infolettre.js`, jamais recopié. Un `'qc'` oublié dans une copie
+  écrirait le numéro albertain dans la file de DossierQuébec : les deux tables sont partagées.
+- `DEBUTS = { 31: '2023-10-30' }`
+- Les libellés : « Assemblée législative de l'Alberta », « DossierAlberta »
+
+**Le piège trouvé.** `api/_section-abonnes.js` de l'Alberta avait `const SITE =
+'https://dossierquebec.ca'` en dur, copié sans adaptation. Les quatre liens « Mon dossier » de la
+version abonné·e partaient donc vers DossierQuébec. Corrigé en séparant deux constantes : `SITE`
+pointe sur le site local, `SITE_ABONNEMENT` reste sur DossierQuébec, qui est le seul à vendre et le seul à avoir une page `/abonnement`. **À vérifier sur chaque province portée.**
+
+**Ce qu'il a fallu ajouter**
+- le cron Vercel `/api/infolettre-envoi` à 17 h UTC, l'Alberta n'en avait aucun. Son robot tourne à
+  14 h UTC, donc trois heures d'écart comme au Québec.
+- l'étape de publication dans `refresh.yml`, après le commit
+- l'essai d'envoi et son garde-fou, l'Alberta n'avait aucun essai
+
+**Pas de paywall en Alberta. C'est voulu.** Son `api/_infolettre.js` n'a ni `exigeAbonnement()`
+ni `ayantsDroit()`, alors le numéro part à tout le monde et l'abonnement ne décide que de la
+version reçue. Un paywall y ferait zéro destinataire, puisqu'aucune province ne peut encaisser. Son
+essai vérifie donc l'inverse de celui du Québec : que personne n'est sauté. Son rapport d'envoi n'a
+pas de compteur `sautes`.
+
+**Ce qui reste à Martin pour l'Alberta** : deux secrets GitHub, `SUPABASE_URL` et
+`SUPABASE_SERVICE_ROLE_KEY`. Le dépôt n'a que `ANTHROPIC_API_KEY`. Sans eux l'étape tourne, dit
+« Sans SUPABASE_URL ni SUPABASE_SERVICE_ROLE_KEY : rien de publié » et sort en succès, donc rien ne
+part et rien ne crie. Les cinq variables Vercel, elles, sont déjà posées : vérifié le 18 décembre,
+`/api/infolettre?action=inscrire` répond 400 et non 503.
+
+### L'ordre pour les trois autres
+
+1. **Nouveau-Brunswick** et **Terre-Neuve** : mêmes données complètes que l'Alberta, même recette.
+2. **Manitoba, en dernier.** Son `data/votes.json` n'existe pas, ses votes n'ont jamais été
+   ramassés. Le producteur le lit à la ligne 155 et planterait au démarrage. Il faut d'abord un
+   scraper de votes, ou retirer le bloc des votes de sa copie.
+
+Et partout : `api/consultations-data.json` est vide (environ 700 octets, aucun projet), donc la
+section abonné·e·s sortira avec zéro mémoire. Le numéro albertain de décembre le montre : 2
+présentés, 5 étapes, 14 sanctionnés, 9 votes, **0 mémoires**.
