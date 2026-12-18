@@ -22,7 +22,7 @@ async function utilisateurDe(jeton) {
   const u = res?.ok ? await res.json() : null;
   return u?.id && /^[0-9a-f-]{36}$/.test(u.id) ? { id: u.id, email: u.email ?? '' } : null;
 }
-import { CODE_SITE, COURRIEL, VILLES_INFOLETTRE, LANGUES_PAR_VILLE, choixValide, deMois, dernierMois, dernierNumero, pagePdf, echapper, envoyerBienvenue, envoyerCourriels, idsSignes, lienSigne, nomComplet, offreDe, prochainEnvoiDe, pageDe, ASSEMBLEE, NOTES_INFOLETTRE } from './_infolettre.js';
+import { CODE_SITE, abonnementActif, exigeAbonnement, COURRIEL, VILLES_INFOLETTRE, LANGUES_PAR_VILLE, choixValide, deMois, dernierMois, dernierNumero, pagePdf, echapper, envoyerBienvenue, envoyerCourriels, idsSignes, lienSigne, nomComplet, offreDe, prochainEnvoiDe, pageDe, ASSEMBLEE, NOTES_INFOLETTRE } from './_infolettre.js';
 
 const jetonDe = (req) => String(req.headers.authorization ?? '').replace(/^Bearer\s+/i, '') || null;
 const corpsDe = (req) => {
@@ -83,7 +83,7 @@ async function confirmerPour(email, choix, { userId = null, source = 'formulaire
     if (e?.statut === 'confirme') continue;
     const [ligne] = await supabase('/rest/v1/infolettre_inscriptions?on_conflict=site,email,ville,type,arrondissement,langue', {
       methode: 'POST',
-      corps: [{ site: CODE_SITE, email, ...c, statut: 'confirme', confirme_le: maintenant, desinscrit_le: null, source, ...(userId ? { user_id: userId } : {}) }],
+      corps: [{ site: CODE_SITE, email, ...c, statut: 'confirme', confirme_le: maintenant, desinscrit_le: null, acces_acquis: false, source, ...(userId ? { user_id: userId } : {}) }],
       entetes: { Prefer: 'resolution=merge-duplicates,return=representation' },
     });
     if (ligne) nouvelles.push(ligne);
@@ -105,7 +105,7 @@ export default async function handler(req, res) {
     const ids = idsSignes(action, req.query?.ids, req.query?.s);
     if (!ids) return res.status(400).send(page('Lien invalide', "<p>Ce lien n'est pas valide. Il a peut-être été coupé par votre logiciel de courriel.</p>"));
     try {
-      const lignes = await supabase(`/rest/v1/infolettre_inscriptions?id=in.(${ids.join(',')})&select=id,email,ville,type,arrondissement,langue,statut`);
+      const lignes = await supabase(`/rest/v1/infolettre_inscriptions?id=in.(${ids.join(',')})&select=id,email,ville,type,arrondissement,langue,statut,acces_acquis,user_id`);
       if (!lignes.length) return res.status(404).send(page('Inscription introuvable', `<p>Cette inscription n'existe plus. <a href="${site()}/">Revenir au site</a></p>`));
       const noms = (ls) => ls.map((l) => `« ${nomComplet(l)} »`).join(', ');
       // « Revenir au site » : le volet de l'inscription, pas toujours Québec (ville vérifiée par la table) ;
@@ -113,6 +113,16 @@ export default async function handler(req, res) {
       const retour = pageDe(lignes[0].ville);
 
       if (action === 'confirmer') {
+        // Ceinture et bretelles : une ligne d'assemblée créée juste avant le paywall, sans droit
+        // acquis ni abonnement, ne se confirme pas par son lien. Le refus se fait déjà à
+        // l'inscription, donc ce cas ne devrait jamais se présenter.
+        const sansDroit = [];
+        for (const l of lignes.filter((x) => x.statut === 'en_attente' && exigeAbonnement(x.ville) && !x.acces_acquis)) {
+          if (!(await abonnementActif(l.user_id))) sansDroit.push(l.id);
+        }
+        if (sansDroit.length) {
+          return res.status(402).send(page("L'abonnement est requis", `<p>L'infolettre de l'Assemblée nationale est réservée aux abonné·e·s.</p><p><a href="${site()}/abonnement">Voir l'abonnement</a></p>`));
+        }
         const aConfirmer = lignes.filter((l) => l.statut === 'en_attente');
         if (!aConfirmer.length) {
           return res.status(200).send(page('Déjà confirmé', `<p>Votre inscription à ${echapper(noms(lignes))} est déjà active.</p><p><a href="${retour}">Revenir au site</a></p>`));
@@ -177,12 +187,26 @@ export default async function handler(req, res) {
     if (req.method !== 'POST') return res.status(405).json({ erreur: 'méthode non permise' });
     const corps = corpsDe(req);
 
+    // LE PAYWALL (17 déc. 2026). Une nouvelle inscription à l'Assemblée exige un abonnement actif.
+    // Les inscriptions d'avant gardent leur droit acquis : elles ne repassent jamais par ici, le
+    // serveur ne les recrée pas. Les villes ne sont pas touchées.
+    // L'adresse doit être celle du compte abonné : l'abonnement est nominatif, et une ligne créée
+    // pour une adresse tierce n'aurait pas de user_id, donc son lien de confirmation serait refusé.
+    const refusPaywall = async (choix, email) => {
+      if (!choix.some((c) => exigeAbonnement(c.ville))) return null;
+      const refus = { erreur: "l'infolettre de l'Assemblée est réservée aux abonné·e·s", abonnement: `${site()}/abonnement` };
+      if (!u?.email || u.email.toLowerCase() !== String(email ?? '').toLowerCase()) return refus;
+      return (await abonnementActif(u.id)) ? null : refus;
+    };
+
     if (action === 'inscrire') {
       if (corps.site_web) return res.status(200).json({ ok: true, attente: true }); // pot de miel : un robot
       const email = String(corps.email ?? '').trim().toLowerCase();
       const choix = choixDe(corps);
       if (!COURRIEL.test(email)) return res.status(400).json({ erreur: 'adresse invalide' });
       if (!choix.length) return res.status(400).json({ erreur: 'choisissez au moins un courriel' });
+      const refus = await refusPaywall(choix, email);
+      if (refus) return res.status(402).json(refus);
 
       // Connecté avec cette adresse : elle est déjà vérifiée par le lien de connexion.
       if (u?.email && u.email.toLowerCase() === email) {
@@ -229,6 +253,8 @@ export default async function handler(req, res) {
       // { choix: [{ ville, type, arrondissement, actif }] }
       const oui = choixDe({ choix: (corps.choix ?? []).filter((c) => c?.actif === true) });
       const non = choixDe({ choix: (corps.choix ?? []).filter((c) => c?.actif === false) });
+      const refusPref = await refusPaywall(oui, email);
+      if (refusPref) return res.status(402).json(refusPref);
       await confirmerPour(email, oui, { userId: u.id, source: 'mes-dossiers' });
       for (const c of non) {
         await supabase(`/rest/v1/infolettre_inscriptions?site=eq.${CODE_SITE}&email=eq.${encodeURIComponent(email)}&ville=eq.${c.ville}&type=eq.${c.type}&arrondissement=eq.${c.arrondissement}&langue=eq.${c.langue ?? 'fr'}&statut=neq.desinscrit`, {

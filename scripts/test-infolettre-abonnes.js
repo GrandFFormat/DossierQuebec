@@ -87,9 +87,10 @@ globalThis.fetch = async (url, opts = {}) => {
     if (opts.method === 'PATCH') return json([]);
     const ville = /ville=eq\.([a-z-]+)/.exec(url)[1];
     return json([
-      { id: 'aaaaaaaa-0000-0000-0000-000000000001', email: 'abonne@exemple.test', user_id: ABONNE },
-      { id: 'aaaaaaaa-0000-0000-0000-000000000002', email: 'autre@exemple.test', user_id: AUTRE },
-      { id: 'aaaaaaaa-0000-0000-0000-000000000003', email: 'sanscompte@exemple.test', user_id: null },
+      { id: 'aaaaaaaa-0000-0000-0000-000000000001', email: 'abonne@exemple.test', user_id: ABONNE, acces_acquis: false },
+      { id: 'aaaaaaaa-0000-0000-0000-000000000002', email: 'autre@exemple.test', user_id: AUTRE, acces_acquis: false },
+      { id: 'aaaaaaaa-0000-0000-0000-000000000003', email: 'sanscompte@exemple.test', user_id: null, acces_acquis: false },
+      { id: 'aaaaaaaa-0000-0000-0000-000000000004', email: 'ancien@exemple.test', user_id: null, acces_acquis: true },
     ].map((i) => ({ ...i, ville })));
   }
   if (u.pathname === '/rest/v1/abonnements') return json([{ user_id: ABONNE, statut: 'actif', fin: null }, { user_id: AUTRE, statut: 'annule', fin: null }]);
@@ -97,21 +98,30 @@ globalThis.fetch = async (url, opts = {}) => {
 };
 const { envoyerNumerosEnAttente, envoyerBienvenue, PAR_JOUR } = await import('../api/_infolettre.js');
 
+// LE PAYWALL (17 déc. 2026) : l'infolettre de l'Assemblée ne part qu'aux abonné·e·s actif·ve·s et
+// aux inscriptions d'avant le changement (acces_acquis). Les deux autres sont sautées sans être
+// désinscrites : elles reviennent si elles s'abonnent.
 numeros = [numeroAssemblee];
 const r = await envoyerNumerosEnAttente(PAR_JOUR);
-assert.equal(r.envoyes, 3);
-const pour = (a) => envoyes.find((m) => m.to === a).html;
+assert.equal(r.envoyes, 2, 'seuls l’abonné et l’ancien reçoivent');
+assert.equal(r.sautes, 2, 'les deux sans droit sont sautés');
+const pour = (a) => envoyes.find((m) => m.to === a)?.html ?? null;
 const htmlAbonne = pour('abonne@exemple.test');
-const htmlAutre = pour('autre@exemple.test');
+const htmlAncien = pour('ancien@exemple.test');
 assert.ok(htmlAbonne.includes('Les organismes les plus actifs') && !htmlAbonne.includes('Voir l’abonnement'));
-assert.ok(htmlAutre.includes('Voir l’abonnement') && !htmlAutre.includes('Les organismes les plus actifs'));
-assert.ok(pour('sanscompte@exemple.test').includes('Voir l’abonnement'), 'sans compte : l’aperçu');
-assert.ok(![htmlAbonne, htmlAutre].some((h) => h.includes('<!--ABONNES')), 'aucune balise ne reste');
+assert.ok(htmlAncien.includes('Les organismes les plus actifs'), 'un droit acquis reçoit la version complète');
+assert.equal(pour('autre@exemple.test'), null, 'un abonnement annulé ne reçoit rien');
+assert.equal(pour('sanscompte@exemple.test'), null, 'sans compte ni droit acquis : rien');
+assert.ok(![htmlAbonne, htmlAncien].some((h) => h.includes('<!--ABONNES')), 'aucune balise ne reste');
 
-// Le plafond quotidien tient toujours.
+// L'aperçu existe toujours dans le numéro, pour qui le lit sur le site.
+const htmlAutre = choisirVersion(numeroAssemblee.html, false);
+assert.ok(htmlAutre.includes('Voir l’abonnement') && !htmlAutre.includes('Les organismes les plus actifs'));
+
+// Le plafond quotidien tient toujours : il compte les courriels partis, pas les inscrits lus.
 envoyes.length = 0;
-const r2 = await envoyerNumerosEnAttente(2);
-assert.equal(r2.envoyes, 2);
+const r2 = await envoyerNumerosEnAttente(1);
+assert.equal(r2.envoyes, 1);
 
 // Un compte rendu de ville : tel quel, et sans chercher les abonnements.
 envoyes.length = 0; requetes.length = 0;
@@ -119,6 +129,7 @@ numeros = [numeroVille];
 await envoyerNumerosEnAttente(PAR_JOUR);
 assert.ok(!requetes.some((u) => u.includes('/abonnements')), 'aucune lecture d’abonnement pour une ville');
 assert.ok(envoyes.every((m) => m.html.includes('Les décisions de la Ville.') && !m.html.includes('Pour les abonné·e·s')));
+assert.equal(envoyes.length, 4, 'une ville part à tout le monde, abonné ou non');
 
 // La bienvenue : le dernier numéro, version selon le destinataire.
 envoyes.length = 0;

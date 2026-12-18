@@ -245,6 +245,29 @@ export async function abonnesParmi(inscriptions) {
   return new Set((lignes ?? []).filter(estActive).map((l) => l.user_id));
 }
 
+// LE PAYWALL DE L'INFOLETTRE (17 décembre 2026). L'infolettre de l'Assemblée est réservée aux
+// abonné·e·s. Les comptes rendus des villes restent gratuits pour tout le monde : les Villes
+// interdisent l'usage commercial de leurs contenus sans autorisation.
+export const exigeAbonnement = (ville) => ville === ASSEMBLEE;
+
+// Un abonnement actif pour ce compte ? Faux sans compte : le formulaire public n'en crée pas, et
+// une inscription sans compte ne peut pas être rattachée à un paiement.
+export async function abonnementActif(userId) {
+  if (!/^[0-9a-f-]{36}$/.test(String(userId ?? ''))) return false;
+  const lignes = await supabase(`/rest/v1/abonnements?user_id=eq.${userId}&select=*`);
+  return (lignes ?? []).some(estActive);
+}
+
+// Qui a le droit de recevoir ce numéro. Une ville : tout le monde. L'Assemblée : les inscriptions
+// d'avant le paywall (acces_acquis, posé une fois par supabase-schema-infolettre-paywall.sql) et
+// les abonnements actifs au moment de l'envoi.
+export async function ayantsDroit(ville, lot) {
+  if (!exigeAbonnement(ville)) return lot;
+  const aVerifier = lot.filter((i) => !i.acces_acquis);
+  const abonnes = aVerifier.length ? await abonnesParmi(aVerifier) : new Set();
+  return lot.filter((i) => i.acces_acquis || abonnes.has(i.user_id));
+}
+
 // Le courriel, prêt à partir : le bandeau de bienvenue (s'il y a lieu) et les liens de désinscription.
 // Un numéro qui porte la section « Pour les abonné·e·s » (api/_section-abonnes.js, l'infolettre de
 // l'Assemblée) garde la version complète pour un·e abonné·e, l'aperçu pour les autres. Les comptes
@@ -301,7 +324,7 @@ export async function envoyerBienvenue(inscriptions) {
 // Le cron : chaque compte rendu publié et pas encore parti, aux inscrits confirmés qui ne l'ont pas
 // reçu (ceux qui l'ont eu en bienvenue sont sautés), `plafond` au plus (le quota quotidien de Resend).
 export async function envoyerNumerosEnAttente(plafond = PAR_JOUR) {
-  const rapport = { numeros: 0, envoyes: 0, termines: 0, plafond };
+  const rapport = { numeros: 0, envoyes: 0, sautes: 0, termines: 0, plafond };
   if (plafond <= 0) return rapport;
   const numeros = await supabase(`/rest/v1/infolettre_numeros?site=eq.${CODE_SITE}&publie_le=not.is.null&envoye_le=is.null&select=ville,type,arrondissement,mois,titre,html,envoyes&order=mois`);
   if (!numeros.length) return rapport;
@@ -309,22 +332,32 @@ export async function envoyerNumerosEnAttente(plafond = PAR_JOUR) {
   for (const numero of numeros) {
     if (reste <= 0) break;
     rapport.numeros++;
-    const inscrits = await supabase(`/rest/v1/infolettre_inscriptions?site=eq.${CODE_SITE}&ville=eq.${numero.ville}&type=eq.${numero.type ?? 'mensuel'}&arrondissement=eq.${numero.arrondissement ?? ''}&statut=eq.confirme&or=(dernier_mois.is.null,dernier_mois.lt.${numero.mois})&select=id,email,user_id&order=confirme_le&limit=${reste + 1}`);
+    const inscrits = await supabase(`/rest/v1/infolettre_inscriptions?site=eq.${CODE_SITE}&ville=eq.${numero.ville}&type=eq.${numero.type ?? 'mensuel'}&arrondissement=eq.${numero.arrondissement ?? ''}&statut=eq.confirme&or=(dernier_mois.is.null,dernier_mois.lt.${numero.mois})&select=id,email,user_id,acces_acquis&order=confirme_le&limit=${reste + 1}`);
     const lot = inscrits.slice(0, reste);
+    let partis = 0;
     if (lot.length) {
-      // Le statut d'abonnement se lit au moment de l'envoi, lot par lot.
-      const abonnes = aUneSection(numero.html) ? await abonnesParmi(lot) : new Set();
-      const projets = numero.html.includes('<!--PROJETS-->') ? await blocsProjetsSuivis(numero, lot) : new Map();
-      const consultations = numero.html.includes('<!--PROJETS-->') ? await blocConsultations(numero.ville) : '';
-      await envoyerCourriels(lot.map((i) => ({ a: i.email, sujet: numero.titre, html: composer(numero, { id: i.id, bienvenue: false, abonne: abonnes.has(i.user_id), projets: projets.get(i.user_id) ?? '', consultations }), desinscription: lienSigne('desinscrire', [i.id]) })));
+      // Le droit de recevoir et le statut d'abonnement se lisent au moment de l'envoi, lot par lot.
+      // Quelqu'un qui a cessé de payer est sauté ici, sans être désinscrit : il revient dès qu'il
+      // reprend son abonnement.
+      const destinataires = await ayantsDroit(numero.ville, lot);
+      rapport.sautes += lot.length - destinataires.length;
+      if (destinataires.length) {
+        const abonnes = aUneSection(numero.html) ? await abonnesParmi(destinataires) : new Set();
+        const projets = numero.html.includes('<!--PROJETS-->') ? await blocsProjetsSuivis(numero, destinataires) : new Map();
+        const consultations = numero.html.includes('<!--PROJETS-->') ? await blocConsultations(numero.ville) : '';
+        await envoyerCourriels(destinataires.map((i) => ({ a: i.email, sujet: numero.titre, html: composer(numero, { id: i.id, bienvenue: false, abonne: abonnes.has(i.user_id) || Boolean(i.acces_acquis), projets: projets.get(i.user_id) ?? '', consultations }), desinscription: lienSigne('desinscrire', [i.id]) })));
+      }
+      // `dernier_mois` sur TOUT le lot, les sautés compris : ce numéro est traité pour eux, sinon la
+      // même requête les ramènerait à chaque passage du cron. Un numéro manqué ne se rattrape pas.
       await supabase(`/rest/v1/infolettre_inscriptions?id=in.(${lot.map((i) => i.id).join(',')})`, { methode: 'PATCH', corps: { dernier_mois: numero.mois }, entetes: { Prefer: 'return=minimal' } });
-      reste -= lot.length;
-      rapport.envoyes += lot.length;
+      partis = destinataires.length;
+      reste -= partis;
+      rapport.envoyes += partis;
     }
     const termine = inscrits.length <= lot.length;
     await supabase(`/rest/v1/infolettre_numeros?site=eq.${CODE_SITE}&ville=eq.${numero.ville}&type=eq.${numero.type ?? 'mensuel'}&arrondissement=eq.${numero.arrondissement ?? ''}&mois=eq.${numero.mois}`, {
       methode: 'PATCH',
-      corps: { envoyes: (numero.envoyes ?? 0) + lot.length, updated_at: new Date().toISOString(), ...(termine ? { envoye_le: new Date().toISOString() } : {}) },
+      corps: { envoyes: (numero.envoyes ?? 0) + partis, updated_at: new Date().toISOString(), ...(termine ? { envoye_le: new Date().toISOString() } : {}) },
       entetes: { Prefer: 'return=minimal' },
     });
     if (termine) rapport.termines++;

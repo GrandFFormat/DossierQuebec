@@ -55,6 +55,8 @@ assert.ok(dec.html.includes('commencé à siéger le 1er décembre 2026'));
 let lignes = [];
 const courriels = [];
 let inscriptions = [];
+const ABONNE = '11111111-1111-1111-1111-111111111111';
+let connecte = null;   // { id, email } : le compte que le faux Supabase reconnaît
 globalThis.fetch = async (url, opts = {}) => {
   url = String(url);
   const json = (corps, status = 200) => ({ ok: status < 300, status, json: async () => corps, text: async () => (corps == null ? '' : JSON.stringify(corps)) });
@@ -86,7 +88,7 @@ globalThis.fetch = async (url, opts = {}) => {
     return json([]); // le garde-fou « 30 par heure »
   }
   if (u.pathname === '/rest/v1/abonnements') return json([{ user_id: '11111111-1111-1111-1111-111111111111', statut: 'actif', fin: null }]);
-  if (u.pathname === '/auth/v1/user') return json(null, 401);
+  if (u.pathname === '/auth/v1/user') return connecte ? json(connecte) : json(null, 401);
   throw new Error(`requête imprévue : ${methode} ${url}`);
 };
 
@@ -101,28 +103,45 @@ const { idsSignes, lienSigne } = await import('../api/_infolettre.js');
 const appel = async (query, { method = 'GET', body = null } = {}) => {
   const r = { code: 0, corps: null, entetes: {} };
   const res = { setHeader: (k, v) => { r.entetes[k] = v; }, status(c) { r.code = c; return this; }, json(x) { r.corps = x; return this; }, send(x) { r.corps = x; return this; } };
-  await handler({ query, method, headers: {}, body }, res);
+  await handler({ query, method, headers: connecte ? { authorization: 'Bearer jeton-simule' } : {}, body }, res);
   return r;
 };
 let r = await appel({ action: 'etat' });
 const offre = r.corps.villes.find((v) => v.cle === 'assemblee');
 assert.ok(offre && offre.offre.length === 1 && offre.offre[0].cle === 'mensuel', 'une seule sorte pour l’Assemblée');
 
-r = await appel({ action: 'inscrire' }, { method: 'POST', body: { email: 'lecteur@exemple.test', choix: [{ ville: 'assemblee', type: 'mensuel', langue: 'fr' }, { ville: 'assemblee', type: 'conseil' }] } });
-assert.equal(r.code, 200);
-assert.equal(inscriptions.length, 1, 'la sorte « conseil » est refusée pour l’Assemblée');
-assert.equal(inscriptions[0].statut, 'en_attente');
-assert.ok(courriels.at(-1).subject.includes("L'infolettre DossierQuébec"));
-const lien = new URL(/href="([^"]*action=confirmer[^"]*)"/.exec(courriels.at(-1).html)[1].replace(/&amp;/g, '&'));
-assert.ok(idsSignes('confirmer', lien.searchParams.get('ids'), lien.searchParams.get('s')));
+// LE PAYWALL (17 déc. 2026) : l'infolettre de l'Assemblée est réservée aux abonné·e·s, et à
+// l'adresse même du compte abonné. Un visiteur anonyme est refusé avant tout courriel.
+const avantRefus = courriels.length;
+r = await appel({ action: 'inscrire' }, { method: 'POST', body: { email: 'lecteur@exemple.test', choix: [{ ville: 'assemblee', type: 'mensuel', langue: 'fr' }] } });
+assert.equal(r.code, 402, 'un anonyme ne s’inscrit pas à l’Assemblée');
+assert.ok(String(r.corps?.abonnement ?? '').includes('/abonnement'), 'le refus mène à l’abonnement');
+assert.equal(inscriptions.length, 0, 'rien n’est écrit');
+assert.equal(courriels.length, avantRefus, 'aucun courriel de confirmation ne part');
 
-r = await appel({ action: 'confirmer', ids: lien.searchParams.get('ids'), s: lien.searchParams.get('s') });
-assert.equal(r.code, 200);
-assert.equal(inscriptions[0].statut, 'confirme');
-assert.ok(r.corps.includes('https://site.simule/"') && r.corps.includes('Revenir à DossierQuébec'));
+// Une ville reste ouverte à tout le monde.
+r = await appel({ action: 'inscrire' }, { method: 'POST', body: { email: 'lecteur@exemple.test', choix: [{ ville: 'quebec', type: 'mensuel', langue: 'fr' }] } });
+assert.equal(r.code, 200, 'une ville ne demande pas d’abonnement');
+const lienVille = new URL(/href="([^"]*action=confirmer[^"]*)"/.exec(courriels.at(-1).html)[1].replace(/&amp;/g, '&'));
+assert.ok(idsSignes('confirmer', lienVille.searchParams.get('ids'), lienVille.searchParams.get('s')));
+r = await appel({ action: 'confirmer', ids: lienVille.searchParams.get('ids'), s: lienVille.searchParams.get('s') });
+assert.equal(r.code, 200, 'le lien de confirmation marche toujours');
+assert.equal(inscriptions.find((i) => i.ville === 'quebec').statut, 'confirme');
+
+// L'abonné·e, connecté·e avec l'adresse de son compte : l'adresse est déjà vérifiée, donc
+// l'inscription est confirmée sur-le-champ et le dernier numéro part.
+connecte = { id: ABONNE, email: 'lecteur@exemple.test' };
+r = await appel({ action: 'inscrire' }, { method: 'POST', body: { email: 'lecteur@exemple.test', choix: [{ ville: 'assemblee', type: 'mensuel', langue: 'fr' }, { ville: 'assemblee', type: 'conseil' }] } });
+assert.equal(r.code, 200, 'un abonné s’inscrit à l’Assemblée');
+const asm = inscriptions.filter((i) => i.ville === 'assemblee');
+assert.equal(asm.length, 1, 'la sorte « conseil » est refusée pour l’Assemblée');
+assert.equal(asm[0].statut, 'confirme');
+assert.equal(asm[0].acces_acquis, false, 'une inscription neuve n’hérite pas du droit acquis');
 const bienvenue = courriels.at(-1);
-assert.ok(bienvenue.subject.startsWith('Bienvenue') && bienvenue.html.includes('Voir l’abonnement'), 'bienvenue : le numéro, version non abonnée');
-assert.equal(inscriptions[0].dernier_mois, '2026-02');
+assert.ok(bienvenue.subject.startsWith('Bienvenue'), 'la bienvenue part');
+assert.ok(bienvenue.html.includes('Les organismes les plus actifs') && !bienvenue.html.includes('Voir l’abonnement'), 'bienvenue : la version abonnée');
+assert.equal(asm[0].dernier_mois, '2026-02');
+inscriptions = asm;
 
 const d = new URL(lienSigne('desinscrire', [inscriptions[0].id]));
 r = await appel({ action: 'desinscrire', ids: d.searchParams.get('ids'), s: d.searchParams.get('s') });
