@@ -356,7 +356,7 @@ date seules valent mieux qu'un charabia.
 projet **rejeté** à tout coup. Il y a 16 deuxièmes lectures rejetées en Alberta et une au
 Nouveau-Brunswick. Le numéro albertain de novembre 2026 aurait ainsi annoncé le projet de loi 214, battu
 17 contre 43, sous le titre « L'adoption du principe à retenir ». Aucun numéro n'est parti : rien
-n'a été publié, et les deux secrets Supabase manquent encore. Deux gardes maintenant, parce que
+n'a été publié. Les deux secrets Supabase manquent encore. Deux gardes maintenant, parce que
 les dépôts ne portent pas les mêmes champs : le `resultat` quand il existe (l'Alberta) et le
 décompte partout ailleurs. Avec le garde, novembre annonce le projet de loi 40, adopté 43 contre
 37. **Et ce n'était pas théorique** : en rapatriant le dépôt du Nouveau-Brunswick le 18 décembre,
