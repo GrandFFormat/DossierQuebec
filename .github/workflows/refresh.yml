@@ -95,8 +95,24 @@ jobs:
       # passage du mois le publie ; le cron du site (api/infolettre-envoi.js, 11 h UTC) l'envoie. Un mois
       # sans rien : pas de numéro. Le brouillon va dans un dossier temporaire, jamais dans le dépôt.
       # Après le commit, pour ne rien ajouter à « git add -A ». Une panne ici ne casse pas le reste.
-      - name: Publier l'infolettre de l'Assemblée du mois précédent
+      # Les essais du module « L'abonnement », juste avant la publication : envoi, alertes, veille par
+      # thème, flux RSS. Hors ligne, rien ne part vers Supabase ni Resend. Ils ne font pas échouer le
+      # robot (les données sont déjà poussées), mais un échec SAUTE la publication : mieux vaut pas de
+      # numéro qu'un numéro cassé envoyé à tout le monde.
+      #
+      # C'est le lot `:robot`, pas `test:abonnement` au complet. Les deux essais qui manquent
+      # (test-infolettre-assemblee, test-infolettre-abonnes) lisent les votes de la 43e législature
+      # dans un vieux commit avec `git show c684138a:…`, et actions/checkout cloner en superficiel :
+      # le commit n'est pas là, ils échoueraient ici sans qu'aucun code soit cassé. Ceux-là se lancent
+      # à la main avec `npm run test:abonnement`.
+      - name: Essais du module « L'abonnement »
+        id: essais_abonnement
         if: ${{ !cancelled() && steps.refresh.outcome == 'success' }}
+        continue-on-error: true
+        run: npm run test:abonnement:robot
+
+      - name: Publier l'infolettre de l'Assemblée du mois précédent
+        if: ${{ !cancelled() && steps.refresh.outcome == 'success' && steps.essais_abonnement.outcome == 'success' }}
         continue-on-error: true
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
@@ -107,6 +123,16 @@ jobs:
       # échec pour être alerté qu'une source est tombée. Le !cancelled() fait que l'étape parle
       # aussi quand le commit a été sauté ou la poussée refusée — dans ce cas, rien n'a été
       # publié, et il ne faut pas écrire le contraire : on lit l'issue de l'étape de poussée.
+      # Sans cette étape, un échec des essais sauterait la publication SANS RIEN DIRE : les deux
+      # étapes sont continue-on-error, donc le robot finirait en vert. Ici on fait échouer le job
+      # pour que GitHub envoie un courriel. Les données du matin sont déjà poussées à ce stade.
+      - name: Alerter si l'infolettre n'a pas pu être publiée
+        if: ${{ !cancelled() && steps.essais_abonnement.outcome == 'failure' }}
+        run: |
+          echo "::error::Les essais du module « L'abonnement » ont échoué : l'infolettre de l'Assemblée N'A PAS été publiée ce matin."
+          echo "Lancer « npm run test:abonnement » en local pour voir lequel casse."
+          exit 1
+
       - name: Alerter si des scrapers ont échoué
         if: ${{ !cancelled() && steps.refresh.outputs.failed != '' }}
         env:

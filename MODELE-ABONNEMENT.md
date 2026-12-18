@@ -1,7 +1,14 @@
-# Le modèle d'abonnement Dossier
+# « L'abonnement » — le module
 
 Écrit le 17 décembre 2026, à partir de l'état réel de DossierQuébec et des 4 autres sites de
-province. Sert de gabarit : on ouvre l'abonnement d'une province en suivant ce document.
+province. Complété le 18 décembre. Sert de gabarit : on ouvre l'abonnement d'une province en
+suivant ce document.
+
+**Le nom vient de Martin, le 18 décembre : « on va l'appeler L'abonnement, le module ».** C'est
+un bloc qui se prend d'un seul morceau et se porte d'un site à l'autre, pas une collection de
+bouts à recopier au jugé. Sa liste d'ingrédients est la **section 7**, sa recette de portage la
+section 5. On le fiabilise sur DossierQuébec d'abord et seulement ensuite on l'apporte ailleurs,
+un site à la fois.
 
 ## 1. Ce qu'on vend
 
@@ -51,12 +58,21 @@ décembre, sur DossierQuébec.
 |---|---|---|---|---|---|
 | DossierQuébec | qc | ouvert, mode réel | oui | au paywall depuis le 17 déc. | 4 à l'assemblée, 14 aux villes |
 | Alberta | ab | fermé | aucune, `/abonnement` redirige | gratuite | 0 |
-| Manitoba | mb | fermé | aucune | 503, variables absentes | 0 |
+| Manitoba | mb | fermé | aucune | gratuite depuis le 18 déc. | 0 |
 | Terre-Neuve | nl | fermé | aucune | gratuite | 0 |
-| Nouveau-Brunswick | nb | fermé | aucune | 503, variables absentes | 0 |
+| Nouveau-Brunswick | nb | fermé | aucune | gratuite depuis le 18 déc. | 0 |
 | DossierCanada | — | aucun code | aucune | aucune | — |
 
 **Fermer la porte sur les 4 provinces ne prive personne** : elles n'ont aucun inscrit.
+
+**Mise à jour du 18 décembre 2026.** Le Manitoba et le N.-B. ne répondent plus 503 : leurs cinq
+variables Vercel sont posées. Au Manitoba, l'inscription a été testée de bout en bout, ligne
+créée dans Supabase avec `confirmation_envoyee_le` rempli puis effacée. Le N.-B. n'a eu que la
+vérification des variables, pas l'essai complet. Chaque site a désormais **sa propre `CRON_SECRET`** en variable
+de projet, la variable partagée d'équipe est supprimée. Conséquence à retenir : les quatre
+provinces acceptent maintenant des inscriptions à l'infolettre de leur assemblée, **mais rien
+chez elles ne fabrique de numéro**. Tant que la section 5 n'est pas faite, ces portes ouvertes
+sont des promesses vides.
 
 ## 4. Ce que chaque dépôt a déjà
 
@@ -113,3 +129,135 @@ deuxième province, il faut, dans cet ordre :
 
 Rien de tout ça ne presse tant qu'un seul site vend et qu'un seul site a une infolettre
 payante : il n'y a nulle part où tricher.
+
+## 7. Le module, ingrédient par ingrédient (18 décembre 2026)
+
+La liste de contrôle du gâteau. Chaque ligne est un ingrédient : si un seul manque, le module
+ne marche pas et c'est exactement ce qui est arrivé aux quatre provinces. La colonne « DQ »
+dit où en est DossierQuébec, la seule installation complète.
+
+| | Ingrédient | Où | DQ |
+|---|---|---|---|
+| 1 | Le producteur de numéros | `scripts/infolettre-assemblee.js` | oui |
+| 2 | La section abonné·e·s, deux versions | `api/_section-abonnes.js` | oui |
+| 3 | La porte d'inscription et le paywall | `api/infolettre.js` | oui |
+| 4 | L'envoi et la désinscription | `api/_infolettre.js`, `api/unsubscribe.js` | oui |
+| 5 | Le déclencheur d'envoi | `api/infolettre-envoi.js` | oui |
+| 6 | La publication automatique | étape dans `.github/workflows/refresh.yml` | oui |
+| 7 | Le cron qui envoie | bloc `crons` de `vercel.json`, 11 h UTC | oui |
+| 8 | Les 2 secrets GitHub | `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` | oui |
+| 9 | Les 5 variables Vercel | `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `RESEND_API_KEY`, `DIGEST_FROM`, `CRON_SECRET` | oui |
+| 10 | La vente | `abonnement.html` + clés Stripe | oui, seul site |
+| 11 | Les 3 fichiers de données | `data/bills.json`, `data/votes.json`, `api/consultations-data.json` | oui |
+| 12 | Les 2 tables Supabase | `infolettre_inscriptions`, `infolettre_numeros` | oui |
+| 13 | Les SQL qui les posent | `supabase-schema-infolettre*.sql` (6 fichiers) | oui |
+| 14 | La mise en page des courriels | `commun/courriels.css` | oui |
+| 15 | Les essais | 6 fichiers, `npm run test:abonnement` | oui |
+
+**L'ordre compte entre 6 et 7.** Chez DQ le robot tourne à 8 h UTC (`cron: '0 8 * * *'` dans
+`refresh.yml`) et le cron d'envoi passe à 11 h,
+trois heures plus tard, pour que les données du matin soient en ligne avant le courriel. Ne pas
+recopier ces heures telles quelles ailleurs : lire l'heure du robot du site et garder le décalage.
+
+### Les essais
+
+```
+npm run test:abonnement
+```
+
+Six essais, tous hors ligne : `fetch` est remplacé, rien ne part vers Supabase ni Resend.
+Fabrication du numéro, section abonné·e·s, **envoi**, alertes sur mesure, veille par thème,
+flux RSS.
+
+Le robot quotidien en lance quatre, juste avant la publication, par `npm run
+test:abonnement:robot`. Un échec **saute la publication** sans arrêter le reste du robot, parce
+qu'il vaut mieux pas de numéro qu'un numéro cassé envoyé à tout le monde.
+
+**Pourquoi quatre et non six.** `test-infolettre-assemblee.js` et `test-infolettre-abonnes.js`
+lisent les votes de la 43e législature dans un vieux commit, par `git show c684138a:data/votes.json`.
+`actions/checkout` clone en superficiel, donc ce commit n'est pas là et les deux échoueraient
+sur GitHub sans qu'une seule ligne de code soit cassée. Ils sauteraient la publication pour
+rien. Ces deux-là se lancent à la main, avec le lot complet, avant chaque poussée qui touche
+au module. **À régler un jour** : figer février 2026 dans un petit fichier d'essai plutôt que
+dans un numéro de commit. Tant que ça dépend d'un SHA du dépôt de DossierQuébec, ces deux
+essais ne se portent dans aucune autre province.
+
+`scripts/test-infolettre-envoi.js` est neuf du 18 décembre. Il couvre le seul maillon que rien
+n'exerçait : `envoyerNumerosEnAttente()`. Ce qu'il vérifie et qui casserait en silence sans lui :
+le paywall à l'envoi, le choix de la bonne version par destinataire, `dernier_mois` posé même sur
+les sautés (sans quoi le cron les reprendrait chaque matin), la comptabilité du numéro, le
+plafond du jour, le cloisonnement par site et la gratuité des infolettres de ville.
+
+Il a été éprouvé par mutation : casser le paywall, retirer le filtre de site, forcer l'aperçu
+pour tout le monde ou supprimer `dernier_mois` fait échouer l'essai visé, chaque fois.
+
+### Ce qui est prouvé, ce qui ne l'est pas
+
+**La mécanique d'envoi a déjà servi en vrai, 99 fois.** La requête de `envoyerNumerosEnAttente()`
+ne filtre pas sur la ville, alors les 99 numéros partis aux villes depuis l'été sont passés par
+cette même fonction. Le trajet Supabase → Resend → boîte de courriel est éprouvé, le marquage
+`envoye_le` et le plafond du jour aussi.
+
+**Prouvé par les essais** : la fabrication du numéro sur de vraies données (décembre 2026 sort à
+9 projets présentés, 2 sanctionnés, 53 votes), la publication idempotente, l'inscription avec son
+paywall, la confirmation, la désinscription. Depuis le 18 décembre, toute la logique d'envoi s'y
+ajoute. Le découpage des deux versions a été passé sur le vrai numéro de décembre : 29 036 octets
+pour un·e abonné·e, 19 031 pour l'aperçu, aucune balise `<!--ABONNES` qui traîne.
+
+**Ce que rien n'a encore exercé en vrai.** C'est plus étroit que « l'infolettre n'a jamais
+tourné » :
+
+1. `publier()` qui écrit une vraie ligne depuis le robot. Aucun numéro d'assemblée n'existe en
+   base, sur aucun site.
+2. **Le paywall à l'envoi sur de vraies lignes.** Les 99 numéros étaient des villes, donc
+   `exigeAbonnement()` répondait faux et `ayantsDroit()` laissait tout passer sans jamais lire
+   `acces_acquis` ni la table `abonnements`.
+3. **Le choix de version dans un vrai courriel.** Les comptes rendus de ville n'ont pas de section
+   abonné·e·s, donc `choisirVersion()` n'a jamais servi à un envoi réel.
+
+Novembre 2026 était vide parce que l'Assemblée était dissoute, donc l'étape du robot tourne chaque
+matin en affichant « 2026-11 : aucun projet de loi, vote ni mémoire. Pas de numéro. »
+
+**Ne pas publier décembre à la main pour tester.** Ça enverrait un demi-mois à de vraies
+personnes. `--si-nouveau` sauterait ensuite le vrai numéro du 1er janvier.
+
+### À vérifier avant le 1er janvier
+
+Le point 2 ci-dessus dépend d'une colonne remplie à la main le 17 décembre. Si `acces_acquis` est
+faux partout et qu'aucun des inscrits n'a d'abonnement actif, le numéro de janvier sera fabriqué,
+publié, puis envoyé à **zéro** personne, sans erreur nulle part. Cette requête le dit tout de
+suite, en lecture seule :
+
+```sql
+select acces_acquis,
+       count(*) as inscriptions,
+       count(user_id) as avec_un_compte
+from public.infolettre_inscriptions
+where site = 'qc' and ville = 'assemblee' and statut = 'confirme'
+group by acces_acquis;
+```
+
+**Lu le 18 décembre 2026 : une seule ligne, `acces_acquis = true`, 3 inscriptions, dont 2 avec un
+compte.** Les trois recevront donc le numéro de janvier en version complète. Le droit acquis suffit
+à lui seul : `ayantsDroit()` fait `i.acces_acquis || abonnes.has(i.user_id)`, alors la personne
+sans compte passe aussi. **Le chiffre à attendre le 1er janvier est donc `envoyes = 3`.**
+
+À noter : la section 3 parle de 4 inscrits à l'Assemblée, pour 3 confirmés ici. Le quatrième n'a
+jamais confirmé ou s'est désinscrit. Ça ne change rien à l'envoi, qui ne regarde que les
+`statut = 'confirme'`.
+
+### Le 1er janvier 2027
+
+Le robot de 8 h UTC publiera décembre, le cron de 11 h l'enverra. À lire ce matin-là :
+
+```sql
+select site, ville, mois, publie_le, envoye_le, envoyes
+from public.infolettre_numeros
+where ville = 'assemblee'
+order by mois desc;
+```
+
+Une ligne avec un `envoye_le` rempli et `envoyes = 3` veut dire que le module a fait le tour
+complet pour la première fois. C'est le feu vert pour le porter ailleurs. Un `publie_le` rempli
+avec `envoyes = 0` et aucun `envoye_le` veut dire que la publication a marché mais que l'envoi a
+calé : regarder le journal de la fonction `/api/infolettre-envoi` sur Vercel.

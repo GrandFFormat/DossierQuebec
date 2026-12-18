@@ -17,7 +17,15 @@
     "scrape:votes": "node scrapers/votes.js",
     "build:votes": "node scrapers/build-votes-data.js",
     "scrape:ministers": "node scrapers/ministers.js",
-    "build:ministers": "node scrapers/build-ministers-data.js"
+    "build:ministers": "node scrapers/build-ministers-data.js",
+    "test:infolettre-assemblee": "node scripts/test-infolettre-assemblee.js",
+    "test:infolettre-abonnes": "node scripts/test-infolettre-abonnes.js",
+    "test:infolettre-envoi": "node scripts/test-infolettre-envoi.js",
+    "test:alertes-assemblee": "node scripts/test-alertes-assemblee.js",
+    "test:veille-theme": "node scripts/test-veille-theme.js",
+    "test:rss-abonnes": "node scripts/test-rss-abonnes.js",
+    "test:abonnement": "node scripts/test-infolettre-assemblee.js && node scripts/test-infolettre-abonnes.js && node scripts/test-infolettre-envoi.js && node scripts/test-alertes-assemblee.js && node scripts/test-veille-theme.js && node scripts/test-rss-abonnes.js",
+    "test:abonnement:robot": "node scripts/test-infolettre-envoi.js && node scripts/test-alertes-assemblee.js && node scripts/test-veille-theme.js && node scripts/test-rss-abonnes.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.68.0",
