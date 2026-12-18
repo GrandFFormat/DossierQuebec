@@ -73,7 +73,15 @@ export function chiffresDuMois(mois, { bills, votes, consultations }) {
     const cle = `${v.legislature}-${v.billNum}-${v.stage}`;
     if (vus.has(cle)) continue;
     vus.add(cle);
-    etapes.push({ v, b: projetDe(v) });
+    // Une lecture ou une adoption peut être BATTUE : 16 deuxièmes lectures rejetées en Alberta,
+    // une au Nouveau-Brunswick. Sous un titre « étapes franchies », un projet battu se lisait comme
+    // un projet qui avance. L'étape reste dans le numéro, c'est une nouvelle, mais elle dit son
+    // résultat. Deux gardes, parce que les dépôts ne portent pas les mêmes champs : le « resultat »
+    // quand il existe (l'Alberta), et le décompte partout ailleurs.
+    const t = v.totals ?? {};
+    const pour = t.pour ?? (v.pour ?? []).length;
+    const contre = t.contre ?? (v.contre ?? []).length;
+    etapes.push({ v, b: projetDe(v), rejete: v.resultat === 'rejete' || pour <= contre });
   }
   const section = calculerSection(mois, { consultations, votes });
   const debut = Object.values(DEBUTS).find((d) => dans(d)) ?? null;
@@ -99,7 +107,7 @@ export function fabriquerNumero(mois, donnees, { existe = pageExiste } = {}) {
   const periode = c.debut
     ? `La nouvelle législature a commencé à siéger le ${dateLongue(c.debut)} : ce numéro couvre du ${dateLongue(c.debut)} à la fin du mois.`
     : `Ce numéro couvre tout le mois ${/^[aeiou]/.test(nomMois(mois)) ? "d'" : 'de '}${nomMois(mois)}.`;
-  H.push(`<tr><td style="padding:22px 4px 4px">${p(`Ce qui a bougé à l'Assemblée nationale : les projets de loi présentés, les étapes franchies, les lois sanctionnées et les votes nominaux. ${periode}`)}${p(`<span style="color:${DOUX}">Source : Assemblée nationale du Québec. Chaque lien mène à la fiche du projet de loi ou au registre officiel.</span>`, 14)}</td></tr>`);
+  H.push(`<tr><td style="padding:22px 4px 4px">${p(`Ce qui a bougé à l'Assemblée nationale : les projets de loi présentés, les étapes passées au vote, les lois sanctionnées et les votes nominaux. ${periode}`)}${p(`<span style="color:${DOUX}">Source : Assemblée nationale du Québec. Chaque lien mène à la fiche du projet de loi ou au registre officiel.</span>`, 14)}</td></tr>`);
 
   // Le mois en chiffres : quatre tuiles, deux par rangée.
   const tuile = (n, libelle) => `<td width="50%" valign="top" style="padding:6px"><div style="background:#ffffff;border-radius:10px;padding:14px 14px 12px;border-top:4px solid ${BLEU}"><div style="${POLICE};font-size:26px;font-weight:800;color:${BLEU};line-height:1.1">${nombre(n)}</div><div style="${POLICE};font-size:13px;color:${ENCRE};margin-top:4px;line-height:1.35">${e(libelle)}</div></div></td>`;
@@ -113,10 +121,10 @@ export function fabriquerNumero(mois, donnees, { existe = pageExiste } = {}) {
     for (const b of c.presentes) H.push(carte(`<strong>Projet de loi n° ${e(b.num)}</strong> — ${e(b.title)}${petit(`${b.sponsor ? `${e(b.sponsor)} · ` : ''}présenté le ${e(dateLongue(b.presentedOn))}`)}<br>${lien('La fiche', lienProjet(b, existe))}`));
   }
   if (c.etapes.length) {
-    H.push(titreSection('Les étapes franchies par un vote', c.etapes.length));
-    for (const { v, b } of c.etapes) {
+    H.push(titreSection('Les étapes passées au vote', c.etapes.length));
+    for (const { v, b, rejete } of c.etapes) {
       const t = v.totals ?? {};
-      H.push(carte(`<strong>${e(v.stage)}</strong> — projet de loi n° ${e(v.billNum)}${b ? `, ${e(b.title)}` : ''}${petit(`${e(dateLongue(v.date))} · ${nombre(t.pour ?? 0)} pour, ${nombre(t.contre ?? 0)} contre${t.abstentions ? `, ${nombre(t.abstentions)} abstention${t.abstentions > 1 ? 's' : ''}` : ''}`)}<br>${b ? `${lien('La fiche', lienProjet(b, existe))} · ` : ''}${lien('Le vote au registre', v.url)}`));
+      H.push(carte(`<strong>${e(v.stage)}${rejete ? ' — REJETÉE' : ''}</strong> — projet de loi n° ${e(v.billNum)}${b ? `, ${e(b.title)}` : ''}${petit(`${e(dateLongue(v.date))} · ${nombre(t.pour ?? 0)} pour, ${nombre(t.contre ?? 0)} contre${t.abstentions ? `, ${nombre(t.abstentions)} abstention${t.abstentions > 1 ? 's' : ''}` : ''}`)}<br>${b ? `${lien('La fiche', lienProjet(b, existe))} · ` : ''}${lien('Le vote au registre', v.url)}`));
     }
   }
   if (c.sanctionnes.length) {

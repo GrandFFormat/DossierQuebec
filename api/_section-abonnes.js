@@ -94,10 +94,16 @@ export function calculerSection(mois, { consultations, votes }) {
   };
   const fiche = (v) => ({ num: v.num, date: v.date, stage: v.stage, billNum: v.billNum ?? null, sujet: String(v.subject || v.title || '').replace(/^Projet de loi n° ?\d+,\s*/, ''), url: v.url, ...tot(v) });
 
+  // Une lecture ou une adoption PEUT ÊTRE BATTUE : 16 deuxièmes lectures rejetées en Alberta, une au
+  // Nouveau-Brunswick. Comme le tri ci-dessous prend d'abord le vote qui a le plus de « contre », un
+  // projet battu gagnait à tout coup et le courriel l'annonçait sous le titre « L'adoption à
+  // retenir ». Deux gardes, parce que les dépôts ne portent pas les mêmes champs : le « resultat »
+  // quand il existe (l'Alberta), et le décompte partout ailleurs.
+  const adopte = (v) => v.resultat !== 'rejete' && tot(v).pour > tot(v).contre;
   // L'adoption à retenir : une adoption ou une adoption du principe ; la plus contestée (le plus de
   // « contre »), puis l'adoption finale avant le principe, puis la plus récente.
   const adoption = duMois
-    .filter((v) => ADOPTIONS.includes(v.stage))
+    .filter((v) => ADOPTIONS.includes(v.stage) && adopte(v))
     .sort((a, b) => tot(b).contre - tot(a).contre || ADOPTIONS.indexOf(a.stage) - ADOPTIONS.indexOf(b.stage) || b.date.localeCompare(a.date))[0] ?? null;
 
   // Les moins larges : plus petit écart pour/contre, seulement s'il y a eu des « contre ».

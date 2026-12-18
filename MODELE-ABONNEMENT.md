@@ -351,12 +351,36 @@ courriel français. Le sujet n'est désormais repris que pour un vote qui porte 
 de loi, les seuls à l'avoir en français. Les deux rendus acceptent un sujet vide : l'étape et la
 date seules valent mieux qu'un charabia.
 
+**Une lecture battue s'annonçait comme une adoption.** Le plus grave des trois. Une fois
+`ADOPTIONS` élargi aux lectures, le tri qui choisit « le plus de contre d'abord » faisait gagner un
+projet **rejeté** à tout coup. Il y a 16 deuxièmes lectures rejetées en Alberta et une au
+Nouveau-Brunswick. Le numéro albertain de novembre 2026 annonçait ainsi le projet de loi 214, battu
+17 contre 43, sous le titre « L'adoption du principe à retenir ». Deux gardes maintenant, parce que
+les dépôts ne portent pas les mêmes champs : le `resultat` quand il existe (l'Alberta) et le
+décompte partout ailleurs. Avec le garde, novembre annonce le projet de loi 40, adopté 43 contre
+37. Dans le producteur, une étape battue reste dans le numéro mais porte la mention **REJETÉE**, et
+le titre de la section est passé de « Les étapes franchies par un vote » à « Les étapes passées au
+vote », qui est vrai dans les deux cas. **Appliqué aux trois dépôts, DossierQuébec compris** : il
+n'a pas le cas aujourd'hui, mais le piège y était identique.
+
 **Le préfixe se répétait.** Le nettoyage du titre cherchait « Projet de loi n° 44, » alors que les
 deux provinces écrivent « Projet de loi 44, ». Le `n°` est maintenant optionnel.
 
-**DossierQuébec n'est pas touché** : ses étapes portent bien les mots « Adoption » et « Adoption du
-principe ». Aucun de ses 53 votes n'a de sujet anglais. Rien n'a changé dans son
-`api/_section-abonnes.js`.
+**DossierQuébec garde son vocabulaire** : ses étapes portent bien les mots « Adoption » et
+« Adoption du principe ». Aucun de ses 53 votes n'a de sujet anglais. Seul le garde contre les
+votes battus lui a été ajouté.
+
+### Avant de poser les secrets : le robot publie le MOIS PRÉCÉDENT
+
+Le robot tourne avec `--publier --si-nouveau`, qui fabrique le numéro du mois précédent. Tant qu'on
+est en décembre, c'est **novembre** qu'il publie, pas décembre. Et novembre n'est pas vide en
+province : l'Alberta a 12 projets présentés et 16 votes, le Nouveau-Brunswick 5 projets et 2 votes.
+DossierQuébec, lui, n'a rien en novembre, son Assemblée était dissoute.
+
+Donc poser `SUPABASE_URL` et `SUPABASE_SERVICE_ROLE_KEY` sur une province **avant le 1er janvier**
+fait partir un numéro de novembre à ses inscrits dès le lendemain matin. `PREMIER_ASSEMBLEE` ne
+l'empêche pas : il ne sert qu'à écrire « au début de décembre 2026 » sur la page d'inscription.
+C'est la décision de Martin, pas un oubli.
 
 ### L'ordre pour les trois autres
 
