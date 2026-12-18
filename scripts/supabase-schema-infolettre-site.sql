@@ -26,7 +26,7 @@
 --
 -- ORDRE À SUIVRE
 --   1. Bloc 0 (lecture seule), puis bloc 1.                      ← FAIT le 17 déc. 2026
---   2. Bloc 3a : les nouvelles clés, à côté des anciennes.
+--   2. Bloc 3a : les nouvelles clés, à côté des anciennes.    ← FAIT le 17 déc. 2026
 --   3. Déployer avec `site` dans les charges, dans les filtres et dans les on_conflict.
 --      Les 16 fichiers qui touchent ces deux tables, relevés le 17 déc. par
 --      grep -rln "infolettre_inscriptions\|infolettre_numeros" sur les 5 dépôts :
@@ -123,6 +123,9 @@ alter table public.infolettre_numeros
 -- ───────────────────────────────────────────────────────────────────────────
 -- BLOC 3a — Les nouvelles clés, À CÔTÉ des anciennes
 -- ───────────────────────────────────────────────────────────────────────────
+-- PASSÉ le 17 déc. 2026. « Success. No rows returned. » Relu ensuite : les deux tables
+-- portent 8 index en tout, les anciens (infolettre_inscriptions_unique et
+-- infolettre_numeros_pkey) intacts et les deux nouveaux à côté.
 -- À passer AVANT de déployer le code. Rien n'est supprimé ici, donc les upserts
 -- d'aujourd'hui continuent de trouver leur ancienne clé pendant que les nouveaux
 -- trouvent déjà la leur. Pour infolettre_numeros c'est un index unique et non une clé
