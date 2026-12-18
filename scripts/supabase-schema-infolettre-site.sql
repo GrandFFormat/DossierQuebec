@@ -181,3 +181,38 @@ drop index if exists public.infolettre_inscriptions_envoi_langue;
 -- Les droits ne changent pas : ils portent sur la table, pas sur les colonnes.
 grant select, insert, update on public.infolettre_inscriptions to service_role;
 grant select, insert, update on public.infolettre_numeros to service_role;
+
+
+-- ───────────────────────────────────────────────────────────────────────────
+-- BLOC 5 — La fonction d'admin (À DÉCIDER, pas encore passé)
+-- ───────────────────────────────────────────────────────────────────────────
+-- Trouvée le 17 déc. en cherchant dans pg_proc ce qui touche ces tables hors du code.
+-- `dq_infolettre_abonnes()` (scripts/supabase-admin-abonnes.sql, appelée par commun/admin.js:387)
+-- compte les abonné·e·s par ville pour le tableau d'admin de DossierQuébec. Elle ne lit rien
+-- d'autre et n'écrit rien, donc elle ne peut casser aucun envoi. Mais elle ne filtre pas le
+-- site : le jour où un autre site aura des inscrits sur 'assemblee', le compte de DQ les
+-- comptera comme les siens. Son nom porte déjà le préfixe dq_.
+-- Aucun déclencheur n'existe sur les deux tables (vérifié dans pg_trigger le 17 déc.).
+
+-- create or replace function public.dq_infolettre_abonnes() returns jsonb language plpgsql
+-- security definer set search_path to 'public' as $function$
+-- declare res jsonb;
+-- begin
+--   if not exists (select 1 from public.admins a where a.user_id = auth.uid()) then
+--     raise exception 'réservé aux admins' using errcode = '42501';
+--   end if;
+--   select coalesce(jsonb_object_agg(ville, ligne), '{}'::jsonb) into res from (
+--     select ville, jsonb_build_object(
+--       'personnes', count(distinct email),
+--       'mensuel', count(distinct email) filter (where type = 'mensuel'),
+--       'conseil', count(distinct email) filter (where type = 'conseil'),
+--       'arrondissement', count(distinct email) filter (where type = 'arrondissement'),
+--       'en_attente', (select count(distinct i2.email) from public.infolettre_inscriptions i2
+--                       where i2.site = 'qc' and i2.ville = i.ville and i2.statut = 'en_attente')
+--     ) as ligne
+--     from public.infolettre_inscriptions i
+--     where i.site = 'qc' and statut = 'confirme'
+--     group by ville
+--   ) t;
+--   return res;
+-- end; $function$;
