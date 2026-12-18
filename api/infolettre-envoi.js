@@ -21,8 +21,9 @@
 // le quota du jour ; ici, alertes, veille et infolettre se partagent le même PAR_JOUR, et une veille
 // reportée (quota atteint, Resend en panne) repart un des matins suivants de la même semaine.
 //
-// Resend gratuit, c'est 100 courriels par jour pour tout : les alertes passent d'abord, l'infolettre
-// prend ce qui reste (PAR_JOUR), après la veille par thème. Une panne de l'une n'empêche pas l'autre.
+// Les alertes passent d'abord, puis la veille par thème, et l'infolettre prend ce qui reste du
+// PAR_JOUR du jour. Une panne de l'une n'empêche pas l'autre. Ce n'est plus le quota de Resend qui
+// dicte ce chiffre (le forfait Pro n'a pas de limite quotidienne), c'est un garde-fou.
 //
 // Variables : SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, RESEND_API_KEY, DIGEST_FROM, CRON_SECRET,
 // PUBLIC_SITE_URL (facultative).

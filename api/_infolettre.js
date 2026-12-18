@@ -3,8 +3,8 @@
 //
 // Le compte rendu est préparé et relu à la main (quebec/scripts/infolettre.js), puis publié dans
 // la table infolettre_numeros avec --publier. Publié, il part aux inscrits confirmés de sa ville au
-// prochain passage du cron (11 h UTC), 90 courriels au plus par jour (forfait gratuit de Resend :
-// 100 par jour, alertes comprises) ; le reste part les jours suivants.
+// prochain passage du cron (11 h UTC), PAR_JOUR courriels au plus par jour, alertes et veille par
+// thème comprises. Le reste part les jours suivants.
 //
 // Variables : SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, RESEND_API_KEY, DIGEST_FROM, CRON_SECRET.
 
@@ -164,7 +164,20 @@ export function nomComplet({ ville, type, arrondissement, langue = 'fr' }) {
 }
 
 export const COURRIEL = /^[^@\s]{1,100}@[^@\s]{1,100}\.[^@\s]{2,40}$/;
-export const PAR_JOUR = 90;
+// LE PLAFOND DU JOUR, monté de 90 à 1000 le 17 décembre 2026. Le 90 datait du forfait gratuit de
+// Resend, qui n'acceptait que 100 courriels par jour pour tout. Le compte est maintenant au forfait
+// Pro : 50 000 courriels par mois et AUCUNE limite quotidienne (lu le 17 déc., 37 envoyés ce mois-là).
+// Ce plafond n'est donc plus un quota, c'est un garde-fou : il borne ce qu'un seul passage du cron
+// peut envoyer si quelque chose tourne mal.
+//
+// Pourquoi 1000. L'envoi passe par l'API groupée de Resend, 100 courriels par requête
+// (envoyerCourriels), donc 1000 ne fait que 10 requêtes : la durée d'exécution n'est pas le frein.
+// À 1000 par jour tous les jours, on atteindrait 30 000 par mois, encore sous les 50 000.
+//
+// ATTENTION, LE QUOTA MENSUEL EST COMMUN AUX 8 SITES : ils partagent un seul compte Resend. Les 4
+// sites de province gardent 90 parce qu'ils n'ont aucun inscrit. Avant de les monter aussi, refaire
+// le calcul : 5 sites à 1000 par jour dépasseraient les 50 000 du mois.
+export const PAR_JOUR = 1000;
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
@@ -323,7 +336,7 @@ export async function envoyerBienvenue(inscriptions) {
 }
 
 // Le cron : chaque compte rendu publié et pas encore parti, aux inscrits confirmés qui ne l'ont pas
-// reçu (ceux qui l'ont eu en bienvenue sont sautés), `plafond` au plus (le quota quotidien de Resend).
+// reçu (ceux qui l'ont eu en bienvenue sont sautés), `plafond` au plus (le garde-fou du jour).
 export async function envoyerNumerosEnAttente(plafond = PAR_JOUR) {
   const rapport = { numeros: 0, envoyes: 0, sautes: 0, termines: 0, plafond };
   if (plafond <= 0) return rapport;
