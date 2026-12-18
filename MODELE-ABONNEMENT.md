@@ -14,7 +14,7 @@ l'obtenir à la main gratuitement sur le site.
 
 **Un seul abonnement, un seul prix, reconnu sur les 8 sites.** 9,99 $ par mois sur
 DossierQuébec. Les 8 sites partagent un compte et un projet Supabase, alors on ne paie jamais
-deux fois. Il n'y a pas de colonne `site` dans `abonnements`, et il ne faut pas en ajouter.
+deux fois. Il n'y a pas de colonne `site` dans `abonnements` et il ne faut pas en ajouter.
 
 **L'abonnement couvre UNE province au choix, plus le fédéral.** C'est l'accès qui se limite,
 pas le paiement. Mots de Martin le 17 décembre : « il peut n'avoir qu'un email, donc les infos
@@ -105,7 +105,7 @@ deuxième province, il faut, dans cet ordre :
 1. **Le choix de province au moment de payer.** La page d'abonnement ne le demande pas.
 2. **La lecture du choix** dans `exigeAbonnement()` et `ayantsDroit()` de `api/_infolettre.js`,
    pour qu'un abonnement « ab » n'ouvre pas l'infolettre du Québec.
-3. **Le changement de province** sans repayer, et le sort de l'infolettre de l'ancienne.
+3. **Le changement de province** sans repayer et le sort de l'infolettre de l'ancienne.
    Attention au webhook : l'upsert de `api/_stripe.js` passe par `on_conflict=user_id` avec
    `merge-duplicates`, donc chaque renouvellement réécrit la ligne et risque de rétablir
    l'ancienne province.
