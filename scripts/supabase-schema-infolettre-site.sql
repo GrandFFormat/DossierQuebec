@@ -29,15 +29,13 @@
 --   2. Bloc 3a : les nouvelles clés, à côté des anciennes.    ← FAIT le 17 déc. 2026
 --   3. Déployer avec `site` dans les charges, dans les filtres et dans les on_conflict.
 --      ← FAIT le 17 déc. 2026 dans les 5 dépôts, non poussé.
---      Les 16 fichiers qui touchent ces deux tables, relevés le 17 déc. par
---      grep -rln "infolettre_inscriptions\|infolettre_numeros" sur les 5 dépôts :
+--      Les 15 fichiers qui interrogent ces deux tables :
 --        DQ   api/infolettre.js, api/_infolettre.js, scripts/infolettre-assemblee.js,
---             scripts/section-abonnes.js, montreal/scripts/infolettre.js,
---             montreal/scripts/retirer-numero.js, quebec/scripts/infolettre.js,
---             levis/scripts/infolettre.js
+--             montreal/scripts/infolettre.js, montreal/scripts/retirer-numero.js,
+--             quebec/scripts/infolettre.js, levis/scripts/infolettre.js
 --        AB, MB, NL, NB   api/infolettre.js et api/_infolettre.js chacun
---      Plus 2 fichiers de test chez DQ : scripts/test-infolettre-abonnes.js et
---      scripts/test-infolettre-assemblee.js.
+--      scripts/section-abonnes.js ne les nomme que dans un commentaire : rien à y faire.
+--      Les 2 fichiers de test de DQ remplacent fetch : ils ne touchent pas la base.
 --   4. Blocs 3b et 4 : seulement là, laisser tomber les anciennes clés.
 --   5. Rallumer les crons. Ceux de DossierNewfoundland sont désactivés dans Vercel
 --      depuis le 17 déc.
@@ -142,7 +140,7 @@ create unique index if not exists infolettre_numeros_unique_site
 -- ───────────────────────────────────────────────────────────────────────────
 -- BLOC 3b — Laisser tomber les anciennes clés
 -- ───────────────────────────────────────────────────────────────────────────
--- À NE PASSER QU'UNE FOIS LES 16 FICHIERS DÉPLOYÉS. Avant ça, ce bloc ferme les
+-- À NE PASSER QU'UNE FOIS LES 15 FICHIERS DÉPLOYÉS. Avant ça, ce bloc ferme les
 -- formulaires d'inscription de 3 sites et arrête les numéros de ville de DQ.
 -- Vérifier d'abord qu'aucun on_conflict sans `site` ne reste en ligne :
 --   grep -rn "on_conflict" les 5 dépôts.

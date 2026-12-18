@@ -105,7 +105,7 @@ export default async function handler(req, res) {
     const ids = idsSignes(action, req.query?.ids, req.query?.s);
     if (!ids) return res.status(400).send(page('Lien invalide', "<p>Ce lien n'est pas valide. Il a peut-être été coupé par votre logiciel de courriel.</p>"));
     try {
-      const lignes = await supabase(`/rest/v1/infolettre_inscriptions?id=in.(${ids.join(',')})&select=id,email,ville,statut`);
+      const lignes = await supabase(`/rest/v1/infolettre_inscriptions?id=in.(${ids.join(',')})&select=id,email,ville,type,arrondissement,langue,statut`);
       if (!lignes.length) return res.status(404).send(page('Inscription introuvable', `<p>Cette inscription n'existe plus. <a href="${site()}/">Revenir au site</a></p>`));
       const noms = (ls) => ls.map((l) => `« ${nomComplet(l)} »`).join(', ');
       // « Revenir au site » : le volet de l'inscription, pas toujours Québec (ville vérifiée par la table) ;
