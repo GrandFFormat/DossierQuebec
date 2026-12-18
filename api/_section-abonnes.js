@@ -98,9 +98,10 @@ export function calculerSection(mois, { consultations, votes }) {
   // Nouveau-Brunswick. Comme le tri ci-dessous prend d'abord le vote qui a le plus de « contre », un
   // projet battu gagnait à tout coup et le courriel l'annonçait sous le titre « L'adoption à
   // retenir ». Deux gardes, parce que les dépôts ne portent pas les mêmes champs : le « resultat »
-  // quand il existe (l'Alberta), le décompte partout ailleurs. Le résultat fait foi quand il est
-  // là : une égalité ou un vote dont les listes n'ont pas été lues (0-0) n'est pas un rejet.
-  const adopte = (v) => (v.resultat ? v.resultat !== 'rejete' : tot(v).contre <= tot(v).pour);
+  // quand il existe (l'Alberta), le décompte partout ailleurs. Ici on exige une adoption POSITIVE,
+  // pas l'absence de rejet : une égalité ou un vote dont les listes n'ont pas été lues (0-0) ne
+  // doit pas se faire annoncer comme l'adoption du mois.
+  const adopte = (v) => (v.resultat === 'adopte' || tot(v).pour > tot(v).contre);
   // L'adoption à retenir : une adoption ou une adoption du principe ; la plus contestée (le plus de
   // « contre »), puis l'adoption finale avant le principe, puis la plus récente.
   const adoption = duMois
