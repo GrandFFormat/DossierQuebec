@@ -304,7 +304,7 @@ part et rien ne crie. Les cinq variables Vercel, elles, sont déjà posées : v�
 
 ### Le Nouveau-Brunswick, deuxième province
 
-Même recette, deux heures. `api/_section-abonnes.js` était **identique au fichier albertain d'avant
+Même recette. `api/_section-abonnes.js` était **identique au fichier albertain d'avant
 le portage**, au caractère près : le même `const SITE = 'https://dossierquebec.ca'` en dur, donc le
 même piège. Le producteur a marché sans retouche de logique : `introSession`, le format
 `Sanctionné le 2026-12-11` dans `note`, les `totals` des votes et les 108 pages
@@ -332,7 +332,7 @@ fasse quelque chose. Les cinq variables Vercel sont posées, vérifié le 18 dé
 ### Le vocabulaire des votes : le défaut que le portage a révélé
 
 Deux choses du Québec ne tiennent dans aucune province. Elles étaient déjà dans le numéro
-albertain livré le matin même.
+albertain commité quelques heures plus tôt, qui n'est pas encore poussé.
 
 **`ADOPTIONS` ne trouvait rien.** `api/_section-abonnes.js` cherche les étapes nommées « Adoption »
 et « Adoption du principe », les mots de l'Assemblée nationale. Hors du Québec les étapes
@@ -345,17 +345,18 @@ comparent maintenant `ADOPTIONS[0]` au lieu de la chaîne « Adoption ».
 **Le sujet d'un vote arrivait en anglais.** Les votes sur une motion ou un amendement n'ont pas de
 sujet dans les documents des deux assemblées. Le scraper range alors un bout de la phrase anglaise
 du procès-verbal, souvent coupé en plein mot : 112 des 242 votes albertains et 29 des 35 votes du
-Nouveau-Brunswick. Le numéro albertain de décembre affichait « The following Bill was taken under
+Nouveau-Brunswick. Le numéro albertain de décembre, fabriqué en local, portait « The following Bill was taken under
 consideration: Bill 44 Justice, Public Safety and Information Statutes Amendment Act… » dans un
-courriel français. Le sujet n'est désormais repris que pour un vote qui porte un numéro de projet
+courriel français. Il n'a jamais été publié ni envoyé. Le sujet n'est désormais repris que pour un vote qui porte un numéro de projet
 de loi, les seuls à l'avoir en français. Les deux rendus acceptent un sujet vide : l'étape et la
 date seules valent mieux qu'un charabia.
 
 **Une lecture battue s'annonçait comme une adoption.** Le plus grave des trois. Une fois
 `ADOPTIONS` élargi aux lectures, le tri qui choisit « le plus de contre d'abord » faisait gagner un
 projet **rejeté** à tout coup. Il y a 16 deuxièmes lectures rejetées en Alberta et une au
-Nouveau-Brunswick. Le numéro albertain de novembre 2026 annonçait ainsi le projet de loi 214, battu
-17 contre 43, sous le titre « L'adoption du principe à retenir ». Deux gardes maintenant, parce que
+Nouveau-Brunswick. Le numéro albertain de novembre 2026 aurait ainsi annoncé le projet de loi 214, battu
+17 contre 43, sous le titre « L'adoption du principe à retenir ». Aucun numéro n'est parti : rien
+n'a été publié, et les deux secrets Supabase manquent encore. Deux gardes maintenant, parce que
 les dépôts ne portent pas les mêmes champs : le `resultat` quand il existe (l'Alberta) et le
 décompte partout ailleurs. Avec le garde, novembre annonce le projet de loi 40, adopté 43 contre
 37. Dans le producteur, une étape battue reste dans le numéro mais porte la mention **REJETÉE**, et
