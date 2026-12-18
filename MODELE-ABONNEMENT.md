@@ -359,7 +359,12 @@ Nouveau-Brunswick. Le numéro albertain de novembre 2026 aurait ainsi annoncé l
 n'a été publié, et les deux secrets Supabase manquent encore. Deux gardes maintenant, parce que
 les dépôts ne portent pas les mêmes champs : le `resultat` quand il existe (l'Alberta) et le
 décompte partout ailleurs. Avec le garde, novembre annonce le projet de loi 40, adopté 43 contre
-37. Dans le producteur, une étape battue reste dans le numéro mais porte la mention **REJETÉE**, et
+37. **Et ce n'était pas théorique** : en rapatriant le dépôt du Nouveau-Brunswick le 18 décembre,
+son robot venait de ramasser une deuxième lecture rejetée du 10 décembre, le projet de loi 20 sur
+la taxe sur l'essence, battu 15 contre 26. C'est le vote qui a le plus de « contre » du mois, donc
+c'est lui qui aurait pris le titre dans le tout premier numéro du Nouveau-Brunswick. Avec le garde,
+le numéro annonce le projet de loi 15 adopté 27 contre 2, et le projet de loi 20 porte la mention
+**REJETÉE** dans les étapes. Dans le producteur, une étape battue reste dans le numéro mais porte la mention **REJETÉE**, et
 le titre de la section est passé de « Les étapes franchies par un vote » à « Les étapes passées au
 vote », qui est vrai dans les deux cas. **Appliqué aux trois dépôts, DossierQuébec compris** : il
 n'a pas le cas aujourd'hui, mais le piège y était identique.
@@ -393,6 +398,29 @@ Leur cloisonnement, lui, est bon : il passe par le préfixe de table (`ab_`, `nb
 `site=eq.`. Les 14 tables existent bien en base, vérifié le 18 décembre. Une table absente répond
 404 `PGRST205` alors que les leurs répondent 401 « permission denied for table », ce qui prouve
 qu'elles sont là.
+
+### Toute la chaîne d'inscription était restée québécoise
+
+Trouvé en balayant `api/` au complet plutôt que le seul `api/_infolettre.js`. Ces défauts-là ne
+viennent pas du portage : ils tournaient déjà en ligne sur les deux sites.
+
+- Le courriel de confirmation était signé « DossierQuébec — site citoyen indépendant », et son
+  sujet disait « les courriels de DossierQuébec ».
+- Les pages de la chaîne portaient « — DossierQuébec » dans leur titre.
+- La page de désinscription, celle du lien au bas de chaque numéro, s'appelait « DossierQuébec ».
+- Le courriel « C'est confirmé » invitait à voir « ce qui se passe à l'Assemblée nationale ».
+- `api/export.js`, qui sert les CSV liés depuis la section abonné·e, se repliait sur
+  `dossierquebec.ca` quand `PUBLIC_SITE_URL` manque et nommait ses fichiers `dossierquebec-*.csv`.
+
+Un `NOM_SITE` exporté depuis `api/_infolettre.js`, écrit une fois et lu partout dans la chaîne. Le
+courriel a été lu **tel qu'il part**, après `composer()` : zéro « DossierQuébec », zéro « Assemblée
+nationale », pied local, lien de désinscription local. La seule adresse de DossierQuébec qui reste
+est le bouton d'abonnement de l'aperçu, qui est voulu.
+
+**Ce qui reste québécois et que le module ne touche pas**, parce que l'infolettre n'y passe pas :
+`_cadeau.js`, `_offert.js`, `_stripe.js`, `stripe-webhook.js`, `weekly-digest.js`,
+`_rss-abonnes.js`, `feed.js` et `message.js`. Le vert `#0B8A4B` de DossierQuébec est aussi resté
+dans les courriels de la chaîne d'inscription, sur deux sites bleus.
 
 ### Le SQL à lancer avant de poser les secrets d'une province
 
