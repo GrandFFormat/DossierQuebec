@@ -370,6 +370,56 @@ deux provinces écrivent « Projet de loi 44, ». Le `n°` est maintenant option
 « Adoption du principe ». Aucun de ses 53 votes n'a de sujet anglais. Seul le garde contre les
 votes battus lui a été ajouté.
 
+### Le cron du matin allume trois mécaniques, pas une
+
+`api/infolettre-envoi.js` lance les alertes sur mesure, la veille par thème, puis l'infolettre. En
+posant le cron de l'Alberta et du Nouveau-Brunswick, j'avais lu `api/_infolettre.js` sans lire le
+handler qui l'appelle.
+
+Les deux autres modules sont arrivés tels quels de DossierQuébec et n'ont jamais été adaptés. Leur
+en-tête dit « DossierQuébec · Alertes sur mesure », leur titre « Du nouveau à l'Assemblée
+nationale ». Les thèmes de la veille sont les ministères du Québec : laïcité, relations
+canadiennes, francophonie. Aucune tâche planifiée n'existait sur ces sites avant, alors rien
+n'était jamais parti. Les allumer aurait envoyé à leurs abonné·e·s des courriels signés
+DossierQuébec parlant de l'Assemblée nationale.
+
+**`ALERTES_ET_VEILLE = false`** les éteint dans les deux dépôts. Le passage du matin n'envoie que
+l'infolettre, qui garde tout le quota du jour. L'aperçu, l'essai et la demande d'essai depuis Mon
+dossier répondent 503. `scripts/test-cron-matin.js` le prouve hors ligne et rejoint le lot du
+robot. À remettre à `true` quand les deux modules parleront de leur propre assemblée.
+
+Leur cloisonnement, lui, est bon : il passe par le préfixe de table (`ab_`, `nb_`), pas par
+`site=eq.`. Les 14 tables existent bien en base, vérifié le 18 décembre. Une table absente répond
+404 `PGRST205` alors que les leurs répondent 401 « permission denied for table », ce qui prouve
+qu'elles sont là.
+
+### Le SQL à lancer avant de poser les secrets d'une province
+
+```sql
+-- Qui recevrait quoi, site par site. À lancer dans Supabase avant de poser les deux secrets.
+select i.site,
+       count(*) filter (where i.statut = 'confirme')                    as inscrits_confirmes,
+       count(*) filter (where i.statut = 'confirme' and i.user_id is not null) as avec_un_compte
+  from infolettre_inscriptions i
+ where i.ville = 'assemblee'
+ group by i.site
+ order by i.site;
+
+-- Les numéros déjà publiés qui n'ont pas fini de partir.
+select site, ville, mois, publie_le, envoye_le, envoyes
+  from infolettre_numeros
+ where publie_le is not null and envoye_le is null
+ order by site, mois;
+
+-- Les suivis des deux provinces portées : qui pourrait recevoir des alertes le jour où on les rallume.
+select 'ab_dossiers_suivis' as t, count(*) from ab_dossiers_suivis
+union all select 'ab_follows', count(*) from ab_follows
+union all select 'ab_alertes_preferences', count(*) from ab_alertes_preferences
+union all select 'nb_dossiers_suivis', count(*) from nb_dossiers_suivis
+union all select 'nb_follows', count(*) from nb_follows
+union all select 'nb_alertes_preferences', count(*) from nb_alertes_preferences;
+```
+
 ### Avant de poser les secrets : le robot publie le MOIS PRÉCÉDENT
 
 Le robot tourne avec `--publier --si-nouveau`, qui fabrique le numéro du mois précédent. Tant qu'on
