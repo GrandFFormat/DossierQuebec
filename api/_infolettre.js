@@ -246,8 +246,8 @@ export async function abonnesParmi(inscriptions) {
 }
 
 // LE PAYWALL DE L'INFOLETTRE (17 décembre 2026). L'infolettre de l'Assemblée est réservée aux
-// abonné·e·s. Les comptes rendus des villes restent gratuits pour tout le monde : les Villes
-// interdisent l'usage commercial de leurs contenus sans autorisation.
+// abonné·e·s. Les comptes rendus des villes restent gratuits pour tout le monde : les volets de
+// ville vivent de leurs commandites.
 export const exigeAbonnement = (ville) => ville === ASSEMBLEE;
 
 // Un abonnement actif pour ce compte ? Faux sans compte : le formulaire public n'en crée pas, et

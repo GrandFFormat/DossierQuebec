@@ -71,10 +71,13 @@
       ville('montreal', 'Montréal', ['fr', 'en'], arr(['Ahuntsic-Cartierville', 'Anjou', 'Côte-des-Neiges–Notre-Dame-de-Grâce', 'Lachine', 'LaSalle', 'Mercier–Hochelaga-Maisonneuve', 'Montréal-Nord', 'Outremont', 'Plateau-Mont-Royal', 'Rosemont–La Petite-Patrie', 'Saint-Laurent', 'Verdun', 'Ville-Marie']),
         'Montréal publie ses procès-verbaux environ deux mois après chaque séance : les courriels suivent ce rythme.',
         'Montréal publishes its minutes about two months after each meeting: the emails follow that pace.'),
-      { cle: 'assemblee', nom: 'Assemblée nationale', langues: ['fr'], note: null, noteEn: null, offre: [{ cle: 'mensuel', nom: "L'infolettre de l'Assemblée nationale", nomEn: 'The National Assembly newsletter', quoi: 'Un courriel au début de chaque mois : les projets de loi, les votes, ce qui a bougé.', quoiEn: 'One email at the start of each month: the bills, the votes, what moved.', rythme: 'une fois par mois', rythmeEn: 'once a month', arrondissements: null, langues: ['fr'] }] },
+      { cle: 'assemblee', nom: 'Assemblée nationale', langues: ['fr'], note: null, noteEn: null, abonnement: true, offre: [{ cle: 'mensuel', nom: "L'infolettre de l'Assemblée nationale", nomEn: 'The National Assembly newsletter', quoi: 'Un courriel au début de chaque mois : les projets de loi, les votes, ce qui a bougé.', quoiEn: 'One email at the start of each month: the bills, the votes, what moved.', rythme: 'une fois par mois', rythmeEn: 'once a month', arrondissements: null, langues: ['fr'] }] },
     ],
     connecte: true, courriel: user.email,
-    inscriptions: { 'assemblee:fr': 'confirme', 'quebec:conseil:fr': 'confirme', 'quebec:arrondissement:la-cite-limoilou:fr': 'confirme', 'montreal:fr': 'confirme', 'montreal:arrondissement:plateau-mont-royal:fr': 'confirme' },
+    // Le paywall du 17 déc. 2026 : en mode « connecte » (compte gratuit), la ligne de l'Assemblée
+    // devient un bouton vers l'abonnement ; en mode « abonne », la case revient.
+    abonne: ABONNE, acquis: [],
+    inscriptions: { ...(ABONNE ? { 'assemblee:fr': 'confirme' } : {}), 'quebec:conseil:fr': 'confirme', 'quebec:arrondissement:la-cite-limoilou:fr': 'confirme', 'montreal:fr': 'confirme', 'montreal:arrondissement:plateau-mont-royal:fr': 'confirme' },
   };
   const cleChoix = ({ ville: v, type = 'mensuel', arrondissement = '', langue = 'fr' }) =>
     [v, type === 'mensuel' ? null : type, arrondissement || null, langue || 'fr'].filter(Boolean).join(':');

@@ -87,7 +87,8 @@ globalThis.fetch = async (url, opts = {}) => {
     if (egal('email')) return json(inscriptions.filter((l) => l.email === decodeURIComponent(egal('email'))));
     return json([]); // le garde-fou « 30 par heure »
   }
-  if (u.pathname === '/rest/v1/abonnements') return json([{ user_id: '11111111-1111-1111-1111-111111111111', statut: 'actif', fin: null }]);
+  // Seul ABONNE paie : le filtre user_id est respecté, sinon tout compte passerait pour abonné.
+  if (u.pathname === '/rest/v1/abonnements') return json(url.includes(ABONNE) ? [{ user_id: ABONNE, statut: 'actif', fin: null }] : []);
   if (u.pathname === '/auth/v1/user') return connecte ? json(connecte) : json(null, 401);
   throw new Error(`requête imprévue : ${methode} ${url}`);
 };
@@ -142,6 +143,24 @@ assert.ok(bienvenue.subject.startsWith('Bienvenue'), 'la bienvenue part');
 assert.ok(bienvenue.html.includes('Les organismes les plus actifs') && !bienvenue.html.includes('Voir l’abonnement'), 'bienvenue : la version abonnée');
 assert.equal(asm[0].dernier_mois, '2026-02');
 inscriptions = asm;
+
+// LE DROIT ACQUIS. Une inscription d'avant le paywall reçoit sans payer et doit pouvoir
+// sauvegarder ses préférences, ne serait-ce que pour se retirer d'une ville.
+inscriptions = [{ id: 'aaaaaaaa-0000-0000-0000-000000000099', email: 'ancien@exemple.test', ville: 'assemblee', type: 'mensuel', arrondissement: '', langue: 'fr', statut: 'confirme', user_id: null, acces_acquis: true, dernier_mois: '2026-02' }];
+connecte = { id: 'cccccccc-0000-0000-0000-000000000001', email: 'ancien@exemple.test' };   // compte sans abonnement
+r = await appel({ action: 'preferences' }, { method: 'POST', body: { choix: [{ ville: 'assemblee', type: 'mensuel', actif: true }] } });
+assert.equal(r.code, 200, 'un droit acquis sauvegarde ses préférences sans payer');
+assert.equal(inscriptions[0].acces_acquis, true, 'et le garde');
+assert.equal(inscriptions[0].statut, 'confirme');
+
+// Se désinscrire l'éteint : il ne revient pas gratuitement.
+r = await appel({ action: 'preferences' }, { method: 'POST', body: { choix: [{ ville: 'assemblee', type: 'mensuel', actif: false }] } });
+assert.equal(r.code, 200);
+assert.equal(inscriptions[0].statut, 'desinscrit');
+assert.equal(inscriptions[0].acces_acquis, false, 'la désinscription éteint le droit acquis');
+r = await appel({ action: 'preferences' }, { method: 'POST', body: { choix: [{ ville: 'assemblee', type: 'mensuel', actif: true }] } });
+assert.equal(r.code, 402, 'un ancien désinscrit doit payer pour revenir');
+connecte = null;
 
 const d = new URL(lienSigne('desinscrire', [inscriptions[0].id]));
 r = await appel({ action: 'desinscrire', ids: d.searchParams.get('ids'), s: d.searchParams.get('s') });

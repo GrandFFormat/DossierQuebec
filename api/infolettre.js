@@ -52,15 +52,23 @@ const cleChoix = ({ ville, type = 'mensuel', arrondissement = '', langue = 'fr' 
 
 async function etat(u) {
   const inscriptions = {};
-  if (u?.email) for (const i of await inscriptionsDe(u.email.toLowerCase())) inscriptions[cleChoix(i)] = i.statut;
+  const acquises = [];
+  if (u?.email) for (const i of await inscriptionsDe(u.email.toLowerCase())) {
+    inscriptions[cleChoix(i)] = i.statut;
+    if (i.acces_acquis && i.statut !== 'desinscrit') acquises.push(cleChoix(i));
+  }
   const cles = Object.keys(VILLES_INFOLETTRE);
   const mois = Object.fromEntries(await Promise.all(cles.map(async (c) => [c, c === ASSEMBLEE ? null : await dernierMois(c)])));
   return {
-    villes: Object.entries(VILLES_INFOLETTRE).map(([cle, nom]) => ({ cle, nom, dernierMois: mois[cle], offre: offreDe(cle), langues: LANGUES_PAR_VILLE[cle] ?? ['fr'], note: typeof NOTES_INFOLETTRE[cle] === 'string' ? NOTES_INFOLETTRE[cle] : (NOTES_INFOLETTRE[cle]?.fr ?? null),
+    villes: Object.entries(VILLES_INFOLETTRE).map(([cle, nom]) => ({ cle, nom, dernierMois: mois[cle], offre: offreDe(cle), abonnement: exigeAbonnement(cle), langues: LANGUES_PAR_VILLE[cle] ?? ['fr'], note: typeof NOTES_INFOLETTRE[cle] === 'string' ? NOTES_INFOLETTRE[cle] : (NOTES_INFOLETTRE[cle]?.fr ?? null),
       noteEn: typeof NOTES_INFOLETTRE[cle] === 'object' ? (NOTES_INFOLETTRE[cle]?.en ?? null) : null })),
     connecte: Boolean(u),
     courriel: u?.email ?? null,
     inscriptions,
+    // Le paywall (17 déc. 2026) : l'écran a besoin de savoir quelle sorte se paie, et si la
+    // personne y a droit — parce qu'elle paie, ou parce qu'elle était inscrite avant.
+    abonne: await abonnementActif(u?.id),
+    acquis: acquises,
   };
 }
 
@@ -83,7 +91,7 @@ async function confirmerPour(email, choix, { userId = null, source = 'formulaire
     if (e?.statut === 'confirme') continue;
     const [ligne] = await supabase('/rest/v1/infolettre_inscriptions?on_conflict=site,email,ville,type,arrondissement,langue', {
       methode: 'POST',
-      corps: [{ site: CODE_SITE, email, ...c, statut: 'confirme', confirme_le: maintenant, desinscrit_le: null, acces_acquis: false, source, ...(userId ? { user_id: userId } : {}) }],
+      corps: [{ site: CODE_SITE, email, ...c, statut: 'confirme', confirme_le: maintenant, desinscrit_le: null, acces_acquis: Boolean(e?.acces_acquis && e.statut !== 'desinscrit'), source, ...(userId ? { user_id: userId } : {}) }],
       entetes: { Prefer: 'resolution=merge-duplicates,return=representation' },
     });
     if (ligne) nouvelles.push(ligne);
@@ -148,7 +156,7 @@ export default async function handler(req, res) {
       const autres = req.query?.tout === '1' ? await inscriptionsDe(lignes[0].email) : [];
       const cibles = [...lignes, ...autres.filter((a) => !lignes.some((l) => l.id === a.id))];
       await supabase(`/rest/v1/infolettre_inscriptions?id=in.(${cibles.map((l) => l.id).join(',')})`, {
-        methode: 'PATCH', corps: { statut: 'desinscrit', desinscrit_le: new Date().toISOString() }, entetes: { Prefer: 'return=minimal' },
+        methode: 'PATCH', corps: { statut: 'desinscrit', desinscrit_le: new Date().toISOString(), acces_acquis: false }, entetes: { Prefer: 'return=minimal' },
       });
       if (req.method === 'POST') return res.status(200).send('ok'); // désinscription en un clic des messageries
       return res.status(200).send(page(
@@ -193,7 +201,13 @@ export default async function handler(req, res) {
     // L'adresse doit être celle du compte abonné : l'abonnement est nominatif, et une ligne créée
     // pour une adresse tierce n'aurait pas de user_id, donc son lien de confirmation serait refusé.
     const refusPaywall = async (choix, email) => {
-      if (!choix.some((c) => exigeAbonnement(c.ville))) return null;
+      const payants = choix.filter((c) => exigeAbonnement(c.ville));
+      if (!payants.length) return null;
+      // Un droit acquis garde son inscription sans payer : il doit pouvoir sauvegarder ses
+      // préférences, ne serait-ce que pour se retirer d'une ville.
+      const existantes = await inscriptionsDe(email);
+      const acquis = (c) => existantes.some((e) => cleChoix(e) === cleChoix(c) && e.acces_acquis && e.statut !== 'desinscrit');
+      if (payants.every(acquis)) return null;
       const refus = { erreur: "l'infolettre de l'Assemblée est réservée aux abonné·e·s", abonnement: `${site()}/abonnement` };
       if (!u?.email || u.email.toLowerCase() !== String(email ?? '').toLowerCase()) return refus;
       return (await abonnementActif(u.id)) ? null : refus;
@@ -258,7 +272,7 @@ export default async function handler(req, res) {
       await confirmerPour(email, oui, { userId: u.id, source: 'mes-dossiers' });
       for (const c of non) {
         await supabase(`/rest/v1/infolettre_inscriptions?site=eq.${CODE_SITE}&email=eq.${encodeURIComponent(email)}&ville=eq.${c.ville}&type=eq.${c.type}&arrondissement=eq.${c.arrondissement}&langue=eq.${c.langue ?? 'fr'}&statut=neq.desinscrit`, {
-          methode: 'PATCH', corps: { statut: 'desinscrit', desinscrit_le: new Date().toISOString() }, entetes: { Prefer: 'return=minimal' },
+          methode: 'PATCH', corps: { statut: 'desinscrit', desinscrit_le: new Date().toISOString(), acces_acquis: false }, entetes: { Prefer: 'return=minimal' },
         });
       }
       return res.status(200).json({ ok: true, prochain: prochainEnvoiDe(oui[0]?.ville), ...(await etat(u)) });
