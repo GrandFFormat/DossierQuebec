@@ -59,7 +59,7 @@ globalThis.fetch = async (url, opts = {}) => {
 
   if (u.pathname === '/rest/v1/infolettre_numeros') {
     // Un filtre absent veut dire « tous », comme PostgREST. Sinon, retirer `site=eq.` du code
-    // ferait rendre une liste VIDE au lieu de la liste de tous les sites, et l'essai du
+    // ferait rendre une liste VIDE au lieu de la liste de tous les sites. L'essai du
     // cloisonnement (point 6) passerait pour une mauvaise raison.
     const vise = (n) => (!egal('site') || n.site === egal('site')) && (!egal('ville') || n.ville === egal('ville')) && (!egal('mois') || n.mois === egal('mois'));
     if (methode === 'PATCH') { for (const n of numeros) if (vise(n)) Object.assign(n, corps); return json(null); }

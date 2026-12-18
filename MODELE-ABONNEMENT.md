@@ -261,7 +261,7 @@ complet pour la première fois. C'est le feu vert pour le porter ailleurs. Un `p
 avec `envoyes = 0` et aucun `envoye_le` veut dire que la publication a marché mais que l'envoi a
 calé : regarder le journal de la fonction `/api/infolettre-envoi` sur Vercel.
 
-## 8. Le portage, fait pour l'Alberta (18 décembre 2026)
+## 8. Le portage : l'Alberta puis le Nouveau-Brunswick (18 décembre 2026)
 
 Premier site porté, après DossierQuébec. Martin : « on n'attendra pas une semaine pour le fun ».
 Ce qui a servi, dans l'ordre. C'est la marche à suivre pour les trois autres.
@@ -302,13 +302,72 @@ pas de compteur `sautes`.
 part et rien ne crie. Les cinq variables Vercel, elles, sont déjà posées : vérifié le 18 décembre,
 `/api/infolettre?action=inscrire` répond 400 et non 503.
 
+### Le Nouveau-Brunswick, deuxième province
+
+Même recette, deux heures. `api/_section-abonnes.js` était **identique au fichier albertain d'avant
+le portage**, au caractère près : le même `const SITE = 'https://dossierquebec.ca'` en dur, donc le
+même piège. Le producteur a marché sans retouche de logique : `introSession`, le format
+`Sanctionné le 2026-12-11` dans `note`, les `totals` des votes et les 108 pages
+`NUM-LEG-SESSION` sont tous au format du Québec.
+
+**Ce qui a changé** : `SITE` → `https://dossiernbrunswick.ca`, les libellés (« Assemblée législative
+du Nouveau-Brunswick », « DossierNBrunswick », « journal officiel » au lieu de « registre »), le
+cron Vercel d'envoi à 15 h UTC (son robot tourne à 12 h UTC, trois heures d'écart comme ailleurs),
+les trois étapes du workflow, les deux scripts d'essai.
+
+`DEBUTS` est **vide** ici. La 61e législature siège depuis novembre 2024, bien avant le premier
+numéro de décembre 2026, alors une date inscrite de mémoire ne servirait jamais et pourrait être
+fausse. Elle s'ajoutera le jour où une nouvelle législature commencera.
+
+**Le numéro de décembre 2026** : 6 présentés, 1 étape, 16 sanctionnés, 1 vote, 0 mémoires. Version
+abonné·e 31 717 octets, aperçu 26 540, zéro balise résiduelle. Une seule mention de dossierquebec
+dans tout le courriel, le bouton d'abonnement, qui est voulue : `/abonnement` redirige vers
+l'accueil ici (307, vérifié en ligne). Les quatre mutations sur `api/_infolettre.js` sont attrapées
+chacune par la bonne assertion.
+
+**Ce qui reste à Martin** : le dépôt `dossiernbrunswick` n'a **aucun secret GitHub**, pas même
+`ANTHROPIC_API_KEY`. Il faut `SUPABASE_URL` et `SUPABASE_SERVICE_ROLE_KEY` pour que la publication
+fasse quelque chose. Les cinq variables Vercel sont posées, vérifié le 18 décembre par un 400.
+
+### Le vocabulaire des votes : le défaut que le portage a révélé
+
+Deux choses du Québec ne tiennent dans aucune province. Elles étaient déjà dans le numéro
+albertain livré le matin même.
+
+**`ADOPTIONS` ne trouvait rien.** `api/_section-abonnes.js` cherche les étapes nommées « Adoption »
+et « Adoption du principe », les mots de l'Assemblée nationale. Hors du Québec les étapes
+s'appellent « Troisième lecture » et « Deuxième lecture », alors la liste ne trouvait aucun vote et
+le bloc « L'adoption à retenir », le plus riche de la section abonné·e, ne sortait jamais. Le
+numéro albertain de décembre avait quatre troisièmes lectures et n'en montrait aucune. Corrigé
+dans les deux dépôts : `ADOPTIONS = ['Troisième lecture', 'Deuxième lecture']`. Les deux libellés
+comparent maintenant `ADOPTIONS[0]` au lieu de la chaîne « Adoption ».
+
+**Le sujet d'un vote arrivait en anglais.** Les votes sur une motion ou un amendement n'ont pas de
+sujet dans les documents des deux assemblées. Le scraper range alors un bout de la phrase anglaise
+du procès-verbal, souvent coupé en plein mot : 112 des 242 votes albertains et 29 des 35 votes du
+Nouveau-Brunswick. Le numéro albertain de décembre affichait « The following Bill was taken under
+consideration: Bill 44 Justice, Public Safety and Information Statutes Amendment Act… » dans un
+courriel français. Le sujet n'est désormais repris que pour un vote qui porte un numéro de projet
+de loi, les seuls à l'avoir en français. Les deux rendus acceptent un sujet vide : l'étape et la
+date seules valent mieux qu'un charabia.
+
+**Le préfixe se répétait.** Le nettoyage du titre cherchait « Projet de loi n° 44, » alors que les
+deux provinces écrivent « Projet de loi 44, ». Le `n°` est maintenant optionnel.
+
+**DossierQuébec n'est pas touché** : ses étapes portent bien les mots « Adoption » et « Adoption du
+principe ». Aucun de ses 53 votes n'a de sujet anglais. Rien n'a changé dans son
+`api/_section-abonnes.js`.
+
 ### L'ordre pour les trois autres
 
-1. **Nouveau-Brunswick** et **Terre-Neuve** : mêmes données complètes que l'Alberta, même recette.
-2. **Manitoba, en dernier.** Son `data/votes.json` n'existe pas, ses votes n'ont jamais été
+1. ~~Alberta~~ et ~~Nouveau-Brunswick~~ : faits le 18 décembre 2026.
+2. **Terre-Neuve** : mêmes données complètes, même recette. Attention, son dépôt n'a jamais été
+   poussé.
+3. **Manitoba, en dernier.** Son `data/votes.json` n'existe pas, ses votes n'ont jamais été
    ramassés. Le producteur le lit à la ligne 155 et planterait au démarrage. Il faut d'abord un
    scraper de votes, ou retirer le bloc des votes de sa copie.
 
 Et partout : `api/consultations-data.json` est vide (environ 700 octets, aucun projet), donc la
-section abonné·e·s sortira avec zéro mémoire. Le numéro albertain de décembre le montre : 2
-présentés, 5 étapes, 14 sanctionnés, 9 votes, **0 mémoires**.
+section abonné·e·s sortira avec zéro mémoire. Les deux numéros de décembre le montrent : l'Alberta
+à 2 présentés, 5 étapes, 14 sanctionnés, 9 votes, **0 mémoires**, le Nouveau-Brunswick à 6
+présentés, 1 étape, 16 sanctionnés, 1 vote, **0 mémoires**.
