@@ -22,7 +22,7 @@ async function utilisateurDe(jeton) {
   const u = res?.ok ? await res.json() : null;
   return u?.id && /^[0-9a-f-]{36}$/.test(u.id) ? { id: u.id, email: u.email ?? '' } : null;
 }
-import { COURRIEL, VILLES_INFOLETTRE, LANGUES_PAR_VILLE, choixValide, deMois, dernierMois, dernierNumero, pagePdf, echapper, envoyerBienvenue, envoyerCourriels, idsSignes, lienSigne, nomComplet, offreDe, prochainEnvoiDe, pageDe, ASSEMBLEE, NOTES_INFOLETTRE } from './_infolettre.js';
+import { CODE_SITE, COURRIEL, VILLES_INFOLETTRE, LANGUES_PAR_VILLE, choixValide, deMois, dernierMois, dernierNumero, pagePdf, echapper, envoyerBienvenue, envoyerCourriels, idsSignes, lienSigne, nomComplet, offreDe, prochainEnvoiDe, pageDe, ASSEMBLEE, NOTES_INFOLETTRE } from './_infolettre.js';
 
 const jetonDe = (req) => String(req.headers.authorization ?? '').replace(/^Bearer\s+/i, '') || null;
 const corpsDe = (req) => {
@@ -42,7 +42,7 @@ function page(titre, message) {
 }
 
 async function inscriptionsDe(email) {
-  return supabase(`/rest/v1/infolettre_inscriptions?email=eq.${encodeURIComponent(email)}&select=id,email,ville,type,arrondissement,langue,statut,confirmation_envoyee_le`);
+  return supabase(`/rest/v1/infolettre_inscriptions?site=eq.${CODE_SITE}&email=eq.${encodeURIComponent(email)}&select=id,email,ville,type,arrondissement,langue,statut,confirmation_envoyee_le`);
 }
 
 // La clé d'un choix dans la réponse : « quebec », « quebec:conseil », « quebec:arrondissement:beauport ».
@@ -81,9 +81,9 @@ async function confirmerPour(email, choix, { userId = null, source = 'formulaire
   for (const c of choix) {
     const e = existantes.find((x) => cleChoix(x) === cleChoix(c));
     if (e?.statut === 'confirme') continue;
-    const [ligne] = await supabase('/rest/v1/infolettre_inscriptions?on_conflict=email,ville,type,arrondissement,langue', {
+    const [ligne] = await supabase('/rest/v1/infolettre_inscriptions?on_conflict=site,email,ville,type,arrondissement,langue', {
       methode: 'POST',
-      corps: [{ email, ...c, statut: 'confirme', confirme_le: maintenant, desinscrit_le: null, source, ...(userId ? { user_id: userId } : {}) }],
+      corps: [{ site: CODE_SITE, email, ...c, statut: 'confirme', confirme_le: maintenant, desinscrit_le: null, source, ...(userId ? { user_id: userId } : {}) }],
       entetes: { Prefer: 'resolution=merge-duplicates,return=representation' },
     });
     if (ligne) nouvelles.push(ligne);
@@ -133,7 +133,10 @@ export default async function handler(req, res) {
       }
 
       // désinscrire : cette ville, ou toutes celles de l'adresse
-      const cibles = req.query?.tout === '1' ? await inscriptionsDe(lignes[0].email) : lignes;
+      // `lignes` vient du lien signé et reste toujours dans les cibles : inscriptionsDe() est filtrée
+      // par site, donc elle peut ne pas retrouver une ligne plus ancienne étiquetée ailleurs.
+      const autres = req.query?.tout === '1' ? await inscriptionsDe(lignes[0].email) : [];
+      const cibles = [...lignes, ...autres.filter((a) => !lignes.some((l) => l.id === a.id))];
       await supabase(`/rest/v1/infolettre_inscriptions?id=in.(${cibles.map((l) => l.id).join(',')})`, {
         methode: 'PATCH', corps: { statut: 'desinscrit', desinscrit_le: new Date().toISOString() }, entetes: { Prefer: 'return=minimal' },
       });
@@ -197,9 +200,9 @@ export default async function handler(req, res) {
 
       const aDemander = choix.filter((c) => existantes.find((e) => cleChoix(e) === cleChoix(c))?.statut !== 'confirme');
       if (aDemander.length && !recent) {
-        const lignes = await supabase('/rest/v1/infolettre_inscriptions?on_conflict=email,ville,type,arrondissement,langue', {
+        const lignes = await supabase('/rest/v1/infolettre_inscriptions?on_conflict=site,email,ville,type,arrondissement,langue', {
           methode: 'POST',
-          corps: aDemander.map((c) => ({ email, ...c, statut: 'en_attente', confirmation_envoyee_le: new Date().toISOString() })),
+          corps: aDemander.map((c) => ({ site: CODE_SITE, email, ...c, statut: 'en_attente', confirmation_envoyee_le: new Date().toISOString() })),
           entetes: { Prefer: 'resolution=merge-duplicates,return=representation' },
         });
         const noms = lignes.map((l) => `« ${nomComplet(l)} »`).join(', ');
@@ -228,7 +231,7 @@ export default async function handler(req, res) {
       const non = choixDe({ choix: (corps.choix ?? []).filter((c) => c?.actif === false) });
       await confirmerPour(email, oui, { userId: u.id, source: 'mes-dossiers' });
       for (const c of non) {
-        await supabase(`/rest/v1/infolettre_inscriptions?email=eq.${encodeURIComponent(email)}&ville=eq.${c.ville}&type=eq.${c.type}&arrondissement=eq.${c.arrondissement}&langue=eq.${c.langue ?? 'fr'}&statut=neq.desinscrit`, {
+        await supabase(`/rest/v1/infolettre_inscriptions?site=eq.${CODE_SITE}&email=eq.${encodeURIComponent(email)}&ville=eq.${c.ville}&type=eq.${c.type}&arrondissement=eq.${c.arrondissement}&langue=eq.${c.langue ?? 'fr'}&statut=neq.desinscrit`, {
           methode: 'PATCH', corps: { statut: 'desinscrit', desinscrit_le: new Date().toISOString() }, entetes: { Prefer: 'return=minimal' },
         });
       }

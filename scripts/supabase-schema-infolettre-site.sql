@@ -28,6 +28,7 @@
 --   1. Bloc 0 (lecture seule), puis bloc 1.                      ← FAIT le 17 déc. 2026
 --   2. Bloc 3a : les nouvelles clés, à côté des anciennes.    ← FAIT le 17 déc. 2026
 --   3. Déployer avec `site` dans les charges, dans les filtres et dans les on_conflict.
+--      ← FAIT le 17 déc. 2026 dans les 5 dépôts, non poussé.
 --      Les 16 fichiers qui touchent ces deux tables, relevés le 17 déc. par
 --      grep -rln "infolettre_inscriptions\|infolettre_numeros" sur les 5 dépôts :
 --        DQ   api/infolettre.js, api/_infolettre.js, scripts/infolettre-assemblee.js,
@@ -151,6 +152,13 @@ create unique index if not exists infolettre_numeros_unique_site
 -- `infolettre_numeros`, donc elle se remplace sans cascade.
 
 drop index if exists public.infolettre_inscriptions_unique;
+
+-- Le défaut 'qc' a rempli les lignes d'avant, son travail est fini. Le retirer transforme un
+-- `site` oublié dans un corps en erreur franche, au lieu d'une écriture silencieuse chez DQ.
+-- Le Manitoba et le Nouveau-Brunswick ne sont pas testables en ligne (variables absentes),
+-- donc ce garde-fou est leur seul filet.
+alter table public.infolettre_inscriptions alter column site drop default;
+alter table public.infolettre_numeros alter column site drop default;
 
 alter table public.infolettre_numeros drop constraint if exists infolettre_numeros_pkey;
 alter table public.infolettre_numeros

@@ -20,6 +20,10 @@ import { blocConsultations } from './_consultations-ville.js';
 // l'Assemblée nationale (scripts/infolettre-assemblee.js), une seule sorte (mensuel), en français.
 // Même table, mêmes liens signés, même cron que les villes.
 export const ASSEMBLEE = 'assemblee';
+// Le code du site dans les deux tables d'infolettre, partagees par les 8 sites Dossier sur un seul
+// projet Supabase (supabase-schema-infolettre-site.sql). Sans lui, chaque site lit et ecrit la file
+// des autres. Deux lettres, verifiees par un check en base.
+export const CODE_SITE = 'qc';
 export const VILLES_INFOLETTRE = { quebec: 'Québec', montreal: 'Montréal', levis: 'Lévis', [ASSEMBLEE]: 'Assemblée nationale' };
 // Une ligne propre à une ville, affichée sous son nom partout où on s'inscrit (accueil du volet,
 // Mes dossiers). Montréal : à retirer le jour où son premier compte rendu du mois est publié
@@ -211,13 +215,13 @@ export async function envoyerCourriels(messages) {
 
 // Le plus récent numéro publié d'une sorte (et d'un arrondissement, s'il y a lieu).
 export const dernierNumero = async ({ ville, type = 'mensuel', arrondissement = '', langue = 'fr' }) => {
-  const q = (lang) => supabase(`/rest/v1/infolettre_numeros?ville=eq.${ville}&type=eq.${type}&arrondissement=eq.${arrondissement}&langue=eq.${lang}&publie_le=not.is.null&select=ville,type,arrondissement,langue,mois,titre,html&order=mois.desc&limit=1`);
+  const q = (lang) => supabase(`/rest/v1/infolettre_numeros?site=eq.${CODE_SITE}&ville=eq.${ville}&type=eq.${type}&arrondissement=eq.${arrondissement}&langue=eq.${lang}&publie_le=not.is.null&select=ville,type,arrondissement,langue,mois,titre,html&order=mois.desc&limit=1`);
   return (await q(langue))[0] ?? (langue !== 'fr' ? (await q('fr'))[0] : null) ?? null;
 };
 
 // Le mois du plus récent compte rendu publié d'une ville : décide si le bouton PDF s'affiche.
 export const dernierMois = async (ville) => {
-  const l = await supabase(`/rest/v1/infolettre_numeros?ville=eq.${ville}&type=eq.mensuel&arrondissement=eq.&publie_le=not.is.null&select=mois&order=mois.desc&limit=1`).catch(() => []);
+  const l = await supabase(`/rest/v1/infolettre_numeros?site=eq.${CODE_SITE}&ville=eq.${ville}&type=eq.mensuel&arrondissement=eq.&publie_le=not.is.null&select=mois&order=mois.desc&limit=1`).catch(() => []);
   return l?.[0]?.mois ?? null;
 };
 
@@ -299,13 +303,13 @@ export async function envoyerBienvenue(inscriptions) {
 export async function envoyerNumerosEnAttente(plafond = PAR_JOUR) {
   const rapport = { numeros: 0, envoyes: 0, termines: 0, plafond };
   if (plafond <= 0) return rapport;
-  const numeros = await supabase('/rest/v1/infolettre_numeros?publie_le=not.is.null&envoye_le=is.null&select=ville,type,arrondissement,mois,titre,html,envoyes&order=mois');
+  const numeros = await supabase(`/rest/v1/infolettre_numeros?site=eq.${CODE_SITE}&publie_le=not.is.null&envoye_le=is.null&select=ville,type,arrondissement,mois,titre,html,envoyes&order=mois`);
   if (!numeros.length) return rapport;
   let reste = Math.min(plafond, PAR_JOUR);
   for (const numero of numeros) {
     if (reste <= 0) break;
     rapport.numeros++;
-    const inscrits = await supabase(`/rest/v1/infolettre_inscriptions?ville=eq.${numero.ville}&type=eq.${numero.type ?? 'mensuel'}&arrondissement=eq.${numero.arrondissement ?? ''}&statut=eq.confirme&or=(dernier_mois.is.null,dernier_mois.lt.${numero.mois})&select=id,email,user_id&order=confirme_le&limit=${reste + 1}`);
+    const inscrits = await supabase(`/rest/v1/infolettre_inscriptions?site=eq.${CODE_SITE}&ville=eq.${numero.ville}&type=eq.${numero.type ?? 'mensuel'}&arrondissement=eq.${numero.arrondissement ?? ''}&statut=eq.confirme&or=(dernier_mois.is.null,dernier_mois.lt.${numero.mois})&select=id,email,user_id&order=confirme_le&limit=${reste + 1}`);
     const lot = inscrits.slice(0, reste);
     if (lot.length) {
       // Le statut d'abonnement se lit au moment de l'envoi, lot par lot.
@@ -318,7 +322,7 @@ export async function envoyerNumerosEnAttente(plafond = PAR_JOUR) {
       rapport.envoyes += lot.length;
     }
     const termine = inscrits.length <= lot.length;
-    await supabase(`/rest/v1/infolettre_numeros?ville=eq.${numero.ville}&type=eq.${numero.type ?? 'mensuel'}&arrondissement=eq.${numero.arrondissement ?? ''}&mois=eq.${numero.mois}`, {
+    await supabase(`/rest/v1/infolettre_numeros?site=eq.${CODE_SITE}&ville=eq.${numero.ville}&type=eq.${numero.type ?? 'mensuel'}&arrondissement=eq.${numero.arrondissement ?? ''}&mois=eq.${numero.mois}`, {
       methode: 'PATCH',
       corps: { envoyes: (numero.envoyes ?? 0) + lot.length, updated_at: new Date().toISOString(), ...(termine ? { envoye_le: new Date().toISOString() } : {}) },
       entetes: { Prefer: 'return=minimal' },

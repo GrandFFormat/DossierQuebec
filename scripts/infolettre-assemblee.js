@@ -26,6 +26,10 @@ import { calculerSection, enrober } from '../api/_section-abonnes.js';
 const RACINE = fileURLToPath(new URL('..', import.meta.url));
 const SITE = 'https://dossierquebec.ca';
 const VILLE = 'assemblee';
+// Le code du site dans les deux tables d'infolettre, partagées par les 8 sites Dossier sur un
+// seul projet Supabase (scripts/supabase-schema-infolettre-site.sql). Sans lui, un site écrit
+// son numéro dans la file d'un autre.
+const CODE_SITE = 'qc';
 const POLICE = "font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
 const ENCRE = '#131313';
 const DOUX = '#5B6470';
@@ -156,13 +160,13 @@ const lireDonnees = () => {
 export async function publier(mois, numero, { siNouveau = false } = {}) {
   const h = { apikey: process.env.SUPABASE_SERVICE_ROLE_KEY, Authorization: `Bearer ${process.env.SUPABASE_SERVICE_ROLE_KEY}`, 'Content-Type': 'application/json' };
   const url = `${process.env.SUPABASE_URL}/rest/v1/infolettre_numeros`;
-  const cle = { ville: VILLE, type: 'mensuel', arrondissement: '', mois, langue: 'fr' };
-  const r0 = await fetch(`${url}?ville=eq.${VILLE}&type=eq.mensuel&arrondissement=eq.&mois=eq.${mois}&langue=eq.fr&select=envoye_le,envoyes`, { headers: h });
+  const cle = { site: CODE_SITE, ville: VILLE, type: 'mensuel', arrondissement: '', mois, langue: 'fr' };
+  const r0 = await fetch(`${url}?site=eq.${CODE_SITE}&ville=eq.${VILLE}&type=eq.mensuel&arrondissement=eq.&mois=eq.${mois}&langue=eq.fr&select=envoye_le,envoyes`, { headers: h });
   if (!r0.ok) throw new Error(`Supabase ${r0.status}`);
   const existant = await r0.json();
   if (siNouveau && existant.length) return 'deja';
   if (existant[0]?.envoyes > 0) throw new Error(`Le numéro ${mois} est déjà parti vers ${existant[0].envoyes} personne(s) : on ne le remplace pas.`);
-  const r = await fetch(`${url}?on_conflict=ville,type,arrondissement,mois,langue`, {
+  const r = await fetch(`${url}?on_conflict=site,ville,type,arrondissement,mois,langue`, {
     method: 'POST',
     headers: { ...h, Prefer: 'resolution=merge-duplicates,return=minimal' },
     body: JSON.stringify([{ ...cle, titre: numero.titre, html: numero.html, html_abonnes: numero.html, publie_le: new Date().toISOString(), updated_at: new Date().toISOString() }]),

@@ -48,6 +48,10 @@ const SITE = 'https://dossierquebec.ca/montreal/';
 const fiche = (quoi) => `${SITE}decisions-de-la-ville-de-montreal?q=${encodeURIComponent(quoi)}`;
 const ficheDe = (f) => fiche(f.numero ?? f.cle);
 const VILLE = 'montreal';
+// Le code du site dans les deux tables d'infolettre, partagées par les 8 sites Dossier sur un
+// seul projet Supabase (scripts/supabase-schema-infolettre-site.sql). Sans lui, un site écrit
+// son numéro dans la file d'un autre.
+const CODE_SITE = 'qc';
 
 // Les instances qui ont leur courriel après chaque séance (mêmes clés que api/_infolettre.js) :
 // le conseil de la ville, et chaque arrondissement.
@@ -656,7 +660,7 @@ async function main() {
       if (args['si-nouveau']) { console.log(`Rien à publier — ${pourquoi}`); return; }
       throw new Error(`${pourquoi} Rien n'est publié.`);
     }
-    const cleNumero = { ville: VILLE, type: seance?.type ?? 'mensuel', arrondissement: seance?.arrondissement ?? '', mois: seance ? depuis : fichier, langue: 'fr' }; // la clé de la table inclut la langue (supabase-schema-infolettre-langue.sql)
+    const cleNumero = { site: CODE_SITE, ville: VILLE, type: seance?.type ?? 'mensuel', arrondissement: seance?.arrondissement ?? '', mois: seance ? depuis : fichier, langue: 'fr' }; // la clé de la table inclut la langue (supabase-schema-infolettre-langue.sql)
     if (!process.env.SUPABASE_URL) {
       const racine = fileURLToPath(new URL('../', import.meta.url));
       const cle = [racine + 'api.env', racine + '../api.env'].find((f) => existsSync(f));
@@ -665,13 +669,13 @@ async function main() {
     if (!process.env.SUPABASE_URL || !process.env.SUPABASE_SERVICE_ROLE_KEY) throw new Error('--publier : SUPABASE_URL et SUPABASE_SERVICE_ROLE_KEY manquent (api.env).');
     const h = { apikey: process.env.SUPABASE_SERVICE_ROLE_KEY, Authorization: `Bearer ${process.env.SUPABASE_SERVICE_ROLE_KEY}`, 'Content-Type': 'application/json' };
     const url = `${process.env.SUPABASE_URL}/rest/v1/infolettre_numeros`;
-    const existant = await fetch(`${url}?ville=eq.${VILLE}&type=eq.${cleNumero.type}&arrondissement=eq.${cleNumero.arrondissement}&mois=eq.${cleNumero.mois}&langue=eq.${cleNumero.langue}&select=envoye_le,envoyes,publie_le`, { headers: h }).then((r) => (r.ok ? r.json() : Promise.reject(new Error(`Supabase ${r.status} — scripts/supabase-schema-infolettre.sql a-t-il été exécuté ?`))));
+    const existant = await fetch(`${url}?site=eq.${CODE_SITE}&ville=eq.${VILLE}&type=eq.${cleNumero.type}&arrondissement=eq.${cleNumero.arrondissement}&mois=eq.${cleNumero.mois}&langue=eq.${cleNumero.langue}&select=envoye_le,envoyes,publie_le`, { headers: h }).then((r) => (r.ok ? r.json() : Promise.reject(new Error(`Supabase ${r.status} — scripts/supabase-schema-infolettre.sql a-t-il été exécuté ?`))));
     // --si-nouveau (publication automatique, scripts/infolettres-auto.js) : un numéro déjà publié n'est jamais remplacé.
     // Un numéro retiré (publie_le vide, scripts/retirer-numero.js) se republie : c'est la version corrigée.
     const retire = existant.length && !existant[0].publie_le;
     if (args['si-nouveau'] && existant.length && !retire) { console.log(`Déjà publié : ${fichier}. Rien à faire.`); return; }
     if (existant[0]?.envoyes > 0 && !retire) throw new Error(`Le compte rendu ${fichier} est déjà parti vers ${existant[0].envoyes} personne(s) : on ne le remplace pas.`);
-    const r = await fetch(`${url}?on_conflict=ville,type,arrondissement,mois,langue`, {
+    const r = await fetch(`${url}?on_conflict=site,ville,type,arrondissement,mois,langue`, {
       method: 'POST',
       headers: { ...h, Prefer: 'resolution=merge-duplicates,return=minimal' },
       body: JSON.stringify([{ ...cleNumero, titre: titreCourriel, html: page, html_abonnes: page, publie_le: new Date().toISOString(), updated_at: new Date().toISOString() }]),

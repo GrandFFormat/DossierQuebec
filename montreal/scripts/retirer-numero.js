@@ -26,6 +26,10 @@ const args = Object.fromEntries(process.argv.slice(2).map((r) => {
 }));
 
 const VILLE = 'montreal';
+// Le code du site dans les deux tables d'infolettre, partagées par les 8 sites Dossier sur un
+// seul projet Supabase (scripts/supabase-schema-infolettre-site.sql). Sans lui, un site écrit
+// son numéro dans la file d'un autre.
+const CODE_SITE = 'qc';
 if (!args.mois && !args.seance) throw new Error('Il faut --mois=AAAA-MM ou --seance=AAAA-MM-JJ.');
 const instance = INSTANCES[args.instance ?? 'conseil'];
 if (!instance) throw new Error(`--instance=${args.instance} inconnue.`);
@@ -44,7 +48,7 @@ if (!SUPABASE_URL || !SUPABASE_SERVICE_ROLE_KEY) throw new Error('SUPABASE_URL e
 const h = { apikey: SUPABASE_SERVICE_ROLE_KEY, Authorization: `Bearer ${SUPABASE_SERVICE_ROLE_KEY}`, 'Content-Type': 'application/json' };
 const url = `${SUPABASE_URL}/rest/v1/infolettre_numeros`;
 // La clé de la table inclut la langue : les deux éditions d'un même numéro partent ensemble.
-const filtre = `ville=eq.${cle.ville}&type=eq.${cle.type}&arrondissement=eq.${cle.arrondissement}&mois=eq.${cle.mois}`;
+const filtre = `site=eq.${CODE_SITE}&ville=eq.${cle.ville}&type=eq.${cle.type}&arrondissement=eq.${cle.arrondissement}&mois=eq.${cle.mois}`;
 
 const trouves = await fetch(`${url}?${filtre}&select=langue,titre,publie_le,envoye_le,envoyes`, { headers: h })
   .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`Supabase ${r.status} ${(r.statusText ?? '')}`))));
