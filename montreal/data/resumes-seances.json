@@ -1,10 +1,184 @@
 {
- "generatedAt": "2026-12-17T16:06:06.423Z",
+ "generatedAt": "2026-12-19T15:20:30.977Z",
  "modele": "claude-haiku-4-5",
  "genereParIA": true,
  "avertissement": "Phrase de résumé générée par IA à partir des décisions de la séance ; les points marquants sont choisis sans IA. Le procès-verbal officiel fait foi.",
  "page": "decisions-de-la-ville-de-montreal",
  "seances": [
+  {
+   "id": "CG_2026-11-24_19h00",
+   "instance": "Conseil d'agglomération",
+   "instanceEn": "Agglomeration council",
+   "date": "2026-11-24",
+   "nDecisions": 18,
+   "pv": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_PV_EXTRA_2026-11-24_19h00_FR.pdf",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "finances",
+     "n": 8
+    },
+    {
+     "theme": "social",
+     "n": 3
+    },
+    {
+     "theme": "loisirs",
+     "n": 2
+    },
+    {
+     "theme": "culture",
+     "n": 1
+    },
+    {
+     "theme": "transport",
+     "n": 1
+    },
+    {
+     "theme": "environnement",
+     "n": 1
+    }
+   ],
+   "points": [
+    {
+     "id": "CG26 0705",
+     "numero": "CG26 0705",
+     "titre": "Dépôt du programme décennal d'immobilisations 2027-2036 de la Ville de Montréal (volet agglomération)",
+     "titreEn": "Tabling of the 2027-2036 ten-year capital works program of the Ville de Montréal (agglomeration component)",
+     "montant": "8 594,5 M$",
+     "montantEn": null,
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CG26 0714",
+     "numero": "CG26 0714",
+     "titre": "Dépôt d'une résolution établissant la quote-part générale et d'autres quotes-parts (exercice financier 2027)",
+     "titreEn": "Tabling of a resolution establishing the general share and other shares (2027 financial year)",
+     "montant": "2 969,1 M$",
+     "montantEn": null,
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CG26 0706",
+     "numero": "CG26 0706",
+     "titre": "Dépôt du budget 2027 et du programme d'immobilisations 2027-2036 de la Société de transport de Montréal",
+     "titreEn": "Tabling of the 2027 budget and the 2027-2036 capital works program of the Société de transport de Montréal",
+     "montant": "1 829 956 704 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "loisirs"
+    },
+    {
+     "id": "CG26 0711",
+     "numero": "CG26 0711",
+     "titre": "Dépôt des contributions financières aux organismes exerçant des activés relevant du conseil d'agglomération et la quote-part 2027 à la Communauté métropolitaine de Montréal (CMM)",
+     "titreEn": "Tabling of the financial contributions to organizations carrying out activities under the jurisdiction of the agglomeration council and the 2027 share to the Communauté métropolitaine de Montréal (CMM)",
+     "montant": "854 891 300 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "transport"
+    }
+   ],
+   "signature": "18:17",
+   "phrase": "Le conseil d'agglomération a adopté le budget 2027 de Montréal (8,0 G$) et son programme décennal d'immobilisations 2027-2036 (8 594,5 M$), ainsi que le budget de la Société de transport de Montréal (1 829 956 704 $) et les budgets de ses organismes paramunicipaux.",
+   "phraseEn": "The agglomeration council adopted Montreal's 2027 budget (8.0 B$) and its ten-year capital program 2027-2036 (8 594.5 M$), as well as the budget of the Montreal Transportation Society (1 829 956 704 $) and the budgets of its related organizations.",
+   "motsCles": [
+    "transport"
+   ],
+   "motsClesEn": [
+    "capital program",
+    "Transport"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-19T15:20:24.891Z",
+   "motsThemes": [
+    "loisirs"
+   ]
+  },
+  {
+   "id": "CG_2026-11-19_16h00",
+   "instance": "Conseil d'agglomération",
+   "instanceEn": "Agglomeration council",
+   "date": "2026-11-19",
+   "nDecisions": 77,
+   "pv": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_PV_ORDI_2026-11-19_16h00_FR.pdf",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "contrats",
+     "n": 15
+    },
+    {
+     "theme": "environnement",
+     "n": 13
+    },
+    {
+     "theme": "transport",
+     "n": 11
+    },
+    {
+     "theme": "urbanisme",
+     "n": 6
+    },
+    {
+     "theme": "social",
+     "n": 5
+    },
+    {
+     "theme": "securite",
+     "n": 4
+    }
+   ],
+   "points": [
+    {
+     "id": "CG26 0699",
+     "numero": "CG26 0699",
+     "titre": "Approuver le Règlement R-205-1 modifiant le Règlement R-205 qui autorisait un emprunt de 671 327 449 $ pour financer le « projet Programme d'électrification des CT - phase 1 », afin de modifier les objets et le libellé du Règlement ainsi que de diminuer le montant de l'emprunt de 329 245 019 $, pour un total de 342 082 430 $, pour un terme de 20 ans / Approuver la modification du programme des immobilisations 2026-2035",
+     "titreEn": "Approve By-law R-205-1 amending By-law R-205 which authorized a loan of $671,327,449 to finance the \"CT Electrification Program - phase 1 project\", in order to amend the purposes and wording of the By-law and to decrease the loan amount by $329,245,019, for a total of $342,082,430, for a term of 20 years / Approve the amendment to the 2026-2035 Capital Works Program",
+     "montant": "342 082 430 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CG26 0696",
+     "numero": "CG26 0696",
+     "titre": "Adoption - Règlement autorisant un emprunt de 313 000 000 $ afin de financer les travaux de construction et de renouvellement du réseau principal d'aqueduc",
+     "titreEn": "Adoption - By-law authorizing a loan of $313,000,000 to finance construction and renewal work on the main water supply network",
+     "montant": "313 000 000 $",
+     "montantEn": "$313,000,000",
+     "divise": false,
+     "theme": "environnement"
+    },
+    {
+     "id": "CG26 0698",
+     "numero": "CG26 0698",
+     "titre": "Approuver le Règlement R-189-1 modifiant le Règlement R-189 qui autorisait un emprunt de 80 000 000 $ pour financer le projet « Postes abaisseurs - 25 kV / 12 kV », afin de modifier les objets et le libellé du Règlement ainsi que d'augmenter le montant de l'emprunt de 67 711 615 $ pour un total de 147 711 615 $ / Approuver la modification du livre Programme des immobilisations 2026-2035",
+     "titreEn": "Approve By-law R-189-1 amending By-law R-189 which authorized a loan of $80,000,000 to finance the \"Step-down substations - 25 kV / 12 kV\" project, in order to amend the purposes and wording of the By-law and to increase the loan amount by $67,711,615 for a total of $147,711,615 / Approve the amendment to the 2026-2035 Capital Works Program book",
+     "montant": "147 711 615 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CG26 0697",
+     "numero": "CG26 0697",
+     "titre": "Adoption - Règlement autorisant un emprunt de 11 940 000 $ afin de financer la réalisation du Plan de la forêt urbaine dans les parcs relevant de la compétence du conseil d'agglomération",
+     "titreEn": "Adoption - By-law authorizing a loan of $11,940,000 to finance the implementation of the Urban Forest Plan in parks under the jurisdiction of the agglomeration council",
+     "montant": "11 940 000 $",
+     "montantEn": "$11,940,000",
+     "divise": false,
+     "theme": "loisirs"
+    }
+   ],
+   "signature": "77:71",
+   "rejets": 1,
+   "phrase": null,
+   "phraseEn": null,
+   "motsThemes": []
+  },
   {
    "id": "CA_Pmr_2026-11-19_13h30",
    "instance": "Conseil d'arrondissement du Plateau-Mont-Royal",
@@ -37,9 +211,12 @@
     }
    ],
    "signature": "3:2",
-   "rejets": 2,
-   "phrase": null,
-   "phraseEn": null,
+   "phrase": "Aucune décision concrète concernant les services aux citoyens n'a été prise à cette séance.",
+   "phraseEn": "No concrete decisions affecting residents' services were made at this session.",
+   "motsCles": [],
+   "motsClesEn": [],
+   "motsEssais": 1,
+   "genereLe": "2026-12-19T15:20:30.938Z",
    "motsThemes": []
   },
   {
@@ -562,7 +739,7 @@
      "titre": "Octroyer un contrat d'un montant de 229 518,84 $, taxes incluses, à la firme d'architecture Beaupré Michaud et Associés, Architectes s.e.n.c.r.l., pour des services professionnels en architecture et en ingénierie visant la conception des plans et devis pour la restauration et la mise aux normes de la Maison Holmes-McFarlane, à la suite de l'appel d'offres public 2675-AOP-SP02 (9 soumissionnaires) - Autoriser une dépense totale de 367 230,15 $, taxes incluses, comprenant le contrat de 229 518,84 $, des contingences (20%) de 45 903,77 $, des incidences (20%) de 45 903,77 $ et une provision pour variation des quantités (20%) de 45 903,77 $ - Dépense financée à même le Programme décennal",
      "titreEn": "Grant a contract in the amount of $229,518.84, taxes included, to the architecture firm Beaupré Michaud et Associés, Architectes s.e.n.c.r.l., for professional architecture and engineering services for the design of plans and specifications for the restoration and code upgrade of the Maison Holmes-McFarlane, further to public call for tenders 2675-AOP-SP02 (9 bidders) - Authorize a total expenditure of $367,230.15, taxes included, comprising the contract of $229,518.84, contingencies (20%) of $45,903.77, incidentals (20%) of $45,903.77, and a provision for quantity variation (20%) of $45,903.77 - Expenditure funded from the Ten-Year Program",
      "montant": "229 518,84 $",
-     "montantEn": null,
+     "montantEn": "$229,518.84",
      "divise": true,
      "theme": "travaux"
     },
@@ -572,7 +749,7 @@
      "titre": "Rendre une décision par résolution pour l'immeuble situé au 945, 947, 949 et 949A, avenue Davaar relativement à une demande d'occupation permanente du domaine public, et ce, conformément à l'article 4 du Règlement sur l'occupation du domaine public (AO-48)",
      "titreEn": "Render a decision by resolution for the building located at 945, 947, 949 and 949A, avenue Davaar regarding a request for permanent occupancy of public property, in accordance with section 4 of the By-law on the occupancy of public property (AO-48)",
      "montant": "116,00 $",
-     "montantEn": null,
+     "montantEn": "$116.00",
      "divise": true,
      "theme": "immobilier"
     },
@@ -582,7 +759,7 @@
      "titre": "Accorder une contribution financière de 2 300 $, toutes taxes applicables incluses, à l'organisme Outremont en Famille dans le cadre de leur projet de couches lavables et produits d'hygiène durables pour la période du 1er janvier au 31 décembre 2027 - Dépense financée à même le budget de fonctionnement de l'arrondissement",
      "titreEn": "Grant a financial contribution of $2,300, all applicable taxes included, to the organization Outremont en Famille as part of their reusable diapers and sustainable hygiene products project for the period from January 1 to December 31, 2027 - Expenditure funded from the borough's operating budget",
      "montant": "2 300 $",
-     "montantEn": null,
+     "montantEn": "$2,300",
      "divise": true,
      "theme": "subventions"
     }
@@ -5746,110 +5923,6 @@
     "culture"
    ],
    "votes": []
-  },
-  {
-   "id": "CM_2026-08-24_13h00",
-   "instance": "Conseil municipal",
-   "instanceEn": "City council",
-   "date": "2026-08-24",
-   "nDecisions": 187,
-   "pv": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-08-24_13h00_FR.pdf",
-   "themes": [
-    {
-     "theme": "environnement",
-     "n": 36
-    },
-    {
-     "theme": "contrats",
-     "n": 21
-    },
-    {
-     "theme": "transport",
-     "n": 20
-    },
-    {
-     "theme": "loisirs",
-     "n": 16
-    },
-    {
-     "theme": "culture",
-     "n": 12
-    },
-    {
-     "theme": "urbanisme",
-     "n": 12
-    }
-   ],
-   "points": [
-    {
-     "id": "CM26 0846",
-     "numero": "CM26 0846",
-     "titre": "Approuver le Règlement R-216-1, modifiant le Règlement R-216 autorisant un emprunt de 500 000 000 $ pour financer le projet « Réno-Systèmes - phase 6 » / Approuver la modification du livre Programme des immobilisations (PI) 2026-2035",
-     "titreEn": "Approve By-law R-216-1, amending By-law R-216 authorizing a loan of $500,000,000 to finance the \"Réno-Systèmes - phase 6\" project / Approve the amendment of the 2026-2035 Capital Works Program (PI) book",
-     "montant": "710 000 000 $",
-     "montantEn": "$710,000,000",
-     "divise": false,
-     "theme": "finances"
-    },
-    {
-     "id": "CM26 0845",
-     "numero": "CM26 0845",
-     "titre": "Approuver le Règlement R-215-1, modifiant le Règlement R-215 de la Société de transport de Montréal autorisant un emprunt de 400 000 000 $ pour financer le projet « Réno-Infrastructures - phase 4 » / Approuver la modification du livre Programme des immobilisations (PI) 2026-2035",
-     "titreEn": "Approve By-law R-215-1, amending By-law R-215 of the Société de transport de Montréal authorizing a loan of $400,000,000 to finance the \"Réno-Infrastructures - phase 4\" project / Approve the amendment of the 2026-2035 Capital Works Program (PI) book",
-     "montant": "640 000 000 $",
-     "montantEn": "$640,000,000",
-     "divise": false,
-     "theme": "loisirs"
-    },
-    {
-     "id": "CM26 0850",
-     "numero": "CM26 0850",
-     "titre": "Approuver le Règlement R-200-1 modifiant le Règlement R-200 de la Société de transport de Montréal autorisant un emprunt de 120 900 925 $ pour financer le projet « Programme de réfection des infrastructures (PRI Surface) - phase 2 » / Approuver la modification du livre Programme des immobilisations (PI) 2026-2035",
-     "titreEn": "Approve By-law R-200-1 amending By-law R-200 of the Société de transport de Montréal authorizing a loan of $120,900,925 to finance the \"Programme de réfection des infrastructures (PRI Surface) - phase 2\" project / Approve the amendment of the 2026-2035 Capital Works Program (PI) book",
-     "montant": "190 300 925 $",
-     "montantEn": "$190,300,925",
-     "divise": false,
-     "theme": "loisirs"
-    },
-    {
-     "id": "CM26 0910",
-     "numero": "CM26 0910",
-     "titre": "Adoption - Règlement autorisant un emprunt de 177 837 000 $ pour le financement de travaux de construction, réfection et d'amélioration des équipements sportifs et aquatiques",
-     "titreEn": "Adoption - By-law authorizing a loan of $177,837,000 for the financing of construction, repair and improvement works for sports and aquatic facilities",
-     "montant": "177 837 000 $",
-     "montantEn": "$177,837,000",
-     "divise": false,
-     "theme": "loisirs"
-    }
-   ],
-   "signature": "187:177",
-   "phrase": "Le conseil a approuvé des soutiens financiers pour la Banque d'aide au loyer (742 500 $), le Grand Prix Cycliste (2 850 000 $), le Festival Jackalope (700 000 $) et le Montréal Beach Pro Tour (525 000 $), ainsi que des contrats pour les pompes à la station McTavish (16 072 956,61 $) et les produits chimiques de traitement de l'eau potable (8 402 175,88 $).",
-   "phraseEn": "The council approved financial support for the Rent Assistance Bank (742,500 $), the Grand Prix Cycliste (2,850,000 $), Festival Jackalope (700,000 $) and the Montréal Beach Pro Tour (525,000 $), as well as contracts for pumps at the McTavish station (16,072,956.61 $) and water treatment chemicals (8,402,175.88 $).",
-   "motsCles": [
-    "Banque d'aide au loyer",
-    "Grand Prix Cycliste",
-    "Festival Jackalope"
-   ],
-   "motsClesEn": [
-    "Rent Assistance Bank",
-    "Grand Prix Cycliste",
-    "Festival Jackalope"
-   ],
-   "genereLe": "2026-11-13T11:27:55.717Z",
-   "motsThemes": [
-    "environnement",
-    "culture",
-    "culture"
-   ],
-   "votes": [
-    {
-     "numero": "CM26 0749",
-     "titre": "Motion des élus-es - Résolution pour la paix civile, la sécurité publique et la cohésion sociale",
-     "pour": 0,
-     "contre": 0,
-     "resultat": "Adoptée à l'unanimité"
-    }
-   ]
   }
  ],
  "ordresDuJour": [
@@ -5935,8 +6008,8 @@
    "motsEssais": 1,
    "genereLe": "2026-12-17T16:06:06.411Z",
    "motsThemes": [
-    "environnement",
-    "securite"
+    null,
+    null
    ]
   },
   {
@@ -7556,16 +7629,8 @@
    "date": "2026-11-25"
   },
   {
-   "instance": "Conseil d'agglomération",
-   "date": "2026-11-24"
-  },
-  {
    "instance": "Conseil municipal",
    "date": "2026-11-24"
-  },
-  {
-   "instance": "Conseil d'agglomération",
-   "date": "2026-11-19"
   },
   {
    "instance": "Conseil municipal",

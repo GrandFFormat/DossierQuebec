@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T16:05:13.982Z",
+ "generatedAt": "2026-12-19T15:20:20.222Z",
  "modele": "claude-opus-5",
  "genereParIA": true,
  "avertissement": "Résumés produits automatiquement à partir du texte du sommaire décisionnel quand il est publié (source « sommaire »), sinon du texte de la résolution elle-même (source « resolution »), sans jugement de valeur et sans ajout extérieur au document. En cas d'écart, le PDF officiel fait foi.",
@@ -7,19 +7,484 @@
   "annee": "2026",
   "max": 40,
   "batch": true,
-  "depuis": "2026-10-18",
+  "depuis": "2026-10-20",
   "plafond": 120
  },
- "nombre": 9823,
- "genereCetteFois": 20,
+ "nombre": 9860,
+ "genereCetteFois": 37,
  "echecs": [],
  "cout": {
   "devise": "USD",
-  "montant": 0.3446,
-  "jetonsEntree": 95588,
-  "jetonsSortie": 8453
+  "montant": 0.867,
+  "jetonsEntree": 252302,
+  "jetonsSortie": 18903
  },
  "resumes": [
+  {
+   "id": "1263074023",
+   "numero": "1263074023",
+   "resolution": "CG26 0719",
+   "date": "2026-11-24",
+   "unite": "Service des finances et de l'évaluation foncière, Direction du budget et de la",
+   "objet": "Avis de motion et dépôt - Règlement sur les tarifs de l'agglomération de Montréal (exercice financier 2027) AVIS DE MOTION ET DÉPÔT D’UN PROJET DE RÈGLEMENT Avis de motion est donné par Dimitrios (Jim) Beis de l’inscription pour adoption à une assemblée ultérieure du conseil d’agglomération du projet de règlement intitulé « Règlement sur les tarifs de l’agglomération de Montréal (exercice financier 2027) », lequel est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_EXTRA_2026-11-24_19h00_FR.pdf#page=1125",
+   "source": "sommaire",
+   "puces": [
+    "La Ville dépose le projet de règlement fixant les tarifs d'agglomération pour 2027; l'adoption se fera à une séance ultérieure du conseil d'agglomération.",
+    "En général, les tarifs 2027 sont indexés de 5 %; certains augmentent davantage parce qu'ils sont arrondis au dollar ou haussés d'un montant fixe.",
+    "Dans les parcs-nature, la Ville abolit les tarifs de stationnement de 2 heures et moins (sauf à la plage du Cap-Saint-Jacques en période de surveillance), le camping, les activités récréatives encadrées (location d'embarcations, randonnées guidées, fêtes d'enfants) et le forfait plage du Cap-Saint-Jacques.",
+    "La location de salles et de sites extérieurs dans les parcs-nature ne distingue plus résidents et non-résidents : le prix dépend de la salle ou du nombre de personnes, avec des forfaits de stationnement de 72 $ à 1 440 $.",
+    "Au Centre de plein air du grand parc de l'Ouest, le séjour avec nuitée coûte 50 $ par personne (25 $ pour les 14 ans et moins) et un sac de bois pour feu de camp se vend 10 $.",
+    "Espace pour la vie hausse l'entrée à la Biosphère pour les résidents de la CMM et ajoute des tarifs : salle de lunch 1 $ par personne, conférences « Rendez-vous Biosphère » 13 $, événements « Contre-jour » 30 $.",
+    "Autres changements : hausse des tarifs de traitement des eaux usées industrielles (de 13,30 $ à 1 801,50 $), nouveau tarif de 134,30 $/heure pour un sergent du SPVM, carte Accès Montréal augmentée de 1 $, et tarifs de remorquage alignés sur ceux du ministère des Transports."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.215Z",
+   "jetons": {
+    "entree": 7963,
+    "sortie": 746
+   }
+  },
+  {
+   "id": "1263074018",
+   "numero": "1263074018",
+   "resolution": "CG26 0718",
+   "date": "2026-11-24",
+   "unite": "Service des finances et de l'évaluation foncière, Direction du budget et de la",
+   "objet": "Avis de motion et dépôt - Règlement modifiant le Règlement sur les dépenses mixtes (RCG 06- 054) AVIS DE MOTION ET DÉPÔT D’UN PROJET DE RÈGLEMENT Avis de motion est donné par Dimitrios (Jim) Beis de l’inscription pour adoption à une assemblée ultérieure du conseil d’agglomération du projet de règlement intitulé « Règlement modifiant le Règlement sur les dépenses mixtes (RCG 06-054) », lequel est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_EXTRA_2026-11-24_19h00_FR.pdf#page=1117",
+   "source": "sommaire",
+   "puces": [
+    "La Ville annonce son intention d'adopter plus tard un règlement qui modifie la façon de partager certaines dépenses administratives entre l'agglomération et la Ville de Montréal.",
+    "Le document met à jour la liste des services centraux (direction générale, communications, contrôleur général, Bureau de la langue française, relations gouvernementales, etc.) dont les budgets servent à calculer ce partage.",
+    "Ces changements viennent de la réorganisation des services municipaux faite en 2026, en lien avec les efforts d'optimisation et la réduction des effectifs des services centraux.",
+    "Les réaménagements ont déplacé 535 400 $ de dépenses de l'agglomération vers la compétence locale; la Ville ajuste le calcul pour annuler cet effet.",
+    "Le taux de 2026 est révisé à 10,02672 % (au lieu de 10,00511 %) et le taux final de 2027 s'établit à 10,07606 %.",
+    "Les dépenses d'agglomération de 2026 utilisées dans le calcul passent de 2 163,3 M$ à 2 163,8 M$; la révision ne change rien aux résultats de l'année précédente.",
+    "Le règlement s'appliquerait à partir de l'exercice financier 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "535 400 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.216Z",
+   "jetons": {
+    "entree": 7578,
+    "sortie": 521
+   }
+  },
+  {
+   "id": "1263074020",
+   "numero": "1263074020",
+   "resolution": "CG26 0713",
+   "date": "2026-11-24",
+   "unite": "Service des finances et de l'évaluation foncière, Direction du budget et de la",
+   "objet": "Dépôt d'une résolution visant à affecter des sommes à la réserve financière destinée à financer certaines dépenses en immobilisations de compétences d'agglomération",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_EXTRA_2026-11-24_19h00_FR.pdf#page=1078",
+   "source": "sommaire",
+   "puces": [
+    "La Ville verse 175,9 M$ dans une réserve financière servant à payer comptant des travaux d'immobilisations relevant de l'agglomération.",
+    "L'argent est pris à même le fonds général et sera affecté en 2027.",
+    "Le montant est identique à celui prévu au budget 2026.",
+    "L'administration dit vouloir mettre l'accent sur la réhabilitation des infrastructures municipales et augmenter le paiement comptant des immobilisations.",
+    "Cette réserve, créée en 2014, est alimentée chaque année par une résolution semblable.",
+    "La décision relève du conseil d'agglomération."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "175,9 M$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.216Z",
+   "jetons": {
+    "entree": 4599,
+    "sortie": 306
+   }
+  },
+  {
+   "id": "1263074010",
+   "numero": "1263074010",
+   "resolution": "CG26 0704",
+   "date": "2026-11-24",
+   "unite": "Service des finances et de l'évaluation foncière, Direction du budget et de la",
+   "objet": "Dépôt du budget 2027 de la Ville de Montréal (volet agglomération)",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_EXTRA_2026-11-24_19h00_FR.pdf#page=8",
+   "source": "sommaire",
+   "puces": [
+    "La Ville dépose son budget 2027 : 8,0 G$ de dépenses de fonctionnement, en équilibre, et un programme d'investissement de 23,4 G$ sur dix ans (2027-2036).",
+    "Le conseil municipal limite la hausse de la taxe foncière générale à 3 %, pour le résidentiel comme pour le non résidentiel.",
+    "Au total, la charge fiscale foncière augmente de 9,8 % pour les immeubles résidentiels et de 6,2 % pour les immeubles non résidentiels, en comptant les taxes de l'eau, des dettes, du maintien des infrastructures et les taxes d'arrondissement.",
+    "La Ville crée une réserve pour le maintien et le renouvellement des infrastructures et y verse 139 M$ en 2027; elle ajoute 70,6 M$ à la réserve locale de l'eau.",
+    "Les principaux postes de dépenses : sécurité publique (17,5 %), service de la dette (16,3 %), transport en commun (10,6 %), administration générale (10,6 %), loisirs et culture (10,0 %).",
+    "Les revenus viennent surtout de la taxation (64,7 %), des services rendus et autres revenus (19,1 %), des transferts (8,2 %) et des quotes-parts des villes reconstituées (8,0 %).",
+    "Dans le plan d'investissement, 76,5 % des sommes vont à la protection des actifs existants et 23,5 % au développement, à de nouveaux équipements et à la mise aux normes."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "8,0 G$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.216Z",
+   "jetons": {
+    "entree": 7407,
+    "sortie": 618
+   }
+  },
+  {
+   "id": "1263074021",
+   "numero": "1263074021",
+   "resolution": "CG26 0712",
+   "date": "2026-11-24",
+   "unite": "Service des finances et de l'évaluation foncière, Direction du budget et de la",
+   "objet": "Dépôt d'une résolution visant à affecter à la réserve financière générale pour le Service de l'eau des sommes équivalentes aux revenus prélevés au moyen des quotes-parts et autres revenus relatifs au Service de l'eau (exercice financier 2027)",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_EXTRA_2026-11-24_19h00_FR.pdf#page=1072",
+   "source": "sommaire",
+   "puces": [
+    "Montréal verse dans sa réserve financière de l'eau (agglomération) les sommes équivalentes aux revenus perçus pour le service de l'eau en 2027.",
+    "Pour 2027, cette réserve sera alimentée par une affectation du fonds général de 428,1 M$.",
+    "Sont visées les quotes-parts pour le service de l'eau, pour l'alimentation en eau potable et pour la fourniture de compteurs d'eau.",
+    "S'ajoutent les quotes-parts liées aux règlements d'emprunt pour des travaux d'eau potable et d'eaux usées admissibles au Fonds Chantiers Canada-Québec ou au programme de la taxe fédérale d'accise sur l'essence.",
+    "Les subventions dédiées au service de l'eau et les revenus de tarification du service de l'eau sont aussi versés à la réserve.",
+    "L'argent de la réserve sert à financer les dépenses du service de l'eau; la décision relève du conseil d'agglomération et s'inscrit dans l'adoption du budget 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "428,1 M$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.216Z",
+   "jetons": {
+    "entree": 5799,
+    "sortie": 455
+   }
+  },
+  {
+   "id": "CG26 0715",
+   "numero": null,
+   "resolution": "CG26 0715",
+   "date": "2026-11-24",
+   "unite": "Service du greffe",
+   "objet": "Mandat à la Commission sur les finances et l'administration pour l'étude du budget 2027 de la Ville de Montréal (volet agglomération) et du programme décennal d'immobilisation 2027-2036 de la Ville de Montréal (volet agglomération) ainsi que les budgets de certaines sociétés paramunicipales et autres organismes",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_PV_EXTRA_2026-11-24_19h00_FR.pdf#page=12",
+   "source": "resolution",
+   "puces": [
+    "Le conseil confie à la Commission sur les finances et l'administration l'étude du budget 2027 de la Ville (volet agglomération).",
+    "La Commission examinera aussi le programme décennal d'immobilisation 2027-2036 (volet agglomération).",
+    "Son mandat couvre également les budgets de certaines sociétés paramunicipales et d'autres organismes.",
+    "Le document ne précise ni échéance, ni montant, ni liste des organismes visés."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.217Z",
+   "jetons": {
+    "entree": 1892,
+    "sortie": 247
+   }
+  },
+  {
+   "id": "1260310007",
+   "numero": "1260310007",
+   "resolution": "CG26 0707",
+   "date": "2026-11-24",
+   "unite": "Service du greffe",
+   "objet": "Dépôt du budget 2027 du Conseil des arts de Montréal",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_EXTRA_2026-11-24_19h00_FR.pdf#page=930",
+   "source": "sommaire",
+   "puces": [
+    "Le budget 2027 du Conseil des arts de Montréal est déposé au conseil d'agglomération du 24 novembre 2026, pour approbation le 17 décembre 2026.",
+    "Le budget de fonctionnement prévu pour 2027 est de 28,8 M$, soit 8,5 % de plus que la prévision de 2026 (26,5 M$).",
+    "L'effectif passe de 35 à 34 personnes-années; la rémunération atteint 3,9 M$, en hausse de 1,5 %.",
+    "218 organismes artistiques voient leur subvention à la mission augmenter de 15 % en moyenne pour 2026 et 2027, après une hausse de 2,5 M$ de la contribution municipale au CAM.",
+    "En 2026, le CAM prévoit verser 21 594 620 $ aux artistes, organismes et collectifs, dont 5,6 M$ (26 % du soutien) aux groupes prioritaires : autochtones, minorités visibles, groupes ethnoculturels, diversité capacitaire.",
+    "Parmi les objectifs 2027 : préparer le programme de fonctionnement quadriennal 2028-2031, renouveler une entente triennale avec le Conseil des arts et des lettres du Québec et organiser une mission culturelle en Allemagne.",
+    "Julien Valmary entre en fonction à la direction générale le 1er janvier 2027, succédant à Nathalie Maillé."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "28,8 M$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.217Z",
+   "jetons": {
+    "entree": 7687,
+    "sortie": 582
+   }
+  },
+  {
+   "id": "1263074017",
+   "numero": "1263074017",
+   "resolution": "CG26 0714",
+   "date": "2026-11-24",
+   "unite": "Service des finances et de l'évaluation foncière, Direction du budget et de la",
+   "objet": "Dépôt d'une résolution établissant la quote-part générale et d'autres quotes-parts (exercice financier 2027)",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_EXTRA_2026-11-24_19h00_FR.pdf#page=1083",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'agglomération fixe les montants que les 16 villes liées devront payer à Montréal en 2027 pour les services partagés (police, transport, matières résiduelles, logement social, parcs).",
+    "La quote-part générale rapportera 2 969,1 M$, celle du service de l'eau 246,4 M$, celle des premiers répondants 10 M$ et celle des déficits passés 10 M$.",
+    "La répartition se fait selon le « potentiel fiscal » de chaque ville : Montréal paie 81,34 % de la facture, les 15 villes reconstituées 18,66 %.",
+    "Côte-Saint-Luc ne paie rien pour les premiers répondants, parce qu'elle finance son propre service.",
+    "Le déficit d'agglomération accumulé au 31 décembre 2025 atteint 105,9 M$; après la part déjà perçue en 2026 (56,1 M$), il reste 49,8 M$, étalé sur 5 ans à partir de 2027.",
+    "Les sommes perçues seront versées au fonds général de la Ville de Montréal et la résolution s'applique à l'année financière 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "2 969,1 M$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.217Z",
+   "jetons": {
+    "entree": 6526,
+    "sortie": 483
+   }
+  },
+  {
+   "id": "1263074008",
+   "numero": "1263074008",
+   "resolution": "CG26 0706",
+   "date": "2026-11-24",
+   "unite": "Service des finances et de l'évaluation foncière, Direction du budget et de la",
+   "objet": "Dépôt du budget 2027 et du programme d'immobilisations 2027-2036 de la Société de transport de Montréal",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_EXTRA_2026-11-24_19h00_FR.pdf#page=768",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'agglomération adopte le budget 2027 de la Société de transport de Montréal, qui s'élève à 1 829 956 704 $, soit un peu plus de 1,8 G$.",
+    "Les dépenses de la STM augmentent de 37,7 M$ (2,1 %) par rapport à 2026, notamment pour plus de service en transport adapté et dans le métro et pour des mesures de sécurité dans le métro.",
+    "L'agglomération de Montréal verse 854,9 M$ en 2027 pour le transport collectif, une hausse de 46,5 M$, ce qui finance la STM, exo et le REM, les mesures de sécurité dans le métro et la gratuité pour les 65 ans et plus sur tout le territoire.",
+    "Le programme d'immobilisations 2027-2036 totalise 22,8 G$, dont 8,7 G$ de dépenses déjà autorisées par des programmes d'aide gouvernementaux et 14,1 G$ de projets encore à définir ou à financer.",
+    "Côté métro, 7,7 G$ de projets autorisés, dont 5 288,1 M$ pour le prolongement de la ligne bleue, 915,0 M$ pour les équipements fixes (escaliers mécaniques, ascenseurs, ventilation) et 138,8 M$ pour l'accessibilité des stations.",
+    "Côté bus, près de 1 G$, dont 521,6 M$ pour acheter des bus électriques de 12 mètres, 199,0 M$ pour électrifier les centres de transport et 127,2 M$ pour la réfection d'infrastructures.",
+    "La dette nette de la STM passerait de 1,3 G$ à la fin de 2026 à près de 2,7 G$ à la fin de 2036."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "1 829 956 704 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.218Z",
+   "jetons": {
+    "entree": 7621,
+    "sortie": 701
+   }
+  },
+  {
+   "id": "1263074014",
+   "numero": "1263074014",
+   "resolution": "CG26 0716",
+   "date": "2026-11-24",
+   "unite": "Service des finances et de l'évaluation foncière, Direction du budget et de la",
+   "objet": "Avis de motion et dépôt - Règlement établissant les modalités de paiement des quotes-parts par les municipalités liées (exercice financier 2027) AVIS DE MOTION ET DÉPÔT D’UN PROJET DE RÈGLEMENT Avis de motion est donné par Dimitrios (Jim) Beis de l’inscription pour adoption à une assemblée ultérieure du conseil d’agglomération du projet de règlement intitulé « Règlement établissant les modalités de paiement des quotes-parts par les municipalités liées (exercice financier 2027) », lequel est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_EXTRA_2026-11-24_19h00_FR.pdf#page=1099",
+   "source": "sommaire",
+   "puces": [
+    "La Ville dépose un projet de règlement fixant comment les villes liées de l'agglomération de Montréal paieront leurs quotes-parts pour l'année 2027.",
+    "Quatre quotes-parts sont visées : la générale, celle du service de l'eau, celle des premiers répondants et celle du financement du déficit d'agglomération accumulé au 31 décembre 2025.",
+    "Les montants seront calculés selon le potentiel fiscal de 2027 et transmis aux municipalités liées au plus tard le 30 janvier 2027.",
+    "Le paiement se fera en deux versements égaux, le 1er mars 2027 et le 1er juin 2027.",
+    "Un retard entraîne un intérêt de 1,2433 % par mois, calculé de jour en jour à partir de la date d'exigibilité.",
+    "Il s'agit d'un avis de motion et d'un dépôt : l'adoption se fera à une séance ultérieure du conseil d'agglomération."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.218Z",
+   "jetons": {
+    "entree": 5935,
+    "sortie": 418
+   }
+  },
+  {
+   "id": "1263074015",
+   "numero": "1263074015",
+   "resolution": "CG26 0717",
+   "date": "2026-11-24",
+   "unite": "Service des finances et de l'évaluation foncière, Direction du budget et de la",
+   "objet": "Avis de motion et dépôt - Règlement concernant la quote-part tarifaire pour l'alimentation en eau potable (exercice financier 2027) AVIS DE MOTION ET DÉPÔT D’UN PROJET DE RÈGLEMENT Avis de motion est donné par Dimitrios (Jim) Beis de l’inscription pour adoption à une assemblée ultérieure du conseil d’agglomération du projet de règlement intitulé « Règlement concernant la quote- part tarifaire pour l'alimentation en eau potable (exercice financier 2027) », lequel est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_EXTRA_2026-11-24_19h00_FR.pdf#page=1106",
+   "source": "sommaire",
+   "puces": [
+    "La Ville dépose un projet de règlement fixant la facture d'eau potable que chaque ville de l'agglomération paiera à Montréal pour l'année 2027.",
+    "Le tarif provisoire est de 0,3570 $ par mètre cube d'eau consommée, appliqué à la consommation estimée de chaque municipalité.",
+    "Ces quotes-parts rapporteront 134,1 M$ à l'agglomération, dont 112,8 M$ provenant de Montréal et 21,3 M$ des 15 villes reconstituées.",
+    "Les factures seront envoyées au plus tard le 30 janvier 2027, payables en deux versements égaux le 1er mars et le 1er juin 2027.",
+    "Un ajustement final suivra selon les coûts réels et la consommation réelle de 2027 : les villes recevront un supplément à payer ou un remboursement.",
+    "Les sommes dues en retard portent un intérêt de 1,2433 % par mois.",
+    "Ce mode de répartition selon la consommation découle d'une entente conclue le 4 mars 2016 entre Montréal et les villes reconstituées."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "134,1 M$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.218Z",
+   "jetons": {
+    "entree": 7947,
+    "sortie": 474
+   }
+  },
+  {
+   "id": "1260310008",
+   "numero": "1260310008",
+   "resolution": "CG26 0708",
+   "date": "2026-11-24",
+   "unite": "Service du greffe",
+   "objet": "Dépôt du budget 2027 de l'Office municipal d'habitation de Montréal",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_EXTRA_2026-11-24_19h00_FR.pdf#page=974",
+   "source": "sommaire",
+   "puces": [
+    "Le budget 2027 de l'Office municipal d'habitation de Montréal (OMHM) est déposé au conseil d'agglomération le 24 novembre 2026, en vue d'une approbation le 17 décembre 2026.",
+    "Ce budget totalise 630,3 M$, contre 601,9 M$ en 2026, et couvre près de 41 300 ménages.",
+    "Le financement vient à 71,3 % des partenaires et autres subventions, à 27 % des contributions des locataires et à 1,7 % d'autres revenus.",
+    "250 M$ vont aux travaux majeurs et au maintien des actifs; 96,5 M$ au programme Supplément au loyer, versés aux propriétaires; 33,5 M$ aux taxes municipales et scolaires.",
+    "Le programme HLM reçoit 479,3 M$ pour 20 810 logements, dont environ 11 000 destinés aux 60 ans et plus.",
+    "L'OMHM indique qu'en 2027, la convention de financement fédérale sera échue pour 74 % des bâtiments HLM; Québec et la CMM continuent de financer le déficit d'exploitation.",
+    "L'Office prévoit accélérer le développement de logements sociaux et abordables, simplifier l'accès dans ses quatre bureaux de proximité et poursuivre son Plan climat."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "630,3 M$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.218Z",
+   "jetons": {
+    "entree": 8098,
+    "sortie": 550
+   }
+  },
+  {
+   "id": "1263074025",
+   "numero": "1263074025",
+   "resolution": "CG26 0711",
+   "date": "2026-11-24",
+   "unite": "Service des finances et de l'évaluation foncière, Direction du budget et de la",
+   "objet": "Dépôt des contributions financières aux organismes exerçant des activés relevant du conseil d'agglomération et la quote-part 2027 à la Communauté métropolitaine de Montréal (CMM)",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_EXTRA_2026-11-24_19h00_FR.pdf#page=1067",
+   "source": "sommaire",
+   "puces": [
+    "L'agglomération de Montréal verse jusqu'à 854 891 300 $ à l'Autorité régionale de transport métropolitain pour l'année 2027, payable sur facturation.",
+    "Ce montant inclut une portion variable qui finance notamment la gratuité du transport pour les personnes âgées sur l'île de Montréal.",
+    "La Société du parc Jean-Drapeau reçoit 18 531 300 $ : 17,1 M$ pour ses dépenses d'exploitation et 1,4 M$ pour le Grand Prix de Formule 1 au circuit Gilles-Villeneuve, selon une entente valide jusqu'en 2031.",
+    "Le Conseil des arts reçoit 26 936 700 $.",
+    "En logement, l'Office municipal d'habitation de Montréal reçoit 550 000 $ et la Corporation d'habitation Jeanne-Mance 12 000 $.",
+    "La Ville verse une quote-part de 10 869 600 $ à la Communauté métropolitaine de Montréal pour le volet des équipements scientifiques.",
+    "Toutes ces dépenses sont assumées entièrement par l'agglomération et les crédits sont prévus au budget 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "854 891 300 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.218Z",
+   "jetons": {
+    "entree": 5040,
+    "sortie": 507
+   }
+  },
+  {
+   "id": "1260310009",
+   "numero": "1260310009",
+   "resolution": "CG26 0709",
+   "date": "2026-11-24",
+   "unite": "Service du greffe",
+   "objet": "Dépôt du budget 2027 de la Corporation d'habitation Jeanne-Mance",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_EXTRA_2026-11-24_19h00_FR.pdf#page=983",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'agglomération dépose le 24 novembre 2026 le budget 2027 de la Corporation d'habitation Jeanne-Mance, pour approbation le 17 décembre 2026.",
+    "Le budget total 2027 s'élève à 24 375 552 $, en baisse de 3 % par rapport à 2026; les revenus prévus sont de 16 198 772 $ et le déficit, de 19 026 652 $.",
+    "Le déficit est assumé à 25 % par la Communauté métropolitaine de Montréal (4 756 663 $) et à 75 % par la Société canadienne d'hypothèques et de logement (14 269 989 $).",
+    "La Corporation gère 788 logements des Habitations Jeanne-Mance, au centre-ville, pour des ménages à faible revenu.",
+    "En 2027, elle consacre 16 M$ au programme de remplacement, amélioration et modernisation : travaux au 250 Ontario Est (phase 2), rétention d'eau et aménagements extérieurs, réfection des ascenseurs, façades et toitures.",
+    "Elle poursuit aussi sa demande de modification des lettres patentes pour pouvoir développer de nouvelles unités."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "24 375 552 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.218Z",
+   "jetons": {
+    "entree": 5314,
+    "sortie": 501
+   }
+  },
+  {
+   "id": "1260310010",
+   "numero": "1260310010",
+   "resolution": "CG26 0710",
+   "date": "2026-11-24",
+   "unite": "Service du greffe",
+   "objet": "Dépôt du budget 2027 de la Société du parc Jean-Drapeau",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_EXTRA_2026-11-24_19h00_FR.pdf#page=1008",
+   "source": "sommaire",
+   "puces": [
+    "Le budget 2027 de la Société du parc Jean-Drapeau est déposé au conseil d'agglomération le 24 novembre 2026, pour approbation le 17 décembre 2026.",
+    "Le budget de fonctionnement 2027 s'élève à 49,923 M$, contre 40,1 M$ en 2026, une hausse de 23,8 %.",
+    "Le programme décennal d'immobilisations 2027-2036 est fixé à 239,7 M$, alors que celui de 2026-2035 était de 511,8 M$.",
+    "Les revenus autonomes passent de 28,5 M$ en 2026 à 31,5 M$ en 2027; la rémunération atteint 35,943 M$.",
+    "La Société prévoit un déficit de 1 022,3 M$ [sic] en 2026, qu'elle attribue au transfert de 2 M$ de main-d'œuvre capitalisable au budget de fonctionnement.",
+    "L'effectif passe de 340,9 à 344 années-personnes; la Société relève à 100 % de la compétence d'agglomération.",
+    "La Société rapporte pour 2026 près de 10 millions de visiteurs, plus de 500 événements coordonnés, la réouverture de la tour de Lévis et la mise en service du stationnement Marc-Cantin."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "49,923 M$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.219Z",
+   "jetons": {
+    "entree": 7875,
+    "sortie": 536
+   }
+  },
+  {
+   "id": "CG26 0720",
+   "numero": null,
+   "resolution": "CG26 0720",
+   "date": "2026-11-24",
+   "unite": "Service du greffe",
+   "objet": "Nominations aux Commissions permanentes",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_PV_EXTRA_2026-11-24_19h00_FR.pdf#page=13",
+   "source": "resolution",
+   "puces": [
+    "Le conseil remplace des membres sur trois commissions permanentes de la Ville.",
+    "Youssef Hariri entre à la Commission sur le transport et les travaux publics, à la place de Milany Thiagarajah.",
+    "Alexandre Teodoresco entre à la Commission sur les finances et l'administration, à la place de Milany Thiagarajah.",
+    "Alexandre Teodoresco entre aussi à la Commission sur le schéma d'aménagement et de développement de Montréal, à la place de Chantal Gagnon."
+   ],
+   "sansContenuSubstantiel": true,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.219Z",
+   "jetons": {
+    "entree": 1748,
+    "sortie": 270
+   }
+  },
+  {
+   "id": "1263074007",
+   "numero": "1263074007",
+   "resolution": "CG26 0705",
+   "date": "2026-11-24",
+   "unite": "Service des finances et de l'évaluation foncière, Direction du budget et de la",
+   "objet": "Dépôt du programme décennal d'immobilisations 2027-2036 de la Ville de Montréal (volet agglomération)",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_EXTRA_2026-11-24_19h00_FR.pdf#page=388",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'agglomération adopte son programme d'investissements pour les dix prochaines années (2027-2036).",
+    "Ce volet agglomération prévoit 8 594,5 M$ d'investissements sur dix ans, dont 784,4 M$ dès 2027.",
+    "La part payée par les contribuables atteint 682,8 M$ en 2027 et 6 979,4 M$ pour l'ensemble de la période.",
+    "Les trois premières années (2027-2029) servent de programme triennal d'immobilisations au sens de la Loi sur les cités et villes.",
+    "Le document accompagne le budget 2027 de 8,0 G$ et le programme décennal d'immobilisations global de 23,4 G$, dont 76,5 % va à la protection des actifs existants.",
+    "La hausse de la taxe foncière générale est limitée à 3 % des charges du conseil municipal pour 2027, résidentiel comme non résidentiel.",
+    "La Ville crée une réserve pour le maintien des infrastructures (139 M$ en 2027) et ajoute 70,6 M$ à la réserve locale de l'eau."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "8 594,5 M$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.219Z",
+   "jetons": {
+    "entree": 7469,
+    "sortie": 475
+   }
+  },
   {
    "id": "CA26 25 0295",
    "numero": null,
@@ -66,6 +531,560 @@
    "jetons": {
     "entree": 3340,
     "sortie": 335
+   }
+  },
+  {
+   "id": "1260460005",
+   "numero": "1260460005",
+   "resolution": "CG26 0698",
+   "date": "2026-11-19",
+   "unite": null,
+   "objet": "Approuver le Règlement R-189-1 modifiant le Règlement R-189 qui autorisait un emprunt de 80 000 000 $ pour financer le projet « Postes abaisseurs - 25 kV / 12 kV », afin de modifier les objets et le libellé du Règlement ainsi que d'augmenter le montant de l'emprunt de 67 711 615 $ pour un total de 147 711 615 $ / Approuver la modification du livre Programme des immobilisations 2026-2035",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-11-19_16h00_FR.pdf#page=2061",
+   "source": "sommaire",
+   "puces": [
+    "La STM fait passer son emprunt pour le projet « Postes abaisseurs 25 kV / 12 kV » de 80 M$ à 147 711 615 $, soit une hausse de 67 711 615 $, remboursable sur 20 ans.",
+    "Le coût complet du projet atteint 153 088 581 $, dont 5 376 966 $ au budget spécial d'exploitation.",
+    "Hydro-Québec convertit ses postes de distribution de 12,5 kV à 25 kV; la STM doit payer les modifications à ses installations, aux postes Lionel-Groulx, Dickson et Providence.",
+    "Le projet prévoit trois nouveaux postes abaisseurs, l'achat de terrains et de servitudes, et le remplacement d'un poste de district dans le secteur Providence.",
+    "La hausse couvre les travaux au poste Dickson (75,1 M$ à l'emprunt) ainsi que les études, terrains et ingénierie pour Providence (10,5 M$).",
+    "La STM estime que Québec couvrirait 131,9 M$ en subventions (SOFIL et PAGTCP) et que 15,8 M$ resteraient à la dette de la Ville de Montréal.",
+    "Mise en œuvre prévue à l'automne 2030, fermeture à l'été 2032 pour Lionel-Groulx et Dickson; échéancier à définir pour Providence."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "147 711 615 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.216Z",
+   "jetons": {
+    "entree": 8436,
+    "sortie": 570
+   }
+  },
+  {
+   "id": "1264363002",
+   "numero": "1264363002",
+   "resolution": "CG26 0676",
+   "date": "2026-11-19",
+   "unite": "Bureau de lutte contre l'itinérance",
+   "objet": "Accorder un soutien financier totalisant 1 113 871 $, à différents organismes, pour la réalisation de trois projets, dans le cadre du Plan chaleur 2026-2027 en itinérance / Approuver les projets de convention à cet effet",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-11-19_16h00_FR.pdf#page=1605",
+   "source": "sommaire",
+   "puces": [
+    "La Ville verse 1 113 871 $ à trois organismes communautaires pour des services hivernaux aux personnes en situation d'itinérance, dans le cadre du Plan chaleur 2026-2027.",
+    "L'Anonyme U.I.M. reçoit 500 000 $ pour acheter des roulottes et du matériel et offrir 36 places en dortoirs de transition aux personnes du campement de la rue Notre-Dame, en décembre 2026.",
+    "MultiCaf reçoit 150 000 $ pour garder ouverte sa halte chaleur de Côte-des-Neiges du 1er novembre au 30 avril : lit, repas, douches et accompagnement vers le logement pour un maximum de 40 personnes par nuit.",
+    "L'Ordre de Saint-Jean, Conseil du Québec, reçoit 463 871 $ pour une navette d'accompagnement 24/7 du 1er novembre 2026 au 30 avril 2027, qui va chercher les personnes dans les campements et les conduit vers les ressources.",
+    "Le financement de MultiCaf est présenté comme temporaire, en attendant une confirmation de financement du réseau de la santé.",
+    "MultiCaf et l'Ordre de Saint-Jean ont avancé leurs propres fonds pour démarrer les projets dès novembre.",
+    "La dépense est assumée à 100 % par l'agglomération; les arrondissements Côte-des-Neiges–Notre-Dame-de-Grâce et Mercier–Hochelaga-Maisonneuve sont parties prenantes."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "1 113 871 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.216Z",
+   "jetons": {
+    "entree": 7735,
+    "sortie": 632
+   }
+  },
+  {
+   "id": "1268538007",
+   "numero": "1268538007",
+   "resolution": "CG26 0675",
+   "date": "2026-11-19",
+   "unite": "Bureau de lutte contre l'itinérance",
+   "objet": "Accorder un soutien financier de 150 000 $ à Projets Autochtones du Québec (PAQ), pour la réalisation du projet « Maintien des services de jour et 24/7 de PAQ », dans le cadre du volet Sécurité, afin de maintenir les services offerts au sein du refuge d'urgence PAQ1 / Approuver le projet de convention à cet effet",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-11-19_16h00_FR.pdf#page=1565",
+   "source": "sommaire",
+   "puces": [
+    "La Ville verse 150 000 $ à Projets Autochtones du Québec (PAQ) pour maintenir les services de jour et le fonctionnement 24 h sur 24, 7 jours sur 7 du refuge d'urgence PAQ1.",
+    "L'argent sert à financer la gestion du refuge, la sécurité et la coordination, afin d'éviter une rupture de services.",
+    "Le refuge offre un hébergement d'urgence aux personnes autochtones en situation d'itinérance ou de grande précarité, dans une approche menée par et pour les Autochtones.",
+    "Le projet doit bénéficier à environ 200 personnes autochtones et vise aussi la cohabitation dans le secteur, touchant plus de 500 personnes (résidents, commerçants, partenaires).",
+    "La somme vient du Service de la diversité et de l'inclusion sociale (135 000 $ en 2026) et du Bureau de lutte contre l'itinérance (15 000 $ en 2027); la dépense est assumée à 100 % par l'agglomération.",
+    "Le projet s'étend de l'automne 2026 au printemps 2027 et s'ajoute à une contribution de 750 000 $ de Services aux Autochtones Canada.",
+    "Le conseil d'agglomération approuve aussi la convention fixant les conditions de versement à l'organisme."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "150 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.217Z",
+   "jetons": {
+    "entree": 7725,
+    "sortie": 551
+   }
+  },
+  {
+   "id": "1269403003",
+   "numero": "1269403003",
+   "resolution": "CG26 0670",
+   "date": "2026-11-19",
+   "unite": "Service de l'environnement et de la transition écologique, Direction de la",
+   "objet": "Exercer l'option de la première et de la deuxième prolongation de 12 mois chacune / Autoriser une dépense additionnelle de 7 942 475,81 $, taxes incluses, pour la réception, le tri, le conditionnement et la mise en marché pour la valorisation du bois dans le cadre des contrats accordés à 9386-0120 Québec inc. et à Recyclage Notre-Dame inc. (CG24 0340), majorant ainsi le montant total des contrats à 17 265 926,74 $, taxes incluses",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-11-19_16h00_FR.pdf#page=1393",
+   "source": "sommaire",
+   "puces": [
+    "La Ville prolonge de deux ans, du 1er juillet 2027 au 30 juin 2029, huit contrats de réception, tri, conditionnement et mise en marché du bois confiés à 9386-0120 Québec inc. (E360S) et à Recyclage Notre-Dame inc.",
+    "Elle autorise une dépense additionnelle de 7 942 475,81 $, taxes incluses, ce qui porte la valeur totale des contrats à 17 265 926,74 $ — une hausse de 85 % par rapport au montant initial.",
+    "Cette somme comprend 5 830 539,42 $ pour les contrats eux-mêmes, 913 854,24 $ de contingences, 922 678,60 $ pour les variations de quantités et 275 403,55 $ d'indexation des prix.",
+    "Le bois visé vient des collectes d'arbres de Noël, des collectes en bordure de rue, de l'élagage dans les cours de voirie et des écocentres de toute l'agglomération de Montréal.",
+    "Les écocentres touchés incluent Acadie, Côte-des-Neiges, Saint-Laurent, La Petite-Patrie, Saint-Michel, Rivière-des-Prairies et LaSalle.",
+    "Les volumes de bois reçus dans les écocentres des lots 4 et 5 dépassent les prévisions depuis le début des contrats, d'où des budgets supplémentaires dès 2026.",
+    "La dépense est entièrement assumée par l'agglomération; les deux firmes détiennent une attestation valide de l'Autorité des marchés publics."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "7 942 475,81 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.217Z",
+   "jetons": {
+    "entree": 8261,
+    "sortie": 637
+   }
+  },
+  {
+   "id": "1268383007",
+   "numero": "1268383007",
+   "resolution": "CG26 0694",
+   "date": "2026-11-19",
+   "unite": null,
+   "objet": "Avis de motion et dépôt - Règlement modifiant le Règlement du conseil d'agglomération sur la définition de l'aide à l'entreprise (RCG 06-019) AVIS DE MOTION ET DÉPÔT D’UN PROJET DE RÈGLEMENT Avis de motion est donné par Dimitrios (Jim) Beis de l’inscription pour adoption à une assemblée subséquente du conseil d’agglomération du projet de règlement intitulé « Règlement modifiant le Règlement du conseil d'agglomération sur la définition de l'aide à l'entreprise (RCG 06-019) », lequel est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-11-19_16h00_FR.pdf#page=2019",
+   "source": "sommaire",
+   "puces": [
+    "Avis de motion et dépôt d'un projet de règlement : l'adoption est prévue au conseil d'agglomération du 17 décembre 2026.",
+    "Le règlement modifierait la définition de l'aide à l'entreprise pour en exclure toute aide liée à la réhabilitation de sols contaminés découlant d'une entente entre la Ville et le ministère de l'Environnement.",
+    "Résultat : ces aides relèveraient du conseil municipal plutôt que du conseil d'agglomération, et la nouvelle formulation couvrirait aussi les ententes futures.",
+    "La modification vise à rendre possible un nouveau programme de subventions pour décontaminer des terrains à Montréal de 2026 à 2030, avec une enveloppe d'environ 25,5 M$.",
+    "Cette enveloppe combine une subvention de 13,5 M$ approuvée en 2026 et environ 12 M$ non dépensés de l'entente de 75 M$ signée en 2018.",
+    "Le programme s'appliquerait à tout le territoire de la Ville de Montréal; ses modalités budgétaires feront l'objet d'un dossier distinct.",
+    "Ce dossier-ci est sans impact financier."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "25,5 M$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.217Z",
+   "jetons": {
+    "entree": 6959,
+    "sortie": 505
+   }
+  },
+  {
+   "id": "1269505003",
+   "numero": "1269505003",
+   "resolution": "CG26 0677",
+   "date": "2026-11-19",
+   "unite": "Service des finances et de l'évaluation foncière, Direction des revenus",
+   "objet": "Exercer l'option de prolongation de six mois / Autoriser une dépense additionnelle de 3 119 950,58 $, taxes incluses, pour les services liés aux terminaux de point de vente ainsi qu'aux transactions effectuées en ligne, dans le cadre du contrat de gré à gré accordé à Global Payments Direct inc. (CG26 0293), majorant ainsi le montant total du contrat à 6 077 365,64 $, taxes incluses",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-11-19_16h00_FR.pdf#page=1703",
+   "source": "sommaire",
+   "puces": [
+    "La Ville prolonge de six mois, du 1er décembre 2026 au 31 mai 2027, son contrat avec Global Payments Direct inc. pour le traitement des paiements par carte de débit et de crédit.",
+    "Cette prolongation coûte 3 119 950,58 $ taxes incluses, soit 2 716 634,74 $ pour les services et 403 315,84 $ réservés pour une variation de quantités de 15 %.",
+    "Le contrat total passe ainsi à 6 077 365,64 $, taxes incluses.",
+    "Le fournisseur gère les terminaux de point de vente aux comptoirs municipaux, les paiements en ligne et l'encaissement par horodateurs.",
+    "La Ville prolonge parce que les négociations d'un nouveau contrat de trois ans ne seront pas terminées avant l'échéance du 30 novembre 2026.",
+    "Sans prolongation, les citoyens ne pourraient plus payer par carte aux points de service ni sur les plateformes en ligne de la Ville à partir du 1er décembre 2026.",
+    "Les coûts sont payés à même le budget de fonctionnement du Service des finances; aucun virement de crédits n'est requis."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "3 119 950,58 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.217Z",
+   "jetons": {
+    "entree": 7360,
+    "sortie": 505
+   }
+  },
+  {
+   "id": "1259915002",
+   "numero": "1259915002",
+   "resolution": "CG26 0636",
+   "date": "2026-11-19",
+   "unite": "Service de la stratégie immobilière et de l'habitation",
+   "objet": "Approuver le projet d'acte par lequel la Ville de Montréal acquiert de Ramzy El-Kassouf et de Jason Adam Serfaty, un terrain boisé désigné comme étant le lot 6 687 142 et une partie du lot 6 687 141 du cadastre du Québec, circonscription foncière de Montréal, ayant une superficie respective de 55 846,2 mètres carrés et de 1 400,6 mètres carrés, pour une superficie totale de 57 246,8 mètres carrés, situés dans la Ville de Senneville, à des fins d'agrandissement du Grand parc de l'Ouest (tous les deux étant le lot projeté 6 752 853 du cadastre du Québec, circonscription foncière de Montréal), pour la somme de 778 800 $, plus les taxes applicables / Autoriser un budget additionnel de revenus et",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-11-19_16h00_FR.pdf#page=333",
+   "source": "sommaire",
+   "puces": [
+    "La Ville achète un terrain boisé de 57 246,8 mètres carrés à Senneville, de Ramzy El-Kassouf et Jason Adam Serfaty, pour 778 800 $ plus taxes (895 425,30 $ taxes incluses).",
+    "Le terrain sera ajouté au Grand parc de l'Ouest, dans le secteur du Bois-de-la-Roche, et versé au domaine public.",
+    "Le site est composé à 100 % de milieux naturels : milieu humide, bois, friche herbacée et cours d'eau intermittent, dans l'écoterritoire de la Forêt de Senneville.",
+    "Un budget additionnel de 817 642,65 $, net de ristournes, est autorisé pour 2026 au Service de l'Espace pour la vie, des grands parcs et du Mont-Royal.",
+    "La transaction doit être conclue avant le 31 décembre 2026, notamment en raison d'une subvention de la Communauté métropolitaine de Montréal; la signature est prévue en décembre 2026.",
+    "La Commission de protection du territoire agricole a autorisé le lotissement et la vente le 27 avril 2026; l'achat se fait sans garantie, aux risques de la Ville.",
+    "La Ville renonce à une servitude de passage de 1925 pour éviter de créer un droit de passage public sur un terrain privé.",
+    "La dépense est entièrement assumée par l'agglomération."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "778 800 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.217Z",
+   "jetons": {
+    "entree": 7824,
+    "sortie": 580
+   }
+  },
+  {
+   "id": "1266561002",
+   "numero": "1266561002",
+   "resolution": "CG26 0669",
+   "date": "2026-11-19",
+   "unite": "Service de l'eau, Direction de l'épuration des eaux usées",
+   "objet": "Prendre connaissance du rapport de la Commission sur l'examen des contrats Accorder un contrat à Gastier M.P. inc., pour les travaux de remplacement des variateurs de vitesse des groupes motopompes de la station d'épuration des eaux usées Jean-R.-Marcotte - Dépense totale de 17 969 481,19 $, taxes incluses - Appel d'offres public DEEU-SP2609-194449-C (3 soum.)",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-11-19_16h00_FR.pdf#page=1340",
+   "source": "sommaire",
+   "puces": [
+    "La Ville accorde à Gastier M.P. inc. un contrat de 14 669 729,01 $ (taxes incluses) pour remplacer 8 variateurs de vitesse des pompes de la station d'épuration Jean-R.-Marcotte.",
+    "Avec les contingences (2 933 945,80 $), l'indexation des prix (219 109,09 $) et les incidences (146 697,29 $), la dépense totale atteint 17 969 481,19 $.",
+    "Les travaux incluent aussi la modification de 8 moteurs, le démantèlement de composantes électriques désuètes et la mise à niveau des systèmes de contrôle.",
+    "La Ville explique que les variateurs actuels sont en fin de vie utile et que leur technologie est obsolète; ces équipements servent à pomper les eaux usées des intercepteurs nord et sud.",
+    "Trois entreprises ont soumissionné sur 14 qui ont pris les documents; Gastier est la plus basse, 9,97 % au-dessus de l'estimation interne et 31,22 % sous la deuxième plus basse.",
+    "Le contrat prévoit des pénalités en cas de changement des personnes-ressources ou de retard sur l'échéancier, et le rendement de l'entreprise sera évalué.",
+    "La dépense est assumée entièrement par l'agglomération; le dossier passe devant la Commission sur l'examen des contrats."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "17 969 481,19 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.217Z",
+   "jetons": {
+    "entree": 7746,
+    "sortie": 575
+   }
+  },
+  {
+   "id": "1269768002",
+   "numero": "1269768002",
+   "resolution": "CG26 0688",
+   "date": "2026-11-19",
+   "unite": null,
+   "objet": "Adopter le Plan d'action 2026-2030 du Plan directeur de gestion des matières résiduelles de l'agglomération de Montréal",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-11-19_16h00_FR.pdf#page=1839",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'agglomération adopte le Plan d'action 2026-2030 de gestion des matières résiduelles, qui prend la suite du plan 2020-2025.",
+    "Le plan contient 30 actions réparties en six catégories : réduction à la source et réemploi (7), matières organiques (7), matières recyclables (3), résidus de construction-rénovation-démolition, encombrants et résidus domestiques dangereux (5), exemplarité municipale et participation citoyenne (2), bâti, logistique et infrastructures (6).",
+    "Trois priorités : réduire les déchets à la source, détourner les matières organiques de l'élimination et mobiliser les parties prenantes.",
+    "Le plan vise à réaliser les 31 mesures du Plan métropolitain 2024-2030 qui relèvent des autorités locales, comme l'exige la Loi sur la qualité de l'environnement.",
+    "Aucun montant n'est rattaché à la décision : la collecte, le transport et les communications relèvent du budget local, le traitement du budget d'agglomération, et les infrastructures de budgets déjà inscrits au PDI.",
+    "La Ville prévoit des mesures d'optimisation des contrats de collecte et de transport pour générer des économies.",
+    "Des consultations ciblées ont eu lieu auprès d'arrondissements et de villes liées de l'agglomération; une consultation publique avait été tenue lors de l'adoption du plan 2020-2025."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.217Z",
+   "jetons": {
+    "entree": 7388,
+    "sortie": 584
+   }
+  },
+  {
+   "id": "1260460006",
+   "numero": "1260460006",
+   "resolution": "CG26 0699",
+   "date": "2026-11-19",
+   "unite": null,
+   "objet": "Approuver le Règlement R-205-1 modifiant le Règlement R-205 qui autorisait un emprunt de 671 327 449 $ pour financer le « projet Programme d'électrification des CT - phase 1 », afin de modifier les objets et le libellé du Règlement ainsi que de diminuer le montant de l'emprunt de 329 245 019 $, pour un total de 342 082 430 $, pour un terme de 20 ans / Approuver la modification du programme des immobilisations 2026-2035",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-11-19_16h00_FR.pdf#page=2079",
+   "source": "sommaire",
+   "puces": [
+    "La STM réduit l'emprunt prévu pour électrifier ses centres de transport : de 671 327 449 $ à 342 082 430 $, soit 329 245 019 $ de moins, sur un terme de 20 ans.",
+    "Le coût complet du projet passe de 673 727 449 $ à 350 666 068 $, et l'échéancier s'étire jusqu'en 2033.",
+    "Les travaux se concentrent désormais sur deux centres de transport : Anjou (160 positions de recharge) et Legendre (36 positions), pour 196 positions d'ici 2033.",
+    "Les centres St-Michel, Stinson et CT de l'Est sortent du projet; à Bellechasse, aucune position de recharge n'est prévue dans cette phase.",
+    "La STM achète 147 autobus électriques en 2026-2027, puis met l'acquisition sur pause de 2028 à 2030, avec reprise d'environ 50 autobus par an à partir de 2031.",
+    "Elle achètera des autobus hybrides dès 2028, parce que 40 % de sa flotte aura dépassé sa vie utile en 2027.",
+    "Des demandes de subvention au MTMD seront ramenées de 364 025 263 $ à 261 592 860 $; l'approbation du ministère (MAMH) est attendue en février 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "342 082 430 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.217Z",
+   "jetons": {
+    "entree": 8140,
+    "sortie": 544
+   }
+  },
+  {
+   "id": "CG26 0702",
+   "numero": null,
+   "resolution": "CG26 0702",
+   "date": "2026-11-19",
+   "unite": "Service du greffe",
+   "objet": "Nominations aux commissions permanentes",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_PV_ORDI_2026-11-19_16h00_FR.pdf#page=48",
+   "source": "resolution",
+   "puces": [
+    "Le conseil nomme Martine Musau Muele vice-présidente de la Commission de la sécurité publique.",
+    "Elle remplace Carla Beauvais à ce poste.",
+    "Aucun montant ni autre changement n'est prévu dans la décision."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.218Z",
+   "jetons": {
+    "entree": 1616,
+    "sortie": 177
+   }
+  },
+  {
+   "id": "1260683001",
+   "numero": "1260683001",
+   "resolution": "CG26 0684",
+   "date": "2026-11-19",
+   "unite": "Service de l'Espace pour la vie_des Grand parcs et du Mont-Royal",
+   "objet": "Autoriser le dépôt d'une demande de financement auprès de la Communauté métropolitaine de Montréal dans le cadre du Programme d'aide financière pour les projets contribuant à la mise en place de la Trame verte et bleue sur le territoire métropolitain, phase II / Approuver la convention de financement afférente pour le projet d'acquisition d'un milieu naturel des Jardins Carya pour fins de conservation et d'intégration au Grand parc de l'Ouest",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-11-19_16h00_FR.pdf#page=1789",
+   "source": "sommaire",
+   "puces": [
+    "La Ville demande à la Communauté métropolitaine de Montréal une aide financière pouvant atteindre 490 942,00 $ pour acheter un terrain naturel à des fins de conservation.",
+    "L'argent viendrait du Programme d'aide financière pour la Trame verte et bleue, phase II.",
+    "En décembre 2026, Montréal prévoit acheter une partie de la propriété des Jardins Carya, à Senneville, pour 778 800 $ plus taxes.",
+    "Le terrain visé fait 11,6 hectares; la Ville acquiert la partie boisée et non construite de 5,7 hectares, qu'elle intègre au Grand parc de l'Ouest.",
+    "La Ville s'engage à devenir propriétaire du terrain, à en assurer la conservation à perpétuité et à maintenir l'accès gratuit (ou une tarification unique) s'il est ouvert au public.",
+    "Le village de Senneville a été consulté et s'est dit favorable à la vente de la partie boisée.",
+    "Le greffier est autorisé à signer la convention de financement avec la CMM."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "490 942,00 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.218Z",
+   "jetons": {
+    "entree": 7605,
+    "sortie": 468
+   }
+  },
+  {
+   "id": "1268370002",
+   "numero": "1268370002",
+   "resolution": "CG26 0674",
+   "date": "2026-11-19",
+   "unite": "Service de la stratégie immobilière et de l'habitation, Direction",
+   "objet": "Accorder un soutien financier de 5 283 362,75 $ au Centre de justice des Premiers Peuples de Tiohtià:ke / Montréal, pour l'acquisition d'un immeuble, afin d'y aménager des logements pour des hommes autochtones quittant un établissement correctionnel, dans le cadre du volet social du Règlement visant à améliorer l'offre en matière de logement social, abordable et familial / Approuver le projet de convention à cet effet",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-11-19_16h00_FR.pdf#page=1518",
+   "source": "sommaire",
+   "puces": [
+    "La Ville verse 5 283 362,75 $ au Centre de justice des Premiers Peuples de Tiohtià:ke / Montréal pour acheter et rénover un immeuble.",
+    "L'immeuble deviendra une maison de transition de 20 chambres pour des hommes autochtones qui sortent ou viennent de sortir de prison.",
+    "Chaque chambre aura un lit, du rangement et une cuisinette; chaque étage aura des salles de bain et une buanderie, avec des espaces collectifs et des bureaux.",
+    "L'organisme offrira de l'aide à l'emploi, de l'aide alimentaire, du soutien pour trouver un logement permanent et des activités culturelles.",
+    "L'organisme doit rester propriétaire, constituer une réserve pour l'entretien, rendre des comptes chaque année et faire inspecter le bâtiment tous les trois ans à partir de la 5e année.",
+    "L'entente dure au moins 25 ans et est garantie par une hypothèque de premier rang en faveur de la Ville.",
+    "L'argent sera versé en deux fois en 2026; la dépense est payée par l'agglomération. Les coûts d'exploitation seront financés par le Service correctionnel Canada."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "5 283 362,75 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.218Z",
+   "jetons": {
+    "entree": 7525,
+    "sortie": 516
+   }
+  },
+  {
+   "id": "1266666002",
+   "numero": "1266666002",
+   "resolution": "CG26 0668",
+   "date": "2026-11-19",
+   "unite": "Service de l'eau, Direction des réseaux d'eau",
+   "objet": "Prendre connaissance du rapport de la Commission sur l'examen des contrats Accorder un contrat à Les Excavations Lafontaine inc., pour les travaux de réhabilitation du collecteur Viger situé sous le terre-plein central entre l'avenue Viger et l'autoroute Ville-Marie, ainsi qu'entre les rues Panet et Notre-Dame, dans l'arrondissement de Ville-Marie - Dépense totale de 8 946 724,33 $, taxes incluses - Appel d'offres public DRE-P2624-207662-C (2 soum.)",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-11-19_16h00_FR.pdf#page=1290",
+   "source": "sommaire",
+   "puces": [
+    "La Ville accorde à Les Excavations Lafontaine inc. un contrat de 7 466 716,81 $ pour réhabiliter le collecteur d'égout Viger, dans Ville-Marie.",
+    "Les travaux touchent le terre-plein central entre l'avenue Viger et l'autoroute Ville-Marie, et entre les rues Panet et Notre-Dame.",
+    "La dépense totale atteint 8 946 724,33 $, taxes incluses, avec 1 120 007,52 $ de contingences et 360 000 $ d'incidences. L'agglomération paie la facture.",
+    "Des inspections ont révélé des fractures, des trous et des briques manquantes dans ce collecteur en brique construit entre 1876 et 1909.",
+    "Les travaux doivent précéder le renforcement du pilier 26 du pont Jacques-Cartier, qui ajoutera une surcharge sur le collecteur.",
+    "570 mètres de conduites seront réhabilités sans tranchée, par insertion de tuyaux en fibre de verre; la durée est estimée à 290 jours.",
+    "Deux entreprises ont soumissionné sur neuf preneurs du cahier des charges; l'offre retenue est 21,94 % sous l'estimation interne."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "8 946 724,33 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.218Z",
+   "jetons": {
+    "entree": 7692,
+    "sortie": 526
+   }
+  },
+  {
+   "id": "1254333005",
+   "numero": "1254333005",
+   "resolution": "CG26 0645",
+   "date": "2026-11-19",
+   "unite": "Service de la stratégie immobilière et de l'habitation",
+   "objet": "Approuver le projet d'acte de vente et de servitude par lequel la Ville de Montréal acquiert d'Hydro-Québec, un terrain vacant, connu et désigné comme étant le lot 2 530 431 du cadastre du Québec, circonscription foncière de Montréal, situé entre l'autoroute Félix-Leclerc et le boulevard Brunswick, à l'ouest de l'avenue Fairview, dans la Ville de Pointe-Claire, à des fins d'infrastructure routière, pour la somme de 2 300 000 $, plus les taxes applicables",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-11-19_16h00_FR.pdf#page=790",
+   "source": "sommaire",
+   "puces": [
+    "La Ville achète d'Hydro-Québec un terrain vacant de 7 127,3 m² à Pointe-Claire, entre l'autoroute 40 (Félix-Leclerc) et le boulevard Brunswick, à l'ouest de l'avenue Fairview, pour 2 300 000 $ plus taxes.",
+    "Le terrain servira à aménager une nouvelle voie d'accès nord-sud, pour l'auto, le transport collectif et le transport actif, menant à la future station de REM Fairview-Pointe-Claire.",
+    "Cette voie constitue un tronçon du prolongement du boulevard Jacques-Bizard, prévu au schéma d'aménagement de l'agglomération de 2015.",
+    "Tout le terrain restera grevé de servitudes en faveur d'Hydro-Québec et de Bell Canada pour leurs équipements; la Ville devra faire approuver ses plans d'aménagement par ces deux entreprises avant de commencer les travaux.",
+    "Une étude de GHD d'octobre 2025 conclut que les sols respectent les critères pour l'usage prévu : aucune décontamination ne sera nécessaire.",
+    "La dépense, 2 414 712,50 $ net de ristourne, est assumée en entier par l'agglomération via le règlement d'emprunt lié au REM, et est budgétée en 2026 sans report possible.",
+    "Le terrain sera inscrit au registre du domaine public à des fins d'agglomération."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "2 300 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.218Z",
+   "jetons": {
+    "entree": 7767,
+    "sortie": 598
+   }
+  },
+  {
+   "id": "1262559001",
+   "numero": "1262559001",
+   "resolution": "CG26 0693",
+   "date": "2026-11-19",
+   "unite": null,
+   "objet": "Avis de motion et dépôt - Règlement sur le Service de sécurité incendie de Montréal AVIS DE MOTION ET DÉPÔT D’UN PROJET DE RÈGLEMENT Avis de motion est donné par Dimitrios (Jim) Beis de l’inscription pour adoption à une assemblée subséquente du conseil d’agglomération du projet de règlement intitulé « Règlement sur le Service de sécurité incendie de Montréal », lequel est déposé avec le dossier décisionnel.",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-11-19_16h00_FR.pdf#page=1993",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'agglomération reçoit un avis de motion et le dépôt d'un projet de règlement sur le Service de sécurité incendie de Montréal (SIM); l'adoption est prévue à une assemblée ultérieure.",
+    "Le nouveau règlement remplacerait et abrogerait celui adopté en 2012, jugé dépassé par rapport aux risques et aux normes d'aujourd'hui.",
+    "Il élargirait les pouvoirs d'intervention et d'ordonnance du directeur du SIM et alignerait les exigences sur les dernières versions du Code de construction et du Code de sécurité du Québec.",
+    "Il encadrerait de nouveaux risques : systèmes de stockage d'énergie, batteries au lithium-ion, micromobilité électrique, événements spéciaux et nouveaux usages des bâtiments.",
+    "Il renforcerait la détection des incendies et du monoxyde de carbone, les plans d'évacuation, l'identification des bâtiments et l'accès aux équipements de sécurité incendie.",
+    "Il viserait particulièrement la protection des personnes vulnérables, dont celles hébergées dans des établissements où une assistance est nécessaire lors d'une évacuation.",
+    "Les amendes seraient révisées : sanctions plus élevées pour les infractions nuisant à une évacuation ou au fonctionnement des systèmes de protection. Aucune consultation n'a été effectuée."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.218Z",
+   "jetons": {
+    "entree": 7164,
+    "sortie": 581
+   }
+  },
+  {
+   "id": "1260590002",
+   "numero": "1260590002",
+   "resolution": "CG26 0671",
+   "date": "2026-11-19",
+   "unite": "Bureau de lutte contre l'itinérance",
+   "objet": "Accorder un contrat de gré à gré à Accès Coordonné Itinérance Montréal, pour les services professionnels pour le renforcement de l'accès coordonné, notamment dans le secteur d'Hochelaga-Maisonneuve et dans le cadre des mesures hivernales, pour une période de huit mois - Dépense de 496 549,79 $, taxes incluses / Approuver le projet de convention de services à cet effet",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-11-19_16h00_FR.pdf#page=1409",
+   "source": "sommaire",
+   "puces": [
+    "La Ville confie un contrat de gré à gré de 496 549,79 $ (taxes incluses) à l'organisme Accès Coordonné Itinérance Montréal, pour 8 mois.",
+    "L'organisme doit renforcer le mécanisme d'accès coordonné, qui aide les personnes en situation d'itinérance à trouver un hébergement ou un logement.",
+    "Un premier volet (environ 40 % du budget) cible Hochelaga-Maisonneuve, où le secteur de la friche Notre-Dame compte des campements : mobiliser les partenaires et recenser l'offre d'hébergement et de logement du territoire.",
+    "Un second volet (environ 60 %) déploie une équipe mobile dans les ressources des mesures hivernales (hébergement d'urgence, haltes-chaleur) pour appuyer le référencement et les démarches vers le logement.",
+    "Le projet doit commencer en novembre 2026 et se terminer en mai 2027.",
+    "La dépense est payée entièrement par l'agglomération, à même le budget du Service de la diversité et de l'inclusion sociale.",
+    "La Ville justifie l'absence d'appel d'offres par l'expertise de l'organisme, qui opère déjà ce mécanisme, et par l'urgence liée au calendrier hivernal."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "496 549,79 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.218Z",
+   "jetons": {
+    "entree": 7712,
+    "sortie": 540
+   }
+  },
+  {
+   "id": "1267665005",
+   "numero": "1267665005",
+   "resolution": "CG26 0701",
+   "date": "2026-11-19",
+   "unite": "Direction générale, Cabinet du directeur général",
+   "objet": "Renouveler le mandat d'Yves Gauthier à titre de membre indépendant, et de le désigner à titre de vice-président du comité d'audit de la Ville de Montréal jusqu'au 4 mai 2029",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-11-19_16h00_FR.pdf#page=2317",
+   "source": "sommaire",
+   "puces": [
+    "Le conseil d'agglomération renouvelle le mandat d'Yves Gauthier comme membre indépendant du comité d'audit de la Ville pour trois ans, jusqu'au 4 mai 2029.",
+    "Il est aussi désigné vice-président du comité pour la même période.",
+    "Sa rémunération est fixée à un maximum de 17 500 $ par année, selon le règlement en vigueur.",
+    "Son mandat précédent avait pris fin le 30 octobre 2026; la date du 4 mai 2029 respecte le délai de six mois avant l'élection générale du 4 novembre 2029.",
+    "Le comité d'audit conseille les instances de la Ville sur les rapports d'audit, les états financiers et le budget, et fait le lien entre les conseils et la vérificatrice générale."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "17 500 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.219Z",
+   "jetons": {
+    "entree": 6332,
+    "sortie": 366
+   }
+  },
+  {
+   "id": "1266047004",
+   "numero": "1266047004",
+   "resolution": "CG26 0700",
+   "date": "2026-11-19",
+   "unite": "Service des ressources humaines, Direction des relations de travail",
+   "objet": "Approuver la nouvelle convention collective entre la Ville de Montréal et l'Association des pompiers de Montréal inc. (Association internationale des pompiers, section locale 125), couvrant er la période du 1 janvier 2025 au 31 décembre 2029",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-11-19_16h00_FR.pdf#page=2098",
+   "source": "sommaire",
+   "puces": [
+    "La Ville approuve une nouvelle convention collective avec l'Association des pompiers de Montréal, en vigueur du 1er janvier 2025 au 31 décembre 2029.",
+    "Les salaires sont indexés de 2,5 % par année de 2025 à 2029, avec une majoration additionnelle de la structure salariale de 2,5 % en 2026, 2027 et 2028, puis 3,0 % en 2029.",
+    "Cette majoration additionnelle coûte 8,7 M$ pour 2026; la nouvelle prestation de congé de paternité (90 % du salaire, jusqu'à 5 semaines) coûte 0,4 M$ par année.",
+    "À compter du 1er janvier 2027, les pompiers ne pourront plus convertir leurs heures supplémentaires en temps compensé.",
+    "Le choix des vacances se fera en deux tours, avec possibilité de monnayer certaines semaines; la Ville prévoit une économie récurrente de 4,8 M$ dès 2027.",
+    "Deux nouvelles équipes sont créées : une pour l'entretien des équipements de protection (MÉPI) et une en sauvetage nautique et sur glace.",
+    "L'abolition du dernier versement forfaitaire de 2,5 % du salaire lié au régime de retraite représente une économie de 6 M$ en 2029."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "8,7 M$",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.219Z",
+   "jetons": {
+    "entree": 7354,
+    "sortie": 552
+   }
+  },
+  {
+   "id": "1260417004",
+   "numero": "1260417004",
+   "resolution": "CG26 0673",
+   "date": "2026-11-19",
+   "unite": "Service de la diversité et de l'inclusion sociale, Direction stratégies et",
+   "objet": "Accorder un soutien financier de 150 000 $ à Centre d'amitié Autochtone de Montréal inc., dans le cadre du maintien de l'offre de services de jour en itinérance, pour une période se terminant le 31 mars 2027 / Approuver le projet de convention à cet effet",
+   "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_ODJ_LPP_ORDI_2026-11-19_16h00_FR.pdf#page=1478",
+   "source": "sommaire",
+   "puces": [
+    "La Ville verse 150 000 $ au Centre d'amitié autochtone de Montréal pour des travaux urgents de mise aux normes de ses installations alimentaires, exigés par le Service de sécurité incendie.",
+    "Les travaux visent la ventilation de la cuisine et les espaces de préparation, de cuisson et d'entreposage des aliments, au 2001, boulevard Saint-Laurent, dans Ville-Marie.",
+    "Le coût total du projet est estimé à 276 724 $ : 150 000 $ de la Ville, 50 000 $ de Centraide, et d'autres démarches de financement en cours.",
+    "Le versement se fait en deux temps : jusqu'à 135 000 $ en 2026 et jusqu'à 15 000 $ en 2027, pour des dépenses engagées d'ici le 31 mars 2027.",
+    "L'organisme distribue chaque jour de 80 à 120 repas chauds et une quarantaine de déjeuners, en plus de paniers alimentaires hebdomadaires; ses services rejoignent environ 2 700 personnes par année.",
+    "La dépense est entièrement assumée par l'agglomération; la décision relève du conseil d'agglomération."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "150 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T15:20:20.219Z",
+   "jetons": {
+    "entree": 7463,
+    "sortie": 506
    }
   },
   {
