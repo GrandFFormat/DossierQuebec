@@ -4213,7 +4213,18 @@ function billCard(b, ctx){
       <div class="head">
         <span class="num">${billLabel}</span>
         <div class="bill-head-main">
-          <h3>${title}</h3>
+          ${(() => {
+            // « En bref » (19 déc. 2026, repris de DossierAlberta) : la phrase claire prend la
+            // place du titre sur la carte, le titre officiel passe dessous, en petit. Un projet
+            // sans phrase, faute de résumé, garde sa carte d’avant.
+            const court = b.enBref && (isEn ? b.enBref.en : b.enBref.fr);
+            if (!court) return `<h3>${title}</h3>`;
+            // Le titre officiel du Québec est le FRANÇAIS : l’Assemblée nationale publie ses lois
+            // dans cette langue. Le titleEn du site est une traduction écrite par
+            // scrapers/bill-summaries.js, alors on ne l’annonce jamais comme officiel.
+            return `<h3 class="bill-enbref"><span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${court}</h3>`
+              + `<p class="titre-officiel-court"><b>${isEn ? 'Official title, in French:' : 'Titre officiel :'}</b> ${b.title}</p>`;
+          })()}
           <div class="meta">${sponsorLabel} : ${b.sponsor || noSponsorLabel} · ${presentedOnLabel} ${presentedOnValue}</div>
         </div>
         <div class="bill-head-right">
@@ -4765,9 +4776,15 @@ function renderApercuBills(){
   _e.innerHTML = `<ul class="apercu-titres">${bills.slice(0,8).map(b => {
     const slug = b.legislature && b.introSession ? `${b.num}-${b.legislature}-${b.introSession}` : null;
     const href = slug ? `/projets-de-loi/${slug}${isEn ? '?lang=en' : ''}` : (isEn ? b.urlEn || b.url : b.url);
-    const titre = isEn ? (b.titleEn || b.title) : b.title;
+    // « En bref » (19 déc. 2026) : la phrase claire remplace le titre dans la liste de
+    // l’accueil. Le titre officiel suit en petit, sous la phrase. Martin, le même jour :
+    // « fais sûr que sur la page principale de Québec, le En bref fonctionne aussi ».
+    const court = b.enBref && (isEn ? b.enBref.en : b.enBref.fr);
+    const titre = court || (isEn ? (b.titleEn || b.title) : b.title);
+    const tag = court ? `<span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>` : '';
+    const officiel = court ? `<span class="titre-officiel-court"><b>${isEn ? 'Official title, in French:' : 'Titre officiel :'}</b> ${mdH(b.title)}</span>` : '';
     const note = isEn ? (b.noteEn || b.note) : b.note;
-    return `<li><a href="${mdH(href)}"><span class="apercu-pl">${isEn ? 'Bill' : 'PL'} ${b.num}</span><span class="apercu-titre">${mdH(titre)}</span>${note ? `<span class="apercu-note">${mdH(note)}</span>` : ''}</a></li>`;
+    return `<li><a href="${mdH(href)}"><span class="apercu-pl">${isEn ? 'Bill' : 'PL'} ${b.num}</span><span class="apercu-titre">${tag}${mdH(titre)}</span>${officiel}${note ? `<span class="apercu-note">${mdH(note)}</span>` : ''}</a></li>`;
   }).join('')}</ul>`;
 }
 
@@ -5207,7 +5224,14 @@ async function renderChallenged(){
           <span class="ch-num">${numLabel}</span>
           <span class="ch-badge">${flames} ${fmt(cnt)}</span>
         </div>
-        <div class="ch-title">${title}</div>
+        ${(() => {
+          // « En bref » dans la bande : même phrase, carte plus étroite. Trois lignes au plus,
+          // le style s’en charge. Un projet sans phrase garde son titre seul.
+          const court = b.enBref && (isEn ? b.enBref.en : b.enBref.fr);
+          if (!court) return `<div class="ch-title">${title}</div>`;
+          return `<div class="ch-title ch-enbref"><span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${court}</div>`
+            + `<div class="titre-officiel-court"><b>${isEn ? 'Official title, in French:' : 'Titre officiel :'}</b> ${b.title}</div>`;
+        })()}
         ${petition}
         <div class="ch-stage">${stageLabel}</div>
         ${demandBtn}

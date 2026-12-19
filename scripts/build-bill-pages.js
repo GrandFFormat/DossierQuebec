@@ -87,6 +87,11 @@ function archiverLegislature(bills) {
 export function construirePagesProjets() {
   const modele = readFileSync(`${DOSSIER}.html`, 'utf8');
   const enDirect = JSON.parse(readFileSync('data/bills.json', 'utf8')).bills;
+  // « En bref » dans le HTML SERVI (19 déc. 2026). commun/dq.js dessine déjà la phrase claire sur
+  // ces pages, mais seulement après le chargement : le HTML que Google lit portait le titre
+  // officiel seul. Ici la phrase y entre d’emblée, et le titre officiel passe dessous. Un seul
+  // fichier couvre les deux législatures : aucun identifiant ne se répète de l’une à l’autre.
+  const enbref = lire('data/bills-enbref.json', {});
   const archive = archiverLegislature(enDirect);
   // Les projets en direct d'abord, puis ceux des législatures archivées, chacun avec ses résumés.
   const lots = [{ bills: enDirect, resumes: lire('data/bills-resumes-fr.json', {}) }];
@@ -142,8 +147,14 @@ export function construirePagesProjets() {
     remplacer(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">\n${ld}\n</script>${faqLd(enrichi)}`);
     // Le projet, écrit dans la page. commun/dq.js remplace le contenu de #billsList au chargement,
     // puis ouvre la carte de ce projet (openBillFromQuery lit le chemin).
+    const court = enbref[b.id] && enbref[b.id].fr;
+    // Le titre officiel du Québec est le français : c’est celui que l’Assemblée nationale publie.
+    const tete = court
+      ? `<h2><span class="enbref-tag">En bref · </span>${echapper(court)}</h2>\n`
+        + `<p class="titre-officiel-court"><b>Titre officiel :</b> ${echapper(b.title)}</p>`
+      : `<h2>${echapper(titreLong)}</h2>`;
     const fiche = `<article class="bill-prerendu">
-<h2>${echapper(titreLong)}</h2>
+${tete}
 <p>${echapper(b.note ?? '')}${b.sponsor ? ` · Parrain : ${echapper(b.sponsor)}` : ''}</p>
 ${resumePage}
 <p><a href="${echapper(b.url)}" rel="noopener">Le projet de loi sur le site de l'Assemblée nationale</a></p>

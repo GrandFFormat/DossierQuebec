@@ -3078,3 +3078,24 @@ html[data-theme="dark"] .th-commerce{--th:#aeadf5;}
 .createur-lien{margin:18px 0 0;}
 .createur-lien a{color:inherit; font-weight:600; font-size:14px; letter-spacing:.04em; text-decoration:underline; text-underline-offset:3px; text-decoration-color:currentColor; opacity:.9;}
 .createur-lien a:hover{text-decoration-thickness:2px;}
+
+/* « En bref » (19 déc. 2026, repris de DossierAlberta) : la phrase claire prend la place du titre
+   officiel, qui passe dessous en petit. Les deux jetons ci-dessous ne sont PAS limités à .bill :
+   la phrase paraît aussi dans la bande des plus consultés (.ch-card), dans la liste de l’accueil
+   (.apercu-titres) et dans le HTML servi avant le script. Un sélecteur scopé les y laisserait
+   sans style. --slate est le gris que .bill .meta emploie déjà sur la même carte. */
+.bill h3.bill-enbref{font-size:20px; line-height:1.35; font-weight:700;}
+.enbref-tag{color:var(--gold); font-size:13px; text-transform:uppercase; letter-spacing:.04em; font-weight:800;}
+.titre-officiel-court{margin:6px 0 0; font-size:12.5px; line-height:1.4; color:var(--slate);
+  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;}
+/* Carte compacte de la bande : la phrase fait jusqu’à 180 signes dans une colonne au tiers de la
+   largeur. Trois lignes au plus. Le poids du titre retombe à 600 pour qu’elle reste lisible. */
+.ch-card .ch-title.ch-enbref{font-weight:600; line-height:1.4;
+  display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden;}
+.ch-card .enbref-tag{font-size:11px;}
+.ch-card .titre-officiel-court{margin:4px 0 0; font-size:11.5px;}
+/* Liste de l’accueil : chaque lien est une grille « numéro | titre ». Le titre officiel y entre
+   en troisième enfant. Sans grid-column il se glisserait sous le numéro, dans la colonne étroite
+   de gauche : il se range sous la phrase, dans la colonne du titre. */
+.apercu-titres .enbref-tag{font-size:11px;}
+.apercu-titres .titre-officiel-court{grid-column:2; margin:2px 0 0; font-size:11.5px; font-weight:400;}

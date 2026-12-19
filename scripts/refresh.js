@@ -39,6 +39,9 @@ const summariesArgs = existsSync('api.env')
 const promisesArgs = existsSync('api.env')
   ? ['--env-file=api.env', 'scrapers/promises.js']
   : ['scrapers/promises.js'];
+const enbrefArgs = existsSync('api.env')
+  ? ['--env-file=api.env', 'scrapers/qc-enbref.js']
+  : ['scrapers/qc-enbref.js'];
 
 // Les pétitions bougent lentement : on ne les rafraîchit qu'une fois par semaine
 // (lundi UTC), pas chaque jour. FORCE_PETITIONS=1 force la mise à jour (local),
@@ -65,6 +68,12 @@ const SCRAPERS = [
   // conservées, sans rendre le run rouge inutilement.
   ...(doPetitions ? [['Scrape : pétitions ouvertes (assnat, hebdo)', ['scrapers/petitions.js'], { soft: true }]] : []),
   ['Scrape : résumés IA + traductions (Claude)', summariesArgs],
+  // « En bref » (19 déc. 2026) : la phrase claire qui remplace le titre officiel sur la carte.
+  // Après les résumés, puisqu’elle en est le récap, et en doux : une panne du modèle ne doit pas
+  // empêcher la publication du reste. Un projet qui a déjà sa phrase n’est pas refait, alors un
+  // passage quotidien ne coûte que les nouveaux projets. Les 143 archivés de la 43e ont la leur
+  // depuis le 19 déc., écrite en une fois à la main : --archives ne sert plus.
+  ['« En bref » des projets qui n’en ont pas', enbrefArgs, { soft: true }],
   // Promesses électorales : extraction IA des plateformes officielles, PUIS
   // vérification que chaque citation existe mot pour mot dans la source.
   // « soft » : source lente et dépendante de l'IA, une panne n'alerte pas.
