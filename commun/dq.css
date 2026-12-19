@@ -2785,7 +2785,7 @@ a.footer-gh[data-i18n="footer.abonnement"]{display:none;}
 .apercu-titres a:hover{background:#FFD24D; color:#131313;}
 .apercu-pl{grid-row:1 / span 2; align-self:start; font-family:'Archivo',sans-serif; font-weight:900; font-size:13px; padding:2px 7px; border:2px solid var(--ink); background:var(--card); white-space:nowrap;}
 .apercu-titre{font-weight:700; font-size:15px; line-height:1.35;}
-.apercu-note{font-size:12.5px; color:var(--slate);}
+.apercu-note{grid-column:2; font-size:12.5px; color:var(--slate);}
 .apercu-titres a:hover .apercu-note{color:#131313;}
 @media (max-width:860px){ .apercu-duo{grid-template-columns:minmax(0,1fr);} }
 /* Les deux têtes de l'accueil, identiques (Martin, 14 nov. 2026 : « c'est pas égal ») : même taille,
