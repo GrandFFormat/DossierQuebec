@@ -60,6 +60,7 @@
     }
   ],
   "redirects": [
+    { "source": "/abonnement", "destination": "/", "permanent": false },
     { "source": "/quiz", "destination": "/", "permanent": false },
     { "source": "/a-la-une", "destination": "/", "permanent": false },
     { "source": "/a-la-une/:slug*", "destination": "/", "permanent": false },

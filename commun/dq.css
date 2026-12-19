@@ -2636,6 +2636,21 @@ body.connecte .bill-abo-suivre{display:none;}
 body.abonne .bill-abo, body.abonne .bill-abo-devenir{display:none;}
 .bill-abo-devenir{margin-top:14px;}
 
+/* L'ABONNEMENT N'EST PLUS VENDU (Martin, 18 déc. 2026 : « enlève le bouton abonnement ou payer »).
+   Les portes se ferment, la plomberie reste : Stripe, l'API, les triggers et les droits des
+   abonné·e·s actuels ne sont pas touchés. /abonnement redirige vers l'accueil (vercel.json).
+   Ici on cache les trois endroits qui mènent au paiement : le bouton « Devenez DossierQuébec »
+   sous un projet de loi, le lien « Abonnement » du pied de page, le bloc « Offrir un abonnement »
+   de Mon dossier (ses boutons affichaient 9,99 $, 26,99 $ et 99 $ sans pouvoir encaisser).
+   NE PAS cacher .bill-abo tout court : c'est le formulaire de connexion GRATUIT
+   (« Suivez ce projet en vous identifiant »), il doit rester.
+   Pour rouvrir la vente : retirer ces trois règles, puis la redirection de vercel.json. */
+/* !important : « .bill-open-side .bill-more » (ligne 1285) a deux sélecteurs, elle le remettrait
+   en display:block dès qu'une carte s'ouvre en panneau latéral. */
+.bill-abo-devenir{display:none !important;}
+a.footer-gh[data-i18n="footer.abonnement"]{display:none;}
+.mdr-offrir{display:none;}
+
 /* REPRÉSENTE TA VILLE (6 nov. 2026) : formulaire d'intérêt, /represente-ta-ville. */
 .rtv{max-width:760px; margin:0 auto; padding:28px 0 48px;}
 .rtv-etapes{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-bottom:28px;}
