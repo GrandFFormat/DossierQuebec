@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T15:17:39.594Z",
+ "generatedAt": "2026-12-19T14:27:37.016Z",
  "modele": "claude-opus-5",
  "genereParIA": true,
  "avertissement": "Résumés produits automatiquement à partir du texte du sommaire décisionnel, sans jugement de valeur et sans ajout extérieur au document. En cas d'écart, le PDF officiel fait foi.",
@@ -7,19 +7,782 @@
   "annee": "2026",
   "max": 40,
   "batch": false,
-  "depuis": "2026-10-18",
+  "depuis": "2026-10-20",
   "plafond": 120
  },
- "nombre": 2091,
- "genereCetteFois": 14,
+ "nombre": 2121,
+ "genereCetteFois": 30,
  "echecs": [],
  "cout": {
   "devise": "USD",
-  "montant": 0.5713,
-  "jetonsEntree": 81472,
-  "jetonsSortie": 6557
+  "montant": 1.0802,
+  "jetonsEntree": 148424,
+  "jetonsSortie": 13524
  },
  "resumes": [
+  {
+   "id": "AP2026-402.pdf",
+   "numero": "AP2026-402",
+   "date": "2026-12-16",
+   "unite": "Approvisionnements",
+   "objet": "Adjudication d'un contrat à commandes de services professionnels en ingénierie spécialité structures d'entreposage pour divers bâtiments (Appel d'offres public 96563)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-402.pdf",
+   "puces": [
+    "La Ville confie à Structures Expert E.G. inc., de Roxton Pond, un contrat de services d'ingénierie portant sur les structures d'entreposage de divers bâtiments municipaux.",
+    "Le contrat couvre les inspections, les plans et devis, la certification des installations, la formation du personnel ainsi que la réparation et la mise à niveau des structures existantes.",
+    "La Ville autorise des dépenses jusqu'à 702 885 $ (plus taxes) de l'adjudication au 31 octobre 2027.",
+    "Le contrat peut être renouvelé trois fois pour 12 mois, avec indexation selon l'Indice des prix à la consommation, pour un total pouvant atteindre 2 811 540 $ (plus taxes).",
+    "Une seule soumission a été reçue; après négociation, le prix a été révisé à 702 885 $, soit 14,4 % de plus que l'estimation de 614 500 $ du service demandeur.",
+    "La firme est autorisée à demander, au nom de la Ville, les permis et approbations nécessaires auprès des ministères et autres autorités."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "702 885 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:26:52.129Z",
+   "jetons": {
+    "entree": 4787,
+    "sortie": 469
+   }
+  },
+  {
+   "id": "AP2026-428.pdf",
+   "numero": "AP2026-428",
+   "date": "2026-12-16",
+   "unite": "Approvisionnements",
+   "objet": "Adjudication d'un contrat pour les travaux d'infrastructures municipales sur le chemin des Quatre-Bourgeois TW-04B (PSO250090) (Appel d'offres public 96198)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-428.pdf",
+   "puces": [
+    "La Ville confie à EBC inc. les travaux de réfection des infrastructures du chemin des Quatre-Bourgeois, dans l'arrondissement de Sainte-Foy–Sillery–Cap-Rouge, dans le cadre du projet TramCité.",
+    "Le contrat vaut 20 993 000 $ avant taxes; la dépense nette pour la Ville s'élève à 22 040 025,88 $.",
+    "Les travaux incluent la reconstruction des réseaux d'eau potable et d'égout, les réseaux techniques urbains, le déplacement ou le soutènement des services existants, et la réfection de la voirie, des trottoirs, des pistes cyclables et de la signalisation.",
+    "EBC inc. a déposé la plus basse des six soumissions reçues, toutes jugées conformes; la plus élevée atteignait 31 508 111 $.",
+    "Le prix retenu dépasse de 2,7 % l'estimation du service demandeur (20 432 229,93 $).",
+    "Le contrat prévoit des clauses d'ajustement des prix du bitume et du carburant.",
+    "L'argent vient du règlement d'emprunt R.A.V.Q. 1342 lié au réseau structurant de transport en commun."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "20 993 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:26:52.242Z",
+   "jetons": {
+    "entree": 3658,
+    "sortie": 517
+   }
+  },
+  {
+   "id": "RH2026-891.pdf",
+   "numero": "RH2026-891",
+   "date": "2026-12-16",
+   "unite": "Ressources humaines",
+   "objet": "Approbation du contrat d'engagement entre la Ville de Québec et monsieur Sylvain Daniel",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/RH2026-891.pdf",
+   "puces": [
+    "La Ville de Québec renouvelle pour 2027 le contrat de Sylvain Daniel comme expert-conseil, affecté à des projets touchant la sonorisation, l'audiovisuel et la réseautique.",
+    "Son salaire horaire passe de 104,93 $ à 108,08 $ à compter du 1er janvier 2027.",
+    "Une gratification de 15 % s'ajoute à sa rémunération pour compenser les avantages sociaux (vacances, jours fériés, assurance collective) dont il ne bénéficie pas.",
+    "Le contrat prévoit un maximum de 1 300 heures de travail pour l'année 2027.",
+    "Le contrat court du 1er janvier au 31 décembre 2027 et ne se renouvelle pas automatiquement.",
+    "Chaque partie peut y mettre fin avec un préavis écrit de deux semaines; la Ville peut aussi y mettre fin sans préavis pour un motif sérieux ou si le projet est abandonné.",
+    "Les fonds, incluant les avantages sociaux, sont déjà prévus au budget du projet."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "108,08 $/heure",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:26:51.797Z",
+   "jetons": {
+    "entree": 5917,
+    "sortie": 469
+   }
+  },
+  {
+   "id": "LS2026-316.pdf",
+   "numero": "LS2026-316",
+   "date": "2026-12-16",
+   "unite": "Loisirs, sports et vie communautaire",
+   "objet": "Versement d'une subvention de 25 000 $ à l'organisme Corporation de développement communautaire Les Rivières pour la réalisation du projet Duberger-Les Saules, société d'accueil en français, un programme d'accueil citoyen et d'ateliers de français en milieu communautaire destiné aux nouveaux arrivan",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/LS2026-316.pdf",
+   "puces": [
+    "La Ville verse 25 000 $ à la Corporation de développement communautaire Les Rivières pour le projet « Duberger-Les Saules, société d'accueil en français ».",
+    "Le projet offre des ateliers de conversation et d'alpha-francisation, des soirées d'accueil et de l'accompagnement aux nouveaux arrivants du quartier Duberger-Les Saules.",
+    "L'argent couvre la période du 1er janvier au 31 décembre 2027, soit une deuxième année d'activités.",
+    "Le projet coûte au total 81 017 $ : la subvention de la Ville représente environ 31 % de la facture.",
+    "Au programme : traduction de documents, formations dans les organismes, quatre soirées d'accueil et un projet d'accompagnement par les pairs avec interprétariat.",
+    "En 2026, le projet a mobilisé de 10 à 15 bénévoles et attiré en moyenne 50 participants par soirée d'accueil."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "25 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:26:52.200Z",
+   "jetons": {
+    "entree": 4469,
+    "sortie": 421
+   }
+  },
+  {
+   "id": "PQ2026-019.pdf",
+   "numero": "PQ2026-019",
+   "date": "2026-12-16",
+   "unite": "Prévention et qualité du milieu",
+   "objet": "Versement d'une contribution financière de 10 000 $ à Les logiciels RévolvAir inc. dans le cadre du projet citoyen Limoil'Air",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PQ2026-019.pdf",
+   "puces": [
+    "La Ville verse 10 000 $ à l'entreprise Les logiciels RévolvAir inc. pour le projet citoyen Limoil'Air.",
+    "L'argent sert à entretenir et faire fonctionner un réseau de 14 capteurs de particules fines installés sur des bâtiments municipaux du quartier Limoilou.",
+    "Les capteurs mesurent différents polluants et les données sont consultables sur une plateforme en ligne.",
+    "La Ville soutient ce projet depuis 2022 et prête ses bâtiments pour y installer les capteurs.",
+    "Les fonds proviennent du règlement d'emprunt R.V.Q. 3155 lié au suivi de la qualité de l'air.",
+    "Le comité exécutif a adopté la décision (résolution CE-2026-1565)."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "10 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:26:56.482Z",
+   "jetons": {
+    "entree": 3037,
+    "sortie": 367
+   }
+  },
+  {
+   "id": "IN2026-018.pdf",
+   "numero": "IN2026-018",
+   "date": "2026-12-16",
+   "unite": "Ingénierie",
+   "objet": "Conclusion d'une entente entre la Ville de Québec et le ministère de la Défense nationale relative à la délivrance à ce dernier d'une licence complète d'utilisateur des données de photographies aériennes aérotriangulation et production de l'orthoimage ainsi que l'acquisition de données LiDAR",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/IN2026-018.pdf",
+   "puces": [
+    "La Ville de Québec signe une entente avec le ministère de la Défense nationale pour lui donner une licence complète d'utilisation de ses données aériennes : photographies, aérotriangulation, orthoimage et données LiDAR.",
+    "Les données visées couvrent le secteur de la base militaire de Valcartier.",
+    "Le ministère paiera 69 500 $ (plus taxes) à la Ville pour cette licence.",
+    "La somme ira au fonds général de la Ville.",
+    "Les données avaient été captées par le Groupe PHB, qui a survolé l'agglomération de Québec (environ 700 km²) et la base de Valcartier (222 km²).",
+    "Le gouvernement du Québec a autorisé l'entente par un décret publié dans la Gazette officielle le 8 juillet 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "69 500 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:26:56.642Z",
+   "jetons": {
+    "entree": 7466,
+    "sortie": 366
+   }
+  },
+  {
+   "id": "CU2026-099.pdf",
+   "numero": "CU2026-099",
+   "date": "2026-12-16",
+   "unite": "Culture et patrimoine",
+   "objet": "Versement de subventions totalisant la somme de 128 000 $ à trois initiatives de diffusion culturelle dans différents arrondissements de Québec",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CU2026-099.pdf",
+   "puces": [
+    "La Ville verse 128 000 $ en subventions à trois organismes culturels pour des activités offertes dans les arrondissements.",
+    "La Vierge Folle reçoit 40 000 $ pour les Contes à passer le temps : 8 représentations gratuites dans les 4 arrondissements hors du centre-ville, en plus de 20 représentations à la Maison Chevalier durant le temps des fêtes.",
+    "La Charpente des fauves reçoit 35 000 $ pour Théâtre en quartiers 2027 : une douzaine de représentations gratuites dans des parcs de proximité et des camps de jour du Programme Vacances-Été.",
+    "Les Malchaussées reçoivent 53 000 $ pour Les corps orchestres, un atelier de musique corporelle qui rejoindra 2 000 enfants à l'été 2027 dans les camps de jour réguliers, adaptés et de francisation.",
+    "Le projet des Malchaussées a été choisi par un jury à la suite de l'appel Projets culturels pour les camps de jour.",
+    "Le financement provient de deux règlements d'emprunt (88 000 $ et 25 000 $) et du budget de fonctionnement du Service de la culture et du patrimoine (15 000 $)."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "128 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:26:59.072Z",
+   "jetons": {
+    "entree": 5314,
+    "sortie": 519
+   }
+  },
+  {
+   "id": "CU2026-100.pdf",
+   "numero": "CU2026-100",
+   "date": "2026-12-16",
+   "unite": "Culture et patrimoine",
+   "objet": "Versement de subventions totalisant une somme maximale de 18 500 $ au Théâtre du Trident",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/CU2026-100.pdf",
+   "puces": [
+    "La Ville verse au Théâtre du Trident des subventions totalisant au maximum 18 500 $.",
+    "16 000 $ serviront à soutenir un entrepôt collectif que l'organisme coordonne et qui regroupe une quinzaine de compagnies de théâtre et d'autres disciplines.",
+    "2 500 $ financeront une mission de prospection en France et en Belgique, du 23 janvier au 2 février 2027, pour préparer des coproductions et des tournées.",
+    "Les 16 000 $ proviennent du budget de fonctionnement du Service de la culture et du patrimoine; les 2 500 $ viennent de l'Entente de développement culturel avec le gouvernement du Québec.",
+    "Le Théâtre du Trident présente chaque année cinq productions et au moins une centaine de représentations au Grand Théâtre de Québec, devant environ 50 000 spectateurs.",
+    "La Ville lui avait déjà versé 161 000 $ en 2024, 173 000 $ en 2025 et 153 000 $ en 2026."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "18 500 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:26:58.093Z",
+   "jetons": {
+    "entree": 3687,
+    "sortie": 451
+   }
+  },
+  {
+   "id": "PA2026-165.pdf",
+   "numero": "PA2026-165",
+   "date": "2026-12-16",
+   "unite": "Planification de l'aménagement et de l'environnement",
+   "objet": "Conclusion d'un protocole d'entente concernant le partage de données géomatiques de la Ville de Québec à la Communauté métropolitaine de Québec dans le cadre de la consultation et de la validation territoriale de la cartographie des zones inondables",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PA2026-165.pdf",
+   "puces": [
+    "La Ville de Québec va transmettre des données cartographiques à la Communauté métropolitaine de Québec (CMQuébec), qui a reçu du ministère de l'Environnement le mandat de tracer les limites des zones inondables.",
+    "Quatre cours d'eau de l'agglomération de Québec sont visés : les rivières Montmorency, Beauport, Jaune et du Cap Rouge.",
+    "Les données partagées incluent les empreintes de bâtiments, des données du rôle d'évaluation sans renseignements nominatifs, les égouts pluviaux et unitaires, les bassins de drainage, les exutoires pluviaux, les ouvrages d'art et les événements d'inondation et d'embâcle.",
+    "Les données restent la propriété de la Ville et seront consultables seulement par des personnes autorisées, dans un visualiseur cartographique à accès restreint.",
+    "La période de consultation s'étend du 25 novembre 2026 au 25 février 2027; à l'échéance, la CMQuébec doit détruire ou remettre les données et fournir une attestation écrite de destruction.",
+    "Le partage se fait gratuitement : aucun impact financier pour la Ville."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:04.546Z",
+   "jetons": {
+    "entree": 7300,
+    "sortie": 493
+   }
+  },
+  {
+   "id": "RH2026-1011.pdf",
+   "numero": "RH2026-1011",
+   "date": "2026-12-16",
+   "unite": "Ressources humaines",
+   "objet": "Modification au contrat d'engagement entre la Ville de Québec et monsieur Normand Côté",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/RH2026-1011.pdf",
+   "puces": [
+    "La Ville prolonge d'un an le contrat de monsieur Normand Côté, chauffeur et accompagnateur remplaçant au Cabinet du maire.",
+    "Le contrat couvre la période du 1er janvier au 31 décembre 2027 et ne peut pas être renouvelé automatiquement.",
+    "Son salaire passe de 30,16 $ à 33,27 $ de l'heure, une hausse de 10,3 %, pour s'aligner sur celui du premier chauffeur.",
+    "Il demeure employé temporaire sur appel, selon les besoins du Cabinet du maire, sans gratification pour avantages sociaux prévue au contrat.",
+    "Les fonds, incluant les avantages sociaux, proviennent du budget de la Direction générale.",
+    "Le comité exécutif doit approuver la modification, validée par le Service des affaires juridiques."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "33,27 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:05.500Z",
+   "jetons": {
+    "entree": 3433,
+    "sortie": 471
+   }
+  },
+  {
+   "id": "LS2026-319.pdf",
+   "numero": "LS2026-319",
+   "date": "2026-12-16",
+   "unite": "Loisirs, sports et vie communautaire",
+   "objet": "Versement d'une subvention de 5 000 $ à l'organisme Projet Intervention Prostitution Québec inc. pour la poursuite de son projet de soins vétérinaires",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/LS2026-319.pdf",
+   "puces": [
+    "La Ville de Québec verse 5 000 $ à l'organisme Projet Intervention Prostitution Québec inc. (PIPQ), situé au 535, rue des Oblats.",
+    "L'argent sert à poursuivre un projet qui paie des soins vétérinaires pour les animaux de personnes en situation de précarité accompagnées par l'organisme.",
+    "Le projet avait débuté comme projet pilote, soutenu par une première subvention de 5 000 $ en 2026; plus d'une douzaine de personnes en ont bénéficié la première année.",
+    "L'organisme devra mentionner la contribution de la Ville dans ses publications officielles.",
+    "L'organisme devra remettre une reddition de comptes : description et évaluation des activités, plus un bilan financier.",
+    "La somme provient du budget de fonctionnement du Service des loisirs, des sports et de la vie communautaire, de compétence d'agglomération."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "5 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:04.998Z",
+   "jetons": {
+    "entree": 3926,
+    "sortie": 531
+   }
+  },
+  {
+   "id": "DE2026-466.pdf",
+   "numero": "DE2026-466",
+   "date": "2026-12-16",
+   "unite": "Développement économique et grands projets",
+   "objet": "Entente entre la Ville de Québec et Nine Dots Studio inc., relative au versement d'une subvention maximale de 250 000 $, dans le cadre du volet Capitale-Innovation de la Vision entrepreneuriale 2030, pour réaliser le projet « Mise en marché du jeu vidéo Outward 2 »",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/DE2026-466.pdf",
+   "puces": [
+    "La Ville de Québec verse une subvention d'au plus 250 000 $ au studio de jeux vidéo Nine Dots Studio inc., établi dans le quartier Saint-Roch (arrondissement de La Cité-Limoilou).",
+    "L'argent sert à la mise en marché du jeu vidéo Outward 2 : publicité, vidéos, relations de presse, influenceurs, musique, édition collectionneur et présence sur Steam.",
+    "Le projet coûte 542 000 $ au total; l'entreprise fournit les 292 000 $ restants.",
+    "Selon la fiche de projet, l'entreprise compte 30 emplois et prévoit en créer 4 nouveaux.",
+    "La subvention vient du volet Capitale-Innovation de la Vision entrepreneuriale Québec 2030, qui accorde jusqu'à 500 000 $ par projet, pour un maximum de 50 % des dépenses admissibles.",
+    "Le comité d'analyse de la Vision entrepreneuriale a donné un avis favorable le 17 novembre 2026; la décision revient au conseil d'agglomération de Québec.",
+    "Le suivi du projet se fera au moyen d'un formulaire de retombées économiques."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "250 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:05.184Z",
+   "jetons": {
+    "entree": 7722,
+    "sortie": 510
+   }
+  },
+  {
+   "id": "PA2026-164.pdf",
+   "numero": "PA2026-164",
+   "date": "2026-12-16",
+   "unite": "Planification de l'aménagement et de l'environnement",
+   "objet": "Conclusion d'un protocole d'entente entre la Ville de Québec et la Communauté métropolitaine de Québec concernant l'accès temporaire aux modèles hydrodynamiques de cette dernière dans le cadre de la consultation et de la validation territoriale de la cartographie des zones inondables",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PA2026-164.pdf",
+   "puces": [
+    "La Ville de Québec signe une entente avec la Communauté métropolitaine de Québec (CMQuébec) pour obtenir un accès temporaire aux modèles hydrodynamiques servant à tracer les zones inondables.",
+    "Quatre cours d'eau de l'agglomération sont visés : les rivières Montmorency, Beauport, Jaune et du Cap Rouge.",
+    "L'accès est gratuit : la décision n'entraîne aucun impact financier pour la Ville.",
+    "La Ville analysera les données et transmettra ses commentaires techniques à la CMQuébec pendant une période de consultation de 90 jours.",
+    "Les cartes et données restent préliminaires et confidentielles : elles ne peuvent pas être rendues publiques avant d'être approuvées par la ministre de l'Environnement.",
+    "À la fin de l'entente, la Ville doit détruire ou retourner les données et en fournir une attestation à la CMQuébec.",
+    "C'est la CMQuébec qui a reçu du ministère de l'Environnement, le 27 juillet 2026, la responsabilité d'établir les limites des zones inondables."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:11.087Z",
+   "jetons": {
+    "entree": 7714,
+    "sortie": 475
+   }
+  },
+  {
+   "id": "RH2026-1012.pdf",
+   "numero": "RH2026-1012",
+   "date": "2026-12-16",
+   "unite": "Ressources humaines",
+   "objet": "Modification au contrat d'engagement entre la Ville de Québec et monsieur Alain Perreault",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/RH2026-1012.pdf",
+   "puces": [
+    "La Ville prolonge d'un an le contrat d'Alain Perreault, chauffeur et accompagnateur remplaçant au Cabinet du maire.",
+    "Le contrat couvre la période du 1er janvier au 31 décembre 2027 et ne peut pas être renouvelé automatiquement.",
+    "Son salaire passe de 32,30 $ à 33,27 $ l'heure, une hausse de 3 %.",
+    "Il demeure un employé temporaire sur appel, selon les besoins du Cabinet du maire, sans gratification pour avantages sociaux au contrat.",
+    "Les fonds nécessaires, avantages sociaux inclus, proviennent du budget de la Direction générale."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "33,27 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:10.297Z",
+   "jetons": {
+    "entree": 3399,
+    "sortie": 331
+   }
+  },
+  {
+   "id": "RH2026-948.pdf",
+   "numero": "RH2026-948",
+   "date": "2026-12-16",
+   "unite": "Ressources humaines",
+   "objet": "Nomination d'un fiduciaire désigné par l'employeur au comité de retraite du Régime de retraite des cadres de la Ville de Québec",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/RH2026-948.pdf",
+   "puces": [
+    "La Ville nomme Julien Lefrançois, greffier et directeur du Service du greffe et des archives, comme fiduciaire représentant l'employeur au comité de retraite du Régime de retraite des cadres.",
+    "Son mandat court du 1er janvier 2027 au 23 février 2029.",
+    "Il remplace Mario Blanchette, dont le mandat se termine à la fin décembre 2026 au lieu du 23 février 2029.",
+    "Le règlement du régime prévoit cinq fiduciaires désignés par l'employeur au comité de retraite.",
+    "Le document n'indique aucun impact financier."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:09.712Z",
+   "jetons": {
+    "entree": 2586,
+    "sortie": 298
+   }
+  },
+  {
+   "id": "GM2026-013.pdf",
+   "numero": "GM2026-013",
+   "date": "2026-12-16",
+   "unite": "Gestion des matières résiduelles et valorisation",
+   "objet": "Non-renouvellement du contrat de collaboration pour la commercialisation de la vapeur entre la Ville de Québec et Énergir, chaleur et climatisation urbaines, S.E.C. (ÉCCU)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/GM2026-013.pdf",
+   "puces": [
+    "La Ville de Québec décide de ne pas renouveler son contrat avec Énergir, chaleur et climatisation urbaines (ÉCCU), conclu en 2023 pour vendre la vapeur produite par le Complexe de valorisation énergétique.",
+    "Le contrat prend fin le 31 décembre 2027. Sans avis écrit, il se serait renouvelé automatiquement pour cinq ans aux mêmes conditions.",
+    "L'avis doit parvenir à ÉCCU au plus tard le 31 décembre 2026, par courrier papier avec preuve de réception et par courriel.",
+    "Le directeur du Service de la gestion des matières résiduelles et de la valorisation est autorisé à transmettre cet avis.",
+    "Les contrats de vente d'énergie déjà signés avec des clients restent en vigueur jusqu'à leur échéance, incluant leurs renouvellements.",
+    "Le contrat prévoit aussi des modalités de rachat des installations d'ÉCCU à leur valeur non amortie, selon les circonstances.",
+    "Aucun déboursé n'est autorisé par cette décision; les effets financiers restent à évaluer. La Ville dit pouvoir poursuivre les discussions avec ÉCCU en vue d'une nouvelle entente."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:12.186Z",
+   "jetons": {
+    "entree": 7803,
+    "sortie": 528
+   }
+  },
+  {
+   "id": "LS2026-314.pdf",
+   "numero": "LS2026-314",
+   "date": "2026-12-16",
+   "unite": "Loisirs, sports et vie communautaire",
+   "objet": "Versement d'une subvention de 22 736 $ à l'organisme La Marée des Mots pour la réalisation du projet Ateliers de francisation communautaire à Beauport, visant l'intégration en français des personnes immigrantes dans l'arrondissement de Beauport",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/LS2026-314.pdf",
+   "puces": [
+    "La Ville verse 22 736 $ à l'organisme La Marée des Mots pour des ateliers de francisation dans l'arrondissement de Beauport.",
+    "L'argent finance deux séries de 35 ateliers hebdomadaires de deux heures : un atelier d'intégration en français et un atelier du soir pour les personnes immigrantes qui travaillent.",
+    "Les participants feront aussi des sorties dans le quartier (friperies, commerces, épiceries) pour se familiariser avec le milieu et ses ressources.",
+    "Le projet coûte 25 010 $ au total; la Ville paie environ 90 %, l'organisme n'ayant aucune autre source de financement pour ce projet.",
+    "La subvention est inférieure à celle de l'an dernier (24 242 $) parce qu'il y aura 35 semaines d'activités au lieu de 37.",
+    "L'organisme devra remettre un bilan des activités, un bilan financier et montrer la contribution de la Ville dans ses publications.",
+    "L'an dernier, le projet a rejoint 25 personnes immigrantes peu ou pas scolarisées."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "22 736 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:17.318Z",
+   "jetons": {
+    "entree": 4688,
+    "sortie": 473
+   }
+  },
+  {
+   "id": "DE2026-363.pdf",
+   "numero": "DE2026-363",
+   "date": "2026-12-16",
+   "unite": "Développement économique et grands projets",
+   "objet": "Acquisition, de gré à gré ou par expropriation, à des fins municipales, d'une servitude sur une partie d'une ruelle, connue et désignée comme étant une partie du lot 1 317 739 du cadastre du Québec, circonscription foncière de Québec, relativement au projet de Réseau structurant de transport en comm",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/DE2026-363.pdf",
+   "puces": [
+    "La Ville veut obtenir une servitude permanente sur une partie d'une ruelle du quartier Limoilou, près de la rue des Frênes Est et de la 1re Avenue (arrondissement de La Cité-Limoilou).",
+    "La servitude couvre environ 213,10 mètres carrés et servira à déplacer des conduits et réseaux d'utilités publiques pour le projet de tramway TramCité.",
+    "La Ville peut acquérir cette servitude de gré à gré ou, si nécessaire, par expropriation.",
+    "Le Service des affaires juridiques est autorisé à lancer les démarches, et à s'en désister si le projet n'a plus besoin de la servitude.",
+    "La Division de l'arpentage préparera les plans et la description technique du terrain visé.",
+    "L'argent provient du règlement d'emprunt R.A.V.Q. 1342 lié au réseau structurant de transport en commun.",
+    "Le terrain n'est pas inscrit au rôle d'évaluation, puisqu'il s'agit d'une ruelle."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:18.189Z",
+   "jetons": {
+    "entree": 5330,
+    "sortie": 446
+   }
+  },
+  {
+   "id": "LS2026-318.pdf",
+   "numero": "LS2026-318",
+   "date": "2026-12-16",
+   "unite": "Loisirs, sports et vie communautaire",
+   "objet": "Versement d'une subvention de 20 000 $ à l'organisme Service d'entraide Basse-Ville inc. pour la poursuite du projet collectif Cohabitons Saint-Sauveur",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/LS2026-318.pdf",
+   "puces": [
+    "La Ville verse 20 000 $ à l'organisme Service d'entraide Basse-Ville inc. pour poursuivre le projet Cohabitons Saint-Sauveur.",
+    "Le projet, mené avec la Table itinérance Saint-Sauveur, emploie depuis 2025 un agent de cohésion sociale qui intervient dans le quartier Saint-Sauveur.",
+    "Cet agent fait de la médiation entre les personnes en situation d'itinérance ou de marginalisation, les résidents, les commerçants, les organismes et les institutions.",
+    "La prochaine phase poursuit le travail de proximité, la médiation, l'accompagnement et la sensibilisation, à partir du portrait des tensions réalisé en première phase.",
+    "L'organisme devra mentionner la contribution de la Ville dans ses publications officielles.",
+    "L'organisme devra remettre un bilan des activités et un bilan financier au 15 octobre 2027.",
+    "L'argent provient du budget de fonctionnement du Service des loisirs, des sports et de la vie communautaire."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "20 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:18.128Z",
+   "jetons": {
+    "entree": 4050,
+    "sortie": 458
+   }
+  },
+  {
+   "id": "RH2026-1010.pdf",
+   "numero": "RH2026-1010",
+   "date": "2026-12-16",
+   "unite": "Ressources humaines",
+   "objet": "Approbation de la prolongation du contrat d'engagement entre la Ville de Québec et monsieur Jean Comeau (16568)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/RH2026-1010.pdf",
+   "puces": [
+    "La Ville prolonge le contrat de Jean Comeau comme expert-conseil au Bureau pivot du tramway de Québec.",
+    "Le contrat, qui se terminait le 18 décembre 2026, est prolongé du 19 décembre 2026 au 30 juin 2027.",
+    "Il est payé 80 $ l'heure, plus une gratification de 15 % qui remplace les avantages sociaux (vacances, jours fériés, assurance collective).",
+    "Il doit suivre l'échéancier des activités de la Ville dans le projet de tramway, en tenant compte des travaux de CDPQ Infra et des services municipaux.",
+    "L'argent vient du règlement d'emprunt R.A.V.Q.1342 sur le réseau structurant de transport en commun.",
+    "Les autres clauses du contrat restent les mêmes."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "80 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:16.839Z",
+   "jetons": {
+    "entree": 3650,
+    "sortie": 375
+   }
+  },
+  {
+   "id": "LS2026-311.pdf",
+   "numero": "LS2026-311",
+   "date": "2026-12-16",
+   "unite": "Loisirs, sports et vie communautaire",
+   "objet": "Appui au Cégep Limoilou pour son projet de réfection et mise aux normes de sa piscine intérieure, dans le cadre du Programme de soutien aux infrastructures sportives et récréatives scolaires et d'enseignement supérieur du ministère de l'Éducation",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/LS2026-311.pdf",
+   "puces": [
+    "La Ville appuie le Cégep Limoilou dans sa demande d'aide financière au ministère de l'Éducation pour la réfection et la mise aux normes de sa piscine intérieure.",
+    "Cet appui n'engage aucune somme de la Ville : aucune contribution aux travaux.",
+    "Les travaux visés comprennent l'étanchéité et la finition du bassin, le remplacement des équipements de filtration et de traitement de l'eau, ainsi qu'une nouvelle mezzanine avec salle multifonctionnelle et accessibilité universelle.",
+    "Le projet est déjà réalisé; l'appui sert à finaliser le dossier administratif du Cégep.",
+    "Le programme du ministère peut couvrir jusqu'à 66 % des coûts pour les cégeps.",
+    "La Ville s'engage à conclure une entente de service avec le Cégep pour que la piscine soit accessible à la population et aux organismes reconnus, à condition d'obtenir des heures d'utilisation répondant à ses besoins.",
+    "L'entente d'utilisation, en négociation, prévoit des tarifs n'excédant pas ceux du marché."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:23.405Z",
+   "jetons": {
+    "entree": 3348,
+    "sortie": 482
+   }
+  },
+  {
+   "id": "LS2026-317.pdf",
+   "numero": "LS2026-317",
+   "date": "2026-12-16",
+   "unite": "Loisirs, sports et vie communautaire",
+   "objet": "Versement d'une subvention de 58 425 $ à l'organisme Projet L.U.N.E pour la poursuite de son projet, dans le cadre de l'appel de projets visant à améliorer l'accès à des services de base",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/LS2026-317.pdf",
+   "puces": [
+    "La Ville verse 58 425 $ à l'organisme Projet L.U.N.E pour poursuivre son projet d'accès aux services de base.",
+    "L'organisme offre une douche, des produits d'hygiène et un vestiaire (vêtements, bottes, manteaux) aux femmes en situation d'itinérance, à ses locaux du 79, boulevard Charest Est.",
+    "Le projet ajoute environ 25 heures d'intervention par semaine et permet à des femmes d'acquérir une expérience de paire aidante.",
+    "Dans la dernière année, plus de 200 personnes ont utilisé les services, pour près de 1 300 visites, et 20 paires aidantes ont fait des quarts de trois heures.",
+    "La subvention passe de 55 875 $ (2024) à 57 110 $ (2025) puis à 58 425 $; la hausse couvre l'augmentation des salaires.",
+    "L'organisme doit mentionner la contribution de la Ville dans ses publications et remettre un bilan d'activités et un bilan financier d'ici le 15 octobre 2027."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "58 425 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:23.530Z",
+   "jetons": {
+    "entree": 4037,
+    "sortie": 462
+   }
+  },
+  {
+   "id": "RC2026-011.pdf",
+   "numero": "RC2026-011",
+   "date": "2026-12-16",
+   "unite": "Relations citoyennes et communications",
+   "objet": "Versement de subventions annuelles de fonctionnement aux conseils de quartier pour l'année 2027",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/RC2026-011.pdf",
+   "puces": [
+    "La Ville verse 56 650 $ au total en subventions de fonctionnement aux 32 conseils de quartier pour l'année 2027.",
+    "Chaque conseil reçoit au maximum 2 500 $, selon ce qu'il lui manque pour renflouer son budget.",
+    "L'argent sert à rembourser les frais d'administration, de secrétariat et de représentation des conseils.",
+    "Dix conseils touchent le maximum de 2 500 $, dont Loretteville, Montcalm, Vanier, Saint-Michel, Maizerets et Vieux-Moulin.",
+    "Le conseil de quartier de Saint-Émile ne reçoit rien cette année, aucune subvention n'étant nécessaire.",
+    "Les montants les plus bas vont à Duberger-Les Saules (350 $) et Des Châtels (500 $).",
+    "Le comité exécutif a adopté la décision le 9 décembre 2026 (résolution CE-2026-1566)."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "56 650 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:23.575Z",
+   "jetons": {
+    "entree": 3800,
+    "sortie": 422
+   }
+  },
+  {
+   "id": "DE2026-431.pdf",
+   "numero": "DE2026-431",
+   "date": "2026-12-16",
+   "unite": "Développement économique et grands projets",
+   "objet": "Approbation du budget de fonctionnement et adoption du Règlement sur la cotisation imposée aux membres de la Société de développement commercial Saint-Sauveur, pour l'exercice financier 2027 (R.V.Q. 3601)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/DE2026-431.pdf",
+   "puces": [
+    "La Ville approuve le budget 2027 de la Société de développement commercial (SDC) Saint-Sauveur, qui totalise 455 271 $ en revenus comme en dépenses.",
+    "De cette somme, 114 051 $ proviendront des cotisations des commerces situés dans le district de la SDC, dans le quartier Saint-Sauveur.",
+    "La cotisation est calculée à 4,27 $ par mètre carré occupé, avec un minimum de 425 $ et un maximum de 1034 $ par membre.",
+    "Les organismes à but non lucratif paieront 152 $, et les commerces hors district qui adhèrent volontairement, 351,75 $.",
+    "La TPS et la TVQ s'ajoutent à la cotisation, payable 30 jours après l'envoi de l'avis; les retards portent intérêt et pénalité.",
+    "Un commerçant a 60 jours après l'envoi du compte pour demander une correction de la superficie de son établissement.",
+    "Le Service des finances de la Ville percevra les cotisations."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "455 271 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:24.041Z",
+   "jetons": {
+    "entree": 5814,
+    "sortie": 445
+   }
+  },
+  {
+   "id": "RH2026-995.pdf",
+   "numero": "RH2026-995",
+   "date": "2026-12-16",
+   "unite": "Ressources humaines",
+   "objet": "Réorganisation du Service des relations citoyennes et des communications",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/RH2026-995.pdf",
+   "puces": [
+    "La Ville réorganise son Service des relations citoyennes et des communications : le nombre de divisions passe de cinq à trois.",
+    "Elle abolit la Division des communications pour le tramway de Québec et transfère ses activités à la Division des communications publiques et organisationnelles.",
+    "Elle abolit aussi la Division multimédia et édition; le graphisme, la photo, la vidéo et l'imprimerie sont regroupés dans une nouvelle Section multimédia et édition.",
+    "Trois nouvelles sections sont créées : services 311 (avec les comptoirs de service), participation publique, et relation client et Web.",
+    "Trois sections changent de nom et quatre postes de directeur de division sont fusionnés en un seul emploi; un poste vacant de directeur est aboli.",
+    "La réorganisation se fait dans le budget actuel du service, sans création nette de poste et sans changement de l'effectif global."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:28.889Z",
+   "jetons": {
+    "entree": 6627,
+    "sortie": 396
+   }
+  },
+  {
+   "id": "LS2026-307.pdf",
+   "numero": "LS2026-307",
+   "date": "2026-12-16",
+   "unite": "Loisirs, sports et vie communautaire",
+   "objet": "Versement de plusieurs subventions dans le cadre du « Programme de soutien financier aux athlètes et clubs sportifs » qui participent à des compétitions canadiennes ou internationales",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/LS2026-307.pdf",
+   "puces": [
+    "La Ville verse 4 150 $ en subventions à sept athlètes et un club sportif qui ont participé à des compétitions hors Québec ou hors Canada.",
+    "Les montants sont de 400 $ par athlète pour une compétition ailleurs au Canada et de 600 $ pour une compétition à l'étranger.",
+    "Le Club d'Escrime Estoc de Québec reçoit 750 $ pour la Coupe Canada 2, à Richmond en Colombie-Britannique.",
+    "Les compétitions visées se sont tenues entre mai et novembre 2026 : natation artistique, tennis, BMX, baseball, canoë-kayak et escrime.",
+    "L'argent vient du budget de fonctionnement du Service des loisirs, des sports et de la vie communautaire.",
+    "Les demandes au programme sont analysées trois fois par année, en mai, en août et en décembre."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "4 150 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:29.922Z",
+   "jetons": {
+    "entree": 4286,
+    "sortie": 395
+   }
+  },
+  {
+   "id": "LS2026-315.pdf",
+   "numero": "LS2026-315",
+   "date": "2026-12-16",
+   "unite": "Loisirs, sports et vie communautaire",
+   "objet": "Versement d'une subvention de 25 000 $ à l'organisme Centre R.I.R.E. 2000 pour la réalisation du projet Francisation communautaire et caravane linguistique multiaction, visant à renforcer l'apprentissage du français chez les personnes immigrantes allophones résidant sur le territoire de la ville de",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/LS2026-315.pdf",
+   "puces": [
+    "La Ville de Québec verse 25 000 $ au Centre R.I.R.E. 2000 pour un projet de francisation destiné aux personnes immigrantes allophones de la ville.",
+    "Le projet vise à rejoindre entre 200 et 250 personnes : adultes allophones, personnes isolées, parents au foyer, travailleurs aux horaires atypiques.",
+    "Au menu : ateliers de cuisine, club de lecture et balados, jumelage linguistique, ateliers de conversation et d'écriture, sorties culturelles et une caravane linguistique mobile dans les quartiers.",
+    "Le projet coûte 71 438 $ au total; la subvention de la Ville couvre environ 35 % de la facture.",
+    "C'est une deuxième année de financement : la Ville avait déjà versé 25 000 $ pour le même projet.",
+    "L'an dernier, le projet a rejoint 54 participants en groupes et 11 autres dans des habitations à loyer modique (HLM).",
+    "L'organisme devra remettre un bilan des activités, un bilan financier et afficher la contribution de la Ville dans ses publications."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "25 000 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:30.282Z",
+   "jetons": {
+    "entree": 4906,
+    "sortie": 476
+   }
+  },
+  {
+   "id": "AP2026-398.pdf",
+   "numero": "AP2026-398",
+   "date": "2026-12-16",
+   "unite": "Approvisionnements",
+   "objet": "Adjudication d'un contrat à commandes pour des travaux d'entretien de ventilation, de chauffage et de climatisation - Complexe de valorisation énergétique (Appel d'offres public 96650)",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/AP2026-398.pdf",
+   "puces": [
+    "La Ville confie à l'entreprise Ferblanterie Laro D.C. inc., de Sainte-Catherine-de-la-Jacques-Cartier, l'entretien des systèmes de chauffage, de ventilation et de climatisation du Complexe de valorisation énergétique, dans l'arrondissement de La Cité-Limoilou.",
+    "Le contrat court de la date d'adjudication jusqu'au 31 octobre 2027, avec une possibilité de quatre renouvellements d'un an, indexés selon l'indice des prix à la consommation.",
+    "La dépense autorisée atteint 282 820 $ avant taxes pour la première période, et jusqu'à 1 414 100 $ avant taxes si tous les renouvellements sont exercés.",
+    "Des travaux pourront aussi être faits à la Cité Verte, où la Ville est propriétaire de la centrale de collecte pneumatique des matières résiduelles, ainsi que sur ses sites d'enfouissement.",
+    "Le fournisseur fera notamment la vérification et la réparation d'équipements, le nettoyage ou le remplacement des filtres à air, l'installation de nouveaux appareils et des rapports d'inspection.",
+    "Quatre soumissions ont été reçues; celle retenue est la plus basse, 26,4 % sous l'estimation du service demandeur (384 060 $ avant taxes).",
+    "Les sommes pour 2027 à 2031 restent conditionnelles à l'approbation des budgets de ces années."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "282 820 $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:31.210Z",
+   "jetons": {
+    "entree": 4787,
+    "sortie": 606
+   }
+  },
+  {
+   "id": "DG2026-049.pdf",
+   "numero": "DG2026-049",
+   "date": "2026-12-16",
+   "unite": "Direction générale",
+   "objet": "Convention de subvention entre le ministre responsable de la région de la Capitale-Nationale et la Ville de Québec relative au versement du montant de 7 M $ pour l'exercice financier 2026, prévu à Entente pour appuyer le rôle joué par la Ville de Québec à titre de capitale nationale du 16 janvier 20",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/DG2026-049.pdf",
+   "puces": [
+    "La Ville de Québec signe une convention avec le ministre responsable de la région de la Capitale-Nationale pour recevoir 7 M $ du gouvernement du Québec pour l'exercice financier 2026.",
+    "Cet argent provient de l'Entente de 2009 qui appuie le rôle de Québec comme capitale nationale; cette entente prévoyait 12 M $ par année à partir de 2009, mais la Ville reçoit 7 M $ par année depuis 2018.",
+    "Le montant de 7 M $ ira au fonds général de la Ville.",
+    "Depuis 2024, le gouvernement exige une convention signée chaque année avant de verser la subvention; celle-ci ne couvre que l'année 2026.",
+    "La Ville doit rendre compte de l'utilisation de l'argent dans les trois mois suivant l'adoption de son budget et rembourser toute portion non utilisée.",
+    "L'argent ne peut pas servir à payer le service de la dette ni à rembourser des emprunts.",
+    "La Ville poursuit ses démarches auprès du gouvernement pour obtenir les sommes prévues à l'entente lors des prochains exercices financiers."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": "7 M $",
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:37.016Z",
+   "jetons": {
+    "entree": 7499,
+    "sortie": 489
+   }
+  },
+  {
+   "id": "IN2026-019.pdf",
+   "numero": "IN2026-019",
+   "date": "2026-12-16",
+   "unite": "Ingénierie",
+   "objet": "Autorisation à transmettre une demande de report de l'application d'une norme de débordement supplémentaire auprès du ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Protection de la biodiversité, de la Faune et des Parcs, conformément aux obligations découlant de",
+   "pdf": "https://gpddocs.ville.quebec.qc.ca/gpdblob/IN2026-019.pdf",
+   "puces": [
+    "La Ville demande à Québec (ministère de l'Environnement) de reporter au 31 décembre 2030 la date limite pour respecter une norme sur les débordements d'eaux usées.",
+    "La demande vise cinq ouvrages de surverse du réseau Est : U420, U225, U051, U430 et U442.",
+    "L'échéance actuelle est le 31 décembre 2026, mais certains travaux correcteurs ne seront pas terminés à temps.",
+    "La Ville invoque l'ajout de débit résidentiel dû à la construction de nouvelles résidences comme motif du report.",
+    "Le report viserait à réaliser les travaux compensatoires sans que la Ville reçoive de pénalité.",
+    "Le comité exécutif autorise la directrice du Service de l'ingénierie à signer le formulaire de demande.",
+    "Le document indique aucun impact financier."
+   ],
+   "sansContenuSubstantiel": false,
+   "montantPrincipal": null,
+   "genereParIA": true,
+   "modele": "claude-opus-5",
+   "genereLe": "2026-12-19T14:27:36.663Z",
+   "jetons": {
+    "entree": 3384,
+    "sortie": 383
+   }
+  },
   {
    "id": "TM2026-289.pdf",
    "numero": "TM2026-289",
