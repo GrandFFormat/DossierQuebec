@@ -2,7 +2,7 @@
 > dossiervillelevis@0.1.0 refresh
 > node scripts/refresh.js
 
-Code : commit b805731 — Node v22.24.0
+Code : commit 0736c45 — Node v22.24.0
 
 === Syntaxe du JavaScript du site ===
 
@@ -23,7 +23,7 @@ https://levis-website-resources.s3.bhs.io.cloud.ovh.net/robots.txt : HTTP 403 Fo
 
 === Calendrier des séances ===
 84 séance(s) en 2026 écrites dans data/seances.json.
-  CAD     12 séances, 8 avec procès-verbal
+  CAD     12 séances, 9 avec procès-verbal
   CV      22 séances, 21 avec procès-verbal
   CACCO   12 séances, 10 avec procès-verbal
   CE      26 séances, 26 avec procès-verbal
@@ -31,18 +31,15 @@ https://levis-website-resources.s3.bhs.io.cloud.ovh.net/robots.txt : HTTP 403 Fo
 ⚠ 3 entrée(s) sans instance reconnue : Forum citoyen : contribuez à l’avenir de Lévis | Forum citoyen : contribuez à l’avenir de Lévis | Forum citoyen : contribuez à l’avenir de Lévis
 
 === Décisions de l'année ===
-CV_2026-12-15 : 21 pages, 48 résolutions, 34 liées à un sommaire, 3 vote(s) nominal(aux)
-CV_2026-12-15_EXTRA : 3 pages, 11 résolutions, 2 liées à un sommaire, 0 vote(s) nominal(aux)
-CE_2026-12-08_EXTRA : 7 pages, 16 résolutions, 13 liées à un sommaire, 0 vote(s) nominal(aux)
-CV_2026-11-24 : 14 pages, 41 résolutions, 23 liées à un sommaire, 0 vote(s) nominal(aux)
+CAD_2026-11-25 : 10 pages, 20 résolutions, 0 liées à un sommaire, 0 vote(s) nominal(aux)
 
-2612 décisions écrites dans data/decisions.json — 4 séance(s) lue(s) cette fois, 8 en attente de procès-verbal.
-78 nouveauté(s) depuis la dernière exécution.
+2633 décisions écrites dans data/decisions.json — 1 séance(s) lue(s) cette fois, 7 en attente de procès-verbal.
+21 nouveauté(s) depuis la dernière exécution.
 
 Pastilles thématiques :
-    827  Urbanisme
-    687  Procédure
-    219  Administration
+    841  Urbanisme
+    692  Procédure
+    221  Administration
     163  Transport
     119  Finances
      94  Contrats
@@ -57,10 +54,10 @@ Pastilles thématiques :
      27  Développement économique
      23  Culture et patrimoine
      21  Immobilier
-    173  (classées par défaut — aucune règle n'a tranché)
+    175  (classées par défaut — aucune règle n'a tranché)
 
-=== Votes nominatifs (depuis 2026-10-18) ===
-Fenêtre depuis 2026-10-18 : 11 séance(s) relue(s), 18 vote(s) conservé(s) du fichier précédent.
+=== Votes nominatifs (depuis 2026-10-20) ===
+Fenêtre depuis 2026-10-20 : 11 séance(s) relue(s), 18 vote(s) conservé(s) du fichier précédent.
 
 23 votes nominaux écrits dans data/votes.json (11 procès-verbaux analysés).
 0 portent un avertissement d'extraction (à vérifier à la main).
@@ -77,53 +74,34 @@ Finances : taux 2026 (0.6361 $/100 $), dépenses réelles 2025 (360.3 M$).
 Votes par décision : 21 décisions, 18 noms.
 
 === Lexique, mesuré sur les procès-verbaux ===
-✖ 20 procès-verbal/aux de 2026 en cache (la dernière mesure en portait 55) — cache de texte incomplet : data/lexique.json de la veille est conservé.
+✖ 21 procès-verbal/aux de 2026 en cache (la dernière mesure en portait 55) — cache de texte incomplet : data/lexique.json de la veille est conservé.
 ⚠ « Lexique, mesuré sur les procès-verbaux » a échoué (code 1) — on garde les données précédentes, ça attendra.
 
 === Résumés en langage clair ===
-Sommaires depuis 2026-10-18 pas encore résumés (plafond : 120)…
-708 déjà résumés, 11 à faire.
-
---- Estimation ---
-Documents à résumer  : 11
-Modèle               : claude-opus-5
-Ratio mesuré         : 1.74 caractères/jeton (sur 11 documents)
-Jetons d'entrée      : ~59 798
-Jetons de sortie     : ~3 520
-Coût estimé          : ~0.39 $ US
-                       (moitié moins avec --batch, résultats en moins d'une heure)
-
-Génération…
-  … 4/11
-  … 8/11
-  … 11/11
-
-11 résumés générés, 719 au total dans data/resumes.json
-Coût réel : 0.43 $ US
+Sommaires depuis 2026-10-20 pas encore résumés (plafond : 120)…
+719 déjà résumés, 0 à faire.
+Rien à générer. (--force pour tout regénérer.)
 
 === Récapitulatifs des projets ===
-Récapitulatifs des projets : stations-epuration (12 dossiers), jeux-du-quebec-2030 (3 dossiers)
-  stations-epuration           6 étape(s), 4 à surveiller · retirés : 0 mécanique, 0 contre-lecture
-  jeux-du-quebec-2030          2 étape(s), 3 à surveiller · retirés : 0 mécanique, 2 contre-lecture
-  coût ≈ 0.45 $ US
+Récapitulatifs des projets : rien de nouveau.
 
 === Projets pour « Mes dossiers » ===
 Projets publics : 4 projets · index 3.4 Ko · fichiers de projet 64 Ko au total.
 Décisions attendues : 45 dossiers en attente, dont 0 avec une date cible · 64.2 Ko.
-Dossiers de l'année : 1936 · 1450 Ko · organismes suggérés : 115.
-Décisions récentes : 241 dossiers depuis le 2026-10-31 · 231 Ko.
+Dossiers de l'année : 1956 · 1459 Ko · organismes suggérés : 115.
+Décisions récentes : 261 dossiers depuis le 2026-10-31 · 242 Ko.
 
 === Chiffres de la page Abonnement ===
-Travail public : 3375 documents, 661 résumés, 23 votes, 4 projets.
+Travail public : 3396 documents, 661 résumés, 23 votes, 4 projets.
 
 === En bref, séance par séance ===
-Séances : 22, appels : 3, rejets : 0, coût : 0.011 $ US
+Séances : 23, appels : 1, rejets : 0, coût : 0.004 $ US
 
 === Décisions récentes dans la page (Google) ===
-levis : 30 décisions écrites dans la page des décisions.
+levis : 30 décisions écrites dans la page des décisions (inchangé).
 
 === Courriels de Lévis publiés ===
---seance=2026-12-15 → Publié : conseil-2026-12-15. Il part aux inscrits confirmés au prochain passage du cron (11 h UTC), et à chaque nouvel inscrit.
+--seance=2026-12-15 → Déjà publié : conseil-2026-12-15. Rien à faire.
 --mois=2026-11 → Déjà publié : 2026-11. Rien à faire.
 
 === Bilan ===

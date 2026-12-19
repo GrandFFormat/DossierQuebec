@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T16:00:33.217Z",
+ "generatedAt": "2026-12-19T15:07:04.429Z",
  "modele": "claude-haiku-4-5",
  "genereParIA": true,
  "avertissement": "Phrase de résumé générée par IA à partir des décisions de la séance ; les points marquants sont choisis sans IA. Le procès-verbal officiel fait foi.",
@@ -353,6 +353,83 @@
     "transport",
     null,
     "transport"
+   ]
+  },
+  {
+   "id": "CAD_2026-11-25",
+   "instance": "Conseil d'arrondissement de Desjardins",
+   "instanceEn": "Desjardins borough council",
+   "date": "2026-11-25",
+   "nDecisions": 16,
+   "pv": "https://levis-website-resources.s3.bhs.io.cloud.ovh.net/pc/11-Proces_verbal_de_la_seance_ordinaire_du_-25_novembre_2026.pdf",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "urbanisme",
+     "n": 14
+    }
+   ],
+   "points": [
+    {
+     "id": "CAD-2026-0369",
+     "numero": "CAD-2026-0369",
+     "titre": "Approbation des procès-verbaux de la séance ordinaire du 28 octobre 2026",
+     "titreEn": null,
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "administration"
+    },
+    {
+     "id": "CAD-2026-0370",
+     "numero": "CAD-2026-0370",
+     "titre": "Rapport sur la consultation écrite",
+     "titreEn": null,
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "administration"
+    },
+    {
+     "id": "CAD-2026-0371",
+     "numero": "CAD-2026-0371",
+     "titre": "Dérogation mineure – Marges de recul avant et arrière pour un bâtiment principal existant – 399, rue Charles-Bilodeau – Lot 3 018 168 du cadastre du Québec (secteur Lévis)",
+     "titreEn": null,
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "urbanisme"
+    },
+    {
+     "id": "CAD-2026-0372",
+     "numero": "CAD-2026-0372",
+     "titre": "Dérogation mineure – Marges de recul latérales pour un bâtiment principal existant – 511, rue de la Falaise – Lot 2 221 295 du cadastre du Québec (secteur Lévis)",
+     "titreEn": null,
+     "montant": null,
+     "montantEn": null,
+     "divise": false,
+     "theme": "urbanisme"
+    }
+   ],
+   "signature": "16:0",
+   "phrase": "Le conseil a approuvé plusieurs dérogations mineures de zonage et des travaux de rénovation et construction dans le secteur patrimonial de Lévis, dont des rénovations extérieures rue Barras et rue Saint-Gilbert, et la construction de deux résidences unifamiliales.",
+   "phraseEn": "The council approved several minor zoning variances and renovation and construction work in the heritage sector of Lévis, including exterior renovations on Barras Street and Saint-Gilbert Street, and the construction of two single-family residences.",
+   "motsCles": [
+    "dérogations mineures de zonage",
+    "rénovations extérieures",
+    "résidences unifamiliales"
+   ],
+   "motsClesEn": [
+    "minor zoning variances",
+    "exterior renovations",
+    "single-family residences"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-19T15:07:04.413Z",
+   "motsThemes": [
+    "urbanisme",
+    "urbanisme",
+    null
    ]
   },
   {
@@ -1858,10 +1935,6 @@
   {
    "instance": "Conseil d'arrondissement des Chutes-de-la-Chaudière-Est",
    "date": "2026-12-02"
-  },
-  {
-   "instance": "Conseil d'arrondissement de Desjardins",
-   "date": "2026-11-25"
   },
   {
    "instance": "Conseil de la Ville",
