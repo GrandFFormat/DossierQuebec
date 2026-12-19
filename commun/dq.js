@@ -4605,7 +4605,10 @@ const billsExtras = new Set();
 // n'a plus rien à voir, et le lecteur croit voir « tout » ce qui correspond.
 const BILLS_STEP = 10;
 let billsShown = BILLS_STEP;
-function loadMoreBills(){ billsShown += BILLS_STEP; renderBills(); }
+// « + 10 » AJOUTE les nouvelles cartes sous les autres (Martin, 19 déc. 2026) : tout redessiner refermait les
+// cartes ouvertes plus haut, la page raccourcissait et le téléphone se retrouvait plus bas que la dernière carte lue.
+let billsAjoutSeulement = false;
+function loadMoreBills(){ billsShown += BILLS_STEP; billsAjoutSeulement = true; try { renderBills(); } finally { billsAjoutSeulement = false; } }
 function setBillsQuickFilter(k){
   if(BILLS_EXTRAS.includes(k)){ billsExtras.has(k) ? billsExtras.delete(k) : billsExtras.add(k); }
   else billsQuickFilter = k;
@@ -4690,20 +4693,28 @@ function renderBills(keyword){
     // Entre la 1re et la 2e carte, l'astuce de l'accueil (Martin, 30 sept. 2026) : on ne devine pas
     // qu'une carte s'ouvre d'un clic.
     const astuce = `<div class="bills-astuce">${isEn ? '↓ Click anywhere in the white square to see the summary ↓' : '↓ Cliquez n’importe où dans le carré blanc pour voir le résumé ↓'}</div>`;
-    el.innerHTML = visibles.slice(0, 2).map((b, i)=>(i === 1 ? astuce : '') + billCard(b,'full')).join('');
-    ouvrirPremierResume(el);
+    if(!billsAjoutSeulement || !rest){
+      el.innerHTML = visibles.slice(0, 2).map((b, i)=>(i === 1 ? astuce : '') + billCard(b,'full')).join('');
+      ouvrirPremierResume(el);
+    }
     if(rest){
-      rest.innerHTML = visibles.slice(2).map(b=>billCard(b,'full')).join('');
+      if(billsAjoutSeulement){
+        rest.querySelectorAll(':scope > .votes-more, :scope > .votes-more-note').forEach(n => n.remove());
+        rest.insertAdjacentHTML('beforeend', visibles.slice(Number(rest.dataset.nb || 2)).map(b=>billCard(b,'full')).join(''));
+      } else {
+        rest.innerHTML = visibles.slice(2).map(b=>billCard(b,'full')).join('');
+      }
+      rest.dataset.nb = String(visibles.length);
       // Barre « + 10 », même patron que celle des votes.
       if(list.length > visibles.length){
         const reste = list.length - visibles.length;
         const pas = Math.min(BILLS_STEP, reste);
-        rest.innerHTML += `<button class="votes-more" onclick="loadMoreBills()">${isEn
+        rest.insertAdjacentHTML('beforeend', `<button class="votes-more" onclick="loadMoreBills()">${isEn
           ? `Show ${pas} more — ${visibles.length} of ${list.length}`
-          : `Voir ${pas} de plus — ${visibles.length} sur ${list.length}`}</button>`;
+          : `Voir ${pas} de plus — ${visibles.length} sur ${list.length}`}</button>`);
       } else if(list.length > BILLS_STEP){
-        rest.innerHTML += `<div class="votes-more-note">${isEn
-          ? `All ${list.length} shown` : `Les ${list.length} affichés`}</div>`;
+        rest.insertAdjacentHTML('beforeend', `<div class="votes-more-note">${isEn
+          ? `All ${list.length} shown` : `Les ${list.length} affichés`}</div>`);
       }
     }
     // La bande explicative suit le bouton : tant qu'on peut challenger, on explique ce que
