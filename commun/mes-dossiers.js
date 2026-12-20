@@ -326,7 +326,7 @@ function ecrire(s) {
 // l'écran. On la garde en vue tant que la page se construit, sauf si la personne fait défiler
 // elle-même.
 function garderEnVue(id) {
-  const cible = document.getElementById(id);
+  const cible = typeof id === 'string' ? document.getElementById(id) : id;
   if (!cible) return;
   const suivre = () => cible.scrollIntoView({ block: 'start' });
   // Le cadre qui grandit sous nos pieds : <main> dans les volets, le corps de la page sur
@@ -721,7 +721,13 @@ function montrerProjetDemande() {
   projetDemande = null;
   carte.closest('details.ab-suggestions')?.setAttribute('open', '');
   carte.open = true;
-  setTimeout(() => carte.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
+  // Le reste de la page (connexion, autres sections) se remplit après coup au-dessus et poussait
+  // la carte hors de l'écran (téléphone comme ordinateur) : on la garde en vue tant que la page se construit.
+  // La barre collée en haut (#dq-topbar) cachait le titre de la carte : on s'arrête juste sous elle.
+  const barre = document.getElementById('dq-topbar');
+  const hautBarre = barre && getComputedStyle(barre).position === 'sticky' ? barre.getBoundingClientRect().height : 0;
+  carte.style.scrollMarginTop = `${Math.round(hautBarre) + 8}px`;
+  garderEnVue(carte);
 }
 new MutationObserver(montrerProjetDemande).observe(document.body, { childList: true, subtree: true });
 
