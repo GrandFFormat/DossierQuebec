@@ -712,13 +712,23 @@ async function afficher() {
   premierRendu = false;
 }
 
-// Arrivée par un lien partagé (?ville=…&projet=…) : on ouvre ce projet et on le montre, une seule fois.
+// Arrivée par un lien partagé (?ville=…&projet=…) : on ouvre ce projet et on le montre.
+// Connecté·e, la page se dessine deux fois (avant puis après la reconnaissance du compte) : le
+// second dessin remplace la carte ouverte par une neuve, fermée (Martin, 20 déc. 2026). On rouvre
+// donc chaque nouvelle carte du projet tant que la page se construit, et on arrête dès que la
+// personne agit elle-même ou après 8 secondes.
 let projetDemande = new URLSearchParams(location.search).get('projet');
+let carteMontree = null;
+const oublierProjetDemande = () => { projetDemande = null; };
+if (projetDemande) {
+  for (const evenement of ['wheel', 'touchstart', 'keydown', 'mousedown']) addEventListener(evenement, oublierProjetDemande, { once: true, passive: true });
+  setTimeout(oublierProjetDemande, 8000);
+}
 function montrerProjetDemande() {
   if (!projetDemande || !villeDArrivee) return;
   const carte = document.querySelector(`details.ab-dossier[data-ville="${CSS.escape(villeDArrivee)}"][data-dossier="projet:${CSS.escape(projetDemande)}"]`);
-  if (!carte) return;
-  projetDemande = null;
+  if (!carte || carte === carteMontree) return;
+  carteMontree = carte;
   carte.closest('details.ab-suggestions')?.setAttribute('open', '');
   carte.open = true;
   // Le reste de la page (connexion, autres sections) se remplit après coup au-dessus et poussait
