@@ -2,7 +2,7 @@
 > dossiervillelevis@0.1.0 refresh
 > node scripts/refresh.js
 
-Code : commit 0736c45 — Node v22.24.0
+Code : commit 1175a7c — Node v22.24.0
 
 === Syntaxe du JavaScript du site ===
 
@@ -15,6 +15,32 @@ data/decisions.json porte l'année courante (2026) — rien à archiver.
 
 === Consultations publiques ===
 Consultations : 0 à venir.
+
+=== Membres du conseil ===
+16 membres écrits dans data/elus.json :
+  maire        Steven Blaney                                                                Prospérité Lévis — Équipe Steven Blaney
+  district  1  Anthony Dufour             Saint-Étienne      Chutes-de-la-Chaudière-Ouest   Repensons Lévis — Équipe Serge Bonin
+  district  2  Isabelle Lefebvre          Saint-Nicolas      Chutes-de-la-Chaudière-Ouest   Repensons Lévis — Équipe Serge Bonin
+  district  3  Audrey Bédard              Villieu            Chutes-de-la-Chaudière-Ouest   Repensons Lévis — Équipe Serge Bonin
+  district  4  Benoit Forget-Chiasson     Saint-Rédempteur   Chutes-de-la-Chaudière-Ouest   Lévis Force 10 — Équipe Isabelle Demers
+  district  5  Daniel Saindon             Charny             Chutes-de-la-Chaudière-Est     Prospérité Lévis — Équipe Steven Blaney
+  district  6  Karine Lavertu             Breakeyville       Chutes-de-la-Chaudière-Est     Lévis Force 10 — Équipe Isabelle Demers
+  district  7  Alain Quirion              Saint-Jean         Chutes-de-la-Chaudière-Est     Prospérité Lévis — Équipe Steven Blaney
+  district  8  Erik Bilodeau              Taniata            Chutes-de-la-Chaudière-Est     Prospérité Lévis — Équipe Steven Blaney
+  district  9  Anick Tremblay             Saint-Romuald      Chutes-de-la-Chaudière-Est     Prospérité Lévis — Équipe Steven Blaney
+  district 10  Anne-Marie Tremblay        Notre-Dame         Desjardins                     Prospérité Lévis — Équipe Steven Blaney
+  district 11  Jean Demers                Saint-David        Desjardins                     Prospérité Lévis — Équipe Steven Blaney
+  district 12  Jean Leblond               Christ-Roi         Desjardins                     Prospérité Lévis — Équipe Steven Blaney
+  district 13  Olivier Biron              Bienville          Desjardins                     Prospérité Lévis — Équipe Steven Blaney
+  district 14  Mélanie Sicotte            Lauzon             Desjardins                     Prospérité Lévis — Équipe Steven Blaney
+  district 15  Éric Nadeau                Pintendre          Desjardins                     Repensons Lévis — Équipe Serge Bonin
+Partis : {"Prospérité Lévis — Équipe Steven Blaney":10,"Repensons Lévis — Équipe Serge Bonin":4,"Lévis Force 10 — Équipe Isabelle Demers":2}
+
+=== Districts électoraux ===
+Source : https://www.donneesquebec.ca/recherche/dataset/e53425f2-e4cc-4eec-b978-0b862c7a0c56/resource/ee12484f-cc90-4340-9edc-8e17de3e1422/download/districts-electoraux.json (mise à jour du 2022-07-21)
+15 districts écrits dans data/districts.json
+Contours : 12098 points -> 1158 (498 ko -> 35 ko)
+  ⚠ Contours du jeu ouvert mis à jour le 2022-07-21, antérieurs au Règlement RV-2024-34-65 et aux ajustements annoncés par la Ville : carte indicative.
 
 === robots.txt des sites lus ===
 https://levis.ca/robots.txt : rien qui concerne nos chemins
@@ -31,10 +57,9 @@ https://levis-website-resources.s3.bhs.io.cloud.ovh.net/robots.txt : HTTP 403 Fo
 ⚠ 3 entrée(s) sans instance reconnue : Forum citoyen : contribuez à l’avenir de Lévis | Forum citoyen : contribuez à l’avenir de Lévis | Forum citoyen : contribuez à l’avenir de Lévis
 
 === Décisions de l'année ===
-CAD_2026-11-25 : 10 pages, 20 résolutions, 0 liées à un sommaire, 0 vote(s) nominal(aux)
 
-2633 décisions écrites dans data/decisions.json — 1 séance(s) lue(s) cette fois, 7 en attente de procès-verbal.
-21 nouveauté(s) depuis la dernière exécution.
+2633 décisions écrites dans data/decisions.json — 0 séance(s) lue(s) cette fois, 7 en attente de procès-verbal.
+0 nouveauté(s) depuis la dernière exécution.
 
 Pastilles thématiques :
     841  Urbanisme
@@ -56,16 +81,16 @@ Pastilles thématiques :
      21  Immobilier
     175  (classées par défaut — aucune règle n'a tranché)
 
-=== Votes nominatifs (depuis 2026-10-20) ===
-Fenêtre depuis 2026-10-20 : 11 séance(s) relue(s), 18 vote(s) conservé(s) du fichier précédent.
+=== Votes nominatifs (depuis 2026-10-22) ===
+Fenêtre depuis 2026-10-22 : 10 séance(s) relue(s), 18 vote(s) conservé(s) du fichier précédent.
 
-23 votes nominaux écrits dans data/votes.json (11 procès-verbaux analysés).
+23 votes nominaux écrits dans data/votes.json (10 procès-verbaux analysés).
 0 portent un avertissement d'extraction (à vérifier à la main).
 
 === Contrats octroyés (SEAO) ===
-Contrats : aucun nouveau fichier SEAO (420 octrois connus).
+Contrats : lecture de hebdo_20261214_20261220.json… 13 octroi(s).
 Contrats : 0 reliés à une décision du conseil (0 décisions).
-Contrats : 420 octrois écrits dans data/contrats.json et data/contrats-page.json.
+Contrats : 433 octrois écrits dans data/contrats.json et data/contrats-page.json.
 
 === Budget et taxes (MAMH) ===
 Finances : taux 2026 (0.6361 $/100 $), dépenses réelles 2025 (360.3 M$).
@@ -78,7 +103,7 @@ Votes par décision : 21 décisions, 18 noms.
 ⚠ « Lexique, mesuré sur les procès-verbaux » a échoué (code 1) — on garde les données précédentes, ça attendra.
 
 === Résumés en langage clair ===
-Sommaires depuis 2026-10-20 pas encore résumés (plafond : 120)…
+Sommaires depuis 2026-10-22 pas encore résumés (plafond : 120)…
 719 déjà résumés, 0 à faire.
 Rien à générer. (--force pour tout regénérer.)
 
@@ -95,7 +120,7 @@ Décisions récentes : 261 dossiers depuis le 2026-10-31 · 242 Ko.
 Travail public : 3396 documents, 661 résumés, 23 votes, 4 projets.
 
 === En bref, séance par séance ===
-Séances : 23, appels : 1, rejets : 0, coût : 0.004 $ US
+Séances : 23, appels : 0, rejets : 0, coût : 0.000 $ US
 
 === Décisions récentes dans la page (Google) ===
 levis : 30 décisions écrites dans la page des décisions (inchangé).
@@ -105,6 +130,6 @@ levis : 30 décisions écrites dans la page des décisions (inchangé).
 --mois=2026-11 → Déjà publié : 2026-11. Rien à faire.
 
 === Bilan ===
-  étapes         : 20
+  étapes         : 22
   échecs         : aucun
   avertissements : Lexique, mesuré sur les procès-verbaux
