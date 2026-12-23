@@ -3035,7 +3035,7 @@ html[data-theme="dark"] .theme-toggle:hover{
 .nl-etude-carte[open] .nl-etude-nom{font-weight:700;}
 /* Le titre officiel sous le « En bref », dans la boîte. Petit et discret : la phrase claire
    est ce qu'on lit, le titre officiel ne sert qu'à retrouver le projet dans les documents. */
-.nl-etude-titre-off{display:block; margin-top:5px; font-size:11.5px; line-height:1.35; color:var(--slate);}
+.nl-etude-titre-off{display:block; margin-top:3px; font-size:11.5px; line-height:1.35; color:var(--slate);}
 .nl-etude-titre-off b{font-weight:700;}
 .nl-etude-corps{padding:0 13px 12px; border-top:1px dashed var(--th); margin-top:2px; padding-top:10px;}
 .nl-etude-corps ul{margin:0; padding-left:18px;}
@@ -3084,22 +3084,24 @@ html[data-theme="dark"] .th-commerce{--th:#aeadf5;}
 .createur-lien a:hover{text-decoration-thickness:2px;}
 
 /* « En bref » (19 déc. 2026, repris de DossierAlberta) : la phrase claire prend la place du titre
-   officiel, qui passe dessous en petit. Les deux jetons ci-dessous ne sont PAS limités à .bill :
+   officiel, qui passe au-dessus en petit (23 déc. 2026). Les deux jetons ci-dessous ne sont PAS limités à .bill :
    la phrase paraît aussi dans la bande des plus consultés (.ch-card), dans la liste de l’accueil
    (.apercu-titres) et dans le HTML servi avant le script. Un sélecteur scopé les y laisserait
    sans style. --slate est le gris que .bill .meta emploie déjà sur la même carte. */
 .bill h3.bill-enbref{font-size:20px; line-height:1.35; font-weight:700;}
 .enbref-tag{color:var(--gold); font-size:13px; text-transform:uppercase; letter-spacing:.04em; font-weight:800;}
-.titre-officiel-court{margin:6px 0 0; font-size:12.5px; line-height:1.4; color:var(--slate);
-  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;}
+.sur-titre-officiel b{font-weight:800; color:var(--ink);}
+.sur-titre-officiel{margin:0 0 5px; font-weight:400; font-size:12.5px; line-height:1.4; color:var(--slate);
+  display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden;}
 /* Carte compacte de la bande : la phrase fait jusqu’à 180 signes dans une colonne au tiers de la
    largeur. Trois lignes au plus. Le poids du titre retombe à 600 pour qu’elle reste lisible. */
 .ch-card .ch-title.ch-enbref{font-weight:600; line-height:1.4;
   display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden;}
 .ch-card .enbref-tag{font-size:11px;}
-.ch-card .titre-officiel-court{margin:4px 0 0; font-size:11.5px;}
+.ch-card .sur-titre-officiel{margin:0 0 4px; font-size:11.5px; -webkit-line-clamp:3;}
 /* Liste de l’accueil : chaque lien est une grille « numéro | titre ». Le titre officiel y entre
    en troisième enfant. Sans grid-column il se glisserait sous le numéro, dans la colonne étroite
    de gauche : il se range sous la phrase, dans la colonne du titre. */
 .apercu-titres .enbref-tag{font-size:11px;}
-.apercu-titres .titre-officiel-court{grid-column:2; margin:2px 0 0; font-size:11.5px; font-weight:400;}
+.apercu-titres .apercu-titre{grid-column:2;}
+.apercu-titres .sur-titre-officiel{grid-column:2; margin:0 0 2px; font-size:11.5px; font-weight:400;}

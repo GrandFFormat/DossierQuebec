@@ -89,7 +89,7 @@ export function construirePagesProjets() {
   const enDirect = JSON.parse(readFileSync('data/bills.json', 'utf8')).bills;
   // « En bref » dans le HTML SERVI (19 déc. 2026). commun/dq.js dessine déjà la phrase claire sur
   // ces pages, mais seulement après le chargement : le HTML que Google lit portait le titre
-  // officiel seul. Ici la phrase y entre d’emblée, et le titre officiel passe dessous. Un seul
+  // officiel seul. Ici la phrase y entre d’emblée, et le titre officiel passe au-dessus. Un seul
   // fichier couvre les deux législatures : aucun identifiant ne se répète de l’une à l’autre.
   const enbref = lire('data/bills-enbref.json', {});
   const archive = archiverLegislature(enDirect);
@@ -150,8 +150,8 @@ export function construirePagesProjets() {
     const court = enbref[b.id] && enbref[b.id].fr;
     // Le titre officiel du Québec est le français : c’est celui que l’Assemblée nationale publie.
     const tete = court
-      ? `<h2><span class="enbref-tag">En bref · </span>${echapper(court)}</h2>\n`
-        + `<p class="titre-officiel-court"><b>Titre officiel :</b> ${echapper(b.title)}</p>`
+      ? `<p class="sur-titre-officiel"><b>Projet de loi n° ${echapper(b.num)}</b> — ${echapper(b.title)}</p>\n`
+        + `<h2><span class="enbref-tag">En bref · </span>${echapper(court)}</h2>`
       : `<h2>${echapper(titreLong)}</h2>`;
     const fiche = `<article class="bill-prerendu">
 ${tete}

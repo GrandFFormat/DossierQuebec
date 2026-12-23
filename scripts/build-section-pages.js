@@ -374,8 +374,8 @@ const dateFr = (iso) => { const [a, m, j] = String(iso).split('-').map(Number); 
 const projet = (b) => {
   const court = b.enBref && b.enBref.fr;
   const tag = court ? `<span class="enbref-tag">En bref · </span>` : '';
-  const officiel = court ? ` <span class="titre-officiel-court"><b>Titre officiel :</b> ${ht(b.title)}</span>` : '';
-  return `<b>Projet de loi n° ${ht(b.num)}</b> — ${tag}${ht(court || b.title)}${officiel}${b.note ? ` <span class="pr-meta">· ${ht(b.note)}</span>` : ''}`;
+  const officiel = court ? `${ht(b.title)}</span> ` : '';
+  return `${court ? '<span class="sur-titre-officiel">' : ''}<b>Projet de loi n° ${ht(b.num)}</b> — ${officiel}${tag}${ht(court || b.title)}${b.note ? ` <span class="pr-meta">· ${ht(b.note)}</span>` : ''}`;
 };
 // Même normalisation que norm() dans commun/dq.js : c'est elle qui sépare les ministres du reste
 // de l'Assemblée.
