@@ -736,6 +736,27 @@
   .maple-flip.is-red{color:#D52B1E; transform:rotateY(180deg);}
   .maple-flip:hover{transform:scale(1.12);}
   .maple-flip.is-red:hover{transform:rotateY(180deg) scale(1.12);}
+  /* Indice de clic (Martin, 20 dec. 2026) : au survol et au clavier, une
+     etiquette dit ou mene la feuille d'erable. Personne ne devine le site
+     federal autrement. Tout en CSS : les pages gardent leur en-tete tel quel.
+     La contre-rotation sert quand la feuille est retournee (.is-red), sinon
+     l'etiquette s'afficherait en miroir. */
+  .maple-flip{position:relative;}
+  .maple-flip::after{
+    content:"dossiercanada.ca";
+    position:absolute; top:calc(100% + 6px); left:50%;
+    transform:translateX(-50%);
+    background:var(--ink); color:var(--paper);
+    font-family:'Archivo Narrow',sans-serif; font-weight:700; font-size:11px;
+    letter-spacing:0.03em; white-space:nowrap; text-transform:none;
+    padding:3px 7px; border:1px solid var(--ink);
+    opacity:0; visibility:hidden; transition:opacity 0.15s ease;
+    pointer-events:none; z-index:60;
+  }
+  .maple-flip.is-red::after{transform:translateX(-50%) rotateY(180deg);}
+  .maple-flip:hover::after,
+  .maple-flip:focus-visible::after{opacity:1; visibility:visible;}
+  @media (prefers-reduced-motion: reduce){ .maple-flip::after{transition:none;} }
   /* Hôtel de ville — même gabarit que la feuille, sans le flip : une seule
      couleur suffit à le distinguer, et un pictogramme qui bouge tout seul à côté
      d'un autre qui bouge tout seul, c'est un de trop. */
