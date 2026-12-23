@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T18:56:43.298Z",
+ "generatedAt": "2026-12-23T16:36:30.501Z",
  "source": "https://ville.montreal.qc.ca/documents/Adi_Public/",
  "avertissement": "Les définitions de ce lexique sont rédigées par DossierVille — ce ne sont pas des textes de la Ville de Montréal ni des définitions légales. Ce qui vient des documents officiels, ce sont les décomptes et les exemples, mesurés sur les procès-verbaux de l'année.",
  "categories": {
@@ -12,7 +12,7 @@
  },
  "parametres": {
   "annee": "2026",
-  "procesVerbauxMesures": 214
+  "procesVerbauxMesures": 216
  },
  "nombre": 33,
  "entrees": [
@@ -23,18 +23,18 @@
    "definition": "La décision elle-même. Une fois adoptée, c'est l'acte officiel de l'instance : elle porte un numéro qui dit qui l'a prise et quand — CM26 0355 pour le conseil municipal en 2026, CE26 0412 pour le comité exécutif, CG26 0123 pour le conseil d'agglomération, CA26 pour un conseil d'arrondissement.",
    "ouVousLeVoyez": "Chaque fiche de la page Décisions est une résolution lue dans le procès-verbal officiel.",
    "occurrences": {
-    "procesVerbaux": 122,
-    "resolutions": 4179,
+    "procesVerbaux": 124,
+    "resolutions": 4311,
     "pourAnnee": "2026",
-    "total": 4179
+    "total": 4311
    },
    "exemple": {
-    "numero": "CA26 08 0401",
-    "objet": "Soumis l'ordre du jour de la séance ordinaire du 3 novembre 2026. Proposé par le conseiller Jacques Cohen ; Appuyé par la conseillère Annie Gagnier , il est RÉSOLU À L’UNANIMITÉ : D'adopter, tel que soumis, l'ordre du jour de la séance ordinaire du 3 novembre 2026. ADOPTÉ.",
-    "date": "2026-11-03",
+    "numero": "CM22 0366",
+    "objet": "____________________________ CM26 1108 Accepter un virement budgétaire de 17 300 $ en 2026, en provenance de l'arrondissement d'Outremont vers le Service des technologies de l'information (STI) / Autoriser un ajustement récurrent à la base budgétaire d'une année-personne de 105 400 $ en provenance de l'arrondissement d'Outremont vers le STI à compter de 2027 Vu la recommandation du comité exécutif en date du 7 octobre 2026 par sa résolution CE26 1507; Il est proposé par Alexandre Devaux-Guizani appuyé par Claude Pinard Et résolu : 1 - d'accepter un virement budgétaire de 17 300 $ en 2026, en provenance de l'arrondissement d'Outremont vers le Service des technologies de l'information (STI); 2",
+    "date": "2026-11-16",
     "type": "Résolution",
-    "instance": "Conseil d'arrondissement de Saint-Laurent",
-    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Slt/CA_Slt_PV_ORDI_2026-11-03_19h30_FR.pdf#page=1"
+    "instance": "Conseil municipal",
+    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-11-16_13h00_FR.pdf#page=75"
    }
   },
   {
@@ -66,18 +66,18 @@
    "definition": "Le dossier complet d'une décision dans le système de la Ville : le sommaire, ses pièces jointes, les interventions des services, puis la ou les résolutions. Son numéro à dix chiffres suit la décision d'une instance à l'autre — du comité exécutif au conseil municipal, puis à l'agglomération.",
    "ouVousLeVoyez": "Un même dossier peut donc apparaître trois fois sur la page Décisions, une par instance qui s'est prononcée.",
    "occurrences": {
-    "procesVerbaux": 214,
-    "resolutions": 7203,
+    "procesVerbaux": 216,
+    "resolutions": 7339,
     "pourAnnee": "2026",
-    "total": 7203
+    "total": 7339
    },
    "exemple": {
-    "numero": "CE26 1585",
-    "objet": "énergie - 1267157010 Exercer l'option de la 2e prolongation de 12 mois / Autoriser une dépense additionnelle de 35 543,52 $, taxes incluses, pour les services de collecte, de transport et de disposition d'ordures pour le Biodôme et le Planétarium (lot 1) dans le cadre des contrats accordés à GFL Environmental inc. (DA227157006), majorant ainsi le montant total des contrats à 166 668,88 $, taxes incluses",
-    "date": "2026-11-04",
+    "numero": "CM26 1225",
+    "objet": "Manifester l'accord de la Ville à l'égard du Règlement du conseil d'agglomération modifiant l'annexe du Décret concernant l'agglomération de Montréal (1229-2005, 8 décembre 2005), lié au dossier décisionnel 1268172002 concernant l'écoterritoire de la falaise Saint-Jacques",
+    "date": "2026-11-16",
     "type": "Résolution",
-    "instance": "Comité exécutif",
-    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_PV_ORDI_2026-11-04_09h00_FR.pdf#page=3"
+    "instance": "Conseil municipal",
+    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-11-16_13h00_FR.pdf#page=72"
    }
   },
   {
@@ -87,10 +87,10 @@
    "definition": "Le compte rendu officiel d'une séance : qui était présent, ce qui a été décidé, et — quand un vote enregistré a été demandé — qui a voté quoi.",
    "ouVousLeVoyez": "C'est la source de toutes les décisions et de tous les votes du site. Un par séance, en PDF, sur le site de la Ville.",
    "occurrences": {
-    "procesVerbaux": 214,
-    "resolutions": 546,
+    "procesVerbaux": 216,
+    "resolutions": 548,
     "pourAnnee": "2026",
-    "total": 546
+    "total": 548
    },
    "exemple": {
     "numero": "CG26 0627",
@@ -108,10 +108,10 @@
    "definition": "La liste des points qu'une séance doit traiter, publiée le vendredi précédant l'assemblée du conseil municipal. Les points sont numérotés par chapitre : 20 pour les contrats et ententes, 30 pour l'administration et les finances, 40 pour les règlements, 50 pour les nominations, 60 pour les motions.",
    "ouVousLeVoyez": "Le numéro d'article d'une résolution (20.03, 40.12) est celui de son point à l'ordre du jour.",
    "occurrences": {
-    "procesVerbaux": 214,
-    "resolutions": 909,
+    "procesVerbaux": 216,
+    "resolutions": 943,
     "pourAnnee": "2026",
-    "total": 909
+    "total": 943
    },
    "exemple": {
     "numero": "CG26 0703",
@@ -129,10 +129,10 @@
    "definition": "L'annonce qu'un règlement sera présenté à une séance suivante. Ça ne décide rien : ça prévient. C'est une étape obligatoire avant d'adopter un règlement.",
    "ouVousLeVoyez": "Souvent accompagné du dépôt du projet de règlement, puis suivi de son adoption à la séance suivante.",
    "occurrences": {
-    "procesVerbaux": 172,
-    "resolutions": 697,
+    "procesVerbaux": 174,
+    "resolutions": 718,
     "pourAnnee": "2026",
-    "total": 697
+    "total": 718
    },
    "exemple": {
     "numero": "CG26 0716",
@@ -150,10 +150,10 @@
    "definition": "La forme la plus contraignante d'une décision municipale : une norme générale qui s'applique à tous. Son adoption suit des étapes obligatoires (avis de motion, projet, adoption).",
    "ouVousLeVoyez": "Les numéros disent l'instance et l'année : 26-012 pour le conseil municipal, RCG 26-005 pour l'agglomération, RCA pour un arrondissement.",
    "occurrences": {
-    "procesVerbaux": 93,
-    "resolutions": 270,
+    "procesVerbaux": 94,
+    "resolutions": 277,
     "pourAnnee": "2026",
-    "total": 270
+    "total": 277
    },
    "exemple": {
     "numero": "CA26 240469",
@@ -172,18 +172,18 @@
    "definition": "Les 65 élus de la Ville de Montréal : la mairesse ou le maire, les 18 maires d'arrondissement et 46 conseillères et conseillers de ville. Il adopte le budget, les règlements, les motions, et siège en assemblée ordinaire une fois par mois, le lundi.",
    "ouVousLeVoyez": "Ses séances sont publiques, webdiffusées, et s'ouvrent sur une période de questions du public.",
    "occurrences": {
-    "procesVerbaux": 125,
-    "resolutions": 1539,
+    "procesVerbaux": 127,
+    "resolutions": 1663,
     "pourAnnee": "2026",
-    "total": 1539
+    "total": 1663
    },
    "exemple": {
-    "numero": "CG26 0678",
-    "objet": "Déléguer au conseil municipal de la Ville de Montréal, pour une période de 10 ans, les pouvoirs relatifs à l'application du Règlement interdisant les comportements inappropriés à l'égard des membres du personnel de la Ville de Montréal (RCG 26-015) en ce qui concerne les membres du personnel qui exercent leurs fonctions ou leurs prestations de travail dans le cadre des attributions des conseils d'arrondissement",
-    "date": "2026-11-19",
+    "numero": "CM26 1257",
+    "objet": "Adoption de l'ordre du jour de l'assemblée extraordinaire du conseil municipal",
+    "date": "2026-11-24",
     "type": "Résolution",
-    "instance": "Conseil d'agglomération",
-    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_PV_ORDI_2026-11-19_16h00_FR.pdf#page=36"
+    "instance": "Conseil municipal",
+    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_EXTRA_2026-11-24_13h00_FR.pdf#page=9"
    }
   },
   {
@@ -193,10 +193,10 @@
    "definition": "Le gouvernement de la Ville au quotidien : la mairesse ou le maire, sa présidence et une dizaine de membres choisis parmi les élus, chacun responsable de dossiers. Il prépare ce que les conseils adoptent et décide seul de ce qui lui est délégué. Il siège chaque semaine, le mercredi.",
    "ouVousLeVoyez": "La formule « Vu la recommandation du comité exécutif… » ouvre la plupart des résolutions du conseil municipal.",
    "occurrences": {
-    "procesVerbaux": 85,
-    "resolutions": 1802,
+    "procesVerbaux": 87,
+    "resolutions": 1858,
     "pourAnnee": "2026",
-    "total": 1802
+    "total": 1858
    },
    "exemple": {
     "numero": "CG26 0686",
@@ -214,10 +214,10 @@
    "definition": "Chacun des 19 arrondissements de Montréal a son conseil, présidé par son maire d'arrondissement, avec les conseillers de ville et d'arrondissement élus sur son territoire. Il décide de ce qui est local : urbanisme de proximité, parcs, loisirs, voirie locale, déneigement.",
    "ouVousLeVoyez": "Ce site couvre les trois instances centrales ; les 19 conseils d'arrondissement suivent le même schéma de publication et sont l'étape suivante.",
    "occurrences": {
-    "procesVerbaux": 190,
-    "resolutions": 2820,
+    "procesVerbaux": 191,
+    "resolutions": 2821,
     "pourAnnee": "2026",
-    "total": 2820
+    "total": 2821
    },
    "exemple": {
     "numero": "CA26 25 0293",
@@ -258,10 +258,10 @@
    "definition": "L'officier qui garde les documents officiels de la Ville, rédige les procès-verbaux et certifie les décisions. Ce n'est pas un élu. À Montréal, le greffier fait aussi l'appel des membres lors d'un vote enregistré.",
    "ouVousLeVoyez": "Sa signature clôt les procès-verbaux, avec celle de la présidence.",
    "occurrences": {
-    "procesVerbaux": 66,
-    "resolutions": 211,
+    "procesVerbaux": 68,
+    "resolutions": 223,
     "pourAnnee": "2026",
-    "total": 211
+    "total": 223
    },
    "exemple": {
     "numero": "CE26 1137",
@@ -279,10 +279,10 @@
    "definition": "L'élu qui dirige les débats du conseil municipal — ce n'est pas la mairesse. La présidence donne la parole, met les propositions aux voix et déclare le résultat.",
    "ouVousLeVoyez": "« Le président du conseil déclare la proposition adoptée à la majorité des voix. »",
    "occurrences": {
-    "procesVerbaux": 31,
-    "resolutions": 197,
+    "procesVerbaux": 33,
+    "resolutions": 219,
     "pourAnnee": "2026",
-    "total": 197
+    "total": 219
    },
    "exemple": {
     "numero": "CM26 0832",
@@ -300,10 +300,10 @@
    "definition": "L'instance où Montréal siège avec les 15 villes liées de l'île pour décider des services partagés : police, incendie, transport en commun, eau, évaluation foncière, logement social, grands parcs. Montréal y détient la majorité des voix ; les maires des villes liées y votent aussi.",
    "ouVousLeVoyez": "Ses résolutions portent le préfixe CG. Beaucoup passent d'abord par le conseil municipal sous la forme « recommander au conseil d'agglomération ».",
    "occurrences": {
-    "procesVerbaux": 69,
-    "resolutions": 1627,
+    "procesVerbaux": 71,
+    "resolutions": 1702,
     "pourAnnee": "2026",
-    "total": 1627
+    "total": 1702
    },
    "exemple": {
     "numero": "CG26 0703",
@@ -322,18 +322,18 @@
    "definition": "Une des quinze municipalités de l'île de Montréal qui avaient été fusionnées à Montréal en 2002 et qui ont repris leur existence propre en 2006, à la suite d'un référendum. Elles ont leur conseil et leur maire, et siègent à l'agglomération pour les services partagés.",
    "ouVousLeVoyez": "Baie-D'Urfé, Beaconsfield, Côte-Saint-Luc, Dollard-Des Ormeaux, Dorval, Hampstead, Kirkland, L'Île-Dorval, Montréal-Est, Montréal-Ouest, Mont-Royal, Pointe-Claire, Sainte-Anne-de-Bellevue, Senneville, Westmount.",
    "occurrences": {
-    "procesVerbaux": 28,
-    "resolutions": 36,
+    "procesVerbaux": 29,
+    "resolutions": 37,
     "pourAnnee": "2026",
-    "total": 36
+    "total": 37
    },
    "exemple": {
-    "numero": "CG26 0492",
-    "objet": "Accorder un soutien financier totalisant 1 892 000 $ à huit villes liées dans le cadre du programme Accélérer la transition climatique locale pour appuyer la planification et la mise en œuvre des projets issus des plans climats du ministère des Affaires municipales et de l'Habitation / Approuver la convention de subvention financière entre les villes de Montréal et de Pointe-Claire, remplaçant la convention approuvée par la résolution CG26-0382",
-    "date": "2026-08-27",
+    "numero": "CM26 1264",
+    "objet": "Dépôt d'une résolution établissant la contribution des villes reconstituées aux fins du financement des dépenses afférentes au centre-ville (exercice financier 2027)",
+    "date": "2026-11-24",
     "type": "Résolution",
-    "instance": "Conseil d'agglomération",
-    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CG/CG_PV_ORDI_2026-08-27_16h00_FR.pdf#page=58"
+    "instance": "Conseil municipal",
+    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_EXTRA_2026-11-24_13h00_FR.pdf#page=12"
    }
   },
   {
@@ -372,10 +372,10 @@
    "definition": "Personne n'a voté contre.",
    "ouVousLeVoyez": "La formule la plus courante, parce que la plupart des décisions passent sans opposition.",
    "occurrences": {
-    "procesVerbaux": 173,
-    "resolutions": 6535,
+    "procesVerbaux": 175,
+    "resolutions": 6666,
     "pourAnnee": "2026",
-    "total": 6535
+    "total": 6666
    },
    "exemple": {
     "numero": "CE26 1479",
@@ -393,10 +393,10 @@
    "definition": "Adoptée, mais au moins une personne a voté contre. Le procès-verbal nomme alors les dissidences, ou tout le monde s'il y a eu vote enregistré.",
    "ouVousLeVoyez": "C'est le cas de la quasi-totalité des votes nominatifs du site.",
    "occurrences": {
-    "procesVerbaux": 31,
-    "resolutions": 47,
+    "procesVerbaux": 32,
+    "resolutions": 49,
     "pourAnnee": "2026",
-    "total": 47
+    "total": 49
    },
    "exemple": null
   },
@@ -407,10 +407,10 @@
    "definition": "Le nom des élus qui ont voté contre, consigné au procès-verbal sans qu'il y ait eu appel nominal complet. On sait qui s'est opposé, pas nommément qui a voté pour.",
    "ouVousLeVoyez": "« Adopté à la majorité des voix. Dissidences : Mme X, M. Y. » Ces noms sont repris sur les fiches de décision.",
    "occurrences": {
-    "procesVerbaux": 11,
-    "resolutions": 14,
+    "procesVerbaux": 12,
+    "resolutions": 16,
     "pourAnnee": "2026",
-    "total": 14
+    "total": 16
    },
    "exemple": null
   },
@@ -443,18 +443,18 @@
    "definition": "L'élu désigné pour remplacer la mairesse ou le maire en cas d'absence ou d'empêchement. Au conseil municipal de Montréal, la fonction tourne entre élus pour des périodes fixées par résolution.",
    "ouVousLeVoyez": "La désignation est elle-même une résolution du conseil municipal, sous le chapitre 51.",
    "occurrences": {
-    "procesVerbaux": 62,
-    "resolutions": 112,
+    "procesVerbaux": 63,
+    "resolutions": 113,
     "pourAnnee": "2026",
-    "total": 112
+    "total": 113
    },
    "exemple": {
-    "numero": "CA26 22 0233",
-    "objet": "Désigner le maire suppléant de l'arrondissement pour une période de douze mois, débutant le 10 novembre 2026",
-    "date": "2026-11-09",
+    "numero": "CM26 1275",
+    "objet": "AJOUT - Désignation du maire suppléant et fixation de son mandat",
+    "date": "2026-11-24",
     "type": "Résolution",
-    "instance": "Conseil d'arrondissement du Sud-Ouest",
-    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Sud/CA_Sud_PV_ORDI_2026-11-09_19h00_FR.pdf#page=12"
+    "instance": "Conseil municipal",
+    "pdf": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_EXTRA_2026-11-24_13h00_FR.pdf#page=17"
    }
   },
   {
@@ -550,10 +550,10 @@
    "definition": "L'attribution officielle d'un contrat à une entreprise, en général au plus bas soumissionnaire conforme au terme d'un appel d'offres.",
    "ouVousLeVoyez": "« Accorder un contrat à … pour … — Dépense totale de … $, taxes incluses — Appel d'offres public … (3 soumissionnaires) ». L'objet dit tout : qui, quoi, combien, combien de concurrents.",
    "occurrences": {
-    "procesVerbaux": 77,
-    "resolutions": 416,
+    "procesVerbaux": 78,
+    "resolutions": 433,
     "pourAnnee": "2026",
-    "total": 416
+    "total": 433
    },
    "exemple": {
     "numero": "CG26 0637",
@@ -571,10 +571,10 @@
    "definition": "La mise en concurrence obligatoire avant d'accorder un contrat au-delà d'un certain montant. Public, il est ouvert à tous ; sur invitation, il est réservé à des fournisseurs sollicités.",
    "ouVousLeVoyez": "Les contrats de Montréal sont aussi publiés en données ouvertes, avec le numéro de la résolution qui les accorde.",
    "occurrences": {
-    "procesVerbaux": 176,
-    "resolutions": 968,
+    "procesVerbaux": 177,
+    "resolutions": 984,
     "pourAnnee": "2026",
-    "total": 968
+    "total": 984
    },
    "exemple": {
     "numero": "CG26 0630",
@@ -592,10 +592,10 @@
    "definition": "Un contrat conclu directement, sans mise en concurrence. La loi ne le permet que dans des cas précis, et la Ville doit le dire dans la résolution.",
    "ouVousLeVoyez": "« contrat de gré à gré », « fournisseur unique ».",
    "occurrences": {
-    "procesVerbaux": 62,
-    "resolutions": 205,
+    "procesVerbaux": 63,
+    "resolutions": 216,
     "pourAnnee": "2026",
-    "total": 205
+    "total": 216
    },
    "exemple": {
     "numero": "CG26 0637",
@@ -614,10 +614,10 @@
    "definition": "Une somme que la Ville verse à un organisme pour un projet ou une mission, encadrée par une convention qui dit à quoi elle sert et ce que l'organisme doit rendre compte.",
    "ouVousLeVoyez": "« Accorder un soutien financier de 250 000 $ à … et approuver un projet de convention à cet effet ».",
    "occurrences": {
-    "procesVerbaux": 176,
-    "resolutions": 764,
+    "procesVerbaux": 178,
+    "resolutions": 775,
     "pourAnnee": "2026",
-    "total": 764
+    "total": 775
    },
    "exemple": {
     "numero": "CG26 0634",
@@ -636,10 +636,10 @@
    "definition": "Le plan des investissements de la Ville sur dix ans — bâtiments, conduites, rues, parcs — adopté chaque année avec le budget. C'est là qu'on voit ce que la Ville compte construire, et quand.",
    "ouVousLeVoyez": "Beaucoup de contrats de travaux renvoient au PDI comme source de financement.",
    "occurrences": {
-    "procesVerbaux": 62,
-    "resolutions": 97,
+    "procesVerbaux": 63,
+    "resolutions": 99,
     "pourAnnee": "2026",
-    "total": 97
+    "total": 99
    },
    "exemple": {
     "numero": "CG26 0705",
@@ -657,10 +657,10 @@
    "definition": "Le règlement par lequel la Ville s'autorise à emprunter pour financer un projet, en général un investissement de longue durée. Il précise le montant et l'objet.",
    "ouVousLeVoyez": "« Adopter le règlement autorisant un emprunt de 12 000 000 $ afin de financer … ».",
    "occurrences": {
-    "procesVerbaux": 60,
-    "resolutions": 135,
+    "procesVerbaux": 61,
+    "resolutions": 142,
     "pourAnnee": "2026",
-    "total": 135
+    "total": 142
    },
    "exemple": {
     "numero": "CG26 0689",
@@ -678,10 +678,10 @@
    "definition": "L'acquisition forcée d'un terrain ou d'un droit par la Ville pour un motif d'utilité publique, avec indemnité au propriétaire.",
    "ouVousLeVoyez": "« Décréter l'acquisition, de gré à gré ou par expropriation, … ».",
    "occurrences": {
-    "procesVerbaux": 13,
-    "resolutions": 17,
+    "procesVerbaux": 14,
+    "resolutions": 18,
     "pourAnnee": "2026",
-    "total": 17
+    "total": 18
    },
    "exemple": {
     "numero": "CG26 0347",

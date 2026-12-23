@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T19:04:04.074Z",
+ "generatedAt": "2026-12-23T16:50:49.562Z",
  "modele": "claude-haiku-4-5",
  "genereParIA": true,
  "avertissement": "Phrase de résumé générée par IA à partir des décisions de la séance ; les points marquants sont choisis sans IA. Le procès-verbal officiel fait foi.",
@@ -98,6 +98,100 @@
    ]
   },
   {
+   "id": "CM_2026-11-24_13h00",
+   "instance": "Conseil municipal",
+   "instanceEn": "City council",
+   "date": "2026-11-24",
+   "nDecisions": 20,
+   "pv": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_EXTRA_2026-11-24_13h00_FR.pdf",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "finances",
+     "n": 6
+    },
+    {
+     "theme": "transport",
+     "n": 6
+    },
+    {
+     "theme": "social",
+     "n": 3
+    },
+    {
+     "theme": "rh",
+     "n": 2
+    },
+    {
+     "theme": "economie",
+     "n": 1
+    },
+    {
+     "theme": "contrats",
+     "n": 1
+    }
+   ],
+   "points": [
+    {
+     "id": "CM26 1259",
+     "numero": "CM26 1259",
+     "titre": "Dépôt du programme décennal d'immobilisations 2027-2036 de la Ville de Montréal (volet ville centrale)",
+     "titreEn": "Tabling of the 2027-2036 ten-year capital works program of the Ville de Montréal (central city component)",
+     "montant": "14 825,3 M$",
+     "montantEn": null,
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CM26 1268",
+     "numero": "CM26 1268",
+     "titre": "AJOUT - Dépôt d'une résolution créant la réserve financière pour le financement de certaines dépenses relatives aux infrastructures",
+     "titreEn": "ADDITION - Tabling of a resolution creating the financial reserve for the financing of certain expenditures related to infrastructure",
+     "montant": "600 millions de dollars",
+     "montantEn": null,
+     "divise": false,
+     "theme": "social"
+    },
+    {
+     "id": "CM26 1263",
+     "numero": "CM26 1263",
+     "titre": "Dépôt d'une résolution visant à affecter des sommes à la réserve financière destinée à financer certaines dépenses en immobilisations de compétences locales",
+     "titreEn": "Tabling of a resolution to allocate sums to the financial reserve intended to finance certain capital expenditures of local jurisdiction",
+     "montant": "297,7 M$",
+     "montantEn": null,
+     "divise": false,
+     "theme": "social"
+    },
+    {
+     "id": "CM26 1262",
+     "numero": "CM26 1262",
+     "titre": "Dépôt du budget 2027 de l'Agence de mobilité durable de Montréal",
+     "titreEn": "Tabling of the 2027 budget of the Agence de mobilité durable de Montréal",
+     "montant": "96,8 M$",
+     "montantEn": null,
+     "divise": false,
+     "theme": "transport"
+    }
+   ],
+   "signature": "20:19",
+   "phrase": "Le conseil a adopté le budget 2027 de 8,0 G$ et le programme décennal d'immobilisations 2027-2036 de 14 825,3 M$, ainsi que les budgets de plusieurs sociétés paramunicipales, versant 48 105 000 $ à la Communauté métropolitaine de Montréal et 297,7 M$ à une réserve financière pour les immobilisations locales.",
+   "phraseEn": "Council adopted the 2027 budget of 8.0 B$ and the 2027-2036 capital program of 14 825.3 M$, as well as budgets for several parapublic entities, allocating 48 105 000 $ to the Metropolitan Community of Montreal and 297.7 M$ to a reserve fund for local capital projects.",
+   "motsCles": [
+    "programme décennal d'immobilisations",
+    "réserve financière"
+   ],
+   "motsClesEn": [
+    "capital program",
+    "reserve fund"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-23T16:50:14.377Z",
+   "motsThemes": [
+    "finances",
+    "social"
+   ]
+  },
+  {
    "id": "CG_2026-11-19_16h00",
    "instance": "Conseil d'agglomération",
    "instanceEn": "Agglomeration council",
@@ -174,7 +268,7 @@
     }
    ],
    "signature": "77:71",
-   "rejets": 2,
+   "rejets": 3,
    "phrase": null,
    "phraseEn": null,
    "motsThemes": []
@@ -211,10 +305,105 @@
     }
    ],
    "signature": "3:2",
-   "rejets": 1,
+   "rejets": 2,
    "phrase": null,
    "phraseEn": null,
    "motsThemes": []
+  },
+  {
+   "id": "CM_2026-11-16_13h00",
+   "instance": "Conseil municipal",
+   "instanceEn": "City council",
+   "date": "2026-11-16",
+   "nDecisions": 129,
+   "pv": "https://ville.montreal.qc.ca/documents/Adi_Public/CM/CM_PV_ORDI_2026-11-16_13h00_FR.pdf",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "contrats",
+     "n": 24
+    },
+    {
+     "theme": "transport",
+     "n": 17
+    },
+    {
+     "theme": "environnement",
+     "n": 16
+    },
+    {
+     "theme": "urbanisme",
+     "n": 14
+    },
+    {
+     "theme": "social",
+     "n": 9
+    },
+    {
+     "theme": "rh",
+     "n": 6
+    }
+   ],
+   "points": [
+    {
+     "id": "CM26 1197",
+     "numero": "CM26 1197",
+     "titre": "Approuver le Règlement R-205-1 modifiant le Règlement R-205 qui autorisait un emprunt de 671 327 449 $ pour financer le « projet Programme d'électrification des CT - phase 1 », afin de modifier les objets et le libellé du Règlement ainsi que de diminuer le montant de l'emprunt de 329 245 019 $, pour un total de 342 082 430 $, pour un terme de 20 ans / Approuver la modification du programme des immobilisations 2026-2035",
+     "titreEn": "Approve By-law R-205-1 amending By-law R-205 which authorized a loan of $671,327,449 to finance the \"CT Electrification Program - phase 1 project\", in order to amend the objects and wording of the By-law as well as to decrease the loan amount by $329,245,019, for a total of $342,082,430, for a term of 20 years / Approve the amendment to the 2026-2035 Capital Works Program",
+     "montant": "342 082 430 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CM26 1194",
+     "numero": "CM26 1194",
+     "titre": "Adoption - Règlement autorisant un emprunt de 313 000 000 $ afin de financer les travaux de construction et de renouvellement du réseau principal d'aqueduc",
+     "titreEn": "Adoption - By-law authorizing a loan of $313,000,000 to finance construction and renewal work on the main water supply network",
+     "montant": "313 000 000 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "environnement"
+    },
+    {
+     "id": "CM26 1196",
+     "numero": "CM26 1196",
+     "titre": "Approuver le Règlement R-189-1 modifiant le Règlement R-189 qui autorisait un emprunt de 80 000 000 $ pour financer le projet « Postes abaisseurs - 25 kV / 12 kV », afin de modifier les objets et le libellé du Règlement ainsi que d'augmenter le montant de l'emprunt de 67 711 615 $ pour un total de 147 711 615 $ / Approuver la modification du livre Programme des immobilisations 2026-2035",
+     "titreEn": "Approve By-law R-189-1 amending By-law R-189 which authorized a loan of $80,000,000 to finance the \"Step-down substations - 25 kV / 12 kV\" project, in order to amend the objects and wording of the By-law as well as to increase the loan amount by $67,711,615 for a total of $147,711,615 / Approve the amendment to the 2026-2035 Capital Works Program book",
+     "montant": "147 711 615 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CM26 1195",
+     "numero": "CM26 1195",
+     "titre": "Adoption - Règlement autorisant un emprunt de 11 940 000 $ afin de financer la réalisation du Plan de la forêt urbaine dans les parcs relevant de la compétence du conseil d'agglomération",
+     "titreEn": "Adoption - By-law authorizing a loan of $11,940,000 to finance the implementation of the Urban Forest Plan in parks under the jurisdiction of the agglomeration council",
+     "montant": "11 940 000 $",
+     "montantEn": null,
+     "divise": false,
+     "theme": "loisirs"
+    }
+   ],
+   "signature": "129:121",
+   "phrase": "Le conseil a approuvé des contrats de 16 632 811,58 $ pour l'eau et les égouts rue Bélanger, de 17 969 481,19 $ pour la station d'épuration Jean-R.-Marcotte et de 6 366 189,67 $ pour l'hébergement infonuagique Microsoft.",
+   "phraseEn": "Council approved contracts of 16 632 811,58 $ for water and sewers on Bélanger Street, 17 969 481,19 $ for the Jean-R.-Marcotte wastewater treatment plant and 6 366 189,67 $ for Microsoft cloud hosting.",
+   "motsCles": [
+    "station d'épuration",
+    "hébergement infonuagique"
+   ],
+   "motsClesEn": [
+    "water and sewers",
+    "wastewater treatment plant",
+    "cloud hosting"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-23T16:50:24.173Z",
+   "motsThemes": [
+    "environnement",
+    "social"
+   ]
   },
   {
    "id": "CA_Vma_2026-11-10_18h30",
@@ -5924,6 +6113,93 @@
  ],
  "ordresDuJour": [
   {
+   "id": "CE_2026-12-23_09h00",
+   "version": 6,
+   "instance": "Comité exécutif",
+   "instanceEn": "Executive committee",
+   "date": "2026-12-23",
+   "odj": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_ODJ_LPP_ORDI_2026-12-23_09h00_FR.pdf",
+   "nPoints": 208,
+   "themes": [
+    {
+     "theme": "contrats",
+     "n": 33
+    },
+    {
+     "theme": "transport",
+     "n": 17
+    },
+    {
+     "theme": "finances",
+     "n": 13
+    },
+    {
+     "theme": "culture",
+     "n": 11
+    },
+    {
+     "theme": "rh",
+     "n": 10
+    },
+    {
+     "theme": "social",
+     "n": 10
+    }
+   ],
+   "points": [
+    {
+     "article": "30.013",
+     "titre": "Autoriser des virements budgétaires au Programme décennal d'immobilisations 2026 de 28 113 000 $, au net, entre les projets et programmes du Service de la gestion et de la planification des immeubles",
+     "montant": "28 113 000 $",
+     "theme": "finances",
+     "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_ODJ_LPP_ORDI_2026-12-23_09h00_FR.pdf#page=11",
+     "titreEn": "Authorize budget transfers to the 2026 Capital Works Program of 28 113 000 $, net, among the projects and programs of the Building Management and Planning Service"
+    },
+    {
+     "article": "30.008",
+     "titre": "Autoriser, sous réserve, le paiement au ministère de la Justice du Québec de 4 versements prévus à l'avis estimatif de facturation reçu pour les fonctions de juges municipaux pour l'année 2027 - Dépense totale de 15 942 407,08 $, taxes incluses, aux échéances suivantes : 31 mars 2027, 30 juin 2027, 30 septembre 2027 et 31 décembre 2027",
+     "montant": "15 942 407,08 $",
+     "theme": "environnement",
+     "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_ODJ_LPP_ORDI_2026-12-23_09h00_FR.pdf#page=10",
+     "titreEn": "Authorize, subject to conditions, payment to the Quebec Ministry of Justice of 4 installments as provided in the estimated invoicing notice received for municipal judges functions for 2027 - Total expenditure of 15 942 407,08 $, taxes included, at the following dates: March 31, 2027, June 30, 2027, September 30, 2027 and December 31, 2027"
+    },
+    {
+     "article": "20.002",
+     "titre": "Accorder un contrat à Management Simo inc., pour les services de dépannage des sites de régulation et de mesure sur le réseau d'eau potable dans le cadre du projet optimisation du réseau de la Ville, pour une période de 24 mois, incluant 2 options de prolongation de 12 mois - Dépense totale de 906 685,58 $, taxes incluses - Appel d'offres public 26-21576 (1 soumissionnaire)",
+     "montant": "906 685,58 $",
+     "theme": "environnement",
+     "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_ODJ_LPP_ORDI_2026-12-23_09h00_FR.pdf#page=3",
+     "titreEn": "Award a contract to Management Simo inc. for maintenance and repair services at potable water network regulation and measurement sites as part of the City's network optimization project, for a 24-month period, including 2 options for 12-month extensions - Total expenditure of 906 685,58 $, taxes included - Public call for tender 26-21576 (1 bidder)"
+    },
+    {
+     "article": "20.015",
+     "titre": "Approuver l'entente de location des espaces du Centre Canadien d'Architecture pour la programmation de La Chapelle musicale du Bon Pasteur entre le 1er janvier 2027 et le 31 décembre 2029 - Dépense totale de 439 705,80 $, taxes incluses",
+     "montant": "439 705,80 $",
+     "theme": "contrats",
+     "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_ODJ_LPP_ORDI_2026-12-23_09h00_FR.pdf#page=6",
+     "titreEn": "Approve the space rental agreement at the Canadian Centre for Architecture for programming of La Chapelle musicale du Bon Pasteur from January 1, 2027 to December 31, 2029 - Total expenditure of 439 705,80 $, taxes included"
+    }
+   ],
+   "phrase": "À l'ordre du jour : la réhabilitation de chaussée pour 10 367 231,55 $, les services de dépannage du réseau d'eau potable pour 906 685,58 $ et l'analyse du parc de Dieppe pour 244 019,67 $.",
+   "phraseEn": "On the agenda: pavement rehabilitation for 10 367 231,55 $, water system maintenance services for 906 685,58 $ and analysis of Dieppe Park for 244 019,67 $.",
+   "motsCles": [
+    "réhabilitation de chaussée",
+    "dépannage du réseau d'eau potable",
+    "analyse du parc"
+   ],
+   "motsClesEn": [
+    "pavement rehabilitation",
+    "water system maintenance services"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-23T16:50:49.553Z",
+   "motsThemes": [
+    "social",
+    "environnement",
+    "loisirs"
+   ]
+  },
+  {
    "id": "CG_2026-12-17_16h00",
    "version": 6,
    "instance": "Conseil d'agglomération",
@@ -6093,93 +6369,6 @@
    "motsThemes": [
     "travaux",
     "loisirs",
-    null
-   ]
-  },
-  {
-   "id": "CE_2026-12-09_09h00",
-   "version": 6,
-   "instance": "Comité exécutif",
-   "instanceEn": "Executive committee",
-   "date": "2026-12-09",
-   "odj": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_ODJ_LPP_ORDI_2026-12-09_09h00_FR.pdf",
-   "nPoints": 155,
-   "themes": [
-    {
-     "theme": "culture",
-     "n": 57
-    },
-    {
-     "theme": "contrats",
-     "n": 15
-    },
-    {
-     "theme": "transport",
-     "n": 11
-    },
-    {
-     "theme": "subventions",
-     "n": 7
-    },
-    {
-     "theme": "immobilier",
-     "n": 7
-    },
-    {
-     "theme": "urbanisme",
-     "n": 7
-    }
-   ],
-   "points": [
-    {
-     "article": "30.007",
-     "titre": "Autoriser des virements budgétaires au Programme décennal d'immobilisations 2026 de 43 197 000 $, au net, entre les projets et programmes du Service de l'eau",
-     "montant": "43 197 000 $",
-     "theme": "finances",
-     "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_ODJ_LPP_ORDI_2026-12-09_09h00_FR.pdf#page=16",
-     "titreEn": "Authorize budget transfers in the 2026 Ten-Year Capital Program of 43 197 000 $, net, among projects and programs of the Water Service"
-    },
-    {
-     "article": "40.003",
-     "titre": "Adopter le Règlement autorisant un emprunt de 22 500 000 $ afin de financer les travaux d'infrastructures et d'aménagement du domaine public et l'acquisition d'immeubles dans le cadre du Programme particulier d'urbanisme des Faubourgs",
-     "montant": "22 500 000 $",
-     "theme": "urbanisme",
-     "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_ODJ_LPP_ORDI_2026-12-09_09h00_FR.pdf#page=20",
-     "titreEn": "Adopt the By-law authorizing borrowing of 22 500 000 $ to finance infrastructure and public domain development work and property acquisition under the Faubourgs Special Urbanization Program"
-    },
-    {
-     "article": "30.008",
-     "titre": "Autoriser des virements budgétaires au Programme décennal d'immobilisations 2026 de 12 853 000 $, au net, entre les projets et programmes du Service de la culture, des sports et des loisirs",
-     "montant": "12 853 000 $",
-     "theme": "culture",
-     "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_ODJ_LPP_ORDI_2026-12-09_09h00_FR.pdf#page=16",
-     "titreEn": "Authorize budget transfers in the 2026 Ten-Year Capital Program of 12 853 000 $, net, among projects and programs of the Culture, Sports and Recreation Service"
-    },
-    {
-     "article": "20.007",
-     "titre": "Accorder un contrat à Les Excavations Lafontaine inc., pour les travaux de réhabilitation d'une conduite d'eau de 2100 millimètres dans l'axe de l'avenue Viger entre la rue Wolfe et l'avenue Papineau, dans l'arrondissement de Ville-Marie - Dépense totale de 5 252 093,33 $, taxes incluses - Appel d'offres public DRE-P2640-C (6 soumissionnaires)",
-     "montant": "5 252 093,33 $",
-     "theme": "travaux",
-     "lien": "https://ville.montreal.qc.ca/documents/Adi_Public/CE/CE_ODJ_LPP_ORDI_2026-12-09_09h00_FR.pdf#page=3",
-     "titreEn": "Award a contract to Les Excavations Lafontaine inc. for rehabilitation work on a 2100 millimeter water pipe along Viger Avenue between Wolfe Street and Papineau Avenue in the Ville-Marie borough - Total expenditure of 5 252 093,33 $, taxes included - Public call for tenders DRE-P2640-C (6 bidders)"
-    }
-   ],
-   "phrase": "À l'ordre du jour : réhabilitation d'une conduite d'eau de 2100 millimètres avenue Viger pour 5 252 093,33 $, réfection de la maison Smith au parc du Mont-Royal pour 4 249 880,73 $, et travaux de remplacement de branchements d'eau et de voirie pour 21 960 834,54 $.",
-   "phraseEn": "On the agenda: rehabilitation of a 2100 millimeter water pipe on Viger Avenue for 5 252 093,33 $, restoration of the Smith house in Mount-Royal park for 4 249 880,73 $, and water connection replacement and road work for 21 960 834,54 $.",
-   "motsCles": [
-    "conduite d'eau",
-    "maison Smith",
-    "branchements d'eau"
-   ],
-   "motsClesEn": [
-    "water pipe",
-    "Smith house"
-   ],
-   "motsEssais": 1,
-   "genereLe": "2026-12-10T00:22:57.289Z",
-   "motsThemes": [
-    "travaux",
-    null,
     null
    ]
   },
@@ -7522,6 +7711,10 @@
  ],
  "enAttente": [
   {
+   "instance": "Comité exécutif",
+   "date": "2026-12-23"
+  },
+  {
    "instance": "Conseil d'agglomération",
    "date": "2026-12-17"
   },
@@ -7627,15 +7820,7 @@
   },
   {
    "instance": "Conseil municipal",
-   "date": "2026-11-24"
-  },
-  {
-   "instance": "Conseil municipal",
    "date": "2026-11-17"
-  },
-  {
-   "instance": "Conseil municipal",
-   "date": "2026-11-16"
   },
   {
    "instance": "Comité exécutif",
