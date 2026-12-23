@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T18:04:42.399Z",
+ "generatedAt": "2026-12-23T15:55:37.756Z",
  "modele": "claude-haiku-4-5",
  "genereParIA": true,
  "avertissement": "Phrase de résumé générée par IA à partir des décisions de la séance ; les points marquants sont choisis sans IA. Le procès-verbal officiel fait foi.",
@@ -34,6 +34,101 @@
    "phrase": null,
    "phraseEn": null,
    "motsThemes": []
+  },
+  {
+   "id": "2026-12-16__Comité exécutif",
+   "instance": "Comité exécutif",
+   "instanceEn": "Executive committee",
+   "date": "2026-12-16",
+   "nDecisions": 35,
+   "pv": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PV_CE_PL_2026-12-16_00h00.pdf",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "subventions",
+     "n": 10
+    },
+    {
+     "theme": "contrats",
+     "n": 6
+    },
+    {
+     "theme": "rh",
+     "n": 5
+    },
+    {
+     "theme": "loisirs",
+     "n": 2
+    },
+    {
+     "theme": "immobilier",
+     "n": 1
+    },
+    {
+     "theme": "finances",
+     "n": 1
+    }
+   ],
+   "points": [
+    {
+     "id": "CE-2026-1545.pdf",
+     "numero": "CE-2026-1545",
+     "titre": "Approbation du budget de fonctionnement de la Société de développement commercial Saint-Sauveur pour l'exercice financier 2027 et adoption du Règlement sur la cotisation imposée aux membres de la Société de développement commercial Saint-Sauveur pour l'exercice financier 2027, R.V.Q. 3601",
+     "titreEn": null,
+     "montant": "455 271 $",
+     "montantEn": "$455,271",
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CE-2026-1549.pdf",
+     "numero": "CE-2026-1549",
+     "titre": "Attribution d'un contrat pour les travaux d'infrastructures municipales sur le chemin des Quatre-Bourgeois TW-04B (PSO250090) (Appel d'offres public 96198)",
+     "titreEn": null,
+     "montant": "20 993 000 $",
+     "montantEn": "$20,993,000",
+     "divise": false,
+     "theme": "travaux"
+    },
+    {
+     "id": "CE-2026-1548.pdf",
+     "numero": "CE-2026-1548",
+     "titre": "Attribution d'un contrat à commandes de services professionnels en ingénierie spécialité structures d'entreposage pour divers bâtiments (Appel d'offres public 96563)",
+     "titreEn": null,
+     "montant": "702 885 $",
+     "montantEn": "$702,885",
+     "divise": false,
+     "theme": "contrats"
+    },
+    {
+     "id": "CE-2026-1547.pdf",
+     "numero": "CE-2026-1547",
+     "titre": "Attribution d'un contrat à commandes pour des travaux d'entretien de ventilation, de chauffage et de climatisation - Complexe de valorisation énergétique (Appel d'offres public 96650)",
+     "titreEn": null,
+     "montant": "282 820 $",
+     "montantEn": "$282,820",
+     "divise": false,
+     "theme": "contrats"
+    }
+   ],
+   "signature": "35:29",
+   "phrase": "Le comité exécutif a approuvé les travaux de réfection des infrastructures du chemin des Quatre-Bourgeois pour 20 993 000 $, versé 250 000 $ au studio de jeux vidéo Nine Dots Studio et approuvé le budget 2027 de la Société de développement commercial Saint-Sauveur de 455 271 $.",
+   "phraseEn": "The executive committee approved the rehabilitation of the Chemin des Quatre-Bourgeois infrastructure for 20 993 000 $, granted 250 000 $ to video game studio Nine Dots Studio and approved the 2027 budget of the Saint-Sauveur Commercial Development Corporation of 455 271 $.",
+   "motsCles": [
+    "chemin des Quatre-Bourgeois",
+    "Société de développement commercial"
+   ],
+   "motsClesEn": [
+    "Chemin des Quatre-Bourgeois",
+    "video game studio",
+    "Commercial Development Corporation"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-23T15:55:30.373Z",
+   "motsThemes": [
+    "travaux",
+    "finances"
+   ]
   },
   {
    "id": "2026-12-16__Conseil d'agglomération de Québec",
@@ -288,6 +383,123 @@
    ]
   },
   {
+   "id": "2026-12-15__Conseil de la ville",
+   "instance": "Conseil de la ville",
+   "instanceEn": "City council",
+   "date": "2026-12-15",
+   "nDecisions": 73,
+   "pv": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PV_CV_OR_2026-12-15_00h00.pdf",
+   "votes": [
+    {
+     "numero": "CV-2026-1038",
+     "titre": "Offre de location entre la Ville de Québec et Cap-des-Régions Vieux¿Québec, S.E.C. relative à la location d'un espace pour l'exploitation d'un magasin d'alimentation",
+     "pour": 18,
+     "contre": 3,
+     "resultat": "Adoptée à la majorité"
+    },
+    {
+     "numero": "CV-2026-1067",
+     "titre": "Autorisation de soumettre au conseil d'agglomération - Approbation du Règlement No 454 décrétant un emprunt n'excédant pas 11 046 000 $ concernant le remplacement du système de ressources humaines du Réseau de transport de la Capitale",
+     "pour": 18,
+     "contre": 3,
+     "resultat": "Adoptée à la majorité"
+    },
+    {
+     "numero": "CV-2026-1074",
+     "titre": "Autorisation de soumettre au conseil d'agglomération - Entente entre la Ville de Québec et la Municipalité des cantons unis de Stoneham-et-Tewkesbury relative au versement d'une subvention pour compenser les coûts associés à son programme de subvention sur les frais d'entretien des systèmes de trait",
+     "pour": 17,
+     "contre": 3,
+     "resultat": "Adoptée à la majorité"
+    }
+   ],
+   "themes": [
+    {
+     "theme": "contrats",
+     "n": 15
+    },
+    {
+     "theme": "subventions",
+     "n": 10
+    },
+    {
+     "theme": "urbanisme",
+     "n": 8
+    },
+    {
+     "theme": "finances",
+     "n": 8
+    },
+    {
+     "theme": "immobilier",
+     "n": 6
+    },
+    {
+     "theme": "honneurs",
+     "n": 4
+    }
+   ],
+   "points": [
+    {
+     "id": "CV-2026-1071.pdf",
+     "numero": "CV-2026-1071",
+     "titre": "Autorisation de soumettre au conseil d'agglomération - Adoption du Règlement de l'agglomération sur le versement de contributions visant la réalisation de projets de logements sociaux et de logements privés abordables et sur l'emprunt nécessaire au paiement des coûts qui y sont rattachés, R.A.V.Q. 1",
+     "titreEn": null,
+     "montant": "20 000 000 $",
+     "montantEn": "$20,000,000",
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CV-2026-1067.pdf",
+     "numero": "CV-2026-1067",
+     "titre": "Autorisation de soumettre au conseil d'agglomération - Approbation du Règlement No 454 décrétant un emprunt n'excédant pas 11 046 000 $ concernant le remplacement du système de ressources humaines du Réseau de transport de la Capitale",
+     "titreEn": null,
+     "montant": "11 046 000 $",
+     "montantEn": "$11,046,000",
+     "divise": false,
+     "theme": "transport"
+    },
+    {
+     "id": "CV-2026-1044.pdf",
+     "numero": "CV-2026-1044",
+     "titre": "Autorisation de soumettre au conseil d'agglomération - Règlement hors tribunal du dossier relatif à l'expropriation du lot 1 530 744 du cadastre du Québec, situé sur le boulevard de la Chaudière à Québec (Ville de Québec c. Blaise¿Pascal Street and de la Chaudière Boulevard Holdings ULC, SAI¿Q¿25709",
+     "titreEn": null,
+     "montant": "5 817 579,44 $",
+     "montantEn": "$5,817,579.44",
+     "divise": false,
+     "theme": "immobilier"
+    },
+    {
+     "id": "CV-2026-1039.pdf",
+     "numero": "CV-2026-1039",
+     "titre": "Affectation de paiements comptant d'immobilisations de compétence de proximité comme source de financement",
+     "titreEn": null,
+     "montant": "90 579 814 $",
+     "montantEn": "$90,579,814",
+     "divise": false,
+     "theme": "finances"
+    }
+   ],
+   "signature": "73:62",
+   "phrase": "Le conseil a approuvé un programme de subvention pour le retrait d'appareils de chauffage au bois pour 1 000 $, versé 750 000 $ à la Fondation Québec Philanthrope pour mobiliser les entreprises contre les changements climatiques, et autorisé 20 000 000 $ pour financer des logements sociaux et abordables.",
+   "phraseEn": "The council approved a subsidy program for the removal of wood heating appliances for 1,000 $, allocated 750 000 $ to the Fondation Québec Philanthrope to mobilize businesses against climate change, and authorized 20 000 000 $ to finance social and affordable housing.",
+   "motsCles": [
+    "chauffage au bois",
+    "logements sociaux et abordables"
+   ],
+   "motsClesEn": [
+    "wood heating",
+    "climate change",
+    "social and affordable housing"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-23T15:55:34.109Z",
+   "motsThemes": [
+    null,
+    "finances"
+   ]
+  },
+  {
    "id": "2026-12-14__Conseil de l'Arrondissement de Beauport",
    "instance": "Conseil de l'Arrondissement de Beauport",
    "instanceEn": "Beauport borough council",
@@ -484,6 +696,89 @@
    "phrase": null,
    "phraseEn": null,
    "motsThemes": []
+  },
+  {
+   "id": "2026-12-11__Comité exécutif",
+   "instance": "Comité exécutif",
+   "instanceEn": "Executive committee",
+   "date": "2026-12-11",
+   "nDecisions": 13,
+   "pv": "https://gpddocs.ville.quebec.qc.ca/gpdblob/PV_CE_SP_2026-12-11_00h00.pdf",
+   "votes": [],
+   "themes": [
+    {
+     "theme": "finances",
+     "n": 5
+    },
+    {
+     "theme": "contrats",
+     "n": 2
+    },
+    {
+     "theme": "subventions",
+     "n": 2
+    },
+    {
+     "theme": "travaux",
+     "n": 1
+    }
+   ],
+   "points": [
+    {
+     "id": "CE-2026-1538.pdf",
+     "numero": "CE-2026-1538",
+     "titre": "Affectation de paiements comptant d'immobilisations de compétence de proximité comme source de financement",
+     "titreEn": null,
+     "montant": "90 579 814 $",
+     "montantEn": "$90,579,814",
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CE-2026-1533.pdf",
+     "numero": "CE-2026-1533",
+     "titre": "Autorisation de soumettre au conseil d'agglomération - Appropriation à même des sources de financement afin de financer certains projets de compétence d'agglomération du Programme décennal d'immobilisations 2026-2035",
+     "titreEn": null,
+     "montant": "51 375 196 $",
+     "montantEn": "$51,375,196",
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CE-2026-1532.pdf",
+     "numero": "CE-2026-1532",
+     "titre": "Affectation de paiements comptant d'immobilisations comme financement de dépenses reliées à des projets de nature mixte et prise d'acte de l'affectation de paiements comptant d'immobilisations de compétence de proximité à des projets spécifiques de nature mixte - Autorisation de soumettre au conseil",
+     "titreEn": null,
+     "montant": "49 267 538 $",
+     "montantEn": "$49,267,538",
+     "divise": false,
+     "theme": "finances"
+    },
+    {
+     "id": "CE-2026-1531.pdf",
+     "numero": "CE-2026-1531",
+     "titre": "Autorisation de soumettre au conseil d'agglomération - Affectation de paiements comptant d'immobilisations de compétence d'agglomération comme source de financement",
+     "titreEn": null,
+     "montant": "34 271 394 $",
+     "montantEn": "$34,271,394",
+     "divise": false,
+     "theme": "finances"
+    }
+   ],
+   "signature": "13:12",
+   "phrase": "Le comité exécutif a approuvé une subvention de 1 000 000 $ à Femtum inc. pour son déménagement stratégique et autorisé une subvention de 1 000 000 $ au projet mixte de Laforest-Québec. Il a également confirmé le financement de 90 579 814 $ en paiements comptant d'immobilisations pour des travaux prévus.",
+   "phraseEn": "The executive committee approved a 1 000 000 $ subsidy to Femtum inc. for its strategic move and authorized a 1 000 000 $ subsidy for the Laforest-Québec mixed-use project. It also confirmed the financing of 90 579 814 $ in cash payments for planned capital works.",
+   "motsCles": [
+    "paiements comptant d'immobilisations"
+   ],
+   "motsClesEn": [
+    "Laforest-Québec mixed-use project"
+   ],
+   "motsEssais": 1,
+   "genereLe": "2026-12-23T15:55:37.731Z",
+   "motsThemes": [
+    "finances"
+   ]
   },
   {
    "id": "2026-12-11__Conseil de l'Arrondissement de Sainte-Foy - Sillery - Cap-Rouge",
