@@ -4657,6 +4657,7 @@ function renderBills(keyword){
   // faire payer 55 ko à tous ceux qui ne cherchent jamais rien. Entre les deux, la recherche
   // porte déjà sur le titre, la note, le parrain et le numéro.
   if(kw && !_resumesFr) chargerResumes('fr').then(m => { if(m) renderBills(keyword); });
+  if(kw && isEn && !_resumesEn) chargerResumes('en').then(m => { if(m) renderBills(keyword); });
   // « 3 », « pl 3 », « PL Nº 3 », « projet de loi n° 3 » désignent tous le PROJET
   // NUMÉRO 3, et rien d'autre. Sans cette règle, « 3 » renvoyait 75 projets (tout
   // résumé ou toute date contenant un 3) et « pl 3 » en renvoyait 14, parce que
@@ -4665,14 +4666,14 @@ function renderBills(keyword){
   // seuls les projets dont il ou elle est le parrain restent, pas ceux qui le nomment dans leur résumé.
   const parrainDemande = norm(new URLSearchParams(location.search).get('parrain') || '');
   const parParrain = parrainDemande && kw === parrainDemande;
-  const numCherche = (kw.match(/^(?:pl|projet de loi)?\s*(?:n[°ºo]?\s*)?(\d+)$/) || [])[1] ?? null;
+  const numCherche = (kw.match(/^(?:pl|projet de loi|bill)?\s*(?:n[°ºo]?\.?\s*)?(\d+)$/) || [])[1] ?? null;
   const list = bills.filter(b => {
     const quickOk = (billsQuickFilter === 'tous'
       || (billsQuickFilter === 'encours' && (legislatureFinie() ? b.status !== 'sanctionne' : b.status === 'encours'))
       || (billsQuickFilter === 'adoptes' && b.status === 'sanctionne'))
       && (!billsExtras.has('challenges') || ch.some(c => Number(c.bill_id) === b.id))
       && (!billsExtras.has('omnibus') || b.omnibus);
-    const summaryText = ((_resumesFr && _resumesFr[b.id]) || '').replace(/<[^>]+>/g, ' ');
+    const summaryText = [_resumesFr, _resumesEn].map((m) => (m && m[b.id]) || '').join(' ').replace(/<[^>]+>/g, ' ');
     // On cherche dans : le titre, le résumé en clair, la ligne de statut, le nom
     // du parrain, le numéro sous toutes ses écritures, et le PARTI du parrain
     // (sigle + nom complet). Sans le parti, taper « CAQ » ne donnait rien alors
@@ -4680,7 +4681,7 @@ function renderBills(keyword){
     // « pl 3 » est ajouté parce que c'est la notation que le site lui-même
     // affiche sur toutes les cartes ; elle ne trouvait rien.
     const haystack = norm([
-      b.title, summaryText, b.note, b.sponsor,
+      b.title, b.titleEn, b.enBref && b.enBref.fr, b.enBref && b.enBref.en, summaryText, b.note, b.sponsor,
       'projet de loi n° ' + b.num, 'pl ' + b.num, 'pl no ' + b.num,
       partiDuProjet(b),
     ].join(' '));
