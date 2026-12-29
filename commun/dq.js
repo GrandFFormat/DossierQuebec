@@ -4449,17 +4449,6 @@ function toggleBillSummary(domId, evt){
   }
 }
 
-// Le premier projet d'une liste s'affiche déplié (Martin, 7 nov. 2026) : le visiteur voit
-// tout de suite qu'un résumé se cache dans chaque carte. Sans défilement.
-function ouvrirPremierResume(conteneur){
-  const el = conteneur && conteneur.querySelector('.bill-summary');
-  if(!el || el.classList.contains('open')) return;
-  remplirResume(el);
-  el.classList.add('open');
-  const hint = document.getElementById('hint-'+el.id);
-  if(hint) hint.textContent = t('btn.hideSummary');
-}
-
 // Bascule la section « votes enregistrés » d'une carte entre la vue compacte
 // (une ligne par vote) et la vue détaillée (détail nominatif, les + par ligne).
 function toggleBillVotes(id){
@@ -4707,7 +4696,7 @@ function renderBills(keyword){
     const astuce = `<div class="bills-astuce">${isEn ? '↓ Click anywhere in the white square to see the summary ↓' : '↓ Cliquez n’importe où dans le carré blanc pour voir le résumé ↓'}</div>`;
     if(!billsAjoutSeulement || !rest){
       el.innerHTML = visibles.slice(0, 2).map((b, i)=>(i === 1 ? astuce : '') + billCard(b,'full')).join('');
-      ouvrirPremierResume(el);
+      // Martin, 29 déc. 2026 : la liste arrive toute fermée (avant, le premier projet s'ouvrait d'office).
     }
     if(rest){
       if(billsAjoutSeulement){
