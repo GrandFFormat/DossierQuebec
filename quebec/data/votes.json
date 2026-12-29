@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-27T15:30:39.666Z",
+ "generatedAt": "2026-12-29T16:41:31.841Z",
  "source": "https://decisions.ville.quebec.qc.ca/",
  "methode": "Extraction par analyse du texte des résolutions (champ « content » de l'index de la Ville). Les noms sont lus dans les passages « Ont voté en faveur / Ont voté contre ». Chaque vote conserve le texte brut et signale tout écart avec le décompte officiel.",
  "parametres": {
   "annee": "2026",
   "max": 1000,
-  "depuis": "2026-10-28"
+  "depuis": "2026-10-30"
  },
  "totalDisponible": 344,
  "documentsAnalyses": 73,
