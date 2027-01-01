@@ -2,10 +2,13 @@
 > dossiervillemontreal@0.1.0 refresh
 > node scripts/refresh.js
 
-Code : commit a19e0aa — Node v22.24.0
+Code : commit 974a9a9 — Node v22.24.0
 
 === Archivage des années révolues ===
-data/decisions.json porte l'année courante (2026) — rien à archiver.
+data/decisions.json porte 2026, on est en 2027 : archivage.
+  8 921 documents -> 2026.json.gz (8 430 ko -> 1 068 ko)
+
+Relancez « npm run refresh » pour repartir sur 2027.
 
 === Consultations publiques ===
 Consultations : 3 à venir.
@@ -16,161 +19,138 @@ https://donnees.montreal.ca/robots.txt : règles sur nos chemins : disallow /dat
 https://montreal.ca/robots.txt : rien qui concerne nos chemins
 
 === Calendrier des séances ===
-Calendrier : https://donnees.montreal.ca/dataset/ef6ce312-9737-4253-8b25-94ba17eec23e/resource/9d9d839a-8131-40e4-a2f4-7e82bf9bd58c/download/calendrier-seances-executif-municipal-agglo.csv (modifié 2026-12-30T23:30:58.193673)
+Calendrier : https://donnees.montreal.ca/dataset/ef6ce312-9737-4253-8b25-94ba17eec23e/resource/9d9d839a-8131-40e4-a2f4-7e82bf9bd58c/download/calendrier-seances-executif-municipal-agglo.csv (modifié 2026-12-31T23:30:57.821981)
 Colonnes : seance | lien_site_ville | date | heure_debut | heure_fin | lien_video_seance
-75 séance(s) de 2026 lue(s) dans le calendrier.
+0 séance(s) de 2027 lue(s) dans le calendrier.
+⚠ Aucune séance reconnue : les colonnes du calendrier ont probablement changé (voir la liste ci-dessus).
 
-76 séance(s) de 2026 dans data/seances.json (0 de plus qu'avant) — CE : 37, CG : 15, CM : 24
+0 séance(s) de 2027 dans data/seances.json (0 de plus qu'avant) — 
 
 === Calendrier des séances d'arrondissement ===
-183 séance(s) de 2026 déjà connue(s).
-    Ahuntsic-Cartierville : 27 document(s) sur sa page, 0 daté(s) aujourd'hui, 12 date(s) de séance connues.
-    Ahuntsic-Cartierville : 9 ordre(s) du jour repris de sa page, sommaires compris.
-  Ahuntsic-Cartierville                       9 séance(s)  (124 requêtes)
-    Anjou : 29 document(s) sur sa page, 0 daté(s) aujourd'hui, 13 date(s) de séance connues.
-    Anjou : 11 ordre(s) du jour repris de sa page, sommaires compris.
-  Anjou                                      11 séance(s)  (43 requêtes)
-  Côte-des-Neiges–Notre-Dame-de-Grâce         9 séance(s)  (248 requêtes)
-  Lachine                                    10 séance(s)  (82 requêtes)
-  LaSalle                                    11 séance(s)  (41 requêtes)
-  L'Île-Bizard–Sainte-Geneviève              10 séance(s)  (82 requêtes)
-  Mercier–Hochelaga-Maisonneuve               7 séance(s)  (207 requêtes)
-  Montréal-Nord                               8 séance(s)  (166 requêtes)
-  Outremont                                  10 séance(s)  (82 requêtes)
-    Pierrefonds-Roxboro : 29 document(s) sur sa page, 0 daté(s) aujourd'hui, 13 date(s) de séance connues.
-    Pierrefonds-Roxboro : 11 ordre(s) du jour repris de sa page, sommaires compris.
-  Pierrefonds-Roxboro                        11 séance(s)  (43 requêtes)
-    Le Plateau-Mont-Royal : 19 document(s) sur la page, 0 daté(s) aujourd'hui, 12 séance(s) en 2026.
-  Le Plateau-Mont-Royal                      12 séance(s)  (1 requêtes)
-  Rivière-des-Prairies–Pointe-aux-Trembles   10 séance(s)  (82 requêtes)
-  Rosemont–La Petite-Patrie                   9 séance(s)  (125 requêtes)
-  Saint-Laurent                              10 séance(s)  (84 requêtes)
-  Saint-Léonard                               9 séance(s)  (124 requêtes)
-  Le Sud-Ouest                                8 séance(s)  (165 requêtes)
-  Verdun                                      9 séance(s)  (124 requêtes)
-  Ville-Marie                                10 séance(s)  (82 requêtes)
-  Villeray–Saint-Michel–Parc-Extension       10 séance(s)  (82 requêtes)
+0 séance(s) de 2027 déjà connue(s).
+    Ahuntsic-Cartierville : rien à l'heure habituelle, essai des autres heures…
+  Ahuntsic-Cartierville                       0 séance(s)  (0 requêtes)
+    Anjou : rien à l'heure habituelle, essai des autres heures…
+  Anjou                                       0 séance(s)  (0 requêtes)
+    Côte-des-Neiges–Notre-Dame-de-Grâce : rien à l'heure habituelle, essai des autres heures…
+  Côte-des-Neiges–Notre-Dame-de-Grâce         0 séance(s)  (0 requêtes)
+    Lachine : rien à l'heure habituelle, essai des autres heures…
+  Lachine                                     0 séance(s)  (0 requêtes)
+    LaSalle : rien à l'heure habituelle, essai des autres heures…
+  LaSalle                                     0 séance(s)  (0 requêtes)
+    L'Île-Bizard–Sainte-Geneviève : rien à l'heure habituelle, essai des autres heures…
+  L'Île-Bizard–Sainte-Geneviève               0 séance(s)  (0 requêtes)
+    Mercier–Hochelaga-Maisonneuve : rien à l'heure habituelle, essai des autres heures…
+  Mercier–Hochelaga-Maisonneuve               0 séance(s)  (0 requêtes)
+    Montréal-Nord : rien à l'heure habituelle, essai des autres heures…
+  Montréal-Nord                               0 séance(s)  (0 requêtes)
+    Outremont : rien à l'heure habituelle, essai des autres heures…
+  Outremont                                   0 séance(s)  (0 requêtes)
+    Pierrefonds-Roxboro : rien à l'heure habituelle, essai des autres heures…
+  Pierrefonds-Roxboro                         0 séance(s)  (0 requêtes)
+    Le Plateau-Mont-Royal : 0 document(s) sur la page, 0 daté(s) aujourd'hui, 0 séance(s) en 2027.
+  Le Plateau-Mont-Royal                       0 séance(s)  (1 requêtes)
+    Rivière-des-Prairies–Pointe-aux-Trembles : rien à l'heure habituelle, essai des autres heures…
+  Rivière-des-Prairies–Pointe-aux-Trembles    0 séance(s)  (0 requêtes)
+    Rosemont–La Petite-Patrie : rien à l'heure habituelle, essai des autres heures…
+  Rosemont–La Petite-Patrie                   0 séance(s)  (0 requêtes)
+    Saint-Laurent : rien à l'heure habituelle, essai des autres heures…
+  Saint-Laurent                               0 séance(s)  (0 requêtes)
+    Saint-Léonard : rien à l'heure habituelle, essai des autres heures…
+  Saint-Léonard                               0 séance(s)  (0 requêtes)
+    Le Sud-Ouest : rien à l'heure habituelle, essai des autres heures…
+  Le Sud-Ouest                                0 séance(s)  (0 requêtes)
+    Verdun : rien à l'heure habituelle, essai des autres heures…
+  Verdun                                      0 séance(s)  (0 requêtes)
+    Ville-Marie : rien à l'heure habituelle, essai des autres heures…
+  Ville-Marie                                 0 séance(s)  (0 requêtes)
+    Villeray–Saint-Michel–Parc-Extension : rien à l'heure habituelle, essai des autres heures…
+  Villeray–Saint-Michel–Parc-Extension        0 séance(s)  (0 requêtes)
 
-183 séance(s) d'arrondissement pour 2026, en 1987 requête(s).
+0 séance(s) d'arrondissement pour 2027, en 1 requête(s).
+⚠ 19 arrondissement(s) sans aucune séance trouvée :
+   Ahuntsic-Cartierville — code ou heure à revoir
+   Anjou — code ou heure à revoir
+   Côte-des-Neiges–Notre-Dame-de-Grâce — code ou heure à revoir
+   Lachine — code ou heure à revoir
+   LaSalle — code ou heure à revoir
+   L'Île-Bizard–Sainte-Geneviève — code ou heure à revoir
+   Mercier–Hochelaga-Maisonneuve — code ou heure à revoir
+   Montréal-Nord — code ou heure à revoir
+   Outremont — code ou heure à revoir
+   Pierrefonds-Roxboro — code ou heure à revoir
+   Le Plateau-Mont-Royal — code ou heure à revoir
+   Rivière-des-Prairies–Pointe-aux-Trembles — code ou heure à revoir
+   Rosemont–La Petite-Patrie — code ou heure à revoir
+   Saint-Laurent — code ou heure à revoir
+   Saint-Léonard — code ou heure à revoir
+   Le Sud-Ouest — code ou heure à revoir
+   Verdun — code ou heure à revoir
+   Ville-Marie — code ou heure à revoir
+   Villeray–Saint-Michel–Parc-Extension — code ou heure à revoir
+⚠ 0.0 séance(s) par conseil en moyenne : c'est peu pour une année, le sondage rate probablement des dates.
 
-=== Décisions de l'année ===
+=== Décisions de l'année (relecture complète) ===
 183 séance(s) d'arrondissement au calendrier.
-CE_2026-12-23_09h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CG_2026-12-17_16h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CG_2026-12-17_09h30 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CM_2026-12-16_09h30 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CM_2026-12-15_09h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CM_2026-12-14_13h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CE_2026-12-09_09h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CE_2026-12-02_09h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CE_2026-11-25_09h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CM_2026-11-17_09h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CE_2026-11-11_09h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CE_2026-11-11_08h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CM_2026-10-20_09h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CM_2026-09-22_09h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CM_2026-08-25_09h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CM_2026-06-16_09h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CM_2026-05-12_09h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CM_2026-02-17_09h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CM_2026-01-27_09h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Ver_2026-04-07_19h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Rpp_2026-11-02_19h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Anj_2026-12-01_19h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Cdn_2026-12-01_18h30 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Ibs_2026-12-01_19h30 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Out_2026-12-01_19h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Rdp_2026-12-01_19h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Slt_2026-12-01_19h30 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Ver_2026-12-01_19h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Vsm_2026-12-01_18h30 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Ahu_2026-12-07_19h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Lac_2026-12-07_19h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Las_2026-12-07_19h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Mhm_2026-12-07_18h30 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Mtn_2026-12-07_19h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Pir_2026-12-07_19h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Sld_2026-12-07_19h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Sud_2026-12-07_19h00 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Vma_2026-12-08_18h30 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
-CA_Pmr_2026-12-09_18h30 : procès-verbal non publié — pas un PDF — page « 404 Page introuvable - 404 not found »
 
-8921 décisions écrites dans data/decisions.json — 0 séance(s) lue(s) cette fois, 39 en attente de procès-verbal.
+0 décisions écrites dans data/decisions.json — 0 séance(s) lue(s) cette fois, 0 en attente de procès-verbal.
 0 nouveauté(s) depuis la dernière exécution.
 
 Pastilles thématiques :
-   1643  Procédure
-   1212  Urbanisme
-   1131  Transport
-    726  Environnement
-    602  Contrats
-    574  Administration
-    423  Loisirs et communauté
-    350  Culture et patrimoine
-    332  Finances
-    329  Subventions
-    282  Travaux et infrastructures
-    273  Immobilier
-    269  Développement économique
-    263  Motions et hommages
-    222  Logement et social
-    165  Sécurité publique
-    125  Ressources humaines
-    282  (classées par défaut — aucune règle n'a tranché)
+      0  (classées par défaut — aucune règle n'a tranché)
 
-=== Votes enregistrés (depuis 2026-11-01) ===
-Fenêtre depuis 2026-11-01 : 5 séance(s) relue(s), 18 vote(s) conservé(s) du fichier précédent.
+=== Votes enregistrés (année complète) ===
 
-18 votes enregistrés écrits dans data/votes.json (5 procès-verbaux analysés).
-2 portent un avertissement d'extraction (à vérifier à la main).
+0 votes enregistrés écrits dans data/votes.json (0 procès-verbaux analysés).
+0 portent un avertissement d'extraction (à vérifier à la main).
 
 === Votes par décision ===
-Votes par décision : 18 décisions, 64 noms.
+Votes par décision : 0 décisions, 0 noms.
 
 === Contrats octroyés (SEAO) ===
-Contrats : aucun nouveau fichier SEAO (2366 octrois connus).
-Contrats : 741 reliés à une décision du conseil (793 décisions).
-Contrats : 2366 octrois écrits dans data/contrats.json et data/contrats-page.json.
+Contrats : lecture de mensuel_20261201_20261231.json… 338 octroi(s).
+Contrats : 0 reliés à une décision du conseil (0 décisions).
+Contrats : 2392 octrois écrits dans data/contrats.json et data/contrats-page.json.
 
 === Permis et travaux en cours ===
-Permis : 433 du 2025-12-23 au 2026-12-23. Travaux : 429 chantiers actifs, dont 5 reliés à un contrat SEAO.
+Permis : 433 du 2025-12-23 au 2026-12-23. Travaux : 366 chantiers actifs, dont 4 reliés à un contrat SEAO.
 
 === Lexique, mesuré sur les procès-verbaux ===
-Mesure de 33 termes sur 216 procès-verbaux de 2026 en cache et 8921 décisions…
+Mesure de 33 termes sur 0 procès-verbaux de 2027 en cache et 0 décisions…
 
-   124 PV    4311 résolutions   Résolution
-    89 PV     592 résolutions   Sommaire décisionnel
-   216 PV    7339 résolutions   Dossier décisionnel
-   216 PV     548 résolutions   Procès-verbal
-   216 PV     943 résolutions   Ordre du jour
-   174 PV     718 résolutions   Avis de motion
-    94 PV     277 résolutions   Règlement
-   127 PV    1663 résolutions   Conseil municipal
-    87 PV    1858 résolutions   Comité exécutif
-   191 PV    2821 résolutions   Conseil d'arrondissement
-    96 PV     100 résolutions   Conseiller d'arrondissement
-    68 PV     223 résolutions   Greffier
-    33 PV     219 résolutions   Présidence du conseil
-    71 PV    1702 résolutions   Conseil d'agglomération
-    29 PV      37 résolutions   Ville liée
-    10 PV      13 résolutions   Compétence d'agglomération
-    28 PV     198 résolutions   Vote enregistré
-   175 PV    6666 résolutions   Adoptée à l'unanimité
-    32 PV      49 résolutions   Adoptée à la majorité des voix
-    12 PV      16 résolutions   Dissidence
-   122 PV     315 résolutions   Prise d’acte
-    63 PV     113 résolutions   Mairesse suppléante
-    95 PV     174 résolutions   Dérogation mineure
-    76 PV     143 résolutions   Projet particulier
-     6 PV       5 résolutions   Article 89
-   117 PV     359 résolutions   Zonage
-    78 PV     433 résolutions   Accorder un contrat
-   177 PV     984 résolutions   Appel d'offres
-    63 PV     216 résolutions   Gré à gré
-   178 PV     775 résolutions   Contribution financière
-    63 PV      99 résolutions   Programme décennal d'immobilisations
-    61 PV     142 résolutions   Règlement d'emprunt
-    14 PV      18 résolutions   Expropriation
+     0 PV       0 résolutions   Résolution
+     0 PV       0 résolutions   Sommaire décisionnel
+     0 PV       0 résolutions   Dossier décisionnel
+     0 PV       0 résolutions   Procès-verbal
+     0 PV       0 résolutions   Ordre du jour
+     0 PV       0 résolutions   Avis de motion
+     0 PV       0 résolutions   Règlement
+     0 PV       0 résolutions   Conseil municipal
+     0 PV       0 résolutions   Comité exécutif
+     0 PV       0 résolutions   Conseil d'arrondissement
+     0 PV       0 résolutions   Conseiller d'arrondissement
+     0 PV       0 résolutions   Greffier
+     0 PV       0 résolutions   Présidence du conseil
+     0 PV       0 résolutions   Conseil d'agglomération
+     0 PV       0 résolutions   Ville liée
+     0 PV       0 résolutions   Compétence d'agglomération
+     0 PV       0 résolutions   Vote enregistré
+     0 PV       0 résolutions   Adoptée à l'unanimité
+     0 PV       0 résolutions   Adoptée à la majorité des voix
+     0 PV       0 résolutions   Dissidence
+     0 PV       0 résolutions   Prise d’acte
+     0 PV       0 résolutions   Mairesse suppléante
+     0 PV       0 résolutions   Dérogation mineure
+     0 PV       0 résolutions   Projet particulier
+     0 PV       0 résolutions   Article 89
+     0 PV       0 résolutions   Zonage
+     0 PV       0 résolutions   Accorder un contrat
+     0 PV       0 résolutions   Appel d'offres
+     0 PV       0 résolutions   Gré à gré
+     0 PV       0 résolutions   Contribution financière
+     0 PV       0 résolutions   Programme décennal d'immobilisations
+     0 PV       0 résolutions   Règlement d'emprunt
+     0 PV       0 résolutions   Expropriation
 
 33 entrées écrites dans data/lexique.json
 
@@ -178,9 +158,9 @@ Mesure de 33 termes sur 216 procès-verbaux de 2026 en cache et 8921 décisions�
 Récapitulatifs des sujets : rien de nouveau.
 
 === Sujets suivables et dossiers, pour Mes dossiers ===
-Projets publics : 16 sujets · index 17.8 Ko · fichiers de sujet 1175 Ko au total.
-Décisions récentes : 953 dossiers depuis le 2026-10-10 · 1381 Ko.
-Dossiers de l'année : 6902 · 4044 Ko · organismes suggérés : 598.
+Projets publics : 16 sujets · index 11.5 Ko · fichiers de sujet 64 Ko au total.
+Décisions récentes : 0 dossiers depuis le 2026-11-17 · 0 Ko.
+Dossiers de l'année : 0 · 1 Ko · organismes suggérés : 0.
 
 === Sujets suivables en anglais ===
 Sujets en anglais : 0 déjà traduits, 16 à faire — ~0.26 $ US estimés.
@@ -191,44 +171,24 @@ Lexique anglais : à jour.
 
 === Traductions anglaises ===
 Résumés : 5384 déjà traduits, 0 à faire, 0 cette fois.
-Titres  : 8375 déjà traduits, 22 à faire, 22 cette fois en 2 paquet(s).
+Titres  : 8375 déjà traduits, 0 à faire, 0 cette fois en 0 paquet(s).
 Étiquettes : 1513 déjà traduites, 0 à faire en 0 paquet(s).
-~0.02 $ US estimés (lot, moitié prix).
-Lot msgbatch_01U98g3kopD8xeVGUahkUiCr envoyé (0 résumés, 2 paquets de titres, 0 paquets d'étiquettes).
-  in_progress — 0 réussis, 2 en cours, 0 en erreur
-  in_progress — 0 réussis, 2 en cours, 0 en erreur
-  ended — 2 réussis, 0 en cours, 0 en erreur
-Traductions : 0 résumés et 0 titres et 0 étiquettes faits (22 refusés ou en échec) — 5384 résumés et 8375 titres au total, 0.02 $ US.
-  ⚠ titre CG26 0627 : nombres différents
-  ⚠ titre CM26 1130 : nombres différents
-  ⚠ titre CA26 22 0213 : nombres différents
-  ⚠ titre CA26 12238 : nombres différents
-  ⚠ titre CA26 16 0245 : nombres différents
-  ⚠ titre CA26 16 0246 : nombres différents
-  ⚠ titre CE26 1469 : nombres différents
-  ⚠ titre CE26 1474 : nombres différents
-  ⚠ titre CE26 1479 : nombres différents
-  ⚠ titre CE26 1493 : nombres différents
-  ⚠ titre CA26 10 294 : nombres différents
-  ⚠ titre CE26 1437 : nombres différents
-  ⚠ titre CE26 1403 : nombres différents
-  ⚠ titre CE26 1413 : nombres différents
-  ⚠ titre CA26 19 0182 : nombres différents
+~0.00 $ US estimés (lot, moitié prix).
 
 === Résumés en langage clair ===
-Sommaires depuis 2026-11-01 pas encore résumés (plafond : 120)…
+Sommaires depuis 2026-11-02 pas encore résumés (plafond : 120)…
 9963 déjà résumés, 0 à faire.
 Rien à générer. (--force pour tout regénérer.)
 
 === En bref, séance par séance ===
-Séances : 66, appels : 0, rejets : 0, coût : 0.000 $ US
+Séances : 0, appels : 0, rejets : 0, coût : 0.000 $ US
 
 === Décisions récentes dans la page (Google) ===
-montreal : 30 décisions écrites dans la page des décisions (inchangé).
+montreal : 0 décisions écrites dans la page des décisions.
 
 === Courriels de Montréal publiés ===
---mois=2026-10 → Déjà publié : 2026-10. Rien à faire.
---mois=2026-11 → Déjà publié : 2026-11. Rien à faire.
+--mois=2026-11 → Rien à publier — 2026-11 : aucun dossier. La Ville n'a pas encore publié les procès-verbaux de cette période.
+--mois=2026-12 → Rien à publier — 2026-12 : aucun dossier. La Ville n'a pas encore publié les procès-verbaux de cette période.
 
 === Bilan ===
   étapes         : 20
