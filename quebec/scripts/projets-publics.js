@@ -40,6 +40,21 @@ if (!decisions?.decisions) {
   console.error('data/decisions.json introuvable : rien à publier.');
   process.exit(1);
 }
+// 1er janvier 2027 : l'année révolue part aux archives (scrapers/archive.js --rotate) et la nouvelle
+// n'a encore aucune séance. Un decisions.json vide réécrivait alors Mes dossiers à zéro : projets,
+// dossiers en attente et décisions récentes disparus jusqu'à la première séance de janvier. Tant
+// que l'année n'a aucune décision, on garde les fichiers de l'année révolue, sans rougir le run.
+// Un decisions.json vide en cours d'année reste une erreur (relecture complète ratée).
+if (decisions.decisions.length === 0) {
+  const ancien = await lire(`${DOSSIER}/index.json`, null);
+  const anneeAncienne = Math.max(0, ...Object.values(ancien?.projets ?? {}).map((p) => Number(p.annee) || 0));
+  if (anneeAncienne && anneeAncienne < new Date().getFullYear()) {
+    console.log(`Nouvelle année, aucune décision encore : les projets de ${anneeAncienne} restent en place.`);
+    process.exit(0);
+  }
+  console.error("data/decisions.json ne contient aucune décision : rien n'est réécrit.");
+  process.exit(1);
+}
 const { resumes = [] } = await lire('data/resumes.json', {});
 const { recaps = {} } = await lire('data/projets-recaps.json', {});
 const resumeDe = new Map(resumes.map((r) => [r.id, r]));

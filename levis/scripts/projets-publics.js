@@ -52,7 +52,15 @@ if (!decisions?.decisions) {
 // (forcée le 1er du mois) dont toutes les séances auraient échoué écrit « decisions: [] » en
 // sortant 0, et les fichiers de Mes dossiers étaient alors réécrits à zéro en silence — projets
 // vidés, agenda vide, dossiers disparus. On refuse d'écrire, et le run rougit (27 septembre 2026).
+// 1er janvier 2027 : au changement d'année, la nouvelle n'a encore aucune séance ; on garde alors
+// les fichiers de l'année révolue, sans rougir le run. En cours d'année, un tableau vide reste une erreur.
 if (decisions.decisions.length === 0) {
+  const ancien = await lire(`${DOSSIER}/index.json`, null);
+  const anneeAncienne = Math.max(0, ...Object.values(ancien?.projets ?? {}).map((p) => Number(p.annee) || 0));
+  if (anneeAncienne && anneeAncienne < new Date().getFullYear()) {
+    console.log(`Nouvelle année, aucune décision encore : les projets de ${anneeAncienne} restent en place.`);
+    process.exit(0);
+  }
   console.error("data/decisions.json ne contient aucune décision : rien n'est réécrit.");
   process.exit(1);
 }
